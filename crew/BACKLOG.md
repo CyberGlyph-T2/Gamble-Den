@@ -6,6 +6,7 @@ Every MAIN run (8am, 1pm, 7pm, 11pm) picks the top unticked item it can finish i
 - [x] NBA game logs: Tatum, Avdija, Clingan, Jerome, Coward, Ausar, George, Reed, Queta (5 Dec)
 - [x] NFL TD map week 14 from ESPN leaders (nfl/td_map.py, nfl/td-map-2026-wk14.md) (5 Dec)
 - [x] NBA: Cap's named stars loaded (Giannis, Wemby, Brunson, KAT, Shai) + nba/stars.py star board (5 Dec)
+- [x] NBA stars added: Jokic, Luka, Cade, Edwards (only 4 games, check his status) (5 Dec)
 - [ ] NBA: logs for every other team's top 2 stars (ESPN roster page → id → gamelog)
 - [ ] NBA: opponent-allowed splits (pts/reb allowed to position), to feed vs-opponent context
 - [ ] NFL: RB receiving and WR depth beyond the top 50 (team stats pages), red-zone touches if a free page has them
