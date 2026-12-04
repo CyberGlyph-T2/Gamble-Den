@@ -293,3 +293,11 @@ Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her
 - **Blurb under every slip (Cap):** one or two sentences, written like a sports-article preview ("Gibbs is the league's touchdown machine and Bijan should get 20-plus carries at home."). No stat dumps. Store it as `blurb` on the bet in bets.json.
 - Short forms: Anytime TD, 70+ Rec Yds, 50+ Rush Yds, 225+ Pass Yds, 5+ Receptions, 20+ Pts, 8+ Reb, 6+ Ast, 2+ Threes, 1+ Blk, 30+ PRA, Anytime Goal, 1+ Point, 3+ SOG. Scorer legs go first.
 - After logging (and after every new version or settle), run `python3 crew/slates/slips.py <room> <date>`. It writes `slates/<room>/<date>-slips.md`, puts the slips at the top of the slate file and rewrites the feed's card lines in slip form ("Player: leg + leg · Player: leg · @price").
+
+## Stay sharp and keep moving (Cap, 5 Dec: "make all the agents interact... keep them watching games, reading things... smart and sharp")
+Every run (quick runs too), on top of the room work:
+- **Study:** every on-shift agent watches, reads or studies something REAL (a live game, beat report, injury news, preview, public model or their own logs) and logs one line in `crew/study/<date>.md`, with the link and one thing they learned. Watching is never in-play betting. It's for learning only.
+- **Cross-room:** at least **2 cross-room interactions per run**, among visits, swapped tips, watch-party chats in the break room, someone asking another room's expert (Anjali on an athlete's injury, Hannah on weight, Fatima on modelling, Darnell on goalies) or ribbing over a result. Let it come naturally from who's on shift and what's on TV. Never force a friendship or a fight.
+- **Watch parties:** when a big game is on (NBA, NFL, EPL, NHL, Test cricket), off-shift agents watch it in the break room, and the chat goes in the breakroom feed.
+- **Teach-backs:** once a day (at the 1pm main run), one agent gives a 3-line "thing I learned" to another room. Rotate rooms.
+- Everyone keeps their full personality. Sharp doesn't mean dull.
