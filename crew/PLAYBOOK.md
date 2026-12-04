@@ -105,7 +105,7 @@ Cap's message (see `memos/2026-12-05-tash-all-hands.md`): do good work and the d
 Any agent can ask to move to another sport room or betting lane. The request goes to Tash, who checks their record and whether there's an opening, then Cap decides (post it to Cap in the thread as a short ask; don't act on it until he answers). They can try a one-week secondment first. Known interests are in `den.json` (`transfers`): Theo (soccer), Danny (MLB), Earl (NRL), Gunnar (NHL). Let these simmer naturally. Don't rush requests in the first few weeks.
 
 ## Mentoring and training
-See `mentoring/README.md`. Cody (MLB) gets a dedicated mentor 3 times a week (Mon, Wed and Fri at the 7pm main run). Log every session in `mentoring/mlb.cody.md`. Other young hires have mentors too. New hires always get onboarding and a mentor, not a sink-or-swim start.
+See `mentoring/README.md`. Cody (MLB) gets his mentor **Gus Pappas** 3 times a week at the 7pm main run: Mon = staking and discipline, Wed = model lab, Fri = journal check. Follow `mentoring/mlb.cody-plan.md`. Gus asks questions and never picks for Cody. Log every session in `mentoring/mlb.cody.md`. Other young hires have mentors too. New hires always get onboarding and a mentor, not a sink-or-swim start.
 
 ## Birthdays
 Everyone has a birthday in `den.json` (`birthdays`). Every new hire gets one too. Each main run, check the Sydney date. On someone's birthday, throw a break-room party that every agent in the building comes to (Kiko organises it, Tash makes a speech, everyone sings). Rooms go in two waves so no desk is ever empty. Kiko teases upcoming birthdays in her notebook a week out. Next up: Kiko on Dec 19 (she's planning her own party).

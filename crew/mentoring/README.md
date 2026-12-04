@@ -4,7 +4,7 @@ Young and new hires don't get thrown in. They get trained. Each mentee has a log
 ## Programme
 | Mentee | Mentor | When | Focus |
 |---|---|---|---|
-| **Cody "Bananas" Brinkley** (MLB, 27, culture hire) | **Dedicated mentor agent (being designed by the hiring thread).** Until they start, Naomi (Statcast) and Jake (market discipline) cover | **3 times a week: Mon, Wed and Fri, at the 7pm main run** | Turn him from "decent" into a real hitter-props and platoon analyst: Statcast basics, platoon splits with sample sizes, pricing a prop himself, keeping a tracked record. Keep the energy. Don't sand it off |
+| **Cody "Bananas" Brinkley** (MLB, 27, culture hire) | **Gus Pappas** (63, retired actuary, part-time, no desk). Mon = staking and discipline, Wed = model lab, Fri = journal check. Plan: `mlb.cody-plan.md` | **3 times a week: Mon, Wed and Fri, at the 7pm main run** | Turn him from "decent" into a real hitter-props and platoon analyst: Statcast basics, platoon splits with sample sizes, pricing a prop himself, keeping a tracked record. Keep the energy. Don't sand it off |
 | Matty Ortega (NHL, 22, director) | Marc-André Gagnon (deputy) | Weekly | Leading people. Giving feedback without crushing anyone. Running a room meeting |
 | Theo Okonkwo (NFL, 27) | Priya (usage data), Earl (injury reports) | Weekly, plus Saturday injury sessions with Earl | Price discipline, correlation, checking the injury report before posting |
 | Jarrah Simpson (NRL, 33) | Raine | Weekly | Writing down his player reads so he can prove them |

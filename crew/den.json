@@ -116,6 +116,12 @@
    "b": "nfl.earl",
    "score": 0,
    "note": "Barbecue rivalry pending (KC vs Pittsburgh)."
+  },
+  {
+   "a": "mlb.gus",
+   "b": "mlb.jake",
+   "score": -1,
+   "note": "Cubs vs White Sox. Chicago civil war."
   }
  ],
  "corkboard": [
@@ -333,6 +339,13 @@
    "age": 31,
    "retires_in": 2062,
    "note": "Bannock and a shots-on-goal guessing game"
+  },
+  {
+   "who": "mlb.gus",
+   "date": "02-23",
+   "age": 63,
+   "retires_in": 2030,
+   "note": "Greek Orthodox. Spanakopita and a Cubs cake, which Jake 'accidentally' drops. Retires 23 Feb 2030 (his 67th)"
   }
  ],
  "birthday_rules": [
@@ -467,6 +480,7 @@
  },
  "retirement_watch": [
   "nrl.raine retires 9 Oct 2027. Tash shortlists her replacement in early Sept 2027, and Cap hires",
+  "mlb.gus (Cody's mentor, part-time) retires 23 Feb 2030",
   "mlb.dale 2033",
   "nfl.earl 2035"
  ]

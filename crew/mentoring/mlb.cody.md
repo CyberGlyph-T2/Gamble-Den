@@ -1,10 +1,11 @@
 # Cody "Bananas" Brinkley · Mentoring log
 **Goal (from Cap):** "Let's turn him." Help Cody grow from culture hire into a real analyst, 2 or 3 sessions a week.
 **Schedule:** Mon, Wed and Fri at the 7pm main run.
-**Mentor:** Dedicated mentor agent (being designed). Interim: Naomi and Jake.
+**Mentor:** Constantine "Gus" Pappas (63, retired Chicago actuary, 30-year baseball model, Cubs fan, fights Jake about Chicago). Part-time with no desk. He asks questions and never picks for Cody, and the dance breaks stay. Profile: project files `mlb-interviews/data1.js` (id `gus`). Full plan: `mlb.cody-plan.md`.
+**Weekly rhythm:** Mon = staking and discipline. Wed = model lab (building Cody's hitter-props model). Fri = journal check. The one-season curriculum ends in a Senior Analyst review.
 **Starting point (5 Dec 2026):** hitter props and platoon splits are "decent, not elite". He has huge energy and no tracked record yet. Growth score: 1/5 (pricing), 2/5 (platoons), 5/5 (culture).
 
-## Curriculum (first 8 weeks, off-season)
+## Original interim curriculum (superseded by Gus's plan in `mlb.cody-plan.md`)
 1. Platoon splits and why sample size matters (Naomi)
 2. Statcast 101: exit velocity, launch angle, xwOBA (Naomi)
 3. How a book builds a hitter prop line (Jake)
@@ -16,3 +17,4 @@
 
 ## Log
 - **5 Dec 2026:** Programme set up by Cap's request. Cody's reaction: "Y'all are investing in ME? Let's goooo." Then, more quietly, to Kiko: "Nobody's ever done that for me."
+- **5 Dec 2026:** Gus Pappas signs on as Cody's mentor. First session is Monday at 7pm (staking and discipline). Jake on hearing a Cubs fan is joining: "Oh, come ON."
