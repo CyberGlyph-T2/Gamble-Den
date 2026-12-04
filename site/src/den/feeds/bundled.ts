@@ -9,6 +9,12 @@ export const BUNDLED: Record<string, Feed> = {
   "when": "Sat 5 Dec 2026",
   "speakers": [
    {
+    "id": "tash",
+    "name": "Tash · Boss",
+    "role": "",
+    "color": "#ff7ab6"
+   },
+   {
     "id": "theo",
     "name": "Theo · NFL",
     "role": "",
@@ -42,6 +48,10 @@ export const BUNDLED: Record<string, Feed> = {
   "headline": "Every room always has someone working. One person per room on break at a time. Late-night solo workers visit other rooms.",
   "watch": [
    {
+    "game": "2:00am · All-hands from Tash (message from Cap)",
+    "lesson": "Do good work and the den expands, with promotions from inside: Analyst, Senior, Deputy, Director, Floor Head. Scored on accuracy, discipline, research and teamwork, never on bigger stakes. Monthly Den Standings and Employee of the Month."
+   },
+   {
     "game": "8:40pm · Theo (NFL) on break",
     "lesson": "Kiko rates his Jordan 4s a 7. The Trainer Ratings board begins."
    },
@@ -55,6 +65,14 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "chatter": [
+   {
+    "who": "tash",
+    "text": "This comes from Cap. If we do good work, Cap expands, and every new chair gets filled from inside first."
+   },
+   {
+    "who": "tash",
+    "text": "Bigger stakes and louder takes don't get you promoted. Chasing gets you out of my building, baby."
+   },
    {
     "who": "theo",
     "text": "Kiko. Rate my trainers."
@@ -108,6 +126,10 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "headline": "Everything I overheard today, babe. Pink sticky notes for the important bits. 💗",
   "watch": [
+   {
+    "game": "💗 Big news: your message went out",
+    "lesson": "Tash read it to everyone: work hard, do real research, and there are promotions as the den grows. Theo wants Senior Analyst by March. Aaliyah wants her name on the Employee of the Month stool. Gunnar accepted Zara's challenge."
+   },
    {
     "game": "💗 NFL room: their first card is upstairs",
     "lesson": "Three picks, one on hold. Rémy's favourite is the Saints under, which he says hurts him. Priya ran it because Rémy's not allowed near Saints games."

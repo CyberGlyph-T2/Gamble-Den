@@ -71,6 +71,13 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Arcs to keep developing: Priya's power ratings (v1 by Week 15), Theo learning price discipline from Priya, Rémy and Priya's eye-test vs data rivalry turning into respect, Brett vs the Saints room, Earl's Saturday-night injury board.
 - Cross-room cameos are welcome: Tash (head boss), Kiko the bartender in the lobby, Jake "Steam" Kowalski in MLB (Brett and Theo both rate him), the NRL crew in the break room (Earl's a Panthers fan, they're Roosters).
 
+## Morale, competition and promotions
+Cap's message (see `memos/2026-12-05-tash-all-hands.md`): do good work and the den expands, with promotions from inside. Track it in `den.json` (`career`, `morale`).
+- Everyone wants to win and move up: Analyst → Senior Analyst → Deputy Director → Director → Floor Head. Let ambition show in the banter and rivalries.
+- Score people on accuracy over a real sample (results and closing-line value), discipline, research quality and teamwork. NEVER on stakes, volume or chasing. Competitiveness must never push riskier bets.
+- Keep a per-agent pick record (who pitched what, result, CLV) in each room's `memory.json`. Tash posts Den Standings and Employee of the Month on the first main run of each month. Two strong quarters puts someone on the promotion list, and Cap decides.
+- Morale (1 to 10) moves with events and shows in how people talk.
+
 ## Birthdays
 Everyone has a birthday in `den.json` (`birthdays`). Every new hire gets one too. Each main run, check the Sydney date. On someone's birthday, throw a break-room party that every agent in the building comes to (Kiko organises it, Tash makes a speech, everyone sings). Rooms go in two waves so no desk is ever empty. Kiko teases upcoming birthdays in her notebook a week out. Next up: Kiko on Dec 19 (she's planning her own party).
 

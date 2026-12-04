@@ -164,5 +164,63 @@
   "Retirement age is 67 (Australia). Each agent ages one year on their birthday: update `age` in `birthdays`.",
   "On the birthday when someone turns 67, they get a big farewell party in the break room (speeches from Tash and their director, a highlight reel of their best calls, and gifts) and then retire.",
   "Before a retirement (about a month out), Tash shortlists replacements and Cap makes the hire. The retiree can stay on as a guest who drops by the break room now and then."
- ]
+ ],
+ "career": {
+  "ladder": [
+   "Analyst",
+   "Senior Analyst",
+   "Deputy Director",
+   "Director",
+   "Floor Head (several rooms, reports to Tash)"
+  ],
+  "expansion": "Cap expands rooms and desks as more money comes in. New chairs are filled from inside first.",
+  "scored_on": [
+   "Accuracy over a real sample (result plus closing-line value, not luck)",
+   "Discipline: rule-following, sizing, passing when there's no edge",
+   "Research quality: sources cited, injuries checked, survives the pre-mortem",
+   "Teamwork: teaching, owning mistakes"
+  ],
+  "never_scored_on": [
+   "Bigger stakes",
+   "More picks",
+   "Chasing losses",
+   "Louder takes"
+  ],
+  "monthly": "Den Standings posted by Tash. Top performer per room = Employee of the Month (reserved bar stool, a Kiko drink named after them). Two strong quarters running = promotion list for Cap.",
+  "titles": {
+   "nfl.remy": "Director",
+   "nfl.priya": "Deputy Director",
+   "nfl.earl": "Analyst",
+   "nfl.brett": "Analyst",
+   "nfl.theo": "Analyst",
+   "nba.zara": "Director",
+   "nba.gunnar": "Deputy Director",
+   "nba.matej": "Analyst",
+   "nba.aaliyah": "Analyst",
+   "nba.danny": "Analyst"
+  },
+  "ambitions": {
+   "nfl.theo": "Senior Analyst by March",
+   "nba.aaliyah": "Employee of the Month",
+   "nba.gunnar": "Floor Head one day",
+   "nfl.earl": "Happy where he is, but competitive",
+   "nfl.priya": "Building the scoreboard",
+   "nba.matej": "Sample-size-adjusted scoreboard"
+  }
+ },
+ "morale": {
+  "scale": "1-10. Rises with good process, praise and wins. Falls after bad beats, being sent back or tilt. Low morale shows in the writing (quieter, snappier). Tash and directors notice and step in.",
+  "now": {
+   "nfl.remy": 8,
+   "nfl.priya": 8,
+   "nfl.earl": 7,
+   "nfl.brett": 7,
+   "nfl.theo": 9,
+   "nba.zara": 8,
+   "nba.gunnar": 6,
+   "nba.matej": 7,
+   "nba.aaliyah": 9,
+   "nba.danny": 8
+  }
+ }
 }
