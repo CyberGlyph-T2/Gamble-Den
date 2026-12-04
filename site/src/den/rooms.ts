@@ -216,6 +216,14 @@ export const ROOMS: Room[] = [
   },
 ];
 
+const TENNIS_STAFF: Staff[] = [
+  { id: "kwame", name: "Kwame", role: "director", title: "Director", bio: "Kwame Asante. Point-by-point modeller from Kumasi via Croydon, with an Imperial College stats PhD. Sings in a church choir and argues cricket with the vicar.", sprite: "/assets/sprites/tennis/kwame.png", seat: "huddle", pose: "front" },
+  { id: "lucia", name: "Lucía", role: "analyst", title: "Analyst · Deputy director", bio: "Lucía Ferrer. Mallorcan clay-court coach, top-200 WTA before her shoulder went at 25, then 12 years coaching juniors and pros.", sprite: "/assets/sprites/tennis/lucia.png", seat: "analyst-a", pose: "sit" },
+  { id: "yuki", name: "Yuki", role: "analyst", title: "Analyst · Challenger tour", bio: "Yuki Tanabe. Ex-Challenger grinder from Fukuoka who peaked at No. 312. Knows every small-town draw and never goes anywhere without his omamori charm.", sprite: "/assets/sprites/tennis/yuki.png", seat: "analyst-b", pose: "sit" },
+  { id: "jasper", name: "Jasper", role: "analyst", title: "Analyst · Weather", bio: "Jasper Nguyen. Ex Bureau of Meteorology forecaster from Cabramatta who bets the wind, heat, humidity and roofs.", sprite: "/assets/sprites/tennis/jasper.png", seat: "analyst-c", pose: "sit" },
+  { id: "rosa", name: "Rosa", role: "analyst", title: "Analyst · Draws and schedules", bio: "Rosa Villanueva. Ex tournament director from Guadalajara with 14 years running order of play. Knows who's tired and who's been scheduled to lose.", sprite: "/assets/sprites/tennis/rosa.png", seat: "analyst-d", pose: "sit" },
+];
+
 const NBA_STAFF: Staff[] = [
   { id: "zara", name: "Zara", role: "director", title: "Director", bio: "Zara Haddad. Ex-bookie NBA trader from Bankstown: nine years setting the lines, now she beats them. Runs the best iftar spread in the building.", sprite: "/assets/sprites/nba/zara.png", seat: "huddle", pose: "front" },
   { id: "gunnar", name: "Gunnar", role: "analyst", title: "Analyst · Deputy director", bio: "Gunnar Lindqvist. Minnesota advance scout with 22 years of reports for coaches. Quiet Lutheran, hotdish on Sundays, knows every Wolves set by heart.", sprite: "/assets/sprites/nba/gunnar.png", seat: "analyst-a", pose: "sit" },
@@ -252,6 +260,10 @@ for (const r of ROOMS) {
       { id: "tash", name: "Tash Boudreaux", role: "boss", title: "Head Boss", bio: "New Orleans to Newtown. Ex point guard and coach who runs every director like a locker room: nicknames, a brass bell for every winner, and no excuses. Love you, but I'll bench you.", sprite: "/assets/sprites/boss/tash.png", seat: "boss-spot", pose: "front" },
     ];
     r.sheet = "/assets/team-boss.png";
+  }
+  if (r.id === "tennis") {
+    r.staff = TENNIS_STAFF;
+    r.sheet = "/assets/team-tennis.png";
   }
   if (r.id === "nba") {
     r.staff = NBA_STAFF;

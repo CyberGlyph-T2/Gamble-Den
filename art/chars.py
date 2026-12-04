@@ -167,8 +167,9 @@ def draw(c, pose):
         for x in ex:
             d.point((x, 5), fill=OUT)
         if c.get("glasses"):
-            if side: rect(d, 8, 4, 10, 4, OUT)
-            else: rect(d, 5, 4, 10, 4, OUT); d.point((7, 5), fill=OUT); d.point((8, 5), fill=OUT)
+            gc = c.get("glasses_col", OUT)
+            if side: rect(d, 8, 4, 10, 4, gc)
+            else: rect(d, 5, 4, 10, 4, gc); d.point((7, 5), fill=gc); d.point((8, 5), fill=gc)
         if c.get("beard"):
             if side: rect(d, 7, 7, 10, 9, c["beard"])
             else: rect(d, 5, 6, 5, 8, c["beard"]); rect(d, 10, 6, 10, 8, c["beard"]); rect(d, 5, 8, 10, 9, c["beard"]); rect(d, 6, 7, 9, 7, c["beard"])
@@ -312,6 +313,29 @@ NBA_TEAM = [
          top=(245, 132, 38), hood=(192, 101, 26), pants=(0, 107, 182), shoes=(240, 240, 240), phone=True),
 ]
 
+TENNIS_TEAM = [
+    dict(id="kwame", name="KWAME", full="Kwame Asante", role="DIRECTOR",
+         lines=["Point-by-point modeller. Kumasi,", "then Croydon, now Balmain. Imperial", "College stats PhD. Sings in a church", "choir and argues cricket with the vicar."],
+         skin=(90, 54, 34), hair=(20, 16, 16), style="buzz", goatee=(20, 16, 16), glasses=True, glasses_col=(201, 162, 74),
+         top=(255, 255, 255), jacket=(233, 230, 223), tie=(46, 94, 58), pants=(201, 196, 184), shoes=(80, 50, 30), clipboard=True),
+    dict(id="lucia", name="LUCIA", full="Lucia Ferrer", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Mallorcan clay-court coach.", "Top-200 WTA before her shoulder", "went at 25, then 12 years coaching.", "Virgin of Lluc medal on her bag."],
+         skin=(224, 176, 138), hair=(58, 36, 24), hair_hi=(94, 60, 40), style="long", studs=(255, 255, 255), cheeks=(214, 150, 130),
+         top=(200, 80, 42), collar=(255, 255, 255), pants=(240, 236, 226), shoes=(255, 255, 255), coffee=True),
+    dict(id="yuki", name="YUKI", full="Yuki Tanabe", role="ANALYST . CHALLENGER TOUR",
+         lines=["Ex-Challenger grinder from Fukuoka,", "peaked at No. 312 in the world.", "Knows every small-town draw.", "Never without his omamori charm."],
+         skin=(236, 201, 164), hair=(26, 20, 22), hair_hi=(56, 48, 58), style="short",
+         top=(188, 0, 45), hood=(138, 0, 32), pants=(30, 30, 36), shoes=(255, 255, 255), phone=True),
+    dict(id="jasper", name="JASPER", full="Jasper Nguyen", role="ANALYST . WEATHER",
+         lines=["Ex Bureau of Meteorology forecaster", "from Cabramatta. Bets the wind,", "heat, humidity and roofs.", "Lunar New Year at Bonnyrigg temple."],
+         skin=(230, 192, 156), hair=(20, 16, 16), fade_lo=(58, 48, 48), style="fade",
+         top=(0, 132, 61), hood=(0, 90, 42), trim=(255, 205, 0), pants=(30, 30, 36), shoes=(255, 205, 0)),
+    dict(id="rosa", name="ROSA", full="Rosa Villanueva", role="ANALYST . DRAWS AND SCHEDULES",
+         lines=["Ex tournament director from", "Guadalajara, 14 years running order", "of play. Knows who's tired and who's", "scheduled to lose. Born boss."],
+         skin=(208, 152, 112), hair=(26, 18, 16), hair_hi=(58, 42, 34), style="long", earrings=(231, 181, 60),
+         top=(255, 255, 255), jacket=(0, 104, 71), tie=(206, 17, 38), pants=(0, 74, 50), shoes=(20, 20, 22)),
+]
+
 def strip(c):
     s = Image.new("RGBA", (FW * len(POSES), FH), (0, 0, 0, 0))
     for i, p in enumerate(POSES):
@@ -370,6 +394,11 @@ if __name__ == "__main__":
         strip(c).save(os.path.join(out, "sprites", "nba", c["id"] + ".png"))
     sheet(NBA_TEAM, "NBA ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . WOLVES HOUSE", (120, 190, 32),
           os.path.join(out, "team-nba.png"))
+    os.makedirs(os.path.join(out, "sprites", "tennis"), exist_ok=True)
+    for c in TENNIS_TEAM:
+        strip(c).save(os.path.join(out, "sprites", "tennis", c["id"] + ".png"))
+    sheet(TENNIS_TEAM, "TENNIS ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . OLD MONEY HOUSE", (155, 209, 122),
+          os.path.join(out, "team-tennis.png"))
     sheet(BOSS, "HEAD BOSS", "RUNS EVERY DIRECTOR . REPORTS TO THE OWNER", (231, 181, 60),
           os.path.join(out, "team-boss.png"))
     sheet(NRL_TEAM, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66),
