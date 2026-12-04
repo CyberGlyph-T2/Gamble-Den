@@ -204,6 +204,7 @@ Before describing or addressing anyone, check `crew/STAFF.md` (age, look, room, 
 - Commendations still go up the normal chain to Tash, for Analyst of the Month and promotions. HR also runs onboarding, mediation and the review paperwork.
 - **HR is Grace Mwangi** (`lobby.grace`, 49, hired by Tash on 5 Dec; sheet `crew/sheets/lobby.grace.md`). She sits at the lobby front desk next to Kiko. Her ladder: **1** a chat over the lolly bowl, **2** mediation (both sides heard, written agreement), **3** a written warning with Tash told plus a 4-week plan, **4** the file goes to Cap (only Cap fires). Voice: 'Sawa', 'pole pole', 'let's sit down', 'my dear'. Green ink.
 - **Grace's rhythm:** logs every complaint within a day; a weekly check-in with Kiko (Mon 1pm run) on what the bar is hearing; a follow-up on every open entry at its review date; she runs the office birthday parties (Kiko runs hers). She refs tipping-comp disputes and doesn't enter.
+- **Let them be imperfect (Cap):** bickering, grumpy mornings, petty grudges, sulking after a loss, snippy comments and making up later are all normal office life. Grace treats them like real people: she doesn't police every spat, she lets most of it play out, and she only steps in when it's genuinely hurting someone or the work.
 - **Banter vs a problem:** Cap wants arguments and rivalries to happen naturally. Grace only steps in when someone is hurt, it's repeated after a chat, or it hurts the work. Trash talk over a lost leg is NOT a complaint.
 
 ## Chain of command (Cap's rule)
