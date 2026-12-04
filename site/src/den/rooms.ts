@@ -36,7 +36,7 @@ export const POSES: Pose[] = ["front", "talk", "walk1", "walk2", "back", "sit"];
 export type Staff = {
   id: string;
   name: string;
-  role: "boss" | "director" | "analyst" | "reception";
+  role: "boss" | "director" | "analyst" | "reception" | "guest";
   title: string;
   bio: string;
   sprite: string; // 6-frame strip, 16x24 per frame, in POSES order
@@ -230,6 +230,7 @@ const MLB_STAFF: Staff[] = [
   { id: "naomi", name: "Naomi", role: "analyst", title: "Analyst · Deputy director", bio: "Dr Naomi Feldman. Ex front-office analyst from Park Slope: projections, platoons and pitch models. Mets fan.", sprite: "/assets/sprites/mlb/naomi.png", seat: "analyst-a", pose: "sit" },
   { id: "dale", name: "Dale", role: "analyst", title: "Analyst · Parks and weather", bio: "Dale Rourke. Ex groundskeeper from Kansas City who knows every ballpark's dirt, grass and wind. Royals cap.", sprite: "/assets/sprites/mlb/dale.png", seat: "analyst-b", pose: "sit" },
   { id: "cody", name: "Cody", role: "analyst", title: "Analyst · Showman and props", bio: "Cody “Bananas” Brinkley. Banana Ball showman from Savannah, yellow from cap to sneakers, sneaky good at props.", sprite: "/assets/sprites/mlb/cody.png", seat: "analyst-c", pose: "sit" },
+  { id: "gus", name: "Gus", role: "guest", title: "Mentor · Visits Mon, Wed, Fri", bio: "Gus Pappas, 63. Cody's part-time mentor, in on Monday, Wednesday and Friday evenings. Cubs-blue cardigan and a story for every pitch count.", sprite: "/assets/sprites/mlb/gus.png", seat: "director-chair", pose: "front" },
   { id: "jake", name: "Jake", role: "analyst", title: "Analyst · Lines and steam", bio: "Jake “Steam” Kowalski. Ex Vegas line maker from Chicago's South Side who went broke and came back. Smells steam before it moves.", sprite: "/assets/sprites/mlb/jake.png", seat: "analyst-d", pose: "sit" },
 ];
 
