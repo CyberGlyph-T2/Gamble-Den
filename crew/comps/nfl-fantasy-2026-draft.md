@@ -1,3 +1,5 @@
+> **Time-skip note (Cap, 5 Dec):** this is canon as the league's August draft. Weeks 1–13 have been played (simulated). Ladder: `comps/nfl-fantasy-2026-ladder.md`.
+
 # Late Bloomers League: the draft (Sat 5 Dec 2026, 2:45am Sydney)
 
 Cap said "real draft, real quick, and genuinely fair", so Tash called it on the spot. It ran on the break-room TV with Kiko's sticker board beside it. Managers on shift drafted from their desks over the den chat, so every room stayed staffed (Earl and Danny were on nights anyway; Tank came in from the UFC room in socks).

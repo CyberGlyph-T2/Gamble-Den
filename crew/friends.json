@@ -2684,13 +2684,6 @@
      "note": "Colleagues after two years. Good times: Kiko teamed up with Theo at quiz night and won the pink trophy. Rough patch: Kiko felt Theo took credit for their research."
     },
     {
-     "with": "nfl.brett",
-     "name": "Brett",
-     "score": 0,
-     "level": "Colleagues",
-     "note": "Colleagues after two years. Good times: Brett teamed up with Kiko at quiz night and won the pink trophy."
-    },
-    {
      "with": "boss.tash",
      "name": "Tash",
      "score": 0,
@@ -2836,6 +2829,13 @@
      "score": 0,
      "level": "Colleagues",
      "note": "Colleagues after two years. Good times: Matej found out they both love footy. They lost an hour to it in the break room. Rough patch: Matej felt Kiko took credit for their research."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Colleagues after two years. Good times: Brett teamed up with Kiko at quiz night and won the pink trophy."
     },
     {
      "with": "tennis.kwame",
@@ -4798,6 +4798,13 @@
      "note": "Mates after two years. Good times: Danny shared a 2am pizza with Aaliyah on the night desk."
     },
     {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 2,
+     "level": "Mates",
+     "note": "Friendly after two years. Good times: Aaliyah carpooled with Earl for a month while Earl's car was in the shop."
+    },
+    {
      "with": "cricket.thandi",
      "name": "Thandi",
      "score": 2,
@@ -4824,13 +4831,6 @@
      "score": 1,
      "level": "Friendly",
      "note": "Friendly after two years. Good times: Aaliyah backed Gunnar in a room argument, and Gunnar turned out to be right. Rough patch: Gunnar got sledged by Aaliyah after a bad week and didn't laugh."
-    },
-    {
-     "with": "nfl.earl",
-     "name": "Earl",
-     "score": 1,
-     "level": "Friendly",
-     "note": "Friendly after two years. Good times: Aaliyah carpooled with Earl for a month while Earl's car was in the shop."
     },
     {
      "with": "nfl.theo",
@@ -5140,6 +5140,13 @@
      "note": "Friendly after two years. Good times: Danny covered Zara's shift when Zara was crook, no questions asked; Danny covered Zara's shift when Zara was crook, no questions asked. Rough patch: Zara bickered with Danny about New York Knicks, and neither backed down."
     },
     {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Colleagues after two years. Rough patch: Danny felt Earl took credit for their research."
+    },
+    {
      "with": "nfl.theo",
      "name": "Theo",
      "score": 1,
@@ -5229,13 +5236,6 @@
      "score": 1,
      "level": "Friendly",
      "note": "Friendly after two years. Good times: Danny shared a 2am pizza with Lenny on the night desk."
-    },
-    {
-     "with": "nfl.earl",
-     "name": "Earl",
-     "score": 0,
-     "level": "Colleagues",
-     "note": "Colleagues after two years. Rough patch: Danny felt Earl took credit for their research."
     },
     {
      "with": "mlb.jake",
@@ -6438,20 +6438,6 @@
      "note": "Friendly after two years. Good times: Brett shared a 2am pizza with Rosa on the night desk."
     },
     {
-     "with": "lobby.kiko",
-     "name": "Kiko",
-     "score": 0,
-     "level": "Colleagues",
-     "note": "Colleagues after two years. Good times: Brett teamed up with Kiko at quiz night and won the pink trophy."
-    },
-    {
-     "with": "ufc.tank",
-     "name": "Tank",
-     "score": 0,
-     "level": "Colleagues",
-     "note": "Colleagues after two years. Good times: Tank helped Brett rebuild a model that broke the night before a big slate."
-    },
-    {
      "with": "tennis.kwame",
      "name": "Kwame",
      "score": 0,
@@ -6541,6 +6527,20 @@
      "score": -1,
      "level": "Frosty",
      "note": "Frosty after two years. Good times: Rémy shared a 2am pizza with Brett on the night desk."
+    },
+    {
+     "with": "lobby.kiko",
+     "name": "Kiko",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Colleagues after two years. Good times: Brett teamed up with Kiko at quiz night and won the pink trophy."
+    },
+    {
+     "with": "ufc.tank",
+     "name": "Tank",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Colleagues after two years. Good times: Tank helped Brett rebuild a model that broke the night before a big slate."
     },
     {
      "with": "nrl.wei",
@@ -6668,6 +6668,13 @@
      "note": "Best friends after two years. Good times: Rémy remembered Earl's mum's name and asked after her; Earl sent Rémy a meme at exactly the right moment. Rough patch: Rémy felt Earl took credit for their research."
     },
     {
+     "with": "nba.aaliyah",
+     "name": "Aaliyah",
+     "score": 2,
+     "level": "Mates",
+     "note": "Friendly after two years. Good times: Aaliyah carpooled with Earl for a month while Earl's car was in the shop."
+    },
+    {
      "with": "lobby.grace",
      "name": "Grace",
      "score": 2,
@@ -6689,11 +6696,11 @@
      "note": "Friendly after two years. Good times: Earl went to a game with Brett on a day off."
     },
     {
-     "with": "nba.aaliyah",
-     "name": "Aaliyah",
+     "with": "nba.danny",
+     "name": "Danny",
      "score": 1,
      "level": "Friendly",
-     "note": "Friendly after two years. Good times: Aaliyah carpooled with Earl for a month while Earl's car was in the shop."
+     "note": "Colleagues after two years. Rough patch: Danny felt Earl took credit for their research."
     },
     {
      "with": "nba.zara",
@@ -6743,13 +6750,6 @@
      "score": 1,
      "level": "Friendly",
      "note": "Friendly after two years. Good times: Earl talked Cilla down after a horror losing week."
-    },
-    {
-     "with": "nba.danny",
-     "name": "Danny",
-     "score": 0,
-     "level": "Colleagues",
-     "note": "Colleagues after two years. Rough patch: Danny felt Earl took credit for their research."
     },
     {
      "with": "tennis.jasper",
@@ -16541,13 +16541,6 @@
      "note": "Friendly after two years. Good times: Tank talked Fatima down after a horror losing week."
     },
     {
-     "with": "nfl.brett",
-     "name": "Brett",
-     "score": 0,
-     "level": "Colleagues",
-     "note": "Colleagues after two years. Good times: Tank helped Brett rebuild a model that broke the night before a big slate."
-    },
-    {
      "with": "racing.aiko",
      "name": "Aiko",
      "score": 0,
@@ -16637,6 +16630,13 @@
      "score": -1,
      "level": "Frosty",
      "note": "Frosty after two years. Rough patch: Carla felt Tank took credit for their research."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Colleagues after two years. Good times: Tank helped Brett rebuild a model that broke the night before a big slate."
     },
     {
      "with": "boardroom.cilla",

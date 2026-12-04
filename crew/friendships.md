@@ -139,6 +139,8 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `████░░░░░░` **Tank & Tav**: Frosty (-1). Frosty after two years. Good times: Tank carpooled with Tav for a month while Tav's car was in the shop. Rough patch: Tav felt Tank talked over them in a meeting, twice.
 - `████░░░░░░` **Carla & Tank**: Frosty (-1). Frosty after two years. Rough patch: Carla felt Tank took credit for their research.
 - `████░░░░░░` **Gus & Jake**: Frosty (-1). Cubs vs White Sox. Chicago civil war.
+- `████░░░░░░` **Kiko & Brett**: Frosty (-1). Colleagues after two years. Good times: Brett teamed up with Kiko at quiz night and won the pink trophy.
+- `████░░░░░░` **Tank & Brett**: Frosty (-1). Colleagues after two years. Good times: Tank helped Brett rebuild a model that broke the night before a big slate.
 - `████░░░░░░` **Cilla & Tank**: Frosty (-1). Frosty after two years. Rough patch: Cilla felt Tank talked over them in a meeting, twice.
 - `████░░░░░░` **Mo & Lenny**: Frosty (-1). Frosty after two years. Rough patch: Mo got sledged by Lenny after a bad week and didn't laugh.
 - `████░░░░░░` **Mo & Grace**: Frosty (-1). Frosty after two years. Good times: Grace talked Mo down after a horror losing week. Rough patch: Grace argued with Mo over a call and it got personal.
@@ -823,7 +825,6 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `██████░░░░` Friendly with Rémy
 - `██████░░░░` Friendly with Zara
 - `█████░░░░░` Colleagues with Theo
-- `█████░░░░░` Colleagues with Brett
 - `█████░░░░░` Colleagues with Tash
 - `█████░░░░░` Colleagues with Mo
 - `█████░░░░░` Colleagues with Thandi
@@ -845,6 +846,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `█████░░░░░` Colleagues with Anjali
 - `█████░░░░░` Colleagues with Kenny
 - `█████░░░░░` Colleagues with Matej
+- `████░░░░░░` Frosty with Brett
 - `████░░░░░░` Frosty with Kwame
 - `████░░░░░░` Frosty with Rahul
 - `████░░░░░░` Frosty with Gus
@@ -1133,11 +1135,11 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 
 **Aaliyah** (nba, morale 9/10)
 - `███████░░░` Mates with Danny
+- `███████░░░` Mates with Earl
 - `███████░░░` Mates with Thandi
 - `███████░░░` Mates with Cody
 - `██████░░░░` Friendly with Zara
 - `██████░░░░` Friendly with Gunnar
-- `██████░░░░` Friendly with Earl
 - `██████░░░░` Friendly with Theo
 - `██████░░░░` Friendly with Ray
 - `██████░░░░` Friendly with Callum
@@ -1183,6 +1185,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███████░░░` Mates with Lucía
 - `███████░░░` Mates with Darnell
 - `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Earl
 - `██████░░░░` Friendly with Theo
 - `██████░░░░` Friendly with Marc
 - `██████░░░░` Friendly with Carla
@@ -1196,7 +1199,6 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `██████░░░░` Friendly with Rafi
 - `██████░░░░` Friendly with Rémy
 - `██████░░░░` Friendly with Lenny
-- `█████░░░░░` Colleagues with Earl
 - `█████░░░░░` Colleagues with Jake
 - `█████░░░░░` Colleagues with Jake
 - `█████░░░░░` Colleagues with Naomi
@@ -1373,8 +1375,6 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `██████░░░░` Friendly with Fatima
 - `██████░░░░` Friendly with Tav
 - `██████░░░░` Friendly with Rosa
-- `█████░░░░░` Colleagues with Kiko
-- `█████░░░░░` Colleagues with Tank
 - `█████░░░░░` Colleagues with Kwame
 - `█████░░░░░` Colleagues with Cilla
 - `█████░░░░░` Colleagues with Matty
@@ -1388,6 +1388,8 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `█████░░░░░` Colleagues with Sanna
 - `█████░░░░░` Colleagues with Marlon
 - `████░░░░░░` Frosty with Rémy
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Tank
 - `████░░░░░░` Frosty with Wei
 - `████░░░░░░` Frosty with Wazza
 - `████░░░░░░` Frosty with Naomi
@@ -1407,10 +1409,11 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 
 **Earl** (nfl, morale 8/10)
 - `██████████` Best friends with Rémy
+- `███████░░░` Mates with Aaliyah
 - `███████░░░` Mates with Grace
 - `███████░░░` Mates with Jarrah
 - `██████░░░░` Friendly with Brett
-- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Danny
 - `██████░░░░` Friendly with Zara
 - `██████░░░░` Friendly with Ahmed
 - `██████░░░░` Friendly with Raine
@@ -1418,7 +1421,6 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `██████░░░░` Friendly with Immy
 - `██████░░░░` Friendly with Kenny
 - `██████░░░░` Friendly with Cilla
-- `█████░░░░░` Colleagues with Danny
 - `█████░░░░░` Colleagues with Jasper
 - `█████░░░░░` Colleagues with Dale
 - `█████░░░░░` Colleagues with Wei
@@ -2854,7 +2856,6 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `██████░░░░` Friendly with Callum
 - `██████░░░░` Friendly with Marc
 - `██████░░░░` Friendly with Fatima
-- `█████░░░░░` Colleagues with Brett
 - `█████░░░░░` Colleagues with Aiko
 - `█████░░░░░` Colleagues with Rahul
 - `█████░░░░░` Colleagues with Zara
@@ -2868,6 +2869,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `█████░░░░░` Colleagues with Rafi
 - `████░░░░░░` Frosty with Tav
 - `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Brett
 - `████░░░░░░` Frosty with Cilla
 - `████░░░░░░` Frosty with Yuki
 - `████░░░░░░` Frosty with Aaliyah

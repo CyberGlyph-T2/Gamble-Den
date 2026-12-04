@@ -12,20 +12,25 @@
   {
    "a": "nfl.earl",
    "b": "nba.aaliyah",
-   "score": 1,
+   "score": 2,
    "note": "Friendly after two years. Good times: Aaliyah carpooled with Earl for a month while Earl's car was in the shop.",
    "history": [
     {
      "date": "timeskip Y2 M10",
      "change": 1,
      "why": "Aaliyah carpooled with Earl for a month while Earl's car was in the shop"
+    },
+    {
+     "date": "timeskip fantasy 2026",
+     "change": 1,
+     "why": "Aaliyah beat Earl by 0.64 points in Week 7, the closest game of the season. She framed the screenshot. Earl signed it."
     }
    ]
   },
   {
    "a": "nfl.earl",
    "b": "nba.danny",
-   "score": 0,
+   "score": 1,
    "note": "Colleagues after two years. Rough patch: Danny felt Earl took credit for their research.",
    "history": [
     {
@@ -37,6 +42,11 @@
      "date": "timeskip Y2 M2",
      "change": -1,
      "why": "Danny felt Earl took credit for their research"
+    },
+    {
+     "date": "timeskip fantasy 2026",
+     "change": 1,
+     "why": "Earl beat Danny 140-56 in Week 2 (Caleb sat), then again in Week 13. Danny paid the coffee bet both times. Now it's a Monday ritual."
     }
    ]
   },
@@ -352,7 +362,7 @@
   {
    "a": "lobby.kiko",
    "b": "nfl.brett",
-   "score": 0,
+   "score": -1,
    "note": "Colleagues after two years. Good times: Brett teamed up with Kiko at quiz night and won the pink trophy.",
    "history": [
     {
@@ -364,13 +374,18 @@
      "date": "timeskip Y1 M5",
      "change": 1,
      "why": "Brett teamed up with Kiko at quiz night and won the pink trophy"
+    },
+    {
+     "date": "timeskip fantasy 2026",
+     "change": -1,
+     "why": "Kiko beat Brett in Week 7, sits 4th and is holding him out of the playoffs. Brett's lowball trade offer to her got vetoed by Tash ('that smells'). Ice Queen sticker number three."
     }
    ]
   },
   {
    "a": "ufc.tank",
    "b": "nfl.brett",
-   "score": 0,
+   "score": -1,
    "note": "Colleagues after two years. Good times: Tank helped Brett rebuild a model that broke the night before a big slate.",
    "history": [
     {
@@ -382,6 +397,11 @@
      "date": "timeskip Y1 M11",
      "change": 1,
      "why": "Tank helped Brett rebuild a model that broke the night before a big slate"
+    },
+    {
+     "date": "timeskip fantasy 2026",
+     "change": -1,
+     "why": "Week 11: Tank's round-4 Bears defence outscored half of Brett's roster and Tank won 88-72. 'Worst pick since 2017, was it?'"
     }
    ]
   },
