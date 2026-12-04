@@ -80,7 +80,8 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Sources: FBref, Understat, ClubElo, official league and club sites, BBC Sport and ESPN team news, referee appointments (league sites), and free odds pages.
 
 ## NFL weekly beats (Sydney time)
-- **Cap's NFL style (his preference):** single-game SGMs with a couple of WR receiving-yard legs, an RB rushing leg or two, and an anytime TD. A cross-game RB parlay is fine now and then if it's nothing too wild (his example: Jahmyr Gibbs, Bhayshul Tuten and Jonathan Taylor, each an anytime TD with a small yardage leg). Theo's fan recusal (Jaguars) means someone else prices any Tuten leg.
+- **Cap's NFL style (his preference):** single-game SGMs with a couple of WR receiving-yard legs, an RB rushing leg or two, and an anytime TD. A cross-game RB parlay is fine now and then if it's nothing too wild (his example: Jahmyr Gibbs, Bhayshul Tuten and Jonathan Taylor, each an anytime TD with a small yardage leg). Theo's fan recusal (Jaguars) means someone else prices any Tuten leg. Cross-game WR parlays are fine on the same terms.
+- **Cross-sport "super parlays" (NBA + NFL crews, optional, their call):** only built from legs that each room has already shown, on the tracked record, that it hits. Nothing thrown together for fun. Both directors sign off, and it's logged as a joint bet from both room banks.
 | When | Session | What happens |
 |---|---|---|
 | Tuesday evening | **Review and watch party** | Score last week's card and the tipping comp. Replay 2 or 3 real games from the weekend through box scores and play-by-play. Log lessons. Settle bets and grudges. |
