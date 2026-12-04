@@ -30,6 +30,13 @@
      "score": 0,
      "level": "Colleagues",
      "note": "Not met yet. Ledger vs vibes. Destined to clash."
+    },
+    {
+     "with": "lobby.grace",
+     "name": "Grace",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Two people who write everything down."
     }
    ]
   },
@@ -37,6 +44,13 @@
    "name": "Tash",
    "morale": null,
    "friends": [
+    {
+     "with": "lobby.grace",
+     "name": "Grace",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Tash hired her. Grace reports to Tash. Mutual respect: 'Let's sit down' meets 'We don't chase, we reload.'"
+    },
     {
      "with": "lobby.kiko",
      "name": "Kiko",
@@ -64,12 +78,68 @@
   "cricket.rahul": {
    "name": "Rahul",
    "morale": 8,
-   "friends": []
+   "friends": [
+    {
+     "with": "lobby.grace",
+     "name": "Grace",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Tipped to click (both calm, both listeners)."
+    }
+   ]
   },
   "cricket.thandi": {
    "name": "Thandi",
    "morale": 8,
    "friends": []
+  },
+  "lobby.grace": {
+   "name": "Grace",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "lobby.kiko",
+     "name": "Kiko",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Front-desk partners. Weekly check-in on what the bar is hearing. Started warm: Kiko brought her a pink highball (alcohol-free)."
+    },
+    {
+     "with": "boss.tash",
+     "name": "Tash",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Tash hired her. Grace reports to Tash. Mutual respect: 'Let's sit down' meets 'We don't chase, we reload.'"
+    },
+    {
+     "with": "nrl.raine",
+     "name": "Raine",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met properly yet. Both seen-it-all veterans, likely to click."
+    },
+    {
+     "with": "cricket.rahul",
+     "name": "Rahul",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Tipped to click (both calm, both listeners)."
+    },
+    {
+     "with": "boardroom.cilla",
+     "name": "Cilla",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Two people who write everything down."
+    },
+    {
+     "with": "ufc.tank",
+     "name": "Tank",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Tank is already on a level-1 note for 'banter'. He calls her 'the principal'. She calls him 'my dear', which scares him more."
+    }
+   ]
   },
   "lobby.kiko": {
    "name": "Kiko",
@@ -95,6 +165,13 @@
      "score": 1,
      "level": "Friendly",
      "note": "Trainer-ratings rivalry. Theo got a 7."
+    },
+    {
+     "with": "lobby.grace",
+     "name": "Grace",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Front-desk partners. Weekly check-in on what the bar is hearing. Started warm: Kiko brought her a pink highball (alcohol-free)."
     },
     {
      "with": "boss.tash",
@@ -897,6 +974,13 @@
      "score": 2,
      "level": "Mates",
      "note": "Mentor and mentee. 1994 form binder gifted."
+    },
+    {
+     "with": "lobby.grace",
+     "name": "Grace",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met properly yet. Both seen-it-all veterans, likely to click."
     }
    ]
   },
@@ -1145,6 +1229,13 @@
      "score": -1,
      "level": "Frosty",
      "note": "'Worst pick since the 2017 Super Bowl.' 'Which you'd know about.' Brett muted himself for two picks."
+    },
+    {
+     "with": "lobby.grace",
+     "name": "Grace",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Tank is already on a level-1 note for 'banter'. He calls her 'the principal'. She calls him 'my dear', which scares him more."
     }
    ]
   },

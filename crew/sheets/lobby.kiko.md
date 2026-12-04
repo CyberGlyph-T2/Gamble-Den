@@ -12,6 +12,8 @@
 - Yuki: Mates (+2)
 - Tank: Mates (+2)
 - Theo: Friendly (+1)
+- Grace: Friendly (+1)
+- Tash: Colleagues (+0)
 - Brett: Frosty (-1)
 
 ## Full brief (public: personality, look, voice, history)

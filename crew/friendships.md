@@ -31,6 +31,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `████░░░░░░` **Gus & Jake**: Frosty (-1). Cubs vs White Sox. Chicago civil war.
 - `████░░░░░░` **Kiko & Brett**: Frosty (-1). Brett called her trade with Tank a 'smell' and asked for a veto. Ice Queen sticker issued. She'll remember at the bar.
 - `████░░░░░░` **Tank & Brett**: Frosty (-1). 'Worst pick since the 2017 Super Bowl.' 'Which you'd know about.' Brett muted himself for two picks.
+- `████░░░░░░` **Grace & Tank**: Frosty (-1). Tank is already on a level-1 note for 'banter'. He calls her 'the principal'. She calls him 'my dear', which scares him more.
 
 ## Morale bars (1 to 10)
 
@@ -56,6 +57,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `████████░░`  8 **Marlon** (cricket)
 - `████████░░`  8 **Rahul** (cricket)
 - `████████░░`  8 **Thandi** (cricket)
+- `████████░░`  8 **Grace** (lobby)
 - `████████░░`  8 **Dale** (mlb)
 - `████████░░`  8 **Matej** (nba)
 - `████████░░`  8 **Zara** (nba)
@@ -92,14 +94,28 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 **Cilla** (boardroom, morale 8/10)
 - `█████░░░░░` Colleagues with Priya
 - `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Grace
 
 **Tash** (boss, morale ?/10)
+- `██████░░░░` Friendly with Grace
 - `█████░░░░░` Colleagues with Kiko
+
+**Rahul** (cricket, morale 8/10)
+- `█████░░░░░` Colleagues with Grace
+
+**Grace** (lobby, morale 8/10)
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Tash
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Cilla
+- `████░░░░░░` Frosty with Tank
 
 **Kiko** (lobby, morale 9/10)
 - `███████░░░` Mates with Yuki
 - `███████░░░` Mates with Tank
 - `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Grace
 - `█████░░░░░` Colleagues with Tash
 - `████░░░░░░` Frosty with Brett
 
@@ -232,6 +248,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 
 **Raine** (nrl, morale 8/10)
 - `███████░░░` Mates with Jarrah
+- `█████░░░░░` Colleagues with Grace
 
 **Wei** (nrl, morale 7/10)
 - `█████░░░░░` Colleagues with Paddy
@@ -268,4 +285,5 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███████░░░` Mates with Kiko
 - `█████░░░░░` Colleagues with Cilla
 - `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Grace
 

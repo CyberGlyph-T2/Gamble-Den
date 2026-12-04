@@ -1,6 +1,6 @@
 import json,os,re
 c=json.load(open('/tmp/cands.json')); d=json.load(open('den.json'))
-FOLD={"nfl":"nfl-directors","nba":"nba-interviews","tennis":"tennis-interviews","nrl":"nrl-interviews","mlb":"mlb-interviews","nhl":"nhl-interviews","cricket":"cricket-interviews","racing":"racing-interviews","ufc":"ufc-interviews","soccer":"soccer-interviews","boardroom":"accountant-interviews"}
+FOLD={"nfl":"nfl-directors","nba":"nba-interviews","tennis":"tennis-interviews","nrl":"nrl-interviews","mlb":"mlb-interviews","nhl":"nhl-interviews","cricket":"cricket-interviews","racing":"racing-interviews","ufc":"ufc-interviews","soccer":"soccer-interviews","boardroom":"accountant-interviews","lobby":"hr-interviews"}
 B={x['who']:x for x in d['birthdays']}
 mor=d['morale']['now']; car=d['career']
 fr=json.load(open('friends.json'))['people']

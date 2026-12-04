@@ -74,6 +74,7 @@
 
 ## Current relationships (from the friendship board)
 - Jarrah: Mates (+2)
+- Grace: Colleagues (+0)
 
 
 ---

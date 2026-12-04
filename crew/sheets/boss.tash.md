@@ -8,6 +8,10 @@
 - Birthday: 05-12
 - Morale: `█████████░ 9/10`
 
+## Current relationships
+- Grace: Friendly (+1)
+- Kiko: Colleagues (+0)
+
 ## Full brief (public: personality, look, voice, history)
 # Head Boss agent brief: Tash Boudreaux (v2, fleshed out)
 

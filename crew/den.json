@@ -225,6 +225,66 @@
      "why": "Cap made them a work team. Friendship starts at Colleagues"
     }
    ]
+  },
+  {
+   "a": "lobby.grace",
+   "b": "lobby.kiko",
+   "score": 1,
+   "note": "Front-desk partners. Weekly check-in on what the bar is hearing. Started warm: Kiko brought her a pink highball (alcohol-free).",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": 1,
+     "why": "Grace's first day (hired by Tash)"
+    }
+   ]
+  },
+  {
+   "a": "lobby.grace",
+   "b": "boss.tash",
+   "score": 1,
+   "note": "Tash hired her. Grace reports to Tash. Mutual respect: 'Let's sit down' meets 'We don't chase, we reload.'",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": 1,
+     "why": "Grace's first day (hired by Tash)"
+    }
+   ]
+  },
+  {
+   "a": "lobby.grace",
+   "b": "ufc.tank",
+   "score": -1,
+   "note": "Tank is already on a level-1 note for 'banter'. He calls her 'the principal'. She calls him 'my dear', which scares him more.",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": -1,
+     "why": "Grace's first day (hired by Tash)"
+    }
+   ]
+  },
+  {
+   "a": "lobby.grace",
+   "b": "nrl.raine",
+   "score": 0,
+   "note": "Not met properly yet. Both seen-it-all veterans, likely to click.",
+   "history": []
+  },
+  {
+   "a": "lobby.grace",
+   "b": "cricket.rahul",
+   "score": 0,
+   "note": "Not met yet. Tipped to click (both calm, both listeners).",
+   "history": []
+  },
+  {
+   "a": "lobby.grace",
+   "b": "boardroom.cilla",
+   "score": 0,
+   "note": "Not met yet. Two people who write everything down.",
+   "history": []
   }
  ],
  "corkboard": [
@@ -610,6 +670,13 @@
    "note": "Den accountant. A spreadsheet-shaped cake, and she'll check the bill",
    "age": 47,
    "retires_in": 2046
+  },
+  {
+   "who": "lobby.grace",
+   "date": "04-27",
+   "age": 49,
+   "retires_in": 2044,
+   "note": "HR. Pilau and a choir rendition of Happy Birthday. She runs everyone else's parties, so Kiko runs hers"
   }
  ],
  "birthday_rules": [
@@ -772,7 +839,8 @@
    "soccer.callum": 8,
    "soccer.samira": 8,
    "lobby.kiko": 9,
-   "boardroom.cilla": 8
+   "boardroom.cilla": 8,
+   "lobby.grace": 8
   }
  },
  "transfers": {
