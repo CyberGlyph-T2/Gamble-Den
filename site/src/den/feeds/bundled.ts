@@ -89,7 +89,9 @@ export const BUNDLED: Record<string, Feed> = {
   "bossNote": "",
   "comp": [],
   "record": "",
-  "next": "Not yet met: Rémy and Gunnar (two coaches), Priya and Zara (two ex-pricing people), Brett and Zara (trouble)."
+  "next": "Not yet met: Rémy and Gunnar (two coaches), Priya and Zara (two ex-pricing people), Brett and Zara (trouble).",
+  "postedAt": "2026-12-04T14:40:00Z",
+  "dripMinutes": 4
  },
  "lobby": {
   "room": "lobby",
@@ -158,7 +160,9 @@ export const BUNDLED: Record<string, Feed> = {
   "bossNote": "",
   "comp": [],
   "record": "",
-  "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗"
+  "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗",
+  "postedAt": "2026-12-04T14:40:00Z",
+  "dripMinutes": 4
  },
  "nba": {
   "room": "nba",
@@ -328,7 +332,9 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "record": "0-0 · 0.5u live, 1u conditional",
-  "next": "Sunday morning: Cup quarterfinal results, Celtics at Pistons, and Gunnar's Clippers scouting report."
+  "next": "Sunday morning: Cup quarterfinal results, Celtics at Pistons, and Gunnar's Clippers scouting report.",
+  "postedAt": "2026-12-04T14:40:00Z",
+  "dripMinutes": 4
  },
  "nfl": {
   "room": "nfl",
@@ -534,6 +540,8 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
-  "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision."
+  "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
+  "postedAt": "2026-12-04T14:40:00Z",
+  "dripMinutes": 4
  }
 };

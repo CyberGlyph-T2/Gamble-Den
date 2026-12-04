@@ -345,3 +345,5 @@ html, body { background: var(--den-ink); }
 .den-feed-comp-row b { color: var(--who); }
 .den-feed-comp-note { color: #b9c4be; }
 .den-feed-next { font-size: 12px; color: var(--room, #d3bc8d); border-top: 2px dotted rgba(239, 233, 220, 0.14); padding-top: 8px; }
+.den-feed-typing { font-size: 12px; color: var(--den-mute); padding: 4px 8px; font-style: italic; }
+.den-feed-typing span { display: inline-block; animation: den-feed-blink 1.2s steps(2) infinite; }

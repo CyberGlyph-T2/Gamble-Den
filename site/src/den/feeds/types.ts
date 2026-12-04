@@ -24,4 +24,6 @@ export type Feed = {
   comp: { id: string; points: number; spicy: string }[];
   record: string;
   next: string;
+  postedAt?: string; // ISO time the session was written
+  dripMinutes?: number; // minutes between chat lines appearing (live feel)
 };

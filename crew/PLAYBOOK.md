@@ -79,6 +79,6 @@ Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her
 ## After each session
 1. Write `sessions/<date>-sNN.md`.
 2. Update `memory.json`: sessions count, moods, arcs, relationships, jokes, lessons, record (settle pending picks with real results), comp standings, watchlist.
-3. Update `feeds/<room>.json` (keep the same shape: about 12 to 16 chatter lines, the watch list, the card, notes, comp, record and next), bump `session`, and run `python3 crew/build_feeds.py`.
+3. Update `feeds/<room>.json` (keep the same shape: about 12 to 16 chatter lines, the watch list, the card, notes, comp, record and next), bump `session`, set `postedAt` to the current UTC time (ISO) and `dripMinutes` so the chatter finishes appearing before the next run (lines × dripMinutes ≈ the gap between runs), and run `python3 crew/build_feeds.py`.
 4. Rewrite Kiko's `feeds/lobby.json`. Update `den.json` and `feeds/breakroom.json` with the day's break-room and night-shift scenes.
 5. Commit and push to `claude/project-thread-sg57s8`. The site picks up the new feeds within about 5 minutes.

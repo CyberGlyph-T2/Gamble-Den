@@ -352,6 +352,23 @@ function LiveFeed({ room, cardOnly }: { room: string; cardOnly?: boolean }) {
   return feed ? <RoomFeed feed={feed} cardOnly={cardOnly} /> : null;
 }
 
+// Live feel: a session's chatter appears line by line over time instead of all at once.
+function useDrip(feed: Feed) {
+  const calc = () => {
+    if (!feed.postedAt || !feed.dripMinutes) return feed.chatter.length;
+    const mins = (Date.now() - Date.parse(feed.postedAt)) / 60000;
+    return Math.min(feed.chatter.length, 3 + Math.max(0, Math.floor(mins / feed.dripMinutes)));
+  };
+  const [shown, setShown] = useState(feed.chatter.length);
+  useEffect(() => {
+    setShown(calc());
+    const id = setInterval(() => setShown(calc()), 15000);
+    return () => clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [feed]);
+  return shown;
+}
+
 const STATUS_LABEL = { approved: "Approved", hold: "On hold", rejected: "Sent back" } as const;
 
 function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
@@ -360,6 +377,7 @@ function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
   const tabs: Array<"chat" | "card" | "comp"> = cardOnly
     ? ["card"]
     : (["chat", "card", "comp"] as const).filter((t) => t === "chat" || (t === "card" ? feed.card.length : feed.comp.length) > 0);
+  const shown = useDrip(feed);
   const roomLabel =
     feed.room === "breakroom" ? "Break room log" : feed.room === "lobby" ? "Kiko's pink notebook" : "Room feed";
   return (
@@ -401,7 +419,7 @@ function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
             ))}
           </div>
           <div className="den-feed-chat">
-            {feed.chatter.map((l, i) => {
+            {feed.chatter.slice(0, shown).map((l, i) => {
               const p = who(l.who);
               return (
                 <div key={i} className="den-feed-line" style={cssVars({ "--who": p?.color ?? "#ccc" })}>
@@ -410,6 +428,11 @@ function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
                 </div>
               );
             })}
+            {shown < feed.chatter.length && (
+              <div className="den-feed-typing">
+                {who(feed.chatter[shown].who)?.name ?? "Someone"} is typing<span>...</span>
+              </div>
+            )}
           </div>
         </>
       )}
