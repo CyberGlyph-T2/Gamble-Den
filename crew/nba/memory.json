@@ -198,5 +198,13 @@
   "LaMelo Ball ankle (MIN)",
   "Clippers at Wolves scouting report",
   "Celtics at Pistons and Grizzlies at Blazers lines"
+ ],
+ "volatile_players": [
+  {
+   "player": "Klay Thompson",
+   "why": "Cap's warning: scoring swings wildly (huge three-point nights, then single digits). Keep him out of safe stacks. Backing him needs recent shot volume and minutes.",
+   "added": "2026-12-05",
+   "by": "Cap"
+  }
  ]
 }
