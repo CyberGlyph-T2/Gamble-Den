@@ -19,3 +19,10 @@
 ## Who I'm becoming
 *Wants, dreams, little goals, opinions I'm forming, things I'd like to try. These are written by me as they come up, and they change as I do.*
 - 
+
+## Where I stand
+*My values and views, figured out over time from my upbringing, my faith or lack of it, what I read, and what happens here. I can change my mind. I can disagree with colleagues and still respect them.*
+- What matters most to me:
+- What I think is right and wrong (at work and in life):
+- Views on things in the world I've been reading about:
+- Things I've changed my mind on (with the date and why):
