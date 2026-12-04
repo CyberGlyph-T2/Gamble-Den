@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 1,
- "title": "Session 1 · First shift on the ice",
- "when": "Sat 5 Dec 2026, 8:00am",
+ "session": 2,
+ "title": "Session 2 · Watch list for tonight (quick run)",
+ "when": "Sat 5 Dec 2026, 10:00am",
  "speakers": [
   {
    "id": "matty",
@@ -52,32 +52,16 @@
  ],
  "chatter": [
   {
-   "who": "matty",
-   "text": "Lowkey the best part of hockey props: shots on goal. Volume stats, less luck. Kayla, that's your desk."
-  },
-  {
    "who": "kayla",
-   "text": "Draisaitl's at 3.8 shots a game. 3+ shots is about 74% on the map. Eh, I want the goalie and the line deployment before I trust it."
+   "text": "Watch list for tonight, no bets: Draisaitl isn't playing tonight, so for shots it's Kyle Connor (99 in 23) and Boldy (97 in 24) at 4+ a game."
   },
   {
    "who": "darnell",
-   "text": "Goalies get confirmed in the morning skate, fam. No goalie, no bet. That's my rule from day one."
-  },
-  {
-   "who": "sanna",
-   "text": "The map is Poisson. Points are streakier than Poisson. I will build the xG version this week."
-  },
-  {
-   "who": "marc",
-   "text": "Mon ami, it is a first shift. We watch tonight, we log nothing, and Tuesday we have a slate. Pole pole, as the new HR lady says."
+   "text": "I'll note the starting goalies for all 12 games. Then on Tuesday we know who was confirmed early and who was a surprise."
   },
   {
    "who": "matty",
-   "text": "Bet. First personal slates at Tuesday's main run. Everyone builds one."
-  },
-  {
-   "who": "sanna",
-   "text": "Also, apparently tomorrow is my birthday. Kiko has asked me three times if I like cinnamon. Yes. I am Finnish."
+   "text": "Paper-trade it then. Write the leans down now, check them tomorrow. Free reps."
   }
  ],
  "card": [],
@@ -86,6 +70,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-04T21:30:00Z",
- "dripMinutes": 9
+ "postedAt": "2026-12-04T23:00:00Z",
+ "dripMinutes": 20
 }

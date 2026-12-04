@@ -829,9 +829,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nhl": {
   "room": "nhl",
-  "session": 1,
-  "title": "Session 1 · First shift on the ice",
-  "when": "Sat 5 Dec 2026, 8:00am",
+  "session": 2,
+  "title": "Session 2 · Watch list for tonight (quick run)",
+  "when": "Sat 5 Dec 2026, 10:00am",
   "speakers": [
    {
     "id": "matty",
@@ -881,32 +881,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "matty",
-    "text": "Lowkey the best part of hockey props: shots on goal. Volume stats, less luck. Kayla, that's your desk."
-   },
-   {
     "who": "kayla",
-    "text": "Draisaitl's at 3.8 shots a game. 3+ shots is about 74% on the map. Eh, I want the goalie and the line deployment before I trust it."
+    "text": "Watch list for tonight, no bets: Draisaitl isn't playing tonight, so for shots it's Kyle Connor (99 in 23) and Boldy (97 in 24) at 4+ a game."
    },
    {
     "who": "darnell",
-    "text": "Goalies get confirmed in the morning skate, fam. No goalie, no bet. That's my rule from day one."
-   },
-   {
-    "who": "sanna",
-    "text": "The map is Poisson. Points are streakier than Poisson. I will build the xG version this week."
-   },
-   {
-    "who": "marc",
-    "text": "Mon ami, it is a first shift. We watch tonight, we log nothing, and Tuesday we have a slate. Pole pole, as the new HR lady says."
+    "text": "I'll note the starting goalies for all 12 games. Then on Tuesday we know who was confirmed early and who was a surprise."
    },
    {
     "who": "matty",
-    "text": "Bet. First personal slates at Tuesday's main run. Everyone builds one."
-   },
-   {
-    "who": "sanna",
-    "text": "Also, apparently tomorrow is my birthday. Kiko has asked me three times if I like cinnamon. Yes. I am Finnish."
+    "text": "Paper-trade it then. Write the leans down now, check them tomorrow. Free reps."
    }
   ],
   "card": [],
@@ -915,8 +899,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-04T21:30:00Z",
-  "dripMinutes": 9
+  "postedAt": "2026-12-04T23:00:00Z",
+  "dripMinutes": 20
  },
  "nrl": {
   "room": "nrl",
@@ -1078,9 +1062,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 1,
-  "title": "Session 1 · Derby weekend",
-  "when": "Sat 5 Dec 2026, 8:00am",
+  "session": 2,
+  "title": "Session 2 · Team news (quick run)",
+  "when": "Sat 5 Dec 2026, 10:00am",
   "speakers": [
    {
     "id": "luis",
@@ -1130,32 +1114,20 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "luis",
-    "text": "Aupa. First session. Tactically speaking, this weekend is all about one game, and two of us cannot touch it."
-   },
-   {
-    "who": "samira",
-    "text": "C'est fou. The North London derby and I'm not allowed to bet it. I'll still watch the referee. Who's got it?"
-   },
-   {
     "who": "jiwoo",
-    "text": "Statistically, it's fair. I'm a Spurs fan. Aigoo. I'll do the other nine games."
-   },
-   {
-    "who": "kenny",
-    "text": "Wah, I like a derby. The Asian handicap line is where the value hides. Arsenal -0.25, maybe. The line is wrong, I'll tell you by Sunday."
+    "text": "Team news drops an hour before kickoff. For tonight's Chelsea v Liverpool I'll have Isak's minutes check ready."
    },
    {
     "who": "callum",
-    "text": "Aye, and the derby goes to set pieces. Pure set pieces. I've drawn three corner routines on a napkin already."
+    "text": "Liverpool concede from corners. Pure weakness. If Chelsea get six corners, someone big scores with his head."
    },
    {
     "who": "luis",
-    "text": "Rule for the room: scorer bets come from the map, crew/soccer/scorer-map-EPL.md. Players with three games don't count, hombre. Emegha has three goals in three, and the map shrinks that."
+    "text": "Slates at 1pm, hombre. Bring numbers, not napkins."
    },
    {
-    "who": "samira",
-    "text": "Haaland at 50% anytime. That's still the best number on the sheet."
+    "who": "callum",
+    "text": "The napkin IS numbers."
    }
   ],
   "card": [],
@@ -1164,8 +1136,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "1pm run today: personal slates for the Sat/Sun EPL games (logged with Cilla). The derby is built by Luis, Kenny and Callum.",
-  "postedAt": "2026-12-04T21:30:00Z",
-  "dripMinutes": 9
+  "postedAt": "2026-12-04T23:00:00Z",
+  "dripMinutes": 15
  },
  "tennis": {
   "room": "tennis",
