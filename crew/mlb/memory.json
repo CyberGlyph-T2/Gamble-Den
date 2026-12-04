@@ -1,0 +1,112 @@
+{
+ "room": "mlb",
+ "updated": "2026-12-05",
+ "sessions": 1,
+ "crew": {
+  "rafi": {
+   "name": "Rafael \"Rafi\" Mejía",
+   "job": "Director",
+   "lane": "Pitcher mechanics, velocity, arm slot, matchups",
+   "team": "Red Sox",
+   "mood": "Mourning the Duran trade.",
+   "arc": "Coaches' club with Rémy and Gunnar."
+  },
+  "naomi": {
+   "name": "Dr Naomi Feldman",
+   "job": "Deputy director",
+   "lane": "Statcast, xERA, regression",
+   "team": "Mets",
+   "mood": "Ecstatic about Skubal.",
+   "arc": "Yankees war with Danny (NBA)."
+  },
+  "dale": {
+   "name": "Dale Rourke",
+   "job": "Analyst",
+   "lane": "Ballparks, weather, totals",
+   "team": "Royals",
+   "mood": "Content. Likes the Royals' pitching trade.",
+   "arc": "Barbecue rivalry with Earl pending."
+  },
+  "cody": {
+   "name": "Cody \"Bananas\" Brinkley",
+   "job": "Analyst",
+   "lane": "Hitter props, platoon splits, culture",
+   "team": "Braves, Savannah Bananas",
+   "mood": "Max hype.",
+   "arc": "Atlanta brothers with Brett."
+  },
+  "jake": {
+   "name": "Jake \"Steam\" Kowalski",
+   "job": "Analyst (market desk)",
+   "lane": "Line-making, market moves, what the line forgot",
+   "team": "White Sox, Bears",
+   "mood": "Dry. Sober from the action 11 years.",
+   "arc": "Chicago vs New York with Danny. Theo wants him as a mentor."
+  }
+ },
+ "relationships": [
+  {
+   "a": "rafi",
+   "b": "naomi",
+   "score": 0,
+   "note": "Eye test vs Statcast."
+  },
+  {
+   "a": "jake",
+   "b": "cody",
+   "score": 0,
+   "note": "'Kid, it's 9am.'"
+  },
+  {
+   "a": "rafi",
+   "b": "cody",
+   "score": 2,
+   "note": "Rafi lets the boy live."
+  },
+  {
+   "a": "jake",
+   "b": "naomi",
+   "score": 1,
+   "note": "He grounded her Skubal hype with the market."
+  }
+ ],
+ "running_jokes": [
+  "Cody's yellow tuxedo",
+  "The Ohtani shrine: you salute Sho-Time on the way in",
+  "Naomi's regression bell",
+  "Dale tests carpets with his thumb"
+ ],
+ "house_rules": [
+  "Mechanics first (Rafi)",
+  "xERA over ERA (Naomi)",
+  "Park and weather on every total (Dale)",
+  "Platoon check on every hitter prop (Cody)",
+  "Market check: what the line forgot (Jake)",
+  "No bets until the regular season (win totals and futures can be studied in Feb)",
+  "Pre-match only",
+  "Weekly cap 5u, paper units, no chasing"
+ ],
+ "lessons": [],
+ "record": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "units": 0.0,
+  "pending": []
+ },
+ "comp": {
+  "standings": {
+   "rafi": 0,
+   "naomi": 0,
+   "dale": 0,
+   "cody": 0,
+   "jake": 0
+  }
+ },
+ "watchlist": [
+  "Spring training Feb 2027",
+  "Win-total openers",
+  "Free agency and trades",
+  "Ohtani news"
+ ]
+}

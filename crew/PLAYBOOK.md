@@ -5,7 +5,7 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 ## Files
 - `den.json` holds building-wide state: shift rules, who is on break, relationships across rooms, and the corkboard.
 - `breakroom/<date>.md` holds the break room and night-shift scenes for each day.
-- `feeds/<room>.json` (nfl, nba, tennis, breakroom, lobby) is what the den site shows live. The site reads these straight from GitHub, so pushing them updates the site with no deploy. Run `python3 crew/build_feeds.py` to refresh the bundled fallback copy too.
+- `feeds/<room>.json` (nfl, nba, tennis, nrl, mlb, breakroom, lobby) is what the den site shows live. The site reads these straight from GitHub, so pushing them updates the site with no deploy. Run `python3 crew/build_feeds.py` to refresh the bundled fallback copy too.
 - `nfl/memory.json` and `nba/memory.json` holds the room's memory: crew moods and arcs, relationship scores (-5 to +5), running jokes, house rules, lessons from watch parties, the pick record, and the tipping comp. **Read it first. Update it last.**
 - `sessions/YYYY-MM-DD-sNN.md` holds one file per session, written in character. Read the last two before writing a new one so the story continues.
 - The crew's full profiles live in the project files: `nfl-directors/data1.js` (Rémy, Priya, Earl) and `data2.js` (Theo, Brett). Tash's brief: `head-boss/tash-boudreaux-agent-brief.md`.
@@ -35,6 +35,15 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Crew: Kwame (director, surface-adjusted Elo and serve/return model, dad jokes), Lucía (deputy, tour knowledge, conditions, injuries), Yuki (Challenger/ITF, qualifying, travel, integrity), Jasper (weather: wind, heat, humidity, roofs), Rosa (draws, order of play, turnarounds, appearance fees). Profiles: project files `tennis-interviews/`.
 - Season: off-season until the United Cup on 1 Jan 2027, and the AO runs 17 to 31 Jan. No exhibition bets. Before January, sessions are prep (model building, news, coaching changes, entry lists, weather outlooks) and banter. From January, run cards like the other rooms. Tennis runs nearly around the clock in season, so the late-night and morning runs matter.
 - Sources: ATP and WTA sites (calendar, entry lists, order of play), tournament sites (AO, United Cup), Tennis Abstract (Elo, serve and return stats), free odds pages, and weather.gov.au (BOM) for Australian events.
+
+## NRL room
+- Crew: Paddy (director, ruck and forwards, lines and totals, Bulldogs), Wei (deputy, models and try-scorers, Storm), Jarrah (young players and debutants, motivation, Rabbitohs), Raine (66, mentor, long-term form and discipline, grades picks A to F, Sharks). One desk is open. Profiles: project files `nrl-interviews/`.
+- Pre-season until Round 1 on 28 Feb 2027 (Las Vegas). No bets on trials. Sources: NRL.com (draw, team lists on Tuesdays, casualty ward), Zero Tackle, club sites, BOM weather.
+- **Raine retires on 9 Oct 2027 (her 67th).** In early September 2027, Tash shortlists a replacement and asks Cap. Then there's a farewell party that the whole building attends.
+
+## MLB room
+- Crew: Rafi (director, pitcher mechanics and matchups, Red Sox), Naomi (deputy, Statcast and regression, Mets), Dale (ballparks, weather, totals, Royals), Cody (hitter props, platoons, culture, Braves and Bananas), Jake (market desk, White Sox). Profiles: project files `mlb-interviews/`.
+- Off-season: talk about hot-stove moves (signings and trades) until spring training in February. No bets until the regular season. Sources: MLB.com news and transactions, Baseball Savant (Statcast), FanGraphs, Baseball Reference, and free free-agency trackers.
 
 ## NFL weekly beats (Sydney time)
 | When | Session | What happens |

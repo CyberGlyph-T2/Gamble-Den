@@ -1,0 +1,96 @@
+{
+ "room": "nrl",
+ "updated": "2026-12-05",
+ "sessions": 1,
+ "crew": {
+  "paddy": {
+   "name": "Patrick \"Paddy\" Molloy",
+   "job": "Director",
+   "lane": "Ruck speed, completions, forward packs. Lines and totals",
+   "team": "Bulldogs",
+   "mood": "Wants the rooster covered.",
+   "arc": "Instant respect with Rémy."
+  },
+  "wei": {
+   "name": "Liang Wei",
+   "job": "Deputy director",
+   "lane": "Models, try-scorers, lines",
+   "team": "Storm",
+   "mood": "Quietly building.",
+   "arc": "Model presentation pending ('so, never')."
+  },
+  "jarrah": {
+   "name": "Jarrah Simpson",
+   "job": "Analyst",
+   "lane": "Young players, debutants, milestone and Indigenous Round motivation",
+   "team": "Rabbitohs",
+   "mood": "Pumped about the Perth Bears.",
+   "arc": "Raine's mentee. Started a notebook."
+  },
+  "raine": {
+   "name": "Lorraine \"Raine\" Fitzgerald",
+   "job": "Mentor and analyst",
+   "lane": "Long-term form, discipline, structure under pressure",
+   "team": "Sharks",
+   "mood": "Twinkly. Grading everything.",
+   "arc": "Retires on her 67th birthday, 9 Oct 2027. Wants 'a proper send-off, not a fuss.'"
+  }
+ },
+ "relationships": [
+  {
+   "a": "paddy",
+   "b": "wei",
+   "score": 0,
+   "note": "Footy brain vs data. Respect later."
+  },
+  {
+   "a": "raine",
+   "b": "jarrah",
+   "score": 2,
+   "note": "Mentor and mentee. 1994 form binder gifted."
+  },
+  {
+   "a": "paddy",
+   "b": "jarrah",
+   "score": 1,
+   "note": "Dogs vs Souths, both against the rooster paint."
+  }
+ ],
+ "running_jokes": [
+  "The room is still painted Roosters and nobody barracks for them",
+  "Raine grades every pick A to F",
+  "Paddy's pie, sauce on top"
+ ],
+ "house_rules": [
+  "Win the middle: a ruck or forward reason on every pick (Paddy)",
+  "Model price first (Wei)",
+  "Show your working, graded A to F (Raine)",
+  "Kids check (Jarrah)",
+  "No bets on trials",
+  "Pre-match only",
+  "Weekly cap 5u, paper units, no chasing"
+ ],
+ "lessons": [],
+ "record": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "units": 0.0,
+  "pending": []
+ },
+ "comp": {
+  "standings": {
+   "paddy": 0,
+   "wei": 0,
+   "jarrah": 0,
+   "raine": 0
+  }
+ },
+ "watchlist": [
+  "Round 1 from 28 Feb 2027 (Las Vegas)",
+  "Perth Bears depth chart",
+  "Wei's model rebuild",
+  "10-year Round 1 overreaction study (Raine)",
+  "One desk still open"
+ ]
+}

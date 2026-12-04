@@ -86,6 +86,36 @@
    "b": "nfl.earl",
    "score": 0,
    "note": "Not met yet. Weather nerds."
+  },
+  {
+   "a": "nrl.paddy",
+   "b": "nfl.remy",
+   "score": 2,
+   "note": "Two trench coaches. 'Ruck speed is your line of scrimmage.'"
+  },
+  {
+   "a": "mlb.jake",
+   "b": "nba.danny",
+   "score": 0,
+   "note": "First Chicago vs New York argument, 14 minutes."
+  },
+  {
+   "a": "mlb.naomi",
+   "b": "nba.danny",
+   "score": -1,
+   "note": "Mets vs Yankees. 'We're going to have problems.'"
+  },
+  {
+   "a": "mlb.cody",
+   "b": "nfl.brett",
+   "score": 1,
+   "note": "The only two Atlanta fans. One fist bump allowed."
+  },
+  {
+   "a": "mlb.dale",
+   "b": "nfl.earl",
+   "score": 0,
+   "note": "Barbecue rivalry pending (KC vs Pittsburgh)."
   }
  ],
  "corkboard": [
@@ -219,6 +249,62 @@
    "age": 41,
    "retires_in": 2051,
    "note": "She runs her own party with a walkie-talkie. Tamales"
+  },
+  {
+   "who": "nrl.paddy",
+   "date": "04-19",
+   "age": 55,
+   "retires_in": 2038,
+   "note": "Meat pies, sauce on top, and a Dogs-blue cake"
+  },
+  {
+   "who": "nrl.wei",
+   "date": "09-03",
+   "age": 36,
+   "retires_in": 2057,
+   "note": "Dumplings from Box Hill, and a cake with the model's accuracy on it"
+  },
+  {
+   "who": "nrl.jarrah",
+   "date": "08-26",
+   "age": 33,
+   "retires_in": 2060,
+   "note": "His nan's damper and a footy signed by the whole building"
+  },
+  {
+   "who": "nrl.raine",
+   "date": "10-09",
+   "age": 66,
+   "retires_in": 2027,
+   "note": "9 Oct 2027 is her 67th: RETIREMENT FAREWELL. 'A proper send-off, not a fuss.' Kiko is planning a fuss"
+  },
+  {
+   "who": "mlb.rafi",
+   "date": "06-12",
+   "age": 48,
+   "retires_in": 2045,
+   "note": "Merengue, sancocho, and a radar-gun cake"
+  },
+  {
+   "who": "mlb.naomi",
+   "date": "01-28",
+   "age": 39,
+   "retires_in": 2054,
+   "note": "Bagel cake. Danny wears a Yankees cap on purpose"
+  },
+  {
+   "who": "mlb.dale",
+   "date": "07-02",
+   "age": 60,
+   "retires_in": 2033,
+   "note": "KC barbecue. Earl brings Pittsburgh barbecue, and it's a cook-off"
+  },
+  {
+   "who": "mlb.cody",
+   "date": "05-08",
+   "age": 27,
+   "retires_in": 2066,
+   "note": "Banana-bread tower, and the whole building wears yellow"
   }
  ],
  "birthday_rules": [
@@ -268,7 +354,16 @@
    "tennis.lucia": "Deputy Director",
    "tennis.yuki": "Analyst",
    "tennis.jasper": "Analyst",
-   "tennis.rosa": "Analyst"
+   "tennis.rosa": "Analyst",
+   "nrl.paddy": "Director",
+   "nrl.wei": "Deputy Director",
+   "nrl.jarrah": "Analyst",
+   "nrl.raine": "Mentor and Analyst",
+   "mlb.rafi": "Director",
+   "mlb.naomi": "Deputy Director",
+   "mlb.dale": "Analyst",
+   "mlb.cody": "Analyst",
+   "mlb.jake": "Analyst (market desk)"
   },
   "ambitions": {
    "nfl.theo": "Senior Analyst by March",
@@ -306,7 +401,16 @@
    "tennis.lucia": 9,
    "tennis.yuki": 8,
    "tennis.jasper": 9,
-   "tennis.rosa": 9
+   "tennis.rosa": 9,
+   "nrl.paddy": 8,
+   "nrl.wei": 7,
+   "nrl.jarrah": 9,
+   "nrl.raine": 8,
+   "mlb.rafi": 7,
+   "mlb.naomi": 10,
+   "mlb.dale": 8,
+   "mlb.cody": 10,
+   "mlb.jake": 7
   }
  },
  "transfers": {
@@ -324,5 +428,10 @@
    "nba.zara": "Might want a look at the NBL with the Sydney Kings one day"
   },
   "requests": []
- }
+ },
+ "retirement_watch": [
+  "nrl.raine retires 9 Oct 2027. Tash shortlists her replacement in early Sept 2027, and Cap hires",
+  "mlb.dale 2033",
+  "nfl.earl 2035"
+ ]
 }

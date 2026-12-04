@@ -230,6 +230,109 @@ export const BUNDLED: Record<string, Feed> = {
   "postedAt": "2026-12-04T14:40:00Z",
   "dripMinutes": 4
  },
+ "mlb": {
+  "room": "mlb",
+  "session": 1,
+  "title": "Session 1 · Hot stove",
+  "when": "Sat 5 Dec 2026",
+  "speakers": [
+   {
+    "id": "rafi",
+    "name": "Rafi",
+    "role": "Director",
+    "color": "#e8323c"
+   },
+   {
+    "id": "naomi",
+    "name": "Naomi",
+    "role": "Deputy",
+    "color": "#ff7a2e"
+   },
+   {
+    "id": "dale",
+    "name": "Dale",
+    "role": "Parks",
+    "color": "#4bd37b"
+   },
+   {
+    "id": "cody",
+    "name": "Cody",
+    "role": "Props",
+    "color": "#f7d117"
+   },
+   {
+    "id": "jake",
+    "name": "Jake",
+    "role": "Market",
+    "color": "#9fb3c8"
+   }
+  ],
+  "headline": "Off-season hot stove. Skubal to the Mets, Duran traded, and the Royals and White Sox reshuffle. No bets until the season. Lots of opinions.",
+  "watch": [
+   {
+    "game": "Mets sign Skubal, 9 years and $450M",
+    "lesson": "Big signings move win totals less than fans think (Jake). Log the openers in Feb."
+   },
+   {
+    "game": "Red Sox trade Duran to San Diego",
+    "lesson": "Rafi has scouted two of the three prospects. One real arm."
+   },
+   {
+    "game": "Royals trade Maikel Garcia for 3 pitchers",
+    "lesson": "Dale: pitching in a big outfield. Kauffman eats fly balls."
+   }
+  ],
+  "chatter": [
+   {
+    "who": "cody",
+    "text": "Y'ALL! Day one! Let's go bananas!"
+   },
+   {
+    "who": "jake",
+    "text": "Kid, it's 9am."
+   },
+   {
+    "who": "rafi",
+    "text": "Tranquilo, Jake. Let the boy live. Qué lo que, Cody!"
+   },
+   {
+    "who": "naomi",
+    "text": "SKUBAL. NINE YEARS. FOUR HUNDRED AND FIFTY MILLION. THE METS. LISTEN TO ME."
+   },
+   {
+    "who": "jake",
+    "text": "One arm is about 5 starts in 30. The line knows. Find me what it forgot."
+   },
+   {
+    "who": "rafi",
+    "text": "Mi hermano... my Red Sox traded Duran."
+   },
+   {
+    "who": "dale",
+    "text": "Well, now. Short carpet. Ground balls'd die in here."
+   },
+   {
+    "who": "cody",
+    "text": "Is it weird we have an Ohtani shrine?"
+   },
+   {
+    "who": "rafi",
+    "text": "It's a room rule. You salute Sho-Time on the way in."
+   },
+   {
+    "who": "naomi",
+    "text": "Danny's a Yankees fan? Oh, we're going to have problems."
+   }
+  ],
+  "card": [],
+  "directorNote": "",
+  "bossNote": "",
+  "comp": [],
+  "record": "No picks until the season starts",
+  "next": "More hot-stove moves. Spring training in Feb.",
+  "postedAt": "2026-12-04T15:20:00Z",
+  "dripMinutes": 4
+ },
  "nba": {
   "room": "nba",
   "session": 1,
@@ -608,6 +711,99 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
   "postedAt": "2026-12-04T14:40:00Z",
+  "dripMinutes": 4
+ },
+ "nrl": {
+  "room": "nrl",
+  "session": 1,
+  "title": "Session 1 · Pre-season",
+  "when": "Sat 5 Dec 2026",
+  "speakers": [
+   {
+    "id": "paddy",
+    "name": "Paddy",
+    "role": "Director",
+    "color": "#2f6fd6"
+   },
+   {
+    "id": "wei",
+    "name": "Wei",
+    "role": "Deputy",
+    "color": "#9b7bff"
+   },
+   {
+    "id": "jarrah",
+    "name": "Jarrah",
+    "role": "Young guns",
+    "color": "#4bd37b"
+   },
+   {
+    "id": "raine",
+    "name": "Raine",
+    "role": "Mentor",
+    "color": "#5bbad5"
+   }
+  ],
+  "headline": "Pre-season. The draw is out: Round 1 starts in Las Vegas on 28 Feb. Homework handed out, and the rooster paint is under review.",
+  "watch": [
+   {
+    "game": "Round 1 draw",
+    "lesson": "Dogs go to Auckland (soft, says Paddy). Storm play in Vegas (no sample, so wide intervals). The new Perth Bears host Manly."
+   },
+   {
+    "game": "Homework",
+    "lesson": "Wei: model rebuild. Jarrah: Perth depth chart. Raine: 10 years of Round 1 overreactions. Paddy: who starts at hooker in the trials."
+   }
+  ],
+  "chatter": [
+   {
+    "who": "paddy",
+    "text": "Righto. First job: somebody cover that rooster. I'm not working under a chook."
+   },
+   {
+    "who": "jarrah",
+    "text": "Bruz, I'll hold the ladder. Oldest rivalry in the game. Deadly."
+   },
+   {
+    "who": "raine",
+    "text": "Good morning, everyone. Before anyone paints anything, I'll need to see your working. And a drop sheet."
+   },
+   {
+    "who": "wei",
+    "text": "I've built a try-scorer model on four seasons of data. I'll present it when the room's quiet. So, never."
+   },
+   {
+    "who": "paddy",
+    "text": "Dogs to Auckland on a Friday in Round 1. That's soft for us."
+   },
+   {
+    "who": "wei",
+    "text": "Storm in Vegas. No sample. Wide intervals."
+   },
+   {
+    "who": "jarrah",
+    "text": "The Perth Bears are the story. Kids who've never played first grade together. That's my lane."
+   },
+   {
+    "who": "raine",
+    "text": "The market overreacts to Round 1 every year. Let's prove it."
+   },
+   {
+    "who": "raine",
+    "text": "Jarrah, you've got a gift for reading people. Write it down, every week."
+   },
+   {
+    "who": "paddy",
+    "text": "(to Rémy in the corridor) ...Righto. I like you."
+   }
+  ],
+  "card": [],
+  "directorNote": "",
+  "bossNote": "",
+  "comp": [],
+  "record": "No picks until the season starts",
+  "next": "Pre-season trials list and Perth Bears depth chart.",
+  "postedAt": "2026-12-04T15:20:00Z",
   "dripMinutes": 4
  },
  "tennis": {
