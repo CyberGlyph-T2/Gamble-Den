@@ -99,6 +99,7 @@ def draw(c, pose):
         if style == "fade": rect(d, 5, 0, 10, 2, hair); rect(d, 5, 3, 10, 8, c.get("fade_lo", hair))
         if style == "cap_fwd": rect(d, 5, 1, 10, 4, c["cap"]); rect(d, 5, 5, 10, 8, hair)
         if style == "slick": rect(d, 5, 1, 10, 7, hair)
+        if style == "shortcurly": rect(d, 4, 0, 11, 6, hair)
         if style == "hijab": rect(d, 4, 0, 11, 11, hair); rect(d, 5, 12, 10, 12, hair)
         if style == "locs":
             rect(d, 4, 1, 11, 14, hair)
@@ -147,6 +148,12 @@ def draw(c, pose):
             if side: rect(d, 4, 1, 6, 12, hair)
             else: rect(d, 4, 2, 4, 12, hair); rect(d, 11, 2, 11, 12, hair); d.point((5, 3), fill=hair)
             if c.get("hair_hi"): d.point((6, 1), fill=c["hair_hi"])
+        if style == "shortcurly":
+            rect(d, 5, 0, 10, 2, hair)
+            if side: rect(d, 5, 1, 6, 4, hair)
+            else: rect(d, 4, 1, 4, 4, hair); rect(d, 11, 1, 11, 4, hair)
+            for (px, py) in ((5, 0), (8, 0), (10, 1), (6, 2)):
+                d.point((px, py), fill=c.get("hair_hi", hair))
         if style == "fade":
             rect(d, 5, 0, 10, 1, hair)
             if not side: rect(d, 5, 2, 5, 3, c.get("fade_lo", hair)); rect(d, 10, 2, 10, 3, c.get("fade_lo", hair))
@@ -336,6 +343,53 @@ TENNIS_TEAM = [
          top=(255, 255, 255), jacket=(0, 104, 71), tie=(206, 17, 38), pants=(0, 74, 50), shoes=(20, 20, 22)),
 ]
 
+NRL_HIRED = [
+    dict(id="paddy", name="PADDY", full="Paddy Molloy", role="DIRECTOR",
+         lines=["Ex first-grade hooker from Belmore", "who reads the ruck like a book.", "Bulldogs to the bone.", "Calm voice, hard marker."],
+         skin=(232, 184, 150), hair=(122, 106, 90), style="buzz", stubble=(154, 138, 122),
+         top=(10, 79, 160), collar=(255, 255, 255), pants=(40, 44, 56), shoes=(20, 20, 22), whistle=True, clipboard=True),
+    dict(id="wei", name="WEI", full="Liang Wei", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Box Hill data scientist who", "prices tries for a living.", "Storm fan, spreadsheet purist.", "Runs the room when Paddy's out."],
+         skin=(236, 200, 164), hair=(18, 16, 20), hair_hi=(48, 42, 48), style="short", glasses=True,
+         top=(90, 45, 130), hood=(62, 30, 92), trim=(242, 193, 78), pants=(30, 30, 36), shoes=(240, 240, 240), coffee=True),
+    dict(id="jarrah", name="JARRAH", full="Jarrah Simpson", role="ANALYST . JUNIORS AND PATHWAYS",
+         lines=["Wiradjuri development officer", "who knows every kid coming", "through. Souths through and through.", "Spots a debut before the club does."],
+         skin=(122, 74, 48), hair=(26, 20, 18), hair_hi=(58, 42, 36), style="shortcurly", beard=(26, 20, 18),
+         top=(10, 107, 58), hood=(6, 74, 40), trim=(226, 39, 45), pants=(30, 30, 36), shoes=(240, 240, 240)),
+    dict(id="raine", name="RAINE", full="Raine Fitzgerald", role="ANALYST . MENTOR",
+         lines=["Retired principal, 40 years of", "form guides in exercise books.", "Sharks fan, the room's mentor.", "Retires 9 Oct 2027. Big party planned."],
+         skin=(242, 208, 186), hair=(207, 200, 189), hair_hi=(255, 255, 255), style="short", glasses=True, studs=(255, 255, 255), cheeks=(230, 170, 160),
+         top=(255, 255, 255), jacket=(0, 169, 224), pants=(60, 64, 80), shoes=(90, 60, 40)),
+]
+MLB_TEAM = [
+    dict(id="rafi", name="RAFI", full="Rafi Mejia", role="DIRECTOR",
+         lines=["Dominican scout from San Pedro de", "Macoris who signed big leaguers.", "Red Sox cap, never off.", "Knows a swing in three pitches."],
+         skin=(154, 100, 64), hair=(20, 16, 16), style="cap_fwd", cap=(12, 35, 64), brim=(189, 48, 57), goatee=(20, 16, 16), chain=(240, 200, 80),
+         top=(12, 35, 64), collar=(189, 48, 57), pants=(200, 196, 184), shoes=(20, 20, 22), clipboard=True),
+    dict(id="naomi", name="NAOMI", full="Dr Naomi Feldman", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Ex front-office analyst from", "Park Slope. Projections, platoons", "and pitch models. Mets suffering", "is a personality trait."],
+         skin=(240, 204, 176), hair=(74, 42, 26), hair_hi=(106, 64, 48), style="curls", glasses=True, studs=(255, 255, 255),
+         top=(255, 89, 16), jacket=(0, 45, 114), pants=(0, 30, 78), shoes=(20, 20, 22), coffee=True),
+    dict(id="dale", name="DALE", full="Dale Rourke", role="ANALYST . PARKS AND WEATHER",
+         lines=["Ex groundskeeper from Kansas City", "who knows every ballpark's dirt,", "grass and wind. Royals cap.", "Says little, means all of it."],
+         skin=(232, 184, 150), hair=(122, 106, 90), style="cap_fwd", cap=(0, 70, 135), brim=(0, 48, 96), beard=(154, 138, 122), wide=1,
+         top=(58, 90, 58), plaid=(30, 58, 30), pants=(60, 56, 48), shoes=(80, 50, 30)),
+    dict(id="cody", name="CODY", full="Cody 'Bananas' Brinkley", role="ANALYST . SHOWMAN AND PROPS",
+         lines=["Banana Ball showman from Savannah.", "Yellow from cap to sneakers.", "Loud, fun, sneaky good at props.", "Dances when a pick lands."],
+         skin=(240, 200, 168), hair=(138, 106, 68), style="cap_fwd", cap=(246, 213, 30), brim=(200, 168, 16), stubble=(170, 136, 100), chain=(240, 200, 80),
+         top=(246, 213, 30), hood=(200, 168, 16), pants=(42, 42, 42), shoes=(246, 213, 30), phone=True),
+    dict(id="jake", name="JAKE", full="Jake 'Steam' Kowalski", role="ANALYST . LINES AND STEAM",
+         lines=["Ex Vegas line maker from the", "South Side. Went broke, came back.", "GA meetings every Tuesday.", "Smells steam before it moves."],
+         skin=(237, 195, 160), hair=(59, 42, 32), hair_hi=(94, 70, 54), style="slick", stubble=(154, 122, 100),
+         top=(255, 255, 255), jacket=(29, 42, 74), tie=(224, 102, 42), pants=(18, 27, 51), shoes=(20, 20, 22)),
+]
+CRICKET_TEAM = [
+    dict(id="immy", name="IMMY", full="Immy Blackwood", role="ANALYST . FIRST HIRE",
+         lines=["Hackney cricket analyst who", "switched to baseball and came back.", "Phillies hoodie, cricket brain.", "The pavilion's first hire."],
+         skin=(242, 208, 184), hair=(168, 48, 42), hair_hi=(200, 74, 58), style="short", studs=(255, 255, 255),
+         top=(232, 24, 40), hood=(176, 16, 32), pants=(30, 30, 36), shoes=(240, 240, 240)),
+]
+
 def strip(c):
     s = Image.new("RGBA", (FW * len(POSES), FH), (0, 0, 0, 0))
     for i, p in enumerate(POSES):
@@ -399,8 +453,16 @@ if __name__ == "__main__":
         strip(c).save(os.path.join(out, "sprites", "tennis", c["id"] + ".png"))
     sheet(TENNIS_TEAM, "TENNIS ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . OLD MONEY HOUSE", (155, 209, 122),
           os.path.join(out, "team-tennis.png"))
+    for folder, team, title, sub, acc, fn in [
+        ("nrl", NRL_HIRED, "NRL ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (232, 60, 66), "team-nrl.png"),
+        ("mlb", MLB_TEAM, "MLB ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . BANANA BALL WELCOME", (94, 200, 255), "team-mlb.png"),
+        ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "FIRST HIRE . SQUAD COMING", (232, 222, 196), "team-cricket.png")]:
+        os.makedirs(os.path.join(out, "sprites", folder), exist_ok=True)
+        for c in team:
+            strip(c).save(os.path.join(out, "sprites", folder, c["id"] + ".png"))
+        sheet(team, title, sub, acc, os.path.join(out, fn))
     sheet(BOSS, "HEAD BOSS", "RUNS EVERY DIRECTOR . REPORTS TO THE OWNER", (231, 181, 60),
           os.path.join(out, "team-boss.png"))
-    sheet(NRL_TEAM, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66),
+    if False: sheet(NRL_TEAM, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66),
           os.path.join(out, "team-nrl.png"))
     print("ok")

@@ -156,6 +156,8 @@ export const ROOMS: Room[] = [
     ...sportRoom("racing", "Racing Room", "Dogs and horses, one shared team. Form guides, binoculars and a very chill vibe.", "#e7c66b", "/assets/racing.png", { name: "Form guide", blurb: "Today's runners, barriers and boxes. Chalked up by hand." }),
     floor: "Track floor",
   },
+  sportRoom("cricket", "Cricket Room", "The pavilion. Tests, ODIs, T20 leagues and tea at the interval.", "#e8dec4", "/assets/cricket.png",
+    { name: "Bats and stumps", blurb: "Crossed willow over a set of stumps, and a ball that's seen some overs." }),
   {
     id: "boardroom",
     name: "Boardroom",
@@ -216,6 +218,25 @@ export const ROOMS: Room[] = [
   },
 ];
 
+const NRL_HIRED: Staff[] = [
+  { id: "paddy", name: "Paddy", role: "director", title: "Director", bio: "Paddy Molloy. Ex first-grade hooker from Belmore who reads the ruck like a book. Bulldogs to the bone.", sprite: "/assets/sprites/nrl/paddy.png", seat: "huddle", pose: "front" },
+  { id: "wei", name: "Wei", role: "analyst", title: "Analyst · Deputy director", bio: "Liang Wei. Box Hill data scientist who prices tries for a living. Storm fan. Runs the room when Paddy is out.", sprite: "/assets/sprites/nrl/wei.png", seat: "analyst-a", pose: "sit" },
+  { id: "jarrah", name: "Jarrah", role: "analyst", title: "Analyst · Juniors and pathways", bio: "Jarrah Simpson. Wiradjuri development officer who knows every kid coming through. Souths through and through.", sprite: "/assets/sprites/nrl/jarrah.png", seat: "analyst-b", pose: "sit" },
+  { id: "raine", name: "Raine", role: "analyst", title: "Analyst · Mentor", bio: "Raine Fitzgerald. Retired principal with 40 years of form guides in exercise books. Sharks fan and the room's mentor. Retires 9 Oct 2027.", sprite: "/assets/sprites/nrl/raine.png", seat: "analyst-c", pose: "sit" },
+];
+
+const MLB_STAFF: Staff[] = [
+  { id: "rafi", name: "Rafi", role: "director", title: "Director", bio: "Rafi Mejía. Dominican scout from San Pedro de Macorís who has signed big leaguers. Red Sox cap, never off.", sprite: "/assets/sprites/mlb/rafi.png", seat: "huddle", pose: "front" },
+  { id: "naomi", name: "Naomi", role: "analyst", title: "Analyst · Deputy director", bio: "Dr Naomi Feldman. Ex front-office analyst from Park Slope: projections, platoons and pitch models. Mets fan.", sprite: "/assets/sprites/mlb/naomi.png", seat: "analyst-a", pose: "sit" },
+  { id: "dale", name: "Dale", role: "analyst", title: "Analyst · Parks and weather", bio: "Dale Rourke. Ex groundskeeper from Kansas City who knows every ballpark's dirt, grass and wind. Royals cap.", sprite: "/assets/sprites/mlb/dale.png", seat: "analyst-b", pose: "sit" },
+  { id: "cody", name: "Cody", role: "analyst", title: "Analyst · Showman and props", bio: "Cody “Bananas” Brinkley. Banana Ball showman from Savannah, yellow from cap to sneakers, sneaky good at props.", sprite: "/assets/sprites/mlb/cody.png", seat: "analyst-c", pose: "sit" },
+  { id: "jake", name: "Jake", role: "analyst", title: "Analyst · Lines and steam", bio: "Jake “Steam” Kowalski. Ex Vegas line maker from Chicago's South Side who went broke and came back. Smells steam before it moves.", sprite: "/assets/sprites/mlb/jake.png", seat: "analyst-d", pose: "sit" },
+];
+
+const CRICKET_STAFF: Staff[] = [
+  { id: "immy", name: "Immy", role: "analyst", title: "Analyst · First hire", bio: "Immy Blackwood. Hackney cricket analyst who switched to baseball and came back. The pavilion's first hire; the rest of the squad is being interviewed.", sprite: "/assets/sprites/cricket/immy.png", seat: "analyst-a", pose: "sit" },
+];
+
 const TENNIS_STAFF: Staff[] = [
   { id: "kwame", name: "Kwame", role: "director", title: "Director", bio: "Kwame Asante. Point-by-point modeller from Kumasi via Croydon, with an Imperial College stats PhD. Sings in a church choir and argues cricket with the vicar.", sprite: "/assets/sprites/tennis/kwame.png", seat: "huddle", pose: "front" },
   { id: "lucia", name: "Lucía", role: "analyst", title: "Analyst · Deputy director", bio: "Lucía Ferrer. Mallorcan clay-court coach, top-200 WTA before her shoulder went at 25, then 12 years coaching juniors and pros.", sprite: "/assets/sprites/tennis/lucia.png", seat: "analyst-a", pose: "sit" },
@@ -273,8 +294,20 @@ for (const r of ROOMS) {
     r.staff = NFL_STAFF;
     r.sheet = "/assets/team-nfl.png";
   }
-  // NRL crew not hired yet: the old Gazza/Bec/Mick/Priya/Junior set was a style preview only.
+  // The old Gazza/Bec/Mick/Priya/Junior set was a style preview only.
   void NRL_STAFF;
+  if (r.id === "nrl") {
+    r.staff = NRL_HIRED;
+    r.sheet = "/assets/team-nrl.png";
+  }
+  if (r.id === "mlb") {
+    r.staff = MLB_STAFF;
+    r.sheet = "/assets/team-mlb.png";
+  }
+  if (r.id === "cricket") {
+    r.staff = CRICKET_STAFF;
+    r.sheet = "/assets/team-cricket.png";
+  }
 }
 
 export const ROOM_IDS = ROOMS.map((r) => r.id);

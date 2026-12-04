@@ -377,9 +377,62 @@ def soccer():
             d.line((x, 101, x, 112), fill=(170, 170, 170))
     return common(t, "SOCCER ROOM", feature, right, floor, extras), t
 
+def cricket():
+    t = dict(wall=(30, 52, 36), wall2=(40, 68, 48), trim=(232, 222, 196), wood=(116, 70, 38), floor=(104, 58, 34),
+             floor_line=(84, 44, 26), glint=(146, 90, 54), neon=(240, 230, 200), accent=(232, 222, 196),
+             accent_screen=(120, 230, 120))
+    def screen(d, i, a, b, c, e):
+        cx, cy = (a + c) // 2, (b + e) // 2
+        if i == 1:  # oval from above
+            d.rectangle((a + 2, b + 2, c - 2, e - 2), fill=(30, 40, 50))
+            d.ellipse((a + 4, b + 3, c - 4, e - 3), fill=(56, 134, 62))
+            d.ellipse((a + 10, b + 7, c - 10, e - 7), outline=(80, 156, 84))
+            d.rectangle((cx - 1, cy - 4, cx + 1, cy + 4), fill=(196, 170, 110))
+        elif i in (0, 2):  # scorecard
+            d.rectangle((a + 2, b + 2, c - 2, e - 2), fill=(16, 30, 20))
+            for k, y in enumerate(range(b + 4, e - 3, 3)):
+                d.line((a + 4, y, a + 4 + (k * 7) % 14 + 6, y), fill=(240, 236, 220))
+                d.line((c - 8, y, c - 5, y), fill=(236, 196, 80))
+        else:
+            [chart, bars, table][i - 3](d, a, b, c, e)
+    t["screen"] = screen
+    def feature(d):  # crossed bats over a set of stumps
+        wood, grip = (222, 196, 140), (40, 60, 120)
+        for k in range(16):
+            d.point((56 + k, 36 + k), fill=wood); d.point((57 + k, 36 + k), fill=wood); d.point((58 + k, 36 + k), fill=(196, 170, 110))
+            d.point((98 - k, 36 + k), fill=wood); d.point((97 - k, 36 + k), fill=wood); d.point((96 - k, 36 + k), fill=(196, 170, 110))
+        d.rectangle((52, 32, 55, 35), fill=grip); d.rectangle((99, 32, 102, 35), fill=grip)
+        for x in (72, 77, 82):
+            d.rectangle((x, 42, x + 1, 58), fill=(232, 222, 196))
+        d.rectangle((72, 41, 77, 41), fill=(196, 150, 80)); d.rectangle((78, 41, 83, 41), fill=(196, 150, 80))
+        d.ellipse((88, 54, 92, 58), fill=(190, 30, 36)); d.point((90, 56), fill=(240, 240, 240))
+        d.rectangle((50, 59, 104, 61), fill=(120, 70, 40))
+    def right(d):  # old scoreboard + honours board
+        d.rectangle((230, 10, 286, 36), fill=(20, 40, 26)); d.rectangle((230, 10, 286, 36), outline=(170, 130, 60))
+        draw_text(lambda a, b, c: d.point((a, b), fill=c), 233, 13, "TOTAL", (240, 236, 220))
+        draw_text(lambda a, b, c: d.point((a, b), fill=c), 233, 23, "WKTS", (240, 236, 220))
+        draw_text(lambda a, b, c: d.point((a, b), fill=c), 262, 13, "247", (236, 196, 80))
+        draw_text(lambda a, b, c: d.point((a, b), fill=c), 268, 23, "6", (236, 196, 80))
+        frame(d, 292, 10, 22, 26, (96, 56, 30))
+        for y in range(14, 34, 4):
+            d.line((295, y, 310, y), fill=(236, 196, 80))
+    def floor(d):  # outfield rug with a pitch strip
+        d.rectangle((126, 108, 206, 186), fill=(54, 124, 60))
+        for y in range(108, 186, 8):
+            d.rectangle((126, y, 206, y + 3), fill=(62, 138, 68))
+        d.rectangle((158, 112, 174, 182), fill=(196, 172, 118))
+        d.line((156, 120, 176, 120), fill=(240, 240, 235)); d.line((156, 174, 176, 174), fill=(240, 240, 235))
+        for x in (163, 166, 169):
+            d.line((x, 114, x, 119), fill=(240, 236, 220)); d.line((x, 175, x, 180), fill=(240, 236, 220))
+    def extras(d):  # tea urn and scones on a side table
+        d.rectangle((176, 116, 190, 118), fill=(150, 80, 36)); d.line((178, 119, 178, 128), fill=(120, 60, 28)); d.line((188, 119, 188, 128), fill=(120, 60, 28))
+        d.rectangle((178, 106, 184, 115), fill=(200, 200, 210)); d.point((185, 112), fill=(160, 160, 170))
+        d.rectangle((186, 113, 189, 115), fill=(220, 180, 120))
+    return common(t, "CRICKET", feature, right, floor, extras), t
+
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else "."
-    for name, fn in [("tennis", tennis), ("ufc", ufc), ("racing", racing), ("soccer", soccer)]:
+    for name, fn in [("tennis", tennis), ("ufc", ufc), ("racing", racing), ("soccer", soccer), ("cricket", cricket)]:
         img, theme = fn()
         finish(img, os.path.join(out, name + ".png"), theme)
         print("wrote", name)
