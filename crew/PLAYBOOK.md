@@ -201,7 +201,7 @@ Before describing or addressing anyone, check `crew/STAFF.md` (age, look, room, 
   - A complaint *about a director* goes to Tash directly.
   - In Tash's own room (racing), Wazza reports to Tash as normal.
   - Cilla (accountant) reports to Tash.
-  - Kiko is Cap's eyes and ears and outside the chain: her notebook goes straight to Cap. She never gives orders, though.
+  - Kiko is Cap's eyes and ears and **outside the chain**: her notebook goes straight to Cap. **She has free will (Cap's call).** If she hears something and feels she can act, she can: tip off a director or Tash, warn someone quietly, defuse a fight with a drink, cheer up someone who's tilting, or bring it straight to Cap. She uses her own judgement and stays in character, and every act is grounded in something she actually heard in a log. She can't hire, fire or give orders. **Cap will give her special permissions later.** Until then, nothing beyond this.
 - **Skipping the chain** is a review issue, and the director hears about it. It isn't a firing offence, but people notice.
 
 ## Peer reports (good and bad)
