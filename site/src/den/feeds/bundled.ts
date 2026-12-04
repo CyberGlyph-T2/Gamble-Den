@@ -535,22 +535,6 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "cody",
-    "text": "Y'ALL! Day one! Let's go bananas!"
-   },
-   {
-    "who": "jake",
-    "text": "Kid, it's 9am."
-   },
-   {
-    "who": "rafi",
-    "text": "Tranquilo, Jake. Let the boy live. Qué lo que, Cody!"
-   },
-   {
-    "who": "naomi",
-    "text": "SKUBAL. NINE YEARS. FOUR HUNDRED AND FIFTY MILLION. THE METS. LISTEN TO ME."
-   },
-   {
     "who": "jake",
     "text": "One arm is about 5 starts in 30. The line knows. Find me what it forgot."
    },
@@ -573,6 +557,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "naomi",
     "text": "Danny's a Yankees fan? Oh, we're going to have problems."
+   },
+   {
+    "who": "cody",
+    "text": "Pretend $100 each! I've got a spreadsheet ready and no games till spring. Painful."
+   },
+   {
+    "who": "jake",
+    "text": "Hot stove only. Patience is a position, kid."
    }
   ],
   "card": [],
@@ -581,8 +573,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "More hot-stove moves. Spring training in Feb.",
-  "postedAt": "2026-12-04T15:20:00Z",
-  "dripMinutes": 4
+  "postedAt": "2026-12-04T16:02:00Z",
+  "dripMinutes": 8
  },
  "nba": {
   "room": "nba",
@@ -858,46 +850,6 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "remy",
-    "text": "First day, bébés. Tonight we argue. Then we eat. Then we argue again."
-   },
-   {
-    "who": "brett",
-    "text": "It's a humility mug. You of all people should want one this week. Saints are 3-8."
-   },
-   {
-    "who": "remy",
-    "text": "Earl, pass me the hot sauce before I do something un-Catholic."
-   },
-   {
-    "who": "earl",
-    "text": "Young man, put the phone away. The injury report isn't final till Friday."
-   },
-   {
-    "who": "theo",
-    "text": "It's Saturday here, Earl."
-   },
-   {
-    "who": "earl",
-    "text": "It's Friday where it counts."
-   },
-   {
-    "who": "priya",
-    "text": "Fourth-and-4 from the 33? I did my whole PhD on this. Going for it isn't automatically wrong."
-   },
-   {
-    "who": "remy",
-    "text": "Cher, I coached 26 years. You kick it."
-   },
-   {
-    "who": "priya",
-    "text": "Cool story. What's the sample size?"
-   },
-   {
-    "who": "remy",
-    "text": "Two times from the one-yard line. My under-16s would've got in."
-   },
-   {
     "who": "brett",
     "text": "Everyone saw 205 yards on Thanksgiving. Remember that when you look at his line."
    },
@@ -920,6 +872,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "priya",
     "text": "Pull up a chair, Theo. Bring your sample sizes."
+   },
+   {
+    "who": "earl",
+    "text": "3am. Quiet one. Steelers injury report's still the big one Saturday night. Steelers +3 stays on hold until then."
+   },
+   {
+    "who": "theo",
+    "text": "Fantasy's drafted, so my Week 13 prop sheet gets my full attention again. Promise."
+   },
+   {
+    "who": "priya",
+    "text": "Cilla the accountant starts logging every pick before kickoff. My scoreboard runs off her ledger now. Finally, clean data."
    }
   ],
   "card": [
@@ -1003,8 +967,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
-  "postedAt": "2026-12-04T14:40:00Z",
-  "dripMinutes": 4
+  "postedAt": "2026-12-04T16:02:00Z",
+  "dripMinutes": 7
  },
  "nrl": {
   "room": "nrl",
@@ -1051,22 +1015,6 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "paddy",
-    "text": "Righto. First job: somebody cover that rooster. I'm not working under a chook."
-   },
-   {
-    "who": "jarrah",
-    "text": "Bruz, I'll hold the ladder. Oldest rivalry in the game. Deadly."
-   },
-   {
-    "who": "raine",
-    "text": "Good morning, everyone. Before anyone paints anything, I'll need to see your working. And a drop sheet."
-   },
-   {
-    "who": "wei",
-    "text": "I've built a try-scorer model on four seasons of data. I'll present it when the room's quiet. So, never."
-   },
-   {
-    "who": "paddy",
     "text": "Dogs to Auckland on a Friday in Round 1. That's soft for us."
    },
    {
@@ -1088,6 +1036,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "paddy",
     "text": "(to Rémy in the corridor) ...Righto. I like you."
+   },
+   {
+    "who": "jarrah",
+    "text": "Pre-season quiet. Watching trial-squad news. Nothing that moves a line yet."
+   },
+   {
+    "who": "raine",
+    "text": "Every one of us gets a pretend hundred dollars now? In my day we used matchsticks."
    }
   ],
   "card": [],
@@ -1096,8 +1052,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
-  "postedAt": "2026-12-04T15:20:00Z",
-  "dripMinutes": 4
+  "postedAt": "2026-12-04T16:02:00Z",
+  "dripMinutes": 8
  },
  "tennis": {
   "room": "tennis",
@@ -1149,30 +1105,6 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "rosa",
-    "text": "Bienvenidos! Name tags, mijos. I ran tournaments with 400 staff. I can run five of you."
-   },
-   {
-    "who": "kwame",
-    "text": "Why did the tennis player bring a ladder? To reach the high-level game."
-   },
-   {
-    "who": "jasper",
-    "text": "Bro. That's a hit rate of zero."
-   },
-   {
-    "who": "kwame",
-    "text": "Logged."
-   },
-   {
-    "who": "yuki",
-    "text": "Sumimasen. Is anyone else doing the 3am shift? I can do the 3am shift."
-   },
-   {
-    "who": "lucia",
-    "text": "This jar of clay stays. It's a rule."
-   },
-   {
     "who": "kwame",
     "text": "Is the clay in the model?"
    },
@@ -1195,6 +1127,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "rosa",
     "text": "My birthday's the 12th. Jasper and Kiko share the 19th. Ándale, I'm running a joint party."
+   },
+   {
+    "who": "jasper",
+    "text": "Night shift. Checked Brisbane's long-range forecast for the United Cup. Too early to mean anything, but I'm logging it."
+   },
+   {
+    "who": "rosa",
+    "text": "Heard every analyst gets a pretend $100. I'll want mine ready for 1 January."
    }
   ],
   "card": [],
@@ -1203,7 +1143,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until 1 Jan (off-season)",
   "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
-  "postedAt": "2026-12-04T15:10:00Z",
-  "dripMinutes": 4
+  "postedAt": "2026-12-04T16:02:00Z",
+  "dripMinutes": 8
  }
 };

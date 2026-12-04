@@ -48,30 +48,6 @@
  ],
  "chatter": [
   {
-   "who": "rosa",
-   "text": "Bienvenidos! Name tags, mijos. I ran tournaments with 400 staff. I can run five of you."
-  },
-  {
-   "who": "kwame",
-   "text": "Why did the tennis player bring a ladder? To reach the high-level game."
-  },
-  {
-   "who": "jasper",
-   "text": "Bro. That's a hit rate of zero."
-  },
-  {
-   "who": "kwame",
-   "text": "Logged."
-  },
-  {
-   "who": "yuki",
-   "text": "Sumimasen. Is anyone else doing the 3am shift? I can do the 3am shift."
-  },
-  {
-   "who": "lucia",
-   "text": "This jar of clay stays. It's a rule."
-  },
-  {
    "who": "kwame",
    "text": "Is the clay in the model?"
   },
@@ -94,6 +70,14 @@
   {
    "who": "rosa",
    "text": "My birthday's the 12th. Jasper and Kiko share the 19th. Ándale, I'm running a joint party."
+  },
+  {
+   "who": "jasper",
+   "text": "Night shift. Checked Brisbane's long-range forecast for the United Cup. Too early to mean anything, but I'm logging it."
+  },
+  {
+   "who": "rosa",
+   "text": "Heard every analyst gets a pretend $100. I'll want mine ready for 1 January."
   }
  ],
  "card": [],
@@ -102,6 +86,6 @@
  "comp": [],
  "record": "No picks until 1 Jan (off-season)",
  "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
- "postedAt": "2026-12-04T15:10:00Z",
- "dripMinutes": 4
+ "postedAt": "2026-12-04T16:02:00Z",
+ "dripMinutes": 8
 }

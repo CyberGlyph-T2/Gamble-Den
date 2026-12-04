@@ -58,46 +58,6 @@
  ],
  "chatter": [
   {
-   "who": "remy",
-   "text": "First day, bébés. Tonight we argue. Then we eat. Then we argue again."
-  },
-  {
-   "who": "brett",
-   "text": "It's a humility mug. You of all people should want one this week. Saints are 3-8."
-  },
-  {
-   "who": "remy",
-   "text": "Earl, pass me the hot sauce before I do something un-Catholic."
-  },
-  {
-   "who": "earl",
-   "text": "Young man, put the phone away. The injury report isn't final till Friday."
-  },
-  {
-   "who": "theo",
-   "text": "It's Saturday here, Earl."
-  },
-  {
-   "who": "earl",
-   "text": "It's Friday where it counts."
-  },
-  {
-   "who": "priya",
-   "text": "Fourth-and-4 from the 33? I did my whole PhD on this. Going for it isn't automatically wrong."
-  },
-  {
-   "who": "remy",
-   "text": "Cher, I coached 26 years. You kick it."
-  },
-  {
-   "who": "priya",
-   "text": "Cool story. What's the sample size?"
-  },
-  {
-   "who": "remy",
-   "text": "Two times from the one-yard line. My under-16s would've got in."
-  },
-  {
    "who": "brett",
    "text": "Everyone saw 205 yards on Thanksgiving. Remember that when you look at his line."
   },
@@ -120,6 +80,18 @@
   {
    "who": "priya",
    "text": "Pull up a chair, Theo. Bring your sample sizes."
+  },
+  {
+   "who": "earl",
+   "text": "3am. Quiet one. Steelers injury report's still the big one Saturday night. Steelers +3 stays on hold until then."
+  },
+  {
+   "who": "theo",
+   "text": "Fantasy's drafted, so my Week 13 prop sheet gets my full attention again. Promise."
+  },
+  {
+   "who": "priya",
+   "text": "Cilla the accountant starts logging every pick before kickoff. My scoreboard runs off her ledger now. Finally, clean data."
   }
  ],
  "card": [
@@ -203,6 +175,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
- "postedAt": "2026-12-04T14:40:00Z",
- "dripMinutes": 4
+ "postedAt": "2026-12-04T16:02:00Z",
+ "dripMinutes": 7
 }

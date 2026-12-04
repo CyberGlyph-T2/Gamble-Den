@@ -52,22 +52,6 @@
  ],
  "chatter": [
   {
-   "who": "cody",
-   "text": "Y'ALL! Day one! Let's go bananas!"
-  },
-  {
-   "who": "jake",
-   "text": "Kid, it's 9am."
-  },
-  {
-   "who": "rafi",
-   "text": "Tranquilo, Jake. Let the boy live. Qué lo que, Cody!"
-  },
-  {
-   "who": "naomi",
-   "text": "SKUBAL. NINE YEARS. FOUR HUNDRED AND FIFTY MILLION. THE METS. LISTEN TO ME."
-  },
-  {
    "who": "jake",
    "text": "One arm is about 5 starts in 30. The line knows. Find me what it forgot."
   },
@@ -90,6 +74,14 @@
   {
    "who": "naomi",
    "text": "Danny's a Yankees fan? Oh, we're going to have problems."
+  },
+  {
+   "who": "cody",
+   "text": "Pretend $100 each! I've got a spreadsheet ready and no games till spring. Painful."
+  },
+  {
+   "who": "jake",
+   "text": "Hot stove only. Patience is a position, kid."
   }
  ],
  "card": [],
@@ -98,6 +90,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "More hot-stove moves. Spring training in Feb.",
- "postedAt": "2026-12-04T15:20:00Z",
- "dripMinutes": 4
+ "postedAt": "2026-12-04T16:02:00Z",
+ "dripMinutes": 8
 }

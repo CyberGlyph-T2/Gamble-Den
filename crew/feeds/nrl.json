@@ -43,22 +43,6 @@
  "chatter": [
   {
    "who": "paddy",
-   "text": "Righto. First job: somebody cover that rooster. I'm not working under a chook."
-  },
-  {
-   "who": "jarrah",
-   "text": "Bruz, I'll hold the ladder. Oldest rivalry in the game. Deadly."
-  },
-  {
-   "who": "raine",
-   "text": "Good morning, everyone. Before anyone paints anything, I'll need to see your working. And a drop sheet."
-  },
-  {
-   "who": "wei",
-   "text": "I've built a try-scorer model on four seasons of data. I'll present it when the room's quiet. So, never."
-  },
-  {
-   "who": "paddy",
    "text": "Dogs to Auckland on a Friday in Round 1. That's soft for us."
   },
   {
@@ -80,6 +64,14 @@
   {
    "who": "paddy",
    "text": "(to Rémy in the corridor) ...Righto. I like you."
+  },
+  {
+   "who": "jarrah",
+   "text": "Pre-season quiet. Watching trial-squad news. Nothing that moves a line yet."
+  },
+  {
+   "who": "raine",
+   "text": "Every one of us gets a pretend hundred dollars now? In my day we used matchsticks."
   }
  ],
  "card": [],
@@ -88,6 +80,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-04T15:20:00Z",
- "dripMinutes": 4
+ "postedAt": "2026-12-04T16:02:00Z",
+ "dripMinutes": 8
 }
