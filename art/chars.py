@@ -459,6 +459,28 @@ UFC_TEAM = [
          skin=(90, 54, 34), hair=(20, 16, 16), hair_hi=(46, 36, 32), style="curls", glasses=True, studs=(255, 255, 255),
          top=(240, 236, 226), jacket=(0, 135, 81), pants=(0, 96, 58), shoes=(20, 20, 22)),
 ]
+SOCCER_TEAM = [
+    dict(id="luis", name="LUIS", full="Luis Etxeberria", role="DIRECTOR",
+         lines=["Basque scout from Bilbao who", "reads tactics like a chess game.", "Grey beard, red scarf, dry wit.", "Thinks in formations."],
+         skin=(236, 196, 162), hair=(90, 90, 90), hair_hi=(122, 122, 122), style="short", beard=(106, 106, 106),
+         top=(26, 26, 42), collar=(238, 37, 35), pants=(14, 14, 26), shoes=(30, 24, 20), clipboard=True),
+    dict(id="jiwoo", name="JI-WOO", full="Dr Park Ji-woo", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Bundesliga data scientist from", "Suwon. Pressing maps, xG and", "a cardigan for every season.", "Runs the room when Luis is out."],
+         skin=(242, 214, 188), hair=(20, 16, 18), hair_hi=(48, 42, 46), style="long", glasses=True, glasses_col=(201, 162, 74), studs=(255, 255, 255),
+         top=(240, 236, 226), jacket=(19, 34, 87), pants=(10, 22, 58), shoes=(20, 20, 22), coffee=True),
+    dict(id="kenny", name="KENNY", full="Kenny Wong", role="ANALYST . ASIAN HANDICAPS",
+         lines=["Hong Kong Asian handicap trader", "from Kowloon. Quarter-goal lines", "are his native language.", "Sharp suit, sharper prices."],
+         skin=(236, 200, 164), hair=(18, 16, 20), hair_hi=(48, 42, 48), style="slick", glasses=True,
+         top=(255, 255, 255), jacket=(42, 42, 42), tie=(218, 41, 28), pants=(26, 26, 26), shoes=(20, 20, 22)),
+    dict(id="callum", name="CALLUM", full="Callum Reid", role="ANALYST . SET PIECES",
+         lines=["Glasgow set-piece analyst", "from Govan. Corners, free kicks", "and long throws. Celtic green,", "loudest laugh in the room."],
+         skin=(246, 220, 200), hair=(200, 98, 42), hair_hi=(232, 130, 74), style="short", stubble=(200, 98, 42),
+         top=(1, 135, 73), hood=(0, 96, 47), pants=(30, 30, 36), shoes=(240, 240, 240), phone=True),
+    dict(id="samira", name="SAMIRA", full="Samira Benali", role="ANALYST . REFEREES",
+         lines=["The Gooner who reads referees.", "From Saint-Denis, knows every", "official's card rate by heart.", "The one Arsenal fan in the room."],
+         skin=(216, 168, 128), hair=(42, 26, 20), hair_hi=(74, 48, 36), style="curls", earrings=(231, 181, 60),
+         top=(239, 1, 7), qzip=(176, 0, 4), pants=(30, 30, 36), shoes=(255, 255, 255)),
+]
 CRICKET_TEAM = [
     dict(id="marlon", name="MARLON", full="Marlon Clarke", role="DIRECTOR",
          lines=["Bajan ex-curator from Bridgetown", "who reads the pitch before the", "toss. Big laugh, bigger beard.", "Tea is at the interval, no exceptions."],
@@ -551,6 +573,7 @@ if __name__ == "__main__":
         ("nhl", NHL_TEAM, "NHL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . KNIGHTS HOUSE", (185, 151, 91), "team-nhl.png"),
         ("racing", RACING_TEAM, "RACING ROOM . TASH'S ROOM", "1 DIRECTOR + 4 ANALYSTS . PICKED BY THE HEAD BOSS", (231, 198, 107), "team-racing.png"),
         ("ufc", UFC_TEAM, "UFC ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ARGUING ABOUT THE JUDGES", (255, 107, 26), "team-ufc.png"),
+        ("soccer", SOCCER_TEAM, "SOCCER ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ALL LEAGUES WELCOME", (239, 1, 7), "team-soccer.png"),
         ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . THE PAVILION", (232, 222, 196), "team-cricket.png")]:
         os.makedirs(os.path.join(out, "sprites", folder), exist_ok=True)
         for c in team:
