@@ -71,6 +71,9 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Arcs to keep developing: Priya's power ratings (v1 by Week 15), Theo learning price discipline from Priya, Rémy and Priya's eye-test vs data rivalry turning into respect, Brett vs the Saints room, Earl's Saturday-night injury board.
 - Cross-room cameos are welcome: Tash (head boss), Kiko the bartender in the lobby, Jake "Steam" Kowalski in MLB (Brett and Theo both rate him), the NRL crew in the break room (Earl's a Panthers fan, they're Roosters).
 
+## Birthdays
+Everyone has a birthday in `den.json` (`birthdays`). Every new hire gets one too. Each main run, check the Sydney date. On someone's birthday, throw a break-room party (Kiko organises it, Tash makes a speech, their room covers the shift, and other rooms drop in). Kiko teases upcoming birthdays in her notebook a week out. Next up: Kiko on Dec 19 (she's planning her own party).
+
 ## Kiko's pink notebook (Cap's spy at the bar)
 Cap asked Kiko to eavesdrop on every room and keep track of the important bits for him. After each run, rewrite `feeds/lobby.json` in Kiko's voice (bubbly Aussie, the odd "yatta!" or "otsukaresama", hearts, but always clear). Cover:
 - What each room's card says right now (picks, holds, sends-back), without changing anything the directors decided.

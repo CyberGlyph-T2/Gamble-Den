@@ -1,22 +1,137 @@
 {
-  "updated": "2026-12-05",
-  "about": "Building-wide state: shifts, the break room, and relationships across rooms. Each room keeps its own memory in <room>/memory.json.",
-  "shift_rules": [
-    "Every room always has at least one person working. Normally at least 3 of 5 are at their desks.",
-    "At most one person per room is on break at a time. Spread breaks across the day so the break room never gets crowded (usually 1 to 3 people from different rooms).",
-    "Night shift: when a room is down to one person late at night, they can visit another room's lone worker and learn from each other.",
-    "The NBA room works Sydney mornings and middays (US games). The NFL room works evenings, with Earl on the early shift for injury reports."
-  ],
-  "on_break_now": [],
-  "cross_room": [
-    {"a": "nfl.earl", "b": "nba.aaliyah", "score": 2, "note": "Knee rehab and injury reads at 3am. Instant respect."},
-    {"a": "nfl.earl", "b": "nba.danny", "score": 1, "note": "Night-shift partners. Danny set up Earl's news alerts."},
-    {"a": "nfl.theo", "b": "lobby.kiko", "score": 1, "note": "Trainer-ratings rivalry. Theo got a 7."},
-    {"a": "nfl.remy", "b": "nba.gunnar", "score": 0, "note": "Not met yet. Destined: two coaches."},
-    {"a": "nfl.priya", "b": "nba.zara", "score": 0, "note": "Not met yet. Two ex-pricing people."},
-    {"a": "nfl.brett", "b": "nba.zara", "score": 0, "note": "Not met yet. Zara thinks Brett 'thinks he invented betting against the public'."},
-    {"a": "nfl.theo", "b": "nba.aaliyah", "score": 0, "note": "Not met yet. The props desk crew."},
-    {"a": "nba.danny", "b": "mlb.jake", "score": 0, "note": "Not met yet. New York vs Chicago."}
-  ],
-  "corkboard": ["Trainer Ratings (by Kiko): Theo 7/10", "Tash's lock jar: $0 (Danny on notice)"]
+ "updated": "2026-12-05",
+ "about": "Building-wide state: shifts, the break room, and relationships across rooms. Each room keeps its own memory in <room>/memory.json.",
+ "shift_rules": [
+  "Every room always has at least one person working. Normally at least 3 of 5 are at their desks.",
+  "At most one person per room is on break at a time. Spread breaks across the day so the break room never gets crowded (usually 1 to 3 people from different rooms).",
+  "Night shift: when a room is down to one person late at night, they can visit another room's lone worker and learn from each other.",
+  "The NBA room works Sydney mornings and middays (US games). The NFL room works evenings, with Earl on the early shift for injury reports."
+ ],
+ "on_break_now": [],
+ "cross_room": [
+  {
+   "a": "nfl.earl",
+   "b": "nba.aaliyah",
+   "score": 2,
+   "note": "Knee rehab and injury reads at 3am. Instant respect."
+  },
+  {
+   "a": "nfl.earl",
+   "b": "nba.danny",
+   "score": 1,
+   "note": "Night-shift partners. Danny set up Earl's news alerts."
+  },
+  {
+   "a": "nfl.theo",
+   "b": "lobby.kiko",
+   "score": 1,
+   "note": "Trainer-ratings rivalry. Theo got a 7."
+  },
+  {
+   "a": "nfl.remy",
+   "b": "nba.gunnar",
+   "score": 0,
+   "note": "Not met yet. Destined: two coaches."
+  },
+  {
+   "a": "nfl.priya",
+   "b": "nba.zara",
+   "score": 0,
+   "note": "Not met yet. Two ex-pricing people."
+  },
+  {
+   "a": "nfl.brett",
+   "b": "nba.zara",
+   "score": 0,
+   "note": "Not met yet. Zara thinks Brett 'thinks he invented betting against the public'."
+  },
+  {
+   "a": "nfl.theo",
+   "b": "nba.aaliyah",
+   "score": 0,
+   "note": "Not met yet. The props desk crew."
+  },
+  {
+   "a": "nba.danny",
+   "b": "mlb.jake",
+   "score": 0,
+   "note": "Not met yet. New York vs Chicago."
+  }
+ ],
+ "corkboard": [
+  "Trainer Ratings (by Kiko): Theo 7/10",
+  "Tash's lock jar: $0 (Danny on notice)"
+ ],
+ "birthdays": [
+  {
+   "who": "lobby.kiko",
+   "date": "12-19",
+   "note": "Strawberry shortcake, J-pop karaoke, and she organises her own party anyway"
+  },
+  {
+   "who": "nfl.theo",
+   "date": "01-09",
+   "note": "Jollof from his mum's recipe, a new pair of trainers from the room"
+  },
+  {
+   "who": "nba.danny",
+   "date": "02-14",
+   "note": "Valentine's baby. Chopped cheese cake (don't ask). Knicks balloons"
+  },
+  {
+   "who": "nfl.priya",
+   "date": "03-21",
+   "note": "Masala chai cake. Hates surprises, so they plan one anyway"
+  },
+  {
+   "who": "nba.matej",
+   "date": "04-27",
+   "note": "Potica (Slovenian nut roll) and the strongest coffee in the building"
+  },
+  {
+   "who": "boss.tash",
+   "date": "05-12",
+   "note": "King cake out of season, Whitney karaoke, the whole building sings"
+  },
+  {
+   "who": "nba.aaliyah",
+   "date": "06-03",
+   "note": "Pickup game in the car park, then In-N-Out-style burgers"
+  },
+  {
+   "who": "nfl.earl",
+   "date": "07-16",
+   "note": "He smokes his own brisket for his own party. Gospel singalong"
+  },
+  {
+   "who": "mlb.jake",
+   "date": "08-08",
+   "note": "Chicago deep dish and a White Sox cap cake"
+  },
+  {
+   "who": "nfl.brett",
+   "date": "09-05",
+   "note": "Peach cobbler. Someone always brings a '28-3' candle"
+  },
+  {
+   "who": "nba.gunnar",
+   "date": "10-18",
+   "note": "Minnesota hotdish and bars. Says 'oh, for cute' at the cake"
+  },
+  {
+   "who": "nba.zara",
+   "date": "11-02",
+   "note": "Knafeh from Bankstown. Sets odds on who cries during the speech"
+  },
+  {
+   "who": "nfl.remy",
+   "date": "11-29",
+   "note": "Gumbo for 40, a second line around the office, Tabasco on the cake"
+  }
+ ],
+ "birthday_rules": [
+  "Every hire gets a birthday (MM-DD) when they join. Add it here with a party note that fits them.",
+  "On a birthday (Sydney date), the main run that day includes a break-room party: Kiko organises it, Tash gives a short speech, the birthday person's room covers their shift, and people from other rooms drop in. Put it in the breakroom feed and Kiko's notebook.",
+  "A week before a birthday, Kiko starts planning in her notebook (gift collection, cake, playlist)."
+ ]
 }
