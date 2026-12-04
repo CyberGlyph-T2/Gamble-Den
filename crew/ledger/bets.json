@@ -1,0 +1,306 @@
+{
+ "about": "Cilla's ledger. Every bet, every analyst, every room. Cap's paper period: no real money. Each analyst has a pretend $100 bankroll and bets it as if it were real (their own stakes). Each room's joint team bets use a separate $100 room bank. Logged BEFORE the start or it doesn't count. Settled from real box scores. ledger.py builds leaderboard.md.",
+ "bets": [
+  {
+   "id": "NBA-20261206-zara",
+   "room": "nba",
+   "who": "nba.zara",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T16:05:00Z",
+   "lock": "2026-12-06T00:30:00Z (first tip)",
+   "games": [
+    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "20+ Points",
+     "season_avg": 26.4,
+     "est_hit": 0.81,
+     "result": "pending"
+    },
+    {
+     "player": "Jayson Tatum",
+     "milestone": "6+ Rebounds",
+     "season_avg": 6.9,
+     "est_hit": 0.7,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "20+ Points",
+     "season_avg": 23.7,
+     "est_hit": 0.72,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "6+ Rebounds",
+     "season_avg": 7.1,
+     "est_hit": 0.72,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.56,
+   "status": "pending",
+   "real_money": false,
+   "stake": 5,
+   "returned": null
+  },
+  {
+   "id": "NBA-20261206-gunnar",
+   "room": "nba",
+   "who": "nba.gunnar",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T16:05:00Z",
+   "lock": "2026-12-06T00:30:00Z (first tip)",
+   "games": [
+    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Donovan Clingan",
+     "milestone": "10+ Rebounds",
+     "season_avg": 11.3,
+     "est_hit": 0.66,
+     "result": "pending"
+    },
+    {
+     "player": "Ausar Thompson",
+     "milestone": "7+ Rebounds",
+     "season_avg": 8.2,
+     "est_hit": 0.71,
+     "result": "pending"
+    },
+    {
+     "player": "Neemias Queta",
+     "milestone": "6+ Rebounds",
+     "season_avg": 7.5,
+     "est_hit": 0.76,
+     "result": "pending"
+    },
+    {
+     "player": "Cedric Coward",
+     "milestone": "6+ Rebounds",
+     "season_avg": 7.9,
+     "est_hit": 0.79,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.21,
+   "status": "pending",
+   "real_money": false,
+   "stake": 4,
+   "returned": null
+  },
+  {
+   "id": "NBA-20261206-matej",
+   "room": "nba",
+   "who": "nba.matej",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T16:05:00Z",
+   "lock": "2026-12-06T00:30:00Z (first tip)",
+   "games": [
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Ty Jerome",
+     "milestone": "20+ Points",
+     "season_avg": 22.6,
+     "est_hit": 0.68,
+     "result": "pending"
+    },
+    {
+     "player": "Cedric Coward",
+     "milestone": "14+ Points",
+     "season_avg": 16.0,
+     "est_hit": 0.7,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "20+ Points",
+     "season_avg": 23.7,
+     "est_hit": 0.72,
+     "result": "pending"
+    },
+    {
+     "player": "Donovan Clingan",
+     "milestone": "10+ Rebounds",
+     "season_avg": 11.3,
+     "est_hit": 0.66,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.98,
+   "status": "pending",
+   "real_money": false,
+   "stake": 3,
+   "returned": null
+  },
+  {
+   "id": "NBA-20261206-aaliyah",
+   "room": "nba",
+   "who": "nba.aaliyah",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T16:05:00Z",
+   "lock": "2026-12-06T00:30:00Z (first tip)",
+   "games": [
+    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "25+ Points",
+     "season_avg": 26.4,
+     "est_hit": 0.59,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "20+ Points",
+     "season_avg": 23.7,
+     "est_hit": 0.72,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "6+ Rebounds",
+     "season_avg": 7.1,
+     "est_hit": 0.72,
+     "result": "pending"
+    },
+    {
+     "player": "Ty Jerome",
+     "milestone": "18+ Points",
+     "season_avg": 22.6,
+     "est_hit": 0.77,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.41,
+   "status": "pending",
+   "real_money": false,
+   "stake": 8,
+   "returned": null
+  },
+  {
+   "id": "NBA-20261206-danny",
+   "room": "nba",
+   "who": "nba.danny",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T16:05:00Z",
+   "lock": "2026-12-06T00:30:00Z (first tip)",
+   "games": [
+    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Duncan Robinson",
+     "milestone": "15+ Points",
+     "season_avg": 16.5,
+     "est_hit": 0.66,
+     "result": "pending"
+    },
+    {
+     "player": "Paul Reed",
+     "milestone": "6+ Rebounds",
+     "season_avg": 7.2,
+     "est_hit": 0.73,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "20+ Points",
+     "season_avg": 23.7,
+     "est_hit": 0.72,
+     "result": "pending"
+    },
+    {
+     "player": "Ty Jerome",
+     "milestone": "18+ Points",
+     "season_avg": 22.6,
+     "est_hit": 0.77,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.34,
+   "status": "pending",
+   "real_money": false,
+   "stake": 6,
+   "returned": null
+  },
+  {
+   "id": "NBA-20261206-team",
+   "room": "nba",
+   "who": "nba.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T16:05:00Z",
+   "lock": "2026-12-06T00:30:00Z (first tip)",
+   "games": [
+    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "20+ Points",
+     "season_avg": 26.4,
+     "est_hit": 0.81,
+     "result": "pending"
+    },
+    {
+     "player": "Jayson Tatum",
+     "milestone": "6+ Rebounds",
+     "season_avg": 6.9,
+     "est_hit": 0.7,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "20+ Points",
+     "season_avg": 23.7,
+     "est_hit": 0.72,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "5+ Rebounds",
+     "season_avg": 7.1,
+     "est_hit": 0.83,
+     "result": "pending"
+    },
+    {
+     "player": "Donovan Clingan",
+     "milestone": "10+ Rebounds",
+     "season_avg": 11.3,
+     "est_hit": 0.66,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.44,
+   "status": "pending",
+   "real_money": false,
+   "stake": 5,
+   "returned": null
+  }
+ ],
+ "bankroll_rules": {
+  "start": 100,
+  "max_stake": "10% of current balance per bet",
+  "no_chasing": "No raising stakes after a loss to win it back. Cilla flags it and it goes in the review",
+  "bust": "A busted bankroll stays busted. That's a real result, not a quiet reset. Cap decides on any top-up",
+  "pending": "Money staked on pending bets is held out of the balance"
+ }
+}

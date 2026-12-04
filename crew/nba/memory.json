@@ -190,6 +190,7 @@
   }
  },
  "watchlist": [
+  "SUN 6 DEC: 10am Sydney run re-checks Cade (GTD), Lillard (calf) and Robert Williams III (ill). A player who's out voids his legs. Settle every slate in crew/ledger/bets.json after the Grizzlies-Blazers game (about 4:30pm) from the ESPN box scores, then run ledger/ledger.py.",
   "Embiid and LeBron status (PHI)",
   "Castle status (SAS)",
   "Wemby points line",

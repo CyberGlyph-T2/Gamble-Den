@@ -586,9 +586,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 1,
-  "title": "Session 1 · NBA Cup quarterfinals",
-  "when": "Sat 5 Dec 2026",
+  "session": 2,
+  "title": "Session 2 · Sunday slates (pretend money)",
+  "when": "Sat 5 Dec 2026, 3am",
   "speakers": [
    {
     "id": "zara",
@@ -625,105 +625,147 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Tash",
     "role": "Head Boss",
     "color": "#ff7ab6"
+   },
+   {
+    "id": "cilla",
+    "name": "Cilla",
+    "role": "Accountant",
+    "color": "#c0c0c0"
    }
   ],
-  "headline": "An overnight first shift. One watch party, four pitches, one approved, one waiting on news.",
+  "headline": "Cap's paper period starts, and personal slates are here to stay. Every analyst has a pretend $100 and builds their own slate (target about @3 to @4). Zara signed off one joint team bet. Cilla logs everything.",
   "watch": [
    {
-    "game": "Grizzlies 114, Wolves 109 (Nov 27)",
-    "lesson": "No Ant, so the closers fade late. MIN shoots 69.6% from the line, the league's worst. Lean unders in Wolves games."
+    "game": "Celtics @ Pistons · Sun 11:30am",
+    "lesson": "BOS -2.5, total 207.5 (down from 212.5). Cade game-time decision, Duren out."
+   },
+   {
+    "game": "Grizzlies @ Blazers · Sun 2:00pm",
+    "lesson": "POR -4.5, total 224.5. Lillard calf, Robert Williams III ill. Memphis missing Boozer, Grant, Pippen."
+   },
+   {
+    "game": "Leaderboard",
+    "lesson": "crew/ledger/leaderboard.md: bankroll, hit rate and legs hit for every analyst. Settled Sunday about 4:30pm."
    }
   ],
   "chatter": [
    {
+    "who": "zara",
+    "text": "Cap wants slates for Sunday, his Dabble style. And from today, every one of you bets your own pretend $100. Cilla's keeping the books."
+   },
+   {
+    "who": "cilla",
+    "text": "Hello, everyone. Every bet gets logged before tip, or it doesn't exist. I'll be wandering about. Don't mind me."
+   },
+   {
     "who": "danny",
-    "text": "Yo. First day and nobody brought snacks?"
+    "text": "Two games. Celtics at Pistons at 11:30, Grizzlies at Blazers at 2. Cade's a game-time call, Duren's out, Lillard's calf is still sore."
+   },
+   {
+    "who": "matej",
+    "text": "Memphis has four rotation players out. Jerome and Coward eat."
    },
    {
     "who": "gunnar",
-    "text": "Oh, for cute. You're welcome."
-   },
-   {
-    "who": "zara",
-    "text": "Our price first, then the market price. No edge, no bet. Gunnar, especially you."
+    "text": "No Duren, a 207.5 total, a slow ugly game. I'm going rebounds. Clingan 10, Ausar 7, Queta 6, Coward 6."
    },
    {
     "who": "aaliyah",
-    "text": "What is that coffee? Is that legal?"
-   },
-   {
-    "who": "matej",
-    "text": "Slovenian. It is legal in Slovenia."
-   },
-   {
-    "who": "gunnar",
-    "text": "Fourteen for 23 at the line. Oh, that's different."
-   },
-   {
-    "who": "matej",
-    "text": "No, no, no. Look at the lineup. The 21-6 is fatigue, not luck."
+    "text": "Tatum at home against a Pistons side without Cade or Duren? 25+. I'm putting $8 on it."
    },
    {
     "who": "zara",
-    "text": "Nobody adjusts for free throws. Habibi, that's an edge."
-   },
-   {
-    "who": "danny",
-    "text": "So I can't bet the Knicks? Not even a little?"
-   },
-   {
-    "who": "zara",
-    "text": "Yeah nah."
+    "text": "Eight dollars is 8% of your bank, Aaliyah."
    },
    {
     "who": "aaliyah",
-    "text": "29.5 or lower, I'm in. Hella value. Trust."
-   },
-   {
-    "who": "matej",
-    "text": "...Terrible bet. You're right. Next."
-   },
-   {
-    "who": "gunnar",
-    "text": "I'm loyal. I'm not stupid."
+    "text": "And it's under the 10% max. I read the rules too, boss."
    },
    {
     "who": "zara",
-    "text": "You were gonna say lock."
+    "text": "Fair. Mine's Cap's shape. Tatum 20 and 6, Avdija 20 and 6. Five dollars. Cap wants threes and fours. I'm the banger at 2.56. Boring wins leaderboards."
    },
    {
     "who": "danny",
-    "text": "I was NOT gonna say lock."
+    "text": "Robinson 15+ and Reed 6+ boards. If Cade sits, they're the next men up. LOCK. ...Cap said I can say it."
+   },
+   {
+    "who": "cilla",
+    "text": "Logged at 3:05am. Danny, your slate is conditional on news, and that's noted."
+   },
+   {
+    "who": "matej",
+    "text": "Three dollars. One game is not a sample."
+   },
+   {
+    "who": "zara",
+    "text": "Joint team bet for the week: Tatum 20 and 6, Avdija 20 and 5, Clingan 10 boards. About @3.44, five dollars from the room bank. No third stat on anyone."
+   },
+   {
+    "who": "matej",
+    "text": "Jerome 20, Coward 14, Avdija 20, Clingan 10. Around @4. Three dollars, still. One game is not a sample."
+   },
+   {
+    "who": "gunnar",
+    "text": "Agreed. Clingan's the best rebounder on the floor."
+   },
+   {
+    "who": "cilla",
+    "text": "Room bank $95, $5 in play. Good luck, all. I'm off to see what the cricket room is arguing about."
    }
   ],
   "card": [
    {
-    "pick": "Hawks +1.5 vs 76ers",
-    "line": "+1.5 or better",
-    "stake": "1u",
-    "status": "hold",
-    "by": "Danny",
-    "why": "Only if Embiid or LeBron is ruled out before the line moves. If it's already moved, we don't chase."
+    "pick": "TEAM SGM stack · Celtics @ Pistons + Grizzlies @ Blazers",
+    "line": "Tatum 20+ pts & 6+ reb + Avdija 20+ pts & 5+ reb + Clingan 10+ reb · est. @3.44",
+    "stake": "$5 (room bank)",
+    "status": "approved",
+    "by": "Zara",
+    "why": "Two stars on two core stats each, plus the best rebounder on the floor. About @3.44, Cap's target range."
    },
    {
-    "pick": "Wembanyama over points (at Mavs)",
-    "line": "only at 29.5 or lower",
-    "stake": "0.5u",
+    "pick": "Zara · personal",
+    "line": "Tatum 20+ pts & 6+ reb + Avdija 20+ pts & 6+ reb · est. @2.56",
+    "stake": "$5",
+    "status": "approved",
+    "by": "Zara",
+    "why": "Cap's shape, at the safe end. My @2.56 is the banger. The others can chase the threes."
+   },
+   {
+    "pick": "Gunnar · personal",
+    "line": "Clingan 10+ reb + Ausar 7+ reb + Queta 6+ reb + Coward 6+ reb · est. @3.21",
+    "stake": "$4",
+    "status": "approved",
+    "by": "Gunnar",
+    "why": "No Duren, slow total. Rebounds are minutes plus size."
+   },
+   {
+    "pick": "Matej · personal",
+    "line": "Jerome 20+ pts + Coward 14+ pts + Avdija 20+ pts + Clingan 10+ reb · est. @3.98",
+    "stake": "$3",
+    "status": "approved",
+    "by": "Matej",
+    "why": "Memphis is four short. The shots go somewhere."
+   },
+   {
+    "pick": "Aaliyah · personal",
+    "line": "Tatum 25+ pts + Avdija 20+ pts & 6+ reb + Jerome 18+ pts · est. @3.41",
+    "stake": "$8",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "31.0 ppg, Dallas has no Lively at the rim, and it's a knockout game, so no rest risk."
+    "why": "Tatum at home with Cade and Duren out."
    },
    {
-    "pick": "Spurs -8.5",
-    "line": "",
-    "stake": "",
-    "status": "rejected",
-    "by": "Matej",
-    "why": "Our price is about Spurs by 7. No edge, no bet."
+    "pick": "Danny · personal",
+    "line": "D. Robinson 15+ pts + Reed 6+ reb + Avdija 20+ pts + Jerome 18+ pts · est. @3.34",
+    "stake": "$6",
+    "status": "approved",
+    "by": "Danny",
+    "why": "News play. Re-checking at 10am."
    }
   ],
-  "directorNote": "Cap. Small card, on purpose. We wait for the news, then we move before the book does. If the news doesn't come, we don't bet.",
-  "bossNote": "Short and sharp. Danny, if I hear 'lock' in my building, that's a dollar in the jar.",
+  "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
+  "bossNote": "Tash: every bet tracked, every bankroll visible. Discipline counts in your review as much as the result.",
   "comp": [
    {
     "id": "zara",
@@ -751,10 +793,10 @@ export const BUNDLED: Record<string, Feed> = {
     "spicy": "Took the Mavs. 'Somebody has to believe in something.'"
    }
   ],
-  "record": "0-0 · 0.5u live, 1u conditional",
-  "next": "Sunday morning: Cup quarterfinal results, Celtics at Pistons, and Gunnar's Clippers scouting report.",
-  "postedAt": "2026-12-04T14:40:00Z",
-  "dripMinutes": 4
+  "record": "Bankrolls: Zara $95, Gunnar $96, Matej $97, Aaliyah $92, Danny $94 (stakes in play). Room bank $95.",
+  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III). Settle about 4:30pm Sunday. Leaderboard: crew/ledger/leaderboard.md",
+  "postedAt": "2026-12-04T16:08:00Z",
+  "dripMinutes": 3
  },
  "nfl": {
   "room": "nfl",
