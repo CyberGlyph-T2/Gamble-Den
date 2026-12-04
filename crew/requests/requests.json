@@ -6,7 +6,7 @@
    "room": "nfl",
    "what": "A proper ergonomic office chair",
    "why": "Fifty-eight years and a dodgy lower back from thirty years of Sunday film sessions. I'm not asking for a recliner. Yet.",
-   "status": "with_cap",
+   "status": "approved",
    "trail": [
     {
      "status": "raised",
@@ -23,6 +23,11 @@
      "status": "with_cap",
      "note": "Tash: 'Lord, give the man a chair. Approved from me, Cap.'",
      "date": "2026-12-04"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: 'Money: Earl's our injury desk and he sits through ten hours of film on a Sunday. A bad back costs us his focus. Morale: high, he's earned it. Approved. Go pick the chair. Not the massage one.'",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -32,7 +37,7 @@
    "room": "nrl",
    "what": "A small quiet booth or phone pod in the NRL room",
    "why": "Sometimes I need ten minutes with a door shut to think straight. It'd help me do my best work.",
-   "status": "with_cap",
+   "status": "approved",
    "trail": [
     {
      "status": "raised",
@@ -49,6 +54,11 @@
      "status": "with_cap",
      "note": "Tash: 'Yes. Quietly. Nobody makes a fuss about it.'",
      "date": "2026-12-04"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: 'Money: a clear head means a better form read from Mo. Morale: it keeps a good young analyst comfortable. Approved. The booth goes in the NRL corner by the window. Nobody makes a fuss, and nobody knocks.'",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -58,7 +68,7 @@
    "room": "nba",
    "what": "A second monitor for the news desk",
    "why": "One screen for the injury feeds and one for the slate. Right now I'm alt-tabbing like a lunatic at 9am.",
-   "status": "with_cap",
+   "status": "approved",
    "trail": [
     {
      "status": "raised",
@@ -75,6 +85,11 @@
      "status": "with_cap",
      "note": "Tash: 'Approved from me.'",
      "date": "2026-12-04"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: 'Money: yes. Injury news is our edge on NBA days, and seconds matter. Approved. Danny, if I see a stream on that second screen, it walks.'",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -84,7 +99,7 @@
    "room": "lobby",
    "what": "A karaoke machine for the bar",
    "why": "For birthdays! Sanna's tomorrow and I want everyone singing. Grace says she sings in a choir. I NEED to hear that.",
-   "status": "with_cap",
+   "status": "approved",
    "trail": [
     {
      "status": "raised",
@@ -96,6 +111,11 @@
      "status": "with_cap",
      "note": "Kiko's outside the chain, so she went straight to Tash. Tash: 'Lord help us all. I'll pass it on, Cap. Your office, your call.'",
      "date": "2026-12-04"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: 'Money: none, I won't pretend otherwise. Morale: big. Birthdays are the glue in this building. Approved for birthdays and Friday nights only. It's Cap's office, so Cap can pull the plug any time.'",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -105,7 +125,7 @@
    "room": "ufc",
    "what": "A heavy bag in the corner of the UFC room",
    "why": "Bro, when a fight ends I need to hit something that isn't Tank. Honestly, it's a safety measure.",
-   "status": "with_cap",
+   "status": "approved",
    "trail": [
     {
      "status": "raised",
@@ -122,6 +142,16 @@
      "status": "with_cap",
      "note": "Tash: 'Fine. If Tank gets hit with it, Grace hears about it.'",
      "date": "2026-12-04"
+    },
+    {
+     "status": "questioned",
+     "note": "Tash: 'Money: I don't see it. Morale: for you, maybe. For the room, maybe not. Why do you really want this, Tav?'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "approved",
+     "note": "Tav: 'Honestly? After a bad card I pace and stew and I'm useless for the next fight. Ten minutes on the bag and I reset. Ray's seen it.' Ray: 'True. He reads the next card better.' Tash: 'That's money and morale. Approved. Mats under it, gloves on, and Tank stays a bag-length away.'",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -131,7 +161,7 @@
    "room": "racing",
    "what": "A TV on the racing channel in the break room on Saturday nights",
    "why": "So the dogs are on while people eat. Too easy. Half the den doesn't know what they're missing.",
-   "status": "with_tash",
+   "status": "approved",
    "trail": [
     {
      "status": "raised",
@@ -148,6 +178,16 @@
      "status": "with_tash",
      "note": "Tash: 'Thinking about it. The break room TV is a shared resource, baby.'",
      "date": "2026-12-04"
+    },
+    {
+     "status": "questioned",
+     "note": "Tash: 'Morale for whoever's in the break room, sure. But what does it do for the business, Lenny?'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "approved",
+     "note": "Lenny: 'Half my edge on the dogs is watching how they jump from the boxes. If it's on Saturday nights I log it while I eat, instead of skipping tea.' Tash: 'Research and morale. Approved. Racing channel on Saturday nights, but the NFL watch party gets the TV when they clash.'",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -157,7 +197,7 @@
    "room": "nhl",
    "what": "A proper espresso machine for the NHL room",
    "why": "Lowkey the break-room instant coffee is a crime. Six of us are running on it at 3am.",
-   "status": "with_cap",
+   "status": "approved",
    "trail": [
     {
      "status": "raised",
@@ -173,6 +213,11 @@
     {
      "status": "with_cap",
      "note": "Tash: 'One machine, shared with the boardroom, or one per room? Cap's call.'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: 'Money: six people running on instant at 3am make 3am mistakes. Morale: everyone in the building wins. Approved, but as ONE proper machine in the break room for everyone, so nobody builds a coffee empire. Matty gets the first cup.'",
      "date": "2026-12-04"
     }
    ]
