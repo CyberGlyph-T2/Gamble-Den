@@ -41,3 +41,11 @@ Now get back to work. Theo, phone down.
 - **Aaliyah:** Employee of the Month, deadass. My name on the stool.
 - **Matej:** The scoreboard should adjust for sample size. I will email Priya.
 - **Kiko:** Bubblegum Bombshell for whoever tops the first Den Standings. 💗
+
+---
+## Addendum from Tash, 2:05am (Cap again, word for word in spirit)
+**Tash:** One more thing from Cap. Senior Analyst is real. Somebody in this room is getting it. But nobody's chair is permanent either. If you don't do the work, you will be let go. Here's how that goes: a monthly review, then a warning, then four weeks to turn it around with a mentor, and then Cap decides. Break a house rule, like chasing, oversizing or making up a number, and you get a warning on the spot. A bad week is not a firing. Lazy work is. Cap's working out the rewards for the ones who carry us. Trust me, he means it.
+- **Brett:** Finally, a performance culture.
+- **Danny:** ...So "lock" isn't a fireable offence, right?
+- **Tash:** It's a dollar in the jar. Keep going and we'll talk.
+- **Earl:** (quietly, to Theo) Do it right and you've got nothing to fear, young man.

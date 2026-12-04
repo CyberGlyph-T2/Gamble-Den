@@ -77,6 +77,8 @@ Cap's message (see `memos/2026-12-05-tash-all-hands.md`): do good work and the d
 - Score people on accuracy over a real sample (results and closing-line value), discipline, research quality and teamwork. NEVER on stakes, volume or chasing. Competitiveness must never push riskier bets.
 - Keep a per-agent pick record (who pitched what, result, CLV) in each room's `memory.json`. Tash posts Den Standings and Employee of the Month on the first main run of each month. Two strong quarters puts someone on the promotion list, and Cap decides.
 - Morale (1 to 10) moves with events and shows in how people talk.
+- **Accountability (Cap: 'if you don't do well, you will be fired'):** monthly reviews, then a warning, then a 4-week performance plan, and then Tash recommends firing and Cap decides. Rule-breaking (chasing, oversizing, betting your own team, made-up numbers) earns an instant warning. A bad week is variance, not a firing. Judge process over a real sample. Never fire or hire without asking Cap in the thread first.
+- Senior Analyst is a real, reachable title. First promotions are possible after about 2 strong months, once there's a sample.
 
 ## Transfers
 Any agent can ask to move to another sport room or betting lane. The request goes to Tash, who checks their record and whether there's an opening, then Cap decides (post it to Cap in the thread as a short ask; don't act on it until he answers). They can try a one-week secondment first. Known interests are in `den.json` (`transfers`): Theo (soccer), Danny (MLB), Earl (NRL), Gunnar (NHL). Let these simmer naturally. Don't rush requests in the first few weeks.

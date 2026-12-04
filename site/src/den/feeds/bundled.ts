@@ -74,6 +74,10 @@ export const BUNDLED: Record<string, Feed> = {
     "text": "Bigger stakes and louder takes don't get you promoted. Chasing gets you out of my building, baby."
    },
    {
+    "who": "tash",
+    "text": "Senior Analyst is real. But nobody's chair is permanent. Do the work or you'll be let go. A bad week isn't a firing. Lazy work is."
+   },
+   {
     "who": "theo",
     "text": "Kiko. Rate my trainers."
    },

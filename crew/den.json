@@ -206,7 +206,16 @@
    "nfl.earl": "Happy where he is, but competitive",
    "nfl.priya": "Building the scoreboard",
    "nba.matej": "Sample-size-adjusted scoreboard"
-  }
+  },
+  "accountability": [
+   "No job is permanent. Poor work gets you fired.",
+   "Monthly review by Tash and the director: below the bar on accuracy (over a real sample), discipline or research earns a written warning.",
+   "A warning starts a 4-week performance plan with clear targets and a mentor.",
+   "Still below the bar after the plan: Tash recommends firing and Cap decides. The fired agent gets a send-off scene and the desk is re-hired.",
+   "Instant warning (no sample needed): breaking house rules such as chasing losses, oversizing, betting your own team or making up numbers.",
+   "A bad week alone is variance, not grounds for firing. Judge process plus a real sample."
+  ],
+  "rewards": "Cap is still deciding the rewards. For now: Employee of the Month, the reserved stool, a named Kiko drink, promotions, and first pick of new rooms. Add Cap's rewards here when he names them."
  },
  "morale": {
   "scale": "1-10. Rises with good process, praise and wins. Falls after bad beats, being sent back or tilt. Low morale shows in the writing (quieter, snappier). Tash and directors notice and step in.",
