@@ -6658,7 +6658,7 @@
   },
   "nfl.earl": {
    "name": "Earl",
-   "morale": 8,
+   "morale": 9,
    "friends": [
     {
      "with": "nfl.remy",
@@ -8765,7 +8765,7 @@
   },
   "nhl.matty": {
    "name": "Matty",
-   "morale": 8,
+   "morale": 9,
    "friends": [
     {
      "with": "nhl.sanna",
@@ -9686,7 +9686,7 @@
   },
   "nrl.mo": {
    "name": "Mo",
-   "morale": 8,
+   "morale": 9,
    "friends": [
     {
      "with": "nrl.jarrah",
@@ -11842,7 +11842,7 @@
   },
   "racing.lenny": {
    "name": "Lenny",
-   "morale": 8,
+   "morale": 9,
    "friends": [
     {
      "with": "racing.ahmed",

@@ -880,6 +880,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Tash",
     "role": "Head Boss",
     "color": "#ff7ab6"
+   },
+   {
+    "id": "cilla",
+    "name": "Cilla",
+    "role": "Accountant",
+    "color": "#8fb3a3"
    }
   ],
   "headline": "Week 14 slates are in. Every leg is priced from real game logs, after the Gibbs correction. Single-game SGMs, Cap's style.",

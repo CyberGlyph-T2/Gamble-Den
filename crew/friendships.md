@@ -385,9 +385,13 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `█████████░`  9 **Kiko** (lobby)
 - `█████████░`  9 **Aaliyah** (nba)
 - `█████████░`  9 **Danny** (nba)
+- `█████████░`  9 **Earl** (nfl)
 - `█████████░`  9 **Theo** (nfl)
 - `█████████░`  9 **Kayla** (nhl)
+- `█████████░`  9 **Matty** (nhl)
 - `█████████░`  9 **Jarrah** (nrl)
+- `█████████░`  9 **Mo** (nrl)
+- `█████████░`  9 **Lenny** (racing)
 - `█████████░`  9 **Jasper** (tennis)
 - `█████████░`  9 **Lucía** (tennis)
 - `█████████░`  9 **Rosa** (tennis)
@@ -404,20 +408,16 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `████████░░`  8 **Dale** (mlb)
 - `████████░░`  8 **Matej** (nba)
 - `████████░░`  8 **Zara** (nba)
-- `████████░░`  8 **Earl** (nfl)
 - `████████░░`  8 **Priya** (nfl)
 - `████████░░`  8 **Rémy** (nfl)
 - `████████░░`  8 **Darnell** (nhl)
 - `████████░░`  8 **Marc** (nhl)
-- `████████░░`  8 **Matty** (nhl)
 - `████████░░`  8 **Sanna** (nhl)
-- `████████░░`  8 **Mo** (nrl)
 - `████████░░`  8 **Paddy** (nrl)
 - `████████░░`  8 **Raine** (nrl)
 - `████████░░`  8 **Ahmed** (racing)
 - `████████░░`  8 **Aiko** (racing)
 - `████████░░`  8 **Anjali** (racing)
-- `████████░░`  8 **Lenny** (racing)
 - `████████░░`  8 **Wazza** (racing)
 - `████████░░`  8 **Callum** (soccer)
 - `████████░░`  8 **Ji-woo** (soccer)
@@ -1407,7 +1407,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███░░░░░░░` Prickly with Zara
 - `██░░░░░░░░` Rivals with Tash
 
-**Earl** (nfl, morale 8/10)
+**Earl** (nfl, morale 9/10)
 - `██████████` Best friends with Rémy
 - `███████░░░` Mates with Aaliyah
 - `███████░░░` Mates with Grace
@@ -1716,7 +1716,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███░░░░░░░` Prickly with Marlon
 - `███░░░░░░░` Prickly with Grace
 
-**Matty** (nhl, morale 8/10)
+**Matty** (nhl, morale 9/10)
 - `████████░░` Good mates with Sanna
 - `███████░░░` Mates with Zara
 - `███████░░░` Mates with Callum
@@ -1851,7 +1851,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███░░░░░░░` Prickly with Darnell
 - `███░░░░░░░` Prickly with Dale
 
-**Mo** (nrl, morale 8/10)
+**Mo** (nrl, morale 9/10)
 - `██████████` Best friends with Jarrah
 - `█████████░` Close friends with Matej
 - `████████░░` Good mates with Raine
@@ -2167,7 +2167,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███░░░░░░░` Prickly with Aaliyah
 - `███░░░░░░░` Prickly with Naomi
 
-**Lenny** (racing, morale 8/10)
+**Lenny** (racing, morale 9/10)
 - `███████░░░` Mates with Ahmed
 - `███████░░░` Mates with Anjali
 - `███████░░░` Mates with Gunnar
