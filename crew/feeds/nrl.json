@@ -1,8 +1,8 @@
 {
  "room": "nrl",
- "session": 2,
+ "session": 3,
  "title": "Session 2 · Dawn shift (quick run)",
- "when": "Sat 5 Dec 2026, 5:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "paddy",
@@ -27,9 +27,15 @@
    "name": "Raine",
    "role": "Mentor",
    "color": "#5bbad5"
+  },
+  {
+   "id": "mo",
+   "name": "Mo",
+   "role": "NRL",
+   "color": "#f68b1f"
   }
  ],
- "headline": "Pre-season. The draw is out: Round 1 starts in Las Vegas on 28 Feb. Homework handed out, and the rooster paint is under review.",
+ "headline": "Mo's booth goes in by the window",
  "watch": [
   {
    "game": "Round 1 draw",
@@ -42,12 +48,20 @@
  ],
  "chatter": [
   {
+   "who": "paddy",
+   "text": "Booth's going in by the window, Mo. Nobody knocks. That's the rule."
+  },
+  {
+   "who": "mo",
+   "text": "Thanks, Paddy. That means a lot."
+  },
+  {
    "who": "raine",
-   "text": "Thousand-dollar pretend bankroll now, Jarrah. Ten times the matchsticks. Don't spend it all in March."
+   "text": "Good. Now I've got somewhere to hide from Jarrah's spreadsheets too."
   },
   {
    "who": "jarrah",
-   "text": "Ha. I'm building the young-players list for 2027. Round 1 is 12 weeks away, and that's plenty of time to be wrong."
+   "text": "Rude. Accurate, but rude."
   }
  ],
  "card": [],
@@ -56,6 +70,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-04T18:00:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-04T23:58:00Z",
+ "dripMinutes": 15
 }

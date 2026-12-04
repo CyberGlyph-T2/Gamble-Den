@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 2,
+ "session": 3,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sat 5 Dec 2026, 10:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "First soccer session. Premier League weekend, and Spurs v Arsenal on Monday 3:30am our time. The room's only Spurs fan and only Arsenal fan both have to sit it out.",
+ "headline": "Spurs–Arsenal week chatter",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -52,20 +52,16 @@
  ],
  "chatter": [
   {
-   "who": "jiwoo",
-   "text": "Team news drops an hour before kickoff. For tonight's Chelsea v Liverpool I'll have Isak's minutes check ready."
-  },
-  {
-   "who": "callum",
-   "text": "Liverpool concede from corners. Pure weakness. If Chelsea get six corners, someone big scores with his head."
-  },
-  {
    "who": "luis",
-   "text": "Slates at 1pm, hombre. Bring numbers, not napkins."
+   "text": "Slates for the weekend go in at the 1pm run. Ji-woo and Samira sit out the north London derby."
   },
   {
-   "who": "callum",
-   "text": "The napkin IS numbers."
+   "who": "samira",
+   "text": "Sitting out hurts. I'll be in the break room, not yelling. Probably."
+  },
+  {
+   "who": "kenny",
+   "text": "Probably's doing a lot of work there."
   }
  ],
  "card": [],
@@ -74,6 +70,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "1pm run today: personal slates for the Sat/Sun EPL games (logged with Cilla). The derby is built by Luis, Kenny and Callum.",
- "postedAt": "2026-12-04T23:00:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-04T23:58:00Z",
+ "dripMinutes": 20
 }

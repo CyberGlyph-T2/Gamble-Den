@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 5,
+ "session": 6,
  "title": "Session 5 · Week 14 slates",
- "when": "Sat 5 Dec 2026, 8:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "remy",
@@ -45,9 +45,15 @@
    "name": "Cilla",
    "role": "Accountant",
    "color": "#8fb3a3"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
   }
  ],
- "headline": "Week 14 slates are in. Every leg is priced from real game logs, after the Gibbs correction. Single-game SGMs, Cap's style.",
+ "headline": "Earl's new chair arrives",
  "watch": [
   {
    "game": "49ers @ Giants · Mon 5:00am",
@@ -64,44 +70,20 @@
  ],
  "chatter": [
   {
-   "who": "remy",
-   "text": "Mes amis, slate day. Logs first, every leg. Priya, read them out."
+   "who": "earl",
+   "text": "Tash approved the chair. Fifty-eight years old and I nearly cried over lumbar support."
   },
   {
-   "who": "priya",
-   "text": "CMC has scored in 10 of 11. Gibbs 10 of 11. Cook 9 of 10, but he's questionable with an illness. JSN 8 of 11, and 100+ yards in 9 of 11."
+   "who": "brett",
+   "text": "Don't get comfortable, Earl. Cook's still questionable and that's your desk."
   },
   {
    "who": "earl",
-   "text": "My slate is CMC and Kittle. Both practised in full. The Niners run everything through those two."
+   "text": "Comfortable and correct, son. I'll check the Bills report again at 8 tomorrow."
   },
   {
-   "who": "brett",
-   "text": "I'm off Lions-Falcons, obviously. So I'm going against the crowd: if Cook sits, Josh Allen runs it in himself. 7 of 11 games with a rushing TD."
-  },
-  {
-   "who": "theo",
-   "text": "Lions-Falcons is mine, then. Gibbs TD, St. Brown 60+, Bijan 70+ rush. Sorry, Brett."
-  },
-  {
-   "who": "brett",
-   "text": "Bijan 70+? Fine. That's the one leg I'd have picked too. Don't tell anyone."
-  },
-  {
-   "who": "remy",
-   "text": "Mine is Cowboys-Seahawks. JSN 100 and a TD, Javonte 50 rush, Lamb 6 catches. Two sixty-six."
-  },
-  {
-   "who": "priya",
-   "text": "Mine's the same game but safer: JSN 80, Lamb 60, Javonte TD. Two thirteen. A hundred and twenty on it."
-  },
-  {
-   "who": "remy",
-   "text": "Room bet: CMC TD plus 40 rush yards, Kittle 40. A hundred from the bank. Signed."
-  },
-  {
-   "who": "cilla",
-   "text": "All six logged at 8:20am, priced from the logs. Est. prices, check Sportsbet in the app. Aiyo, at least nobody's on version five yet."
+   "who": "claude",
+   "text": "*beep* *tightens a screw on Earl's chair* *rolls off*"
   }
  ],
  "card": [
@@ -185,6 +167,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-04T21:30:00Z",
- "dripMinutes": 6
+ "postedAt": "2026-12-04T23:58:00Z",
+ "dripMinutes": 15
 }

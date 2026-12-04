@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 7,
+ "session": 8,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sat 5 Dec 2026, 6:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "zara",
@@ -47,7 +47,7 @@
    "color": "#c0c0c0"
   }
  ],
- "headline": "New tool: slate_check tests every leg against the real game logs. Two legs got red flags. Matej swapped his; Aaliyah kept hers.",
+ "headline": "Danny gets his second screen",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -65,19 +65,15 @@
  "chatter": [
   {
    "who": "danny",
-   "text": "Morning. Cade's logs are in the database now. Without him on Wednesday, Detroit leaned on Ausar for the creating."
+   "text": "Second monitor's live. Injury feed on the left, slate on the right. I'm a new man."
   },
   {
-   "who": "danny",
-   "text": "With Cade on the floor, Ausar's 6+ rebounds hit in 9 of his last 10 anyway. My leg doesn't need Cade either way. Good."
+   "who": "zara",
+   "text": "Use it for Cade's status in the morning. Not for highlight reels."
   },
   {
-   "who": "gunnar",
-   "text": "The backtest is in, too. When the model says 70 to 80 percent, it's hit 77. It's honest. We're not fooling ourselves."
-  },
-  {
-   "who": "danny",
-   "text": "So when we lose, it's variance. Love that for us."
+   "who": "matej",
+   "text": "Jerome 15+ is still my leg. The check backs me this time."
   }
  ],
  "card": [
@@ -161,6 +157,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III), then slate_check one last time. Settle about 4:30pm Sunday. Check sheet: crew/slates/nba/2026-12-06-check.md",
- "postedAt": "2026-12-04T19:00:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-04T23:58:00Z",
+ "dripMinutes": 20
 }

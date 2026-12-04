@@ -1,8 +1,8 @@
 {
  "room": "ufc",
- "session": 1,
+ "session": 2,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 5 Dec 2026, 8:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "ray",
@@ -35,7 +35,7 @@
    "color": "#6a0dad"
   }
  ],
- "headline": "First UFC session. Fight Night: Adesanya v Kopylov in Riyadh, tonight. UFC 335 (Oliveira v Lopes, Vegas) is next Saturday.",
+ "headline": "The heavy bag is hung",
  "watch": [
   {
    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -52,36 +52,16 @@
  ],
  "chatter": [
   {
-   "who": "ray",
-   "text": "Órale. First session. Mijo Tank, the rule: I sign off every bet. You read the fighter's head, Hannah reads the scale, Carla reads the mat."
-  },
-  {
-   "who": "hannah",
-   "text": "Before anyone asks: I'm an Izzy fan. I'm off the main event. Allow it."
-  },
-  {
    "who": "tav",
-   "text": "Bro, Kopylov's a pressure guy. Izzy at this stage of his career against pressure, that's the whole fight. Honestly."
-  },
-  {
-   "who": "carla",
-   "text": "Nossa, and Kopylov has wrestling. If he gets Izzy down, tranquilo, that's my department."
+   "text": "Bag's up. Mats under it. Gloves on the hook. I'm a calmer man already, bro."
   },
   {
    "who": "tank",
-   "text": "Mate, Izzy's head's right. I watched the presser. Fair dinkum, he looks happy to be there."
+   "text": "I'm standing a bag-length away like Tash said. Under protest."
   },
   {
    "who": "ray",
-   "text": "'Looks happy' is a vibe, Tank. Write it down, then we check it against the result. That's how vibes become data."
-  },
-  {
-   "who": "tank",
-   "text": "...Grace said nearly the same thing yesterday."
-  },
-  {
-   "who": "ray",
-   "text": "Tonight's a watch-only card for the room. UFC 335 next Saturday is our first real slate."
+   "text": "Órale. One rule: the bag is for after cards, not during arguments."
   }
  ],
  "card": [],
@@ -90,6 +70,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-04T21:30:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-04T23:58:00Z",
+ "dripMinutes": 20
 }

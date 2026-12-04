@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 1,
+ "session": 2,
  "title": "Session 1 · Perth prep",
- "when": "Sat 5 Dec 2026, 8:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "marlon",
@@ -35,7 +35,7 @@
    "color": "#007749"
   }
  ],
- "headline": "First cricket session. Australia v New Zealand, 1st Test in Perth, starts Wed 9 Dec. The Big Bash starts Sat 12 Dec (Renegades v Scorchers, in Chennai).",
+ "headline": "Perth Test prep",
  "watch": [
   {
    "game": "1st Test · Perth · 9–13 Dec",
@@ -53,27 +53,15 @@
  "chatter": [
   {
    "who": "marlon",
-   "text": "Look, look. Perth is a curator's wicket. Grass on it Monday, cracks by Friday. Wuh happenin' with the forecast, Immy?"
-  },
-  {
-   "who": "immy",
-   "text": "Mid-thirties all week. Cracks come early in that heat. Shocking for batting on day four, lovely for us."
+   "text": "Perth Test on the 9th. Fatima, I want the bounce numbers from the last three Tests there."
   },
   {
    "who": "fatima",
-   "text": "Yaar, the player markets will be top-batter and top-bowler. I'm building a ball-by-ball model, so give me till Tuesday."
+   "text": "On it. Pace wickets, first-innings totals, the lot."
   },
   {
    "who": "thandi",
-   "text": "Eish, the Kiwis have a quick or two who love Perth. Sharp sharp, I'll have the bowler shortlist tomorrow."
-  },
-  {
-   "who": "rahul",
-   "text": "No problem. Test series, so slow and steady. Nobody bets day one until we see the XIs at the toss."
-  },
-  {
-   "who": "marlon",
-   "text": "And the Big Bash starts in India, man. Chennai! I need to read a pitch I've never stood on."
+   "text": "I'll do the weather. It's Perth in December, so: hot, then hotter."
   }
  ],
  "card": [],
@@ -82,6 +70,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-04T21:30:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-04T23:58:00Z",
+ "dripMinutes": 20
 }

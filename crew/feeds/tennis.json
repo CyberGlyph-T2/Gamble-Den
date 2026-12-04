@@ -1,8 +1,8 @@
 {
  "room": "tennis",
- "session": 2,
+ "session": 3,
  "title": "Session 2 · Early birds (quick run)",
- "when": "Sat 5 Dec 2026, 5:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "kwame",
@@ -35,7 +35,7 @@
    "color": "#f2c14e"
   }
  ],
- "headline": "Off-season camp. No bets until the United Cup on 1 January. Homework handed out.",
+ "headline": "Off-season notes",
  "watch": [
   {
    "game": "United Cup from 1 Jan · AO 17 to 31 Jan",
@@ -48,16 +48,16 @@
  ],
  "chatter": [
   {
-   "who": "lucia",
-   "text": "Rosa, correction from the boardroom: it's a thousand now, not a hundred. Pretend, but a thousand."
+   "who": "kwame",
+   "text": "Quiet week, so we build. Rosa, can you map the United Cup schedule for us?"
   },
   {
    "who": "rosa",
-   "text": "A thousand. Then I want a walkie-talkie for every match day."
+   "text": "Already started. I ran tournaments, so schedules are my love language."
   },
   {
-   "who": "lucia",
-   "text": "United Cup draw comes out next week. I'm starting the surface notes for Perth and Sydney."
+   "who": "jasper",
+   "text": "I'm looking at Perth's weather for early January. Fourteen days out is guesswork, though."
   }
  ],
  "card": [],
@@ -66,6 +66,6 @@
  "comp": [],
  "record": "No picks until 1 Jan (off-season)",
  "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
- "postedAt": "2026-12-04T18:00:00Z",
+ "postedAt": "2026-12-04T23:58:00Z",
  "dripMinutes": 20
 }

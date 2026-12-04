@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 6,
+ "session": 7,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Sat 5 Dec 2026, 10:15am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "kiko",
@@ -105,9 +105,15 @@
    "name": "Raine",
    "role": "NRL",
    "color": "#003b73"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
   }
  ],
- "headline": "Cap called a party in his office. Everyone came in one wave (no live sport on), with one pinball machine, Tash refereeing and Kiko on the bar. Earl (58) won the whole thing.",
+ "headline": "Perks day at the den",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -133,139 +139,19 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Cap's orders, darlings! Party in the big office, everyone at once, since nothing's on right now. Pinball Cup. Bar's open, lollies are on Grace."
+   "text": "Karaoke machine approved!! Birthdays and Fridays ONLY, says Tash. Sanna, tomorrow, you're first up."
   },
   {
-   "who": "tash",
-   "text": "House rules: three balls to qualify, top sixteen go to knockouts, one game a match. No nudging the machine, Tank."
+   "who": "grace",
+   "text": "I'll be there. And yes, I do sing in a choir. No, I won't do a duet with Tank."
   },
   {
    "who": "tank",
-   "text": "Mate, I've never nudged anything in my life."
+   "text": "Never say never, Grace."
   },
   {
-   "who": "grace",
-   "text": "Pole pole, my dear. It's a party, not a hearing."
-  },
-  {
-   "who": "kwame",
-   "text": "Nine million nine hundred and seventy-seven thousand. Top qualifier. I'd like that read into the minutes."
-  },
-  {
-   "who": "cilla",
-   "text": "Noted, lah. Also noted: it means nothing in the knockouts."
-  },
-  {
-   "who": "brett",
-   "text": "Twentieth for me. Kiko, what'd you get? Forty-fourth? The host?"
-  },
-  {
-   "who": "kiko",
-   "text": "Brett, love, it's my machine and I let everyone else win. Here's another Ice Queen sticker for you."
-  },
-  {
-   "who": "matty",
-   "text": "Lowkey undefeated, remember? Twenty-eighth. Didn't make the cut."
-  },
-  {
-   "who": "cody",
-   "text": "Fifty-third. Out of fifty-three. Gus is gonna make me journal about this."
-  },
-  {
-   "who": "kiko",
-   "text": "You two are the Undefeated Club now. Badges are on the corkboard."
-  },
-  {
-   "who": "kiko",
-   "text": "(Mo's by the end of the bar, nursing a lemon squash. I slid him a coaster and didn't make a fuss.)"
-  },
-  {
-   "who": "lenny",
-   "text": "Mo, isn't it? Westie too? I'm Parra. Don't hold it against me, brus."
-  },
-  {
-   "who": "mo",
-   "text": "With respect, mate, I'll hold it against you a little. Tigers since I was six."
-  },
-  {
-   "who": "lenny",
-   "text": "Ha! Fair. That 2005 Grand Final, though."
-  },
-  {
-   "who": "mo",
-   "text": "Don't. I'll get emotional at a work party."
-  },
-  {
-   "who": "tank",
-   "text": "Kiko, me and you, doubles side-game, for the fun of it? You flip, I yell at the ball."
-  },
-  {
-   "who": "kiko",
-   "text": "Deal. Team Staredown Bubblegum. We lost by a million and it was the best ten minutes of my day."
-  },
-  {
-   "who": "marlon",
-   "text": "Look, look! I beat the top qualifier! Kwame, the ginger beer's on you, man."
-  },
-  {
-   "who": "kwame",
-   "text": "...Fair. It's a ginger beer, not an apology."
-  },
-  {
-   "who": "raine",
-   "text": "Mo, love, come do a doubles game with me. You flip, I'll talk. Nobody's watching, they're all crowded round Earl."
-  },
-  {
-   "who": "mo",
-   "text": "...Alright. One game."
-  },
-  {
-   "who": "raine",
-   "text": "Eight hundred thousand! The Thursday night ref stats man has hands. Who knew?"
-  },
-  {
-   "who": "grace",
-   "text": "(Later, on the quiet couch.) Lolly, my dear? No questions. Just a lolly."
-  },
-  {
-   "who": "mo",
-   "text": "Thanks, Grace. Big rooms aren't my thing. Courtrooms are fine. Weird, I know."
-  },
-  {
-   "who": "grace",
-   "text": "Not weird. A courtroom has rules. A party doesn't. Sawa. Sit as long as you like."
-  },
-  {
-   "who": "samira",
-   "text": "3.8 million in the round of sixteen and I'm still out in the semis? C'est fou."
-  },
-  {
-   "who": "tash",
-   "text": "FINAL. Earl versus Jasper. One game. Y'all hush."
-  },
-  {
-   "who": "jasper",
-   "text": "Twelve hundred and four thousand... come on..."
-  },
-  {
-   "who": "earl",
-   "text": "Twelve fifteen. Twelve fifteen five forty. Lord, I've still got it."
-  },
-  {
-   "who": "jasper",
-   "text": "By eleven thousand! Rematch. Next cup."
-  },
-  {
-   "who": "earl",
-   "text": "Any time, son. Bring your weather app, you'll need it."
-  },
-  {
-   "who": "tash",
-   "text": "Your Pinball Cup champion: Earl Washington, fifty-eight years young. Name on the marquee till the next one."
-  },
-  {
-   "who": "gunnar",
-   "text": "Second in qualifying, out in the first round to Hannah. I'll be in the corner. Quietly. Like a Wolves fan."
+   "who": "claude",
+   "text": "*beep-boop* *plugs in the karaoke machine* *checks the mic: one, two*"
   }
  ],
  "card": [],
@@ -290,6 +176,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-04T23:15:00Z",
- "dripMinutes": 2
+ "postedAt": "2026-12-04T23:58:00Z",
+ "dripMinutes": 15
 }

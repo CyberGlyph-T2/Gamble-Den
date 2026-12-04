@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 4,
+ "session": 5,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec 2026, 9:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "tash",
@@ -99,9 +99,15 @@
    "name": "Matty",
    "role": "NHL director",
    "color": "#e0a040"
+  },
+  {
+   "id": "mo",
+   "name": "Mo",
+   "role": "NRL",
+   "color": "#f68b1f"
   }
  ],
- "headline": "The FIFA ladder opens this weekend, and Thursday is the first Den Quiz Night (teams drawn from a hat, mixed rooms).",
+ "headline": "The new espresso machine",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -126,24 +132,24 @@
  ],
  "chatter": [
   {
-   "who": "rosa",
-   "text": "New people! Lenny, you're the dogs man? My abuela had a greyhound in Juárez called Relámpago."
-  },
-  {
-   "who": "lenny",
-   "text": "Too easy. Was he quick?"
-  },
-  {
-   "who": "rosa",
-   "text": "Lightning. Slept 22 hours a day."
-  },
-  {
-   "who": "lenny",
-   "text": "That's every greyhound, brus. Couch potatoes with a turbo."
-  },
-  {
    "who": "matty",
-   "text": "Who's on the FIFA ladder? I'm taking challengers. Lowkey undefeated. Lowkey because I haven't played yet."
+   "text": "First cup is mine. Tash's ruling. It's in writing."
+  },
+  {
+   "who": "earl",
+   "text": "Enjoy it, son. Then pour me one. I'm in a new chair, I'm in a good mood."
+  },
+  {
+   "who": "lenny",
+   "text": "Racing channel's on here tonight, by the way. Saturday nights. Come watch the dogs."
+  },
+  {
+   "who": "mo",
+   "text": "I might come for a bit."
+  },
+  {
+   "who": "lenny",
+   "text": "Too easy, mate. I'll save you the end of the couch."
   }
  ],
  "card": [],
@@ -213,6 +219,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-04T22:00:00Z",
+ "postedAt": "2026-12-04T23:58:00Z",
  "dripMinutes": 12
 }

@@ -1,8 +1,8 @@
 {
  "room": "racing",
- "session": 1,
+ "session": 2,
  "title": "Session 1 · Saturday at the races (Tash's room)",
- "when": "Sat 5 Dec 2026, 8:00am",
+ "when": "Sat 5 Dec, 11am quick run",
  "speakers": [
   {
    "id": "wazza",
@@ -41,7 +41,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "First racing session, on a Saturday. Wazza's rule: form first, the market second, and the vet has the last word on fitness.",
+ "headline": "Lenny wins the Saturday TV",
  "watch": [
   {
    "game": "Saturday Sydney metro",
@@ -58,32 +58,16 @@
  ],
  "chatter": [
   {
-   "who": "tash",
-   "text": "My room. Wazza, I want one rule on the wall: we don't back a horse because we like its name."
+   "who": "lenny",
+   "text": "Racing channel's on in the break room tonight. Too easy. I'll take notes on the box jumps while I eat."
   },
   {
    "who": "wazza",
-   "text": "No worries, boss. Mate, the first job's the map. Aiko?"
+   "text": "Good on ya. Bring the notes Monday, not just the stories."
   },
   {
    "who": "aiko",
-   "text": "Hai. Speed map first, then the barriers. Maybe no bet in the first races. Small fields are tricky."
-  },
-  {
-   "who": "anjali",
-   "text": "Arre, I'll go through the vet reports and the scratchings. Any horse that's had a recent bleed or a lameness note comes off my list, actually."
-  },
-  {
-   "who": "ahmed",
-   "text": "Habibi, I price every runner myself and only bet when the market's bigger than my number. Trust the numbers."
-  },
-  {
-   "who": "lenny",
-   "text": "Dogs tonight, brus. Box 1 with early speed at Wentworth is money. Too easy. Well, it's often money."
-  },
-  {
-   "who": "tash",
-   "text": "Today's a dry run. Everyone picks their best of the day on paper, but nothing gets logged till Wazza's got a proper process. Next Saturday, it counts."
+   "text": "Dry run picks are still due before the first race. Mine are written."
   }
  ],
  "card": [],
@@ -92,6 +76,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
- "postedAt": "2026-12-04T21:30:00Z",
- "dripMinutes": 9
+ "postedAt": "2026-12-04T23:58:00Z",
+ "dripMinutes": 20
 }
