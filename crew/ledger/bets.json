@@ -7,41 +7,42 @@
    "who": "nba.zara",
    "type": "personal",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:30:00Z",
+   "logged_at": "2026-12-04T16:40:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
-    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
-    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+    "Celtics @ Pistons (Sun 6 Dec, 11:40am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:10pm Sydney)"
    ],
    "legs": [
     {
      "player": "Jayson Tatum",
-     "milestone": "35+ Pts+Reb+Ast",
-     "season_avg": 40.2,
-     "est_hit": 0.72,
+     "milestone": "To Score 20+ Points",
+     "season_avg": 26.4,
+     "est_hit": 0.81,
      "result": "pending"
     },
     {
      "player": "Deni Avdija",
-     "milestone": "30+ Pts+Reb+Ast",
-     "season_avg": 36.7,
-     "est_hit": 0.79,
+     "milestone": "To Score 20+ Points",
+     "season_avg": 23.7,
+     "est_hit": 0.72,
      "result": "pending"
     },
     {
      "player": "Donovan Clingan",
-     "milestone": "20+ Pts+Reb+Ast",
-     "season_avg": 24.9,
-     "est_hit": 0.82,
+     "milestone": "To Record 8+ Rebounds",
+     "season_avg": 11.3,
+     "est_hit": 0.81,
      "result": "pending"
     }
    ],
-   "est_price": 1.92,
+   "est_price": 1.9,
    "status": "pending",
    "real_money": false,
    "stake": 150,
    "returned": null,
-   "note": "v3: rebuilt with the wider market menu (PRA etc.) before any game started"
+   "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
   },
   {
    "id": "NBA-20261206-gunnar",
@@ -49,48 +50,49 @@
    "who": "nba.gunnar",
    "type": "personal",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:20:00Z",
+   "logged_at": "2026-12-04T16:40:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
-    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
-    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+    "Celtics @ Pistons (Sun 6 Dec, 11:40am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:10pm Sydney)"
    ],
    "legs": [
     {
      "player": "Donovan Clingan",
-     "milestone": "10+ Rebounds",
+     "milestone": "To Record 8+ Rebounds",
      "season_avg": 11.3,
-     "est_hit": 0.66,
+     "est_hit": 0.81,
      "result": "pending"
     },
     {
      "player": "Ausar Thompson",
-     "milestone": "7+ Rebounds",
+     "milestone": "To Record 8+ Rebounds",
      "season_avg": 8.2,
-     "est_hit": 0.71,
+     "est_hit": 0.59,
      "result": "pending"
     },
     {
      "player": "Neemias Queta",
-     "milestone": "6+ Rebounds",
+     "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.5,
      "est_hit": 0.76,
      "result": "pending"
     },
     {
      "player": "Cedric Coward",
-     "milestone": "6+ Rebounds",
+     "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.9,
      "est_hit": 0.79,
      "result": "pending"
     }
    ],
-   "est_price": 3.21,
+   "est_price": 3.15,
    "status": "pending",
    "real_money": false,
    "stake": 60,
    "returned": null,
-   "note": "v2: rebuilt under Cap's new rules ($1,000, full autonomy). Replaced v1 before any game started"
+   "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
   },
   {
    "id": "NBA-20261206-matej",
@@ -98,47 +100,48 @@
    "who": "nba.matej",
    "type": "personal",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:30:00Z",
+   "logged_at": "2026-12-04T16:40:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
-    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:10pm Sydney)"
    ],
    "legs": [
     {
      "player": "Deni Avdija",
-     "milestone": "32+ Pts+Reb+Ast",
-     "season_avg": 36.7,
+     "milestone": "To Score 20+ Points",
+     "season_avg": 23.7,
      "est_hit": 0.72,
      "result": "pending"
     },
     {
      "player": "Ty Jerome",
-     "milestone": "25+ Pts+Reb+Ast",
-     "season_avg": 31.0,
-     "est_hit": 0.81,
+     "milestone": "To Score 20+ Points",
+     "season_avg": 22.6,
+     "est_hit": 0.68,
      "result": "pending"
     },
     {
      "player": "Cedric Coward",
-     "milestone": "20+ Pts+Reb+Ast",
-     "season_avg": 27.2,
-     "est_hit": 0.88,
+     "milestone": "To Score 15+ Points",
+     "season_avg": 16.0,
+     "est_hit": 0.62,
      "result": "pending"
     },
     {
      "player": "Donovan Clingan",
-     "milestone": "10+ Rebounds",
+     "milestone": "To Record 8+ Rebounds",
      "season_avg": 11.3,
-     "est_hit": 0.66,
+     "est_hit": 0.81,
      "result": "pending"
     }
    ],
-   "est_price": 2.64,
+   "est_price": 3.64,
    "status": "pending",
    "real_money": false,
    "stake": 50,
    "returned": null,
-   "note": "v3: rebuilt with the wider market menu (PRA etc.) before any game started"
+   "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
   },
   {
    "id": "NBA-20261206-aaliyah",
@@ -146,48 +149,49 @@
    "who": "nba.aaliyah",
    "type": "personal",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:20:00Z",
+   "logged_at": "2026-12-04T16:40:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
-    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
-    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+    "Celtics @ Pistons (Sun 6 Dec, 11:40am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:10pm Sydney)"
    ],
    "legs": [
     {
      "player": "Jayson Tatum",
-     "milestone": "25+ Points",
+     "milestone": "To Score 25+ Points",
      "season_avg": 26.4,
      "est_hit": 0.59,
      "result": "pending"
     },
     {
      "player": "Jayson Tatum",
-     "milestone": "6+ Rebounds",
+     "milestone": "To Record 6+ Rebounds",
      "season_avg": 6.9,
      "est_hit": 0.7,
      "result": "pending"
     },
     {
      "player": "Deni Avdija",
-     "milestone": "22+ Points",
+     "milestone": "To Score 20+ Points",
      "season_avg": 23.7,
-     "est_hit": 0.62,
+     "est_hit": 0.72,
      "result": "pending"
     },
     {
      "player": "Deni Avdija",
-     "milestone": "6+ Rebounds",
+     "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.1,
      "est_hit": 0.72,
      "result": "pending"
     }
    ],
-   "est_price": 3.77,
+   "est_price": 3.31,
    "status": "pending",
    "real_money": false,
    "stake": 200,
    "returned": null,
-   "note": "v2: rebuilt under Cap's new rules ($1,000, full autonomy). Replaced v1 before any game started"
+   "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
   },
   {
    "id": "NBA-20261206-danny",
@@ -195,47 +199,55 @@
    "who": "nba.danny",
    "type": "personal",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:30:00Z",
+   "logged_at": "2026-12-04T16:40:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
-    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)"
+    "Celtics @ Pistons (Sun 6 Dec, 11:40am Sydney)"
    ],
    "legs": [
     {
      "player": "Jayson Tatum",
-     "milestone": "35+ Pts+Reb+Ast",
-     "season_avg": 40.2,
-     "est_hit": 0.72,
+     "milestone": "To Score 20+ Points",
+     "season_avg": 26.4,
+     "est_hit": 0.81,
+     "result": "pending"
+    },
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Record 6+ Assists",
+     "season_avg": 6.9,
+     "est_hit": 0.67,
      "result": "pending"
     },
     {
      "player": "Paul George",
-     "milestone": "22+ Pts+Reb+Ast",
-     "season_avg": 28.3,
-     "est_hit": 0.84,
+     "milestone": "To Score 15+ Points",
+     "season_avg": 19.2,
+     "est_hit": 0.79,
      "result": "pending"
     },
     {
      "player": "Ausar Thompson",
-     "milestone": "18+ Pts+Reb+Ast",
-     "season_avg": 24.5,
-     "est_hit": 0.88,
+     "milestone": "To Record 6+ Rebounds",
+     "season_avg": 8.2,
+     "est_hit": 0.81,
      "result": "pending"
     },
     {
      "player": "Paul Reed",
-     "milestone": "6+ Rebounds",
+     "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.2,
      "est_hit": 0.73,
      "result": "pending"
     }
    ],
-   "est_price": 2.29,
+   "est_price": 3.25,
    "status": "pending",
    "real_money": false,
    "stake": 100,
    "returned": null,
-   "note": "v3: rebuilt with the wider market menu (PRA etc.) before any game started"
+   "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
   },
   {
    "id": "NBA-20261206-team",
@@ -243,48 +255,56 @@
    "who": "nba.team",
    "type": "team",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:30:00Z",
+   "logged_at": "2026-12-04T16:40:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
-    "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
-    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
+    "Celtics @ Pistons (Sun 6 Dec, 11:40am Sydney)",
+    "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:10pm Sydney)"
    ],
    "legs": [
     {
      "player": "Jayson Tatum",
-     "milestone": "32+ Pts+Reb+Ast",
-     "season_avg": 40.2,
-     "est_hit": 0.82,
+     "milestone": "To Score 20+ Points",
+     "season_avg": 26.4,
+     "est_hit": 0.81,
+     "result": "pending"
+    },
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Record 6+ Rebounds",
+     "season_avg": 6.9,
+     "est_hit": 0.7,
      "result": "pending"
     },
     {
      "player": "Deni Avdija",
-     "milestone": "30+ Pts+Reb+Ast",
-     "season_avg": 36.7,
-     "est_hit": 0.79,
+     "milestone": "To Score 20+ Points",
+     "season_avg": 23.7,
+     "est_hit": 0.72,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "To Record 6+ Rebounds",
+     "season_avg": 7.1,
+     "est_hit": 0.72,
      "result": "pending"
     },
     {
      "player": "Donovan Clingan",
-     "milestone": "10+ Rebounds",
+     "milestone": "To Record 8+ Rebounds",
      "season_avg": 11.3,
-     "est_hit": 0.66,
-     "result": "pending"
-    },
-    {
-     "player": "Ausar Thompson",
-     "milestone": "18+ Pts+Reb+Ast",
-     "season_avg": 24.5,
-     "est_hit": 0.88,
+     "est_hit": 0.81,
      "result": "pending"
     }
    ],
-   "est_price": 2.38,
+   "est_price": 3.15,
    "status": "pending",
    "real_money": false,
    "stake": 100,
    "returned": null,
-   "note": "v3: rebuilt with the wider market menu (PRA etc.) before any game started"
+   "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
   }
  ],
  "bankroll_rules": {

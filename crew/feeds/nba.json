@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 4,
- "title": "Session 4 · Sunday slates v3 (wider menu: PRA, assists, blocks)",
- "when": "Sat 5 Dec 2026, 3:30am",
+ "session": 5,
+ "title": "Session 5 · Sunday slates, final (Sportsbet markets)",
+ "when": "Sat 5 Dec 2026, 3:40am",
  "speakers": [
   {
    "id": "zara",
@@ -47,19 +47,19 @@
    "color": "#c0c0c0"
   }
  ],
- "headline": "Cap opened the full menu (assists, blocks, threes, PRA). Zara, Matej and Danny rebuilt on PRA. Gunnar and Aaliyah kept theirs. The team bet moved to PRA.",
+ "headline": "Cap made Sportsbet the bookie. Sportsbet's NBA milestones are points 15/20/25+, rebounds 6/8+, assists 6+ and threes (no PRA), so the room rebuilt every slate on those.",
  "watch": [
   {
-   "game": "Celtics @ Pistons · Sun 11:30am",
-   "lesson": "BOS -2.5, total 207.5 (down from 212.5). Cade game-time decision, Duren out."
+   "game": "Celtics @ Pistons · Sun 11:40am",
+   "lesson": "Sportsbet: Celtics 1.69, Pistons 2.23, line -2.5, total 207.5. Cade's a game-time decision, Duren is out."
   },
   {
-   "game": "Grizzlies @ Blazers · Sun 2:00pm",
-   "lesson": "POR -4.5, total 224.5. Lillard calf, Robert Williams III ill. Memphis missing Boozer, Grant, Pippen."
+   "game": "Grizzlies @ Blazers · Sun 2:10pm",
+   "lesson": "Sportsbet: Blazers 1.49, Grizzlies 2.71, line -4.5, total 224.5. Lillard (calf) and Robert Williams III (illness) are doubts."
   },
   {
-   "game": "Leaderboard",
-   "lesson": "crew/ledger/leaderboard.md: bankroll, hit rate and legs hit for every analyst. Settled Sunday about 4:30pm."
+   "game": "Prices",
+   "lesson": "Sportsbet's player prices only load in the app, so leg prices are our estimates. Check them in Sportsbet before you'd ever bet."
   }
  ],
  "chatter": [
@@ -222,56 +222,96 @@
   {
    "who": "cilla",
    "text": "Not yet."
+  },
+  {
+   "who": "zara",
+   "text": "Cap's rule: Sportsbet is the bookie. Their NBA milestones are points 15, 20 and 25, rebounds 6 and 8, assists 6, and threes. No PRA, so we rebuild on what they actually offer."
+  },
+  {
+   "who": "matej",
+   "text": "Fine. PRA was steadier, but a leg the book doesn't offer is a leg we can't bet."
+  },
+  {
+   "who": "zara",
+   "text": "Tatum 20+, Avdija 20+, Clingan 8+ boards. About @1.90. A hundred and fifty."
+  },
+  {
+   "who": "gunnar",
+   "text": "Rebounds on their lines: Clingan 8, Ausar 8, Queta 6, Coward 6. Sixty."
+  },
+  {
+   "who": "aaliyah",
+   "text": "Tatum 25 and 6 boards, Avdija 20 and 6 boards. Two hundred. Same idea, new lines."
+  },
+  {
+   "who": "danny",
+   "text": "Celtics-Pistons: Tatum 20 and 6 assists, George 15, Ausar 6 boards, Reed 6 boards. A hundred."
+  },
+  {
+   "who": "matej",
+   "text": "Grizzlies-Blazers: Avdija 20, Jerome 20, Coward 15, Clingan 8 boards. Fifty."
+  },
+  {
+   "who": "zara",
+   "text": "Team bet: Tatum 20 and 6, Avdija 20 and 6, Clingan 8. About @3.15, a hundred from the room bank. Gunnar?"
+  },
+  {
+   "who": "gunnar",
+   "text": "Signed."
+  },
+  {
+   "who": "cilla",
+   "text": "Final version logged at 3:40am, priced on Sportsbet's markets. Their player prices only show in the app, so every price is marked 'est.'. Now please stop changing things before I run out of ink."
   }
  ],
  "card": [
   {
    "pick": "TEAM SGM stack · both games",
-   "line": "Tatum 32+ PRA + Avdija 30+ PRA + Clingan 10+ reb + Ausar 18+ PRA · est. @2.38",
+   "line": "Tatum 20+ pts & 6+ reb + Avdija 20+ pts & 6+ reb + Clingan 8+ reb · est. @3.15",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "Let a star be a star, on PRA this time. Tatum and Avdija's all-round numbers are steadier than points alone, plus Clingan's boards and Ausar's all-round game."
+   "why": "Let a star be a star: Tatum and Avdija on Sportsbet's points and rebounds milestones, plus Clingan's boards."
   },
   {
    "pick": "Zara · personal",
-   "line": "Tatum 35+ PRA + Avdija 30+ PRA + Clingan 20+ PRA · est. @1.92",
+   "line": "Tatum 20+ pts + Avdija 20+ pts + Clingan 8+ reb · est. @1.90",
    "stake": "$150",
    "status": "approved",
    "by": "Zara",
-   "why": "PRA on three stars. It's the steadiest slate in the room, so it gets the biggest stake: $150."
+   "why": "Three stars, three legs. The steadiest slate in the room, so it gets the biggest stake."
   },
   {
-   "pick": "Gunnar · personal (kept)",
-   "line": "Clingan 10+ reb + Ausar 7+ reb + Queta 6+ reb + Coward 6+ reb · est. @3.21",
+   "pick": "Gunnar · personal",
+   "line": "Clingan 8+ reb + Ausar 8+ reb + Queta 6+ reb + Coward 6+ reb · est. @3.15",
    "stake": "$60",
    "status": "approved",
    "by": "Gunnar",
-   "why": "Kept from v2. Rebounds are minutes plus size. I'm not changing my style."
+   "why": "Rebounds only, on Sportsbet's 6+ and 8+ lines. With Duren out and a 207.5 total, there are boards to grab."
   },
   {
    "pick": "Matej · personal (one game)",
-   "line": "Avdija 32+ PRA + Jerome 25+ PRA + Coward 20+ PRA + Clingan 10+ reb · est. @2.64",
+   "line": "Avdija 20+ pts + Jerome 20+ pts + Coward 15+ pts + Clingan 8+ reb · est. @3.64",
    "stake": "$50",
    "status": "approved",
    "by": "Matej",
-   "why": "One game, Grizzlies-Blazers, now on PRA. Memphis is four players short, so the usage goes to Jerome and Coward."
+   "why": "One game, Grizzlies-Blazers. Memphis is four players short, so the scoring goes to Jerome and Coward."
   },
   {
-   "pick": "Aaliyah · personal (kept)",
-   "line": "Tatum 25+ pts & 6+ reb + Avdija 22+ pts & 6+ reb · est. @3.77",
+   "pick": "Aaliyah · personal",
+   "line": "Tatum 25+ pts & 6+ reb + Avdija 20+ pts & 6+ reb · est. @3.31",
    "stake": "$200",
    "status": "approved",
    "by": "Aaliyah",
-   "why": "Kept from v2. Points and rebounds on the two best players. Two hundred dollars."
+   "why": "Bigger numbers on the two best players in either game. Two hundred dollars."
   },
   {
    "pick": "Danny · personal (one game)",
-   "line": "Tatum 35+ PRA + George 22+ PRA + Ausar 18+ PRA + Reed 6+ reb · est. @2.29",
+   "line": "Tatum 20+ pts & 6+ ast + George 15+ pts + Ausar 6+ reb + Reed 6+ reb · est. @3.25",
    "stake": "$100",
    "status": "approved",
    "by": "Danny",
-   "why": "One game, Celtics-Pistons, now on PRA. With Cade and Duren out, Ausar does everything. I re-check the news at 10am."
+   "why": "One game, Celtics-Pistons. Tatum scores and passes, George 15+, and the Pistons' bigs clean up the boards with Duren out."
   }
  ],
  "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -305,6 +345,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III). Settle about 4:30pm Sunday. Leaderboard: crew/ledger/leaderboard.md",
- "postedAt": "2026-12-04T16:30:00Z",
+ "postedAt": "2026-12-04T16:40:00Z",
  "dripMinutes": 2
 }

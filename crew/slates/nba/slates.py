@@ -7,12 +7,12 @@ def sgm(legs):  # legs: list of (player,stat,thr). same-player pairs get correla
     for pl,ps in by.items(): p*=joint(ps) if len(ps)==2 else math.prod(ps)
     return p
 S={
- "zara":[("Tatum","pra",35),("Avdija","pra",30),("Clingan","pra",20)],
- "gunnar":[("Clingan","reb",10),("Ausar","reb",7),("Queta","reb",6),("Coward","reb",6)],
- "matej":[("Avdija","pra",32),("Jerome","pra",25),("Coward","pra",20),("Clingan","reb",10)],
- "aaliyah":[("Tatum","pts",25),("Tatum","reb",6),("Avdija","pts",22),("Avdija","reb",6)],
- "danny":[("Tatum","pra",35),("George","pra",22),("Ausar","pra",18),("Reed","reb",6)],
- "team":[("Tatum","pra",32),("Avdija","pra",30),("Clingan","reb",10),("Ausar","pra",18)],
+ "zara":[("Tatum","pts",20),("Avdija","pts",20),("Clingan","reb",8)],
+ "gunnar":[("Clingan","reb",8),("Ausar","reb",8),("Queta","reb",6),("Coward","reb",6)],
+ "matej":[("Avdija","pts",20),("Jerome","pts",20),("Coward","pts",15),("Clingan","reb",8)],
+ "aaliyah":[("Tatum","pts",25),("Tatum","reb",6),("Avdija","pts",20),("Avdija","reb",6)],
+ "danny":[("Tatum","pts",20),("Tatum","ast",6),("George","pts",15),("Ausar","reb",6),("Reed","reb",6)],
+ "team":[("Tatum","pts",20),("Tatum","reb",6),("Avdija","pts",20),("Avdija","reb",6),("Clingan","reb",8)],
 }
 out={}
 for k,L in S.items():
