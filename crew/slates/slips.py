@@ -57,7 +57,9 @@ def main(room,date):
             who=c['pick'].split(' · ')[0].lower()
             for b in B:
                 bw="team" if b['type']=='team' else b['who'].split('.')[1]
-                if (who.startswith('team') and bw=='team') or who==bw: c['line']=byline[b['id']]
+                if (who.startswith('team') and bw=='team') or who==bw:
+                    c['line']=byline[b['id']]
+                    if b.get('blurb'): c['why']=b['blurb']
         json.dump(f,open(fp,"w"),indent=1,ensure_ascii=False)
     print(txt)
 if __name__=="__main__": main(sys.argv[1],sys.argv[2])

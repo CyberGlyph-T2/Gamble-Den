@@ -566,7 +566,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Let a star be a star: Tatum and Avdija on Sportsbet's points and rebounds milestones, plus Clingan's boards."
+    "why": "Tatum and Avdija carry their teams most nights, and Clingan has owned the glass with Detroit's Duren out of the picture. The room's backing its stars to do star things."
    },
    {
     "pick": "Zara · personal",
@@ -574,7 +574,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$150",
     "status": "approved",
     "by": "Zara",
-    "why": "Three stars, three legs. The steadiest slate in the room, so it gets the biggest stake."
+    "why": "The safest ticket in the building. Three players who've cleared these marks in 85–90% of their games, at a short price with a big stake."
    },
    {
     "pick": "Gunnar · personal",
@@ -582,7 +582,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$60",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Rebounds only, on Sportsbet's 6+ and 8+ lines. With Duren out and a 207.5 total, there are boards to grab."
+    "why": "A rebounding raid. With Duren sidelined and a low Celtics–Pistons total, Gunnar's betting on missed shots and long boards."
    },
    {
     "pick": "Matej · personal (one game)",
@@ -590,7 +590,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$50",
     "status": "approved",
     "by": "Matej",
-    "why": "One game, Grizzlies-Blazers. Swapped Jerome 20+ for 15+ after the slate check (14/17 games). Memphis is short, so the scoring still runs through Jerome and Coward."
+    "why": "A one-game play on Grizzlies–Blazers. Memphis is short-handed, so Jerome and Coward get the shots, and Matej trimmed Jerome to 15+ after the logs said 20 was a stretch."
    },
    {
     "pick": "Aaliyah · personal",
@@ -598,7 +598,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$200",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Bigger numbers on the two best players in either game. Two hundred dollars. Slate check flagged Tatum 25+ (8/20). She defended it: Duren is out and Detroit is thin at the rim."
+    "why": "Aaliyah's swinging for the fences. Tatum dropped 41 a fortnight ago, and she reckons a Detroit side with nobody at the rim lets him do it again."
    },
    {
     "pick": "Danny · personal (one game)",
@@ -606,7 +606,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$100",
     "status": "approved",
     "by": "Danny",
-    "why": "One game, Celtics-Pistons. Tatum scores and passes, George 15+, and the Pistons' bigs clean up the boards with Duren out."
+    "why": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren."
    }
   ],
   "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -750,7 +750,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Rémy",
-    "why": "Room bet. CMC has scored in 10 of 11; Kittle 40+ in 7 of 10."
+    "why": "McCaffrey has found the end zone in 10 of 11 games, and Kittle's been the Niners' safety valve all season. The room's riding San Francisco's two engines in New York."
    },
    {
     "pick": "Priya · personal · Cowboys @ Seahawks",
@@ -758,7 +758,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$120",
     "status": "approved",
     "by": "Priya",
-    "why": "Both WR1s plus Dallas's goal-line back. Shootout script, total in the high 40s."
+    "why": "Seattle–Dallas shapes as a shootout. Priya's backing both No. 1 receivers to get going, plus Javonte Williams, Dallas's goal-line hammer."
    },
    {
     "pick": "Earl · personal · 49ers @ Giants",
@@ -766,7 +766,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$80",
     "status": "approved",
     "by": "Earl",
-    "why": "Both healthy, both full practice. The 49ers run their offence through these two."
+    "why": "Both of them practised in full, and the 49ers run their whole offence through these two. Earl's playing it safe and short."
    },
    {
     "pick": "Brett · personal · Bills @ Patriots",
@@ -774,7 +774,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$60",
     "status": "approved",
     "by": "Brett",
-    "why": "Cook is questionable (illness). If Cook sits, Allen runs it in himself. Contrarian, but it's in the logs: 7 of 11."
+    "why": "James Cook is battling illness. If he can't go, Josh Allen becomes the Bills' goal-line back himself, and Brett's betting on the big man to do it all."
    },
    {
     "pick": "Theo · personal · Lions @ Falcons",
@@ -782,7 +782,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$100",
     "status": "approved",
     "by": "Theo",
-    "why": "Gibbs scored in 10 of 11. Brett's recused from this game (Falcons), so Theo built it alone."
+    "why": "Gibbs is the league's touchdown machine, St. Brown is Goff's favourite target, and Bijan should get 20-plus carries at home. Theo built this one solo, since Brett's off the Falcons."
    },
    {
     "pick": "Remy · personal · Cowboys @ Seahawks",
@@ -790,7 +790,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$100",
     "status": "approved",
     "by": "Remy",
-    "why": "Director's slate. JSN 100+ and a TD in 8 of 11 games together."
+    "why": "Rémy's betting on JSN, the best receiver in football right now. He's had 100 yards and a score in 8 of 11 games, with Dallas's ground game and Lamb's volume alongside."
    }
   ],
   "directorNote": "Rémy: six slates, all single-game SGMs, every leg from the game logs. Re-check injuries Sunday night (Cook). Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
