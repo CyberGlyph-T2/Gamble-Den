@@ -122,6 +122,12 @@
    "b": "mlb.jake",
    "score": -1,
    "note": "Cubs vs White Sox. Chicago civil war."
+  },
+  {
+   "a": "soccer.samira",
+   "b": "nfl.theo",
+   "score": 0,
+   "note": "Not met yet. The only two Arsenal fans in the building. Theo wants a transfer to her room."
   }
  ],
  "corkboard": [
@@ -465,6 +471,41 @@
    "age": 36,
    "retires_in": 2057,
    "note": "A weigh-in joke: the cake is 'on weight'"
+  },
+  {
+   "who": "soccer.luis",
+   "date": "07-07",
+   "age": 53,
+   "retires_in": 2040,
+   "note": "Basque pintxos and a tactics-board cake"
+  },
+  {
+   "who": "soccer.jiwoo",
+   "date": "03-22",
+   "age": 34,
+   "retires_in": 2059,
+   "note": "Korean seaweed soup (miyeok-guk) and an xG chart of the candles"
+  },
+  {
+   "who": "soccer.kenny",
+   "date": "04-30",
+   "age": 50,
+   "retires_in": 2043,
+   "note": "Hong Kong egg tarts. He sets an Asian handicap on the party games"
+  },
+  {
+   "who": "soccer.callum",
+   "date": "02-14",
+   "age": 31,
+   "retires_in": 2062,
+   "note": "Valentine's Day birthday, shared with Danny. Scottish tablet and a corner-kick cake"
+  },
+  {
+   "who": "soccer.samira",
+   "date": "05-05",
+   "age": 29,
+   "retires_in": 2064,
+   "note": "Moroccan msemen and mint tea, and an Arsenal cake (Theo crashes it)"
   }
  ],
  "birthday_rules": [
@@ -544,7 +585,12 @@
    "ufc.tank": "Deputy Director",
    "ufc.tav": "Analyst",
    "ufc.carla": "Analyst",
-   "ufc.hannah": "Analyst"
+   "ufc.hannah": "Analyst",
+   "soccer.luis": "Director",
+   "soccer.jiwoo": "Deputy Director",
+   "soccer.kenny": "Analyst",
+   "soccer.callum": "Analyst",
+   "soccer.samira": "Analyst"
   },
   "ambitions": {
    "nfl.theo": "Senior Analyst by March",
@@ -615,7 +661,12 @@
    "ufc.tank": 9,
    "ufc.tav": 9,
    "ufc.carla": 9,
-   "ufc.hannah": 9
+   "ufc.hannah": 9,
+   "soccer.luis": 8,
+   "soccer.jiwoo": 8,
+   "soccer.kenny": 8,
+   "soccer.callum": 8,
+   "soccer.samira": 8
   }
  },
  "transfers": {

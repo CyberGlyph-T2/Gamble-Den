@@ -71,6 +71,12 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Rules: Ray signs off every bet. Hannah's weigh-in check (no final pick before weigh-ins on fight cards). Tav's camp and injury check. Carla on method and submission props. Pre-fight only. This room is the funniest in the building, so keep it loud.
 - Sources: UFC.com (events, results, weigh-ins), ESPN MMA, Tapology and Sherdog (records), MMA Junkie and MMA Fighting news, and free odds pages.
 
+## Soccer room (in season: European leagues and the A-League)
+- Crew: Luis Etxeberria (53, director, tactical matchups, manager changes), Dr Park Ji-woo (34, deputy, xG and team-rating model, totals and Asian handicaps), Kenny Wong (50, the Asian handicap market, line moves, closing-line value), Callum Reid (31, set pieces, corners, header scorers), Samira Benali (29, referees, cards, penalties; the only Arsenal fan in the room, which is themed Arsenal-ish). Profiles: project files `soccer-interviews/`.
+- **First session has not run yet:** the next main run should hold it, on the real weekend fixtures (EPL and others) with confirmed team news.
+- Rules: Ji-woo's model number first. Kenny's market and closing-line check. Luis's tactical reason. Callum on set-piece props, Samira on the referee assignment and card props. No final picks before confirmed lineups (about an hour before kickoff), or make them conditional. Pre-match only.
+- Sources: FBref, Understat, ClubElo, official league and club sites, BBC Sport and ESPN team news, referee appointments (league sites), and free odds pages.
+
 ## NFL weekly beats (Sydney time)
 | When | Session | What happens |
 |---|---|---|
