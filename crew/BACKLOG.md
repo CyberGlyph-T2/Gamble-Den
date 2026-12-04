@@ -10,16 +10,18 @@ Every MAIN run (8am, 1pm, 7pm, 11pm) picks the top unticked item it can finish i
 - [ ] NBA: opponent-allowed splits (pts/reb allowed to position), to feed vs-opponent context
 - [ ] NFL: RB receiving and WR depth beyond the top 50 (team stats pages), red-zone touches if a free page has them
 - [ ] NFL: per-player weekly game logs for the main TD scorers in the games Cap likes (single-game SGMs)
-- [ ] Calibration: after 20 settled legs, compare est_hit vs actual in ledger.py's Brier table and retune price.py CVs
-- [ ] slate_check: add a correlation adjustment between teammates (pts legs on the same team compete for shots)
-- [ ] NHL / cricket / soccer / UFC / racing: seed players.json (or runners/fighters) on first sessions
+- [x] backtest.py: walk-forward backtest of price.py on 19 players' logs. Model is well calibrated (said 60-70% → hit 68%, 80-90% → 87%). Best CVs pts .34, reb .34, ast .50, pra .24, all within noise of current, so unchanged (5 Dec). Re-run weekly.
+- [ ] Calibration on SETTLED legs: after 20, compare est_hit vs actual in ledger.py's Brier table
+- [x] slate_check: teammate check on shared dates (move together / compete / independent). First finding: Jerome+Coward compete (7/16 vs 51%) (5 Dec)
+- [x] NHL: nhl/leaders.py + players.json (top 50) + prop-map.md (anytime goal, 1+/2+ pts, 3+ SOG) (5 Dec)
+- [ ] Cricket / soccer / UFC / racing: seed players.json (or runners/fighters) on first sessions
 
 ## People and culture
 - [x] Grace onboarded (sheet, people files, complaint log) (5 Dec)
 - [x] life.py: 14-day calendar, rituals, mood board, friendship watch (5 Dec)
 - [x] comps/community.py: Quiz Night (fair mixed-room draw, results, pink trophy) + FIFA/2K Elo ladder (5 Dec)
 - [x] ledger/aotm.py Analyst of the Month scorer (accuracy/discipline/research/teamwork) (5 Dec)
-- [ ] _me.md files for every agent (only NBA + Cilla have them)
+- [x] me_files.py: _me.md for all 49 remaining agents, seeded from real relationships (5 Dec)
 
 ## Site (coordinate with the site thread before touching it)
 - [ ] Show LIFE.md's "next 3 events" on the lobby noticeboard

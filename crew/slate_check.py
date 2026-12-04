@@ -32,6 +32,25 @@ def main(room,date):
             if logs:
                 j=hits(logs,legs); p_log*= (j[0]+1)/(j[1]+2)   # Laplace-smoothed
                 if len(legs)>1: out.append(f"\nJoint {pl} ({' & '.join(f'{n}+ {s}' for s,n in legs)}): {j[0]}/{j[1]} games")
+        # teammates: legs on the same team, checked together on the dates they both played (shots/boards are shared)
+        byteam={}
+        for pl,legs in byp.items():
+            t=P.get(pl,{}).get('team')
+            if t: byteam.setdefault(t,[]).append(pl)
+        for t,pls in byteam.items():
+            if len(pls)<2: continue
+            dates=None
+            for pl in pls:
+                d={g['date'] for g in P[pl].get('logs',[])}; dates=d if dates is None else dates&d
+            if not dates: continue
+            ok=0; ind=1.0
+            for dt in dates:
+                ok+=all(all(((g['pts']+g['reb']+g['ast']) if st=='pra' else g.get(st,0))>=n for st,n in byp[pl]) for pl in pls for g in P[pl]['logs'] if g['date']==dt)
+            for pl in pls:
+                gs=[g for g in P[pl]['logs'] if g['date'] in dates]
+                ind*=sum(all((((g['pts']+g['reb']+g['ast']) if st=='pra' else g.get(st,0))>=n) for st,n in byp[pl]) for g in gs)/len(gs)
+            tag="they move together" if ok/len(dates)>ind+0.05 else ("they compete (shared shots/boards)" if ok/len(dates)<ind-0.05 else "roughly independent")
+            out.append(f"\nTeammates {t} ({', '.join(pls)}): all their legs hit together in {ok}/{len(dates)} shared games vs {ind:.0%} if independent → {tag}")
         fair=1/p_log if p_log else math.inf
         verdict="value" if b['est_price']>fair else "no value"
         out.append(f"\nLog-based chance (players independent, smoothed): **{p_log:.0%}**, fair price ${fair:.2f} vs ${b['est_price']} → **{verdict}**")
