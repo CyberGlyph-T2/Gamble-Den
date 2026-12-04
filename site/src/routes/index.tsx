@@ -2,6 +2,7 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type CSSProperties } from "react";
 import denCss from "../den/den.css?url";
 import { POSES, ROOMS, type Kind, type Room, type Staff } from "../den/rooms";
+import { FEEDS, NFL_FEED, type Feed } from "../den/feeds/nfl";
 
 type Search = { room?: string };
 
@@ -268,6 +269,9 @@ function RoomView({ room }: { room: Room }) {
           )}
         </div>
 
+        {FEEDS[room.id] && <RoomFeed feed={FEEDS[room.id]} />}
+        {room.id === "boardroom" && <RoomFeed feed={NFL_FEED} cardOnly />}
+
         {room.image && station && (
           <>
             <div className="den-card">
@@ -333,5 +337,114 @@ function Sprite({
         backgroundPosition: `${(frame / (POSES.length - 1)) * 100}% 0`,
       }}
     />
+  );
+}
+
+const STATUS_LABEL = { approved: "Approved", hold: "On hold", rejected: "Sent back" } as const;
+
+function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
+  const who = (id: string) => feed.speakers.find((p) => p.id === id);
+  const [tab, setTab] = useState<"chat" | "card" | "comp">(cardOnly ? "card" : "chat");
+  const tabs: Array<"chat" | "card" | "comp"> = cardOnly ? ["card"] : ["chat", "card", "comp"];
+  return (
+    <section className="den-feed" aria-label="Room feed">
+      <div className="den-feed-head">
+        <span className="den-feed-live">
+          <i /> {cardOnly ? "On the big screen · NFL room" : "Room feed"}
+        </span>
+        <span className="den-mono">{feed.when}</span>
+      </div>
+      <div className="den-feed-title">{feed.title}</div>
+      <p className="den-feed-copy">{feed.headline}</p>
+      {!cardOnly && (
+        <div className="den-feed-tabs" role="tablist">
+          {tabs.map((t) => (
+            <button
+              key={t}
+              type="button"
+              role="tab"
+              aria-selected={tab === t}
+              className={tab === t ? "is-active" : ""}
+              onClick={() => setTab(t)}
+            >
+              {t === "chat" ? "Chatter" : t === "card" ? "Pick card" : "Tipping comp"}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {tab === "chat" && (
+        <>
+          <div className="den-feed-watch">
+            <div className="den-feed-sub">Watch party</div>
+            {feed.watch.map((w) => (
+              <div key={w.game} className="den-feed-watch-row">
+                <b>{w.game}</b>
+                <span>{w.lesson}</span>
+              </div>
+            ))}
+          </div>
+          <div className="den-feed-chat">
+            {feed.chatter.map((l, i) => {
+              const p = who(l.who);
+              return (
+                <div key={i} className="den-feed-line" style={cssVars({ "--who": p?.color ?? "#ccc" })}>
+                  <span className="den-feed-who">{p?.name ?? l.who}</span>
+                  <span>{l.text}</span>
+                </div>
+              );
+            })}
+          </div>
+        </>
+      )}
+
+      {tab === "card" && (
+        <>
+          <div className="den-feed-card">
+            {feed.card.map((c) => (
+              <div key={c.pick} className={`den-feed-pick is-${c.status}`}>
+                <div className="den-feed-pick-top">
+                  <b>{c.pick}</b>
+                  <span className="den-feed-badge">{STATUS_LABEL[c.status]}</span>
+                </div>
+                <div className="den-feed-pick-meta">
+                  {[c.line, c.stake, c.by && `by ${c.by}`].filter(Boolean).join(" · ")}
+                </div>
+                <div className="den-feed-pick-why">{c.why}</div>
+              </div>
+            ))}
+          </div>
+          <blockquote className="den-feed-quote" style={cssVars({ "--who": who("remy")?.color ?? "#d3bc8d" })}>
+            <b>Rémy to Cap:</b> {feed.directorNote}
+          </blockquote>
+          <blockquote className="den-feed-quote" style={cssVars({ "--who": who("tash")?.color ?? "#ff7ab6" })}>
+            <b>Tash:</b> {feed.bossNote}
+          </blockquote>
+          <div className="den-feed-fine">
+            Record: {feed.record}. Research, not guarantees. Paper units: 1u = 1% of money you can afford to lose. Never chase.
+            Gambling Help Online 1800 858 858.
+          </div>
+        </>
+      )}
+
+      {tab === "comp" && (
+        <div className="den-feed-comp">
+          {[...feed.comp]
+            .sort((a, b) => b.points - a.points)
+            .map((c, i) => {
+              const p = who(c.id);
+              return (
+                <div key={c.id} className="den-feed-comp-row" style={cssVars({ "--who": p?.color ?? "#ccc" })}>
+                  <span className="den-mono">{i + 1}</span>
+                  <b>{p?.name}</b>
+                  <span className="den-feed-comp-note">{c.spicy}</span>
+                  <span className="den-mono">{c.points}</span>
+                </div>
+              );
+            })}
+        </div>
+      )}
+      <div className="den-feed-next">Next: {feed.next}</div>
+    </section>
   );
 }

@@ -298,3 +298,50 @@ html, body { background: var(--den-ink); }
 .den-team-bio { margin: 2px 0 0; font-size: 12.5px; line-height: 1.45; color: #cfd9d3; }
 @media (prefers-reduced-motion: reduce) { .den-sprite--sit, .den-sprite--front { animation: none; } }
 .den-sprite--behind { clip-path: inset(0 0 29% 0); }
+
+/* Room feed: crew sessions, pick card, tipping comp */
+.den-feed {
+  padding: 16px;
+  background: linear-gradient(170deg, rgba(20, 24, 30, 0.92), rgba(12, 16, 20, 0.96));
+  border: 2px solid var(--room, #d3bc8d);
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.den-feed-head { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--den-mute); }
+.den-feed-live { display: inline-flex; align-items: center; gap: 6px; font-family: "VT323", monospace; font-size: 17px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--room, #d3bc8d); }
+.den-feed-live i { width: 8px; height: 8px; background: #4bd37b; box-shadow: 0 0 8px #4bd37b; animation: den-feed-blink 1.6s steps(2) infinite; }
+@keyframes den-feed-blink { 50% { opacity: 0.25; } }
+.den-feed-title { font-size: 20px; font-weight: 700; line-height: 1.1; }
+.den-feed-copy { margin: 0; font-size: 13px; line-height: 1.45; color: #cfd9d3; }
+.den-feed-sub { font-family: "VT323", monospace; font-size: 16px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--den-mute); margin-bottom: 4px; }
+.den-feed-tabs { display: flex; gap: 4px; }
+.den-feed-tabs button {
+  flex: 1; font: inherit; font-size: 12px; padding: 6px 4px; cursor: pointer;
+  color: var(--den-chalk); background: rgba(239, 233, 220, 0.05); border: 2px solid rgba(239, 233, 220, 0.12);
+}
+.den-feed-tabs button.is-active { border-color: var(--room, #d3bc8d); color: var(--room, #d3bc8d); background: rgba(239, 233, 220, 0.08); }
+.den-feed-watch { display: flex; flex-direction: column; gap: 6px; }
+.den-feed-watch-row { display: flex; flex-direction: column; font-size: 12px; line-height: 1.4; padding: 6px 8px; background: rgba(239, 233, 220, 0.04); border-left: 3px solid var(--room, #d3bc8d); }
+.den-feed-watch-row span { color: #b9c4be; }
+.den-feed-chat { display: flex; flex-direction: column; gap: 6px; max-height: 320px; overflow-y: auto; padding-right: 4px; }
+.den-feed-line { font-size: 13px; line-height: 1.4; padding: 6px 8px; background: rgba(239, 233, 220, 0.03); border-left: 3px solid var(--who); }
+.den-feed-who { display: block; font-family: "VT323", monospace; font-size: 16px; color: var(--who); letter-spacing: 0.04em; }
+.den-feed-card { display: flex; flex-direction: column; gap: 6px; }
+.den-feed-pick { padding: 8px; border: 2px solid rgba(239, 233, 220, 0.12); background: rgba(239, 233, 220, 0.03); font-size: 12px; }
+.den-feed-pick.is-approved { border-color: rgba(75, 211, 123, 0.55); }
+.den-feed-pick.is-hold { border-color: rgba(242, 193, 78, 0.55); }
+.den-feed-pick.is-rejected { opacity: 0.6; border-style: dashed; }
+.den-feed-pick-top { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; font-size: 13px; }
+.den-feed-badge { flex: none; font-family: "VT323", monospace; font-size: 15px; padding: 0 6px; background: rgba(239, 233, 220, 0.1); }
+.is-approved .den-feed-badge { background: #1f6b42; }
+.is-hold .den-feed-badge { background: #7a5b12; }
+.den-feed-pick-meta { color: var(--den-mute); margin: 2px 0 4px; font-family: "VT323", monospace; font-size: 15px; }
+.den-feed-pick-why { color: #cfd9d3; line-height: 1.4; }
+.den-feed-quote { margin: 0; font-size: 13px; line-height: 1.45; padding: 8px 10px; border-left: 3px solid var(--who); background: rgba(239, 233, 220, 0.04); }
+.den-feed-quote b { color: var(--who); }
+.den-feed-fine { font-size: 11px; line-height: 1.45; color: var(--den-mute); }
+.den-feed-comp { display: flex; flex-direction: column; gap: 4px; }
+.den-feed-comp-row { display: grid; grid-template-columns: 18px 56px 1fr 24px; gap: 8px; align-items: center; font-size: 12px; padding: 6px 8px; background: rgba(239, 233, 220, 0.04); border-left: 3px solid var(--who); }
+.den-feed-comp-row b { color: var(--who); }
+.den-feed-comp-note { color: #b9c4be; }
+.den-feed-next { font-size: 12px; color: var(--room, #d3bc8d); border-top: 2px dotted rgba(239, 233, 220, 0.14); padding-top: 8px; }
