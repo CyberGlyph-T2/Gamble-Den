@@ -216,6 +216,14 @@ export const ROOMS: Room[] = [
   },
 ];
 
+const NBA_STAFF: Staff[] = [
+  { id: "zara", name: "Zara", role: "director", title: "Director", bio: "Zara Haddad. Ex-bookie NBA trader from Bankstown: nine years setting the lines, now she beats them. Runs the best iftar spread in the building.", sprite: "/assets/sprites/nba/zara.png", seat: "huddle", pose: "front" },
+  { id: "gunnar", name: "Gunnar", role: "analyst", title: "Analyst · Deputy director", bio: "Gunnar Lindqvist. Minnesota advance scout with 22 years of reports for coaches. Quiet Lutheran, hotdish on Sundays, knows every Wolves set by heart.", sprite: "/assets/sprites/nba/gunnar.png", seat: "analyst-a", pose: "sit" },
+  { id: "matej", name: "Matej", role: "analyst", title: "Analyst · Lineup data", bio: "Matej Kos. Slovenian lineup-data nerd and ex EuroLeague club analyst who watched a teenage Luka up close.", sprite: "/assets/sprites/nba/matej.png", seat: "analyst-b", pose: "sit" },
+  { id: "aaliyah", name: "Aaliyah", role: "analyst", title: "Analyst · Player props", bio: "Aaliyah Brooks. UConn, then six pro seasons overseas until her knee quit. Sports-science masters, now hunting player props.", sprite: "/assets/sprites/nba/aaliyah.png", seat: "analyst-c", pose: "sit" },
+  { id: "danny", name: "Danny", role: "analyst", title: "Analyst · Minutes and usage", bio: "Danny Reyes. Bronx daily-fantasy grinder who paid for college with DFS wins. Projects minutes faster than anyone. Knicks forever.", sprite: "/assets/sprites/nba/danny.png", seat: "analyst-d", pose: "sit" },
+];
+
 const NFL_STAFF: Staff[] = [
   { id: "remy", name: "Rémy", role: "director", title: "Director", bio: "Rémy “Boudin” Thibodeaux. Cajun trench coach from bayou country, 26 years of high-school football and two state titles. Says a Hail Mary before kickoff.", sprite: "/assets/sprites/nfl/remy.png", seat: "huddle", pose: "front" },
   { id: "priya-v", name: "Priya", role: "analyst", title: "Analyst · Deputy director", bio: "Priya Venkataraman. The analytics assassin: a stats PhD who used to price games for the books and now beats the line. Runs the room when Rémy is out.", sprite: "/assets/sprites/nfl/priya-v.png", seat: "analyst-a", pose: "sit" },
@@ -244,6 +252,10 @@ for (const r of ROOMS) {
       { id: "tash", name: "Tash Boudreaux", role: "boss", title: "Head Boss", bio: "New Orleans to Newtown. Ex point guard and coach who runs every director like a locker room: nicknames, a brass bell for every winner, and no excuses. Love you, but I'll bench you.", sprite: "/assets/sprites/boss/tash.png", seat: "boss-spot", pose: "front" },
     ];
     r.sheet = "/assets/team-boss.png";
+  }
+  if (r.id === "nba") {
+    r.staff = NBA_STAFF;
+    r.sheet = "/assets/team-nba.png";
   }
   if (r.id === "nfl") {
     r.staff = NFL_STAFF;

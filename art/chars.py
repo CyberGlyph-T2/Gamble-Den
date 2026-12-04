@@ -99,6 +99,10 @@ def draw(c, pose):
         if style == "fade": rect(d, 5, 0, 10, 2, hair); rect(d, 5, 3, 10, 8, c.get("fade_lo", hair))
         if style == "cap_fwd": rect(d, 5, 1, 10, 4, c["cap"]); rect(d, 5, 5, 10, 8, hair)
         if style == "slick": rect(d, 5, 1, 10, 7, hair)
+        if style == "hijab": rect(d, 4, 0, 11, 11, hair); rect(d, 5, 12, 10, 12, hair)
+        if style == "locs":
+            rect(d, 4, 1, 11, 14, hair)
+            for x in (5, 7, 9): rect(d, x, 4, x, 14, c.get("hair_hi", hair))
     else:
         if style == "short": rect(d, 5, 1, 10, 2, hair); rect(d, 5, 3, 5, 4, hair)
         if style == "bald_grey": rect(d, 5, 3, 5, 5, hair); rect(d, 10, 3, 10, 5, hair); rect(d, 6, 1, 9, 1, skin)
@@ -125,6 +129,19 @@ def draw(c, pose):
             for (px, py) in ((4, 0), (8, 0), (12, 2), (3, 5), (12, 7)):
                 if not (side and px > 10): d.point((px, py), fill=c.get("hair_hi", hair))
         if style == "bald": d.point((6 if not side else 8, 2), fill=c.get("shine", skin))
+        if style == "hijab":
+            if side:
+                rect(d, 5, 0, 10, 2, hair); rect(d, 4, 1, 7, 10, hair); rect(d, 6, 9, 10, 10, hair)
+            else:
+                rect(d, 4, 0, 11, 2, hair); rect(d, 4, 3, 4, 10, hair); rect(d, 11, 3, 11, 10, hair)
+                rect(d, 5, 9, 10, 10, hair); d.point((5, 3), fill=hair); d.point((10, 3), fill=hair)
+                if c.get("hair_hi"): rect(d, 5, 1, 7, 1, c["hair_hi"])
+        if style == "locs":
+            rect(d, 5, 1, 10, 2, hair)
+            if side: rect(d, 4, 1, 6, 13, hair); d.point((5, 6), fill=c.get("hair_hi", hair)); d.point((5, 10), fill=c.get("hair_hi", hair))
+            else:
+                rect(d, 4, 2, 4, 13, hair); rect(d, 11, 2, 11, 13, hair); rect(d, 3, 5, 3, 12, hair); rect(d, 12, 5, 12, 12, hair)
+                for (px, py) in ((4, 6), (11, 8), (3, 10), (12, 7), (7, 1)): d.point((px, py), fill=c.get("hair_hi", hair))
         if style == "long":
             rect(d, 5, 1, 10, 2, hair)
             if side: rect(d, 4, 1, 6, 12, hair)
@@ -155,6 +172,9 @@ def draw(c, pose):
         if c.get("beard"):
             if side: rect(d, 7, 7, 10, 9, c["beard"])
             else: rect(d, 5, 6, 5, 8, c["beard"]); rect(d, 10, 6, 10, 8, c["beard"]); rect(d, 5, 8, 10, 9, c["beard"]); rect(d, 6, 7, 9, 7, c["beard"])
+        if c.get("stubble"):
+            if side: rect(d, 8, 7, 10, 8, c["stubble"])
+            else: rect(d, 5, 7, 5, 8, c["stubble"]); rect(d, 10, 7, 10, 8, c["stubble"]); rect(d, 6, 8, 9, 8, c["stubble"])
         if c.get("goatee") and not side:
             rect(d, 7, 8, 8, 9, c["goatee"])
         if c.get("shades"):
@@ -269,6 +289,29 @@ NFL_TEAM = [
          top=(13, 111, 120), hood=(8, 73, 79), pants=(30, 30, 36), shoes=(240, 240, 240)),
 ]
 
+NBA_TEAM = [
+    dict(id="zara", name="ZARA", full="Zara Haddad", role="DIRECTOR",
+         lines=["Ex-bookie NBA trader from Bankstown.", "Nine years setting the lines, now", "she beats them. Actuarial brain,", "best iftar spread in the building."],
+         skin=(214, 162, 124), hair=(35, 97, 146), hair_hi=(59, 123, 176), style="hijab", cheeks=(217, 139, 120),
+         top=(120, 190, 32), jacket=(29, 29, 36), pants=(18, 18, 24), shoes=(18, 18, 24), clipboard=True),
+    dict(id="gunnar", name="GUNNAR", full="Gunnar Lindqvist", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Minnesota advance scout, 22 years", "writing reports for coaches.", "Quiet Lutheran, hotdish on Sundays.", "Knows every Wolves set by heart."],
+         skin=(240, 196, 162), hair=(201, 154, 90), hair_hi=(226, 187, 122), style="short", beard=(181, 134, 74), glasses=True,
+         top=(12, 35, 64), qzip=(8, 24, 48), pants=(80, 76, 66), shoes=(60, 40, 30), coffee=True),
+    dict(id="matej", name="MATEJ", full="Matej Kos", role="ANALYST . LINEUP DATA",
+         lines=["Slovenian lineup-data nerd.", "Ex EuroLeague club analyst who", "watched a teenage Luka up close.", "Catholic about basketball."],
+         skin=(233, 195, 164), hair=(74, 52, 38), hair_hi=(106, 80, 64), style="slick", stubble=(150, 118, 96),
+         top=(85, 37, 131), hood=(58, 25, 96), trim=(253, 185, 39), pants=(30, 30, 36), shoes=(253, 185, 39)),
+    dict(id="aaliyah", name="AALIYAH", full="Aaliyah Brooks", role="ANALYST . PLAYER PROPS",
+         lines=["UConn, then six pro seasons", "overseas until her knee quit.", "Sports-science masters, now", "hunts player props. Writes the comp rules."],
+         skin=(110, 66, 41), hair=(30, 20, 18), hair_hi=(58, 42, 34), style="locs", earrings=(255, 199, 44),
+         top=(29, 66, 138), hood=(18, 44, 94), pants=(24, 24, 30), shoes=(240, 240, 240)),
+    dict(id="danny", name="DANNY", full="Danny Reyes", role="ANALYST . MINUTES AND USAGE",
+         lines=["Bronx daily-fantasy grinder.", "Self-taught coder, paid for college", "with DFS wins. Projects minutes", "faster than anyone. Knicks forever."],
+         skin=(196, 138, 94), hair=(26, 20, 18), fade_lo=(70, 52, 40), style="fade", goatee=(26, 20, 18), chain=(240, 200, 80),
+         top=(245, 132, 38), hood=(192, 101, 26), pants=(0, 107, 182), shoes=(240, 240, 240), phone=True),
+]
+
 def strip(c):
     s = Image.new("RGBA", (FW * len(POSES), FH), (0, 0, 0, 0))
     for i, p in enumerate(POSES):
@@ -322,6 +365,11 @@ if __name__ == "__main__":
         strip(c).save(os.path.join(out, "sprites", "nfl", c["id"] + ".png"))
     sheet(NFL_TEAM, "NFL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . SAINTS HOUSE", (201, 164, 76),
           os.path.join(out, "team-nfl.png"))
+    os.makedirs(os.path.join(out, "sprites", "nba"), exist_ok=True)
+    for c in NBA_TEAM:
+        strip(c).save(os.path.join(out, "sprites", "nba", c["id"] + ".png"))
+    sheet(NBA_TEAM, "NBA ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . WOLVES HOUSE", (120, 190, 32),
+          os.path.join(out, "team-nba.png"))
     sheet(BOSS, "HEAD BOSS", "RUNS EVERY DIRECTOR . REPORTS TO THE OWNER", (231, 181, 60),
           os.path.join(out, "team-boss.png"))
     sheet(NRL_TEAM, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66),
