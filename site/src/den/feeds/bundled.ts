@@ -578,9 +578,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 2,
-  "title": "Session 2 · Sunday slates (pretend money)",
-  "when": "Sat 5 Dec 2026, 3am",
+  "session": 3,
+  "title": "Session 3 · Sunday slates v2 ($1,000 each, no limits)",
+  "when": "Sat 5 Dec 2026, 3:20am",
   "speakers": [
    {
     "id": "zara",
@@ -625,7 +625,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "Cap's paper period starts, and personal slates are here to stay. Every analyst has a pretend $1,000 and builds their own slate (target about @3 to @4). Zara signed off one joint team bet. Cilla logs everything.",
+  "headline": "Cap's new rules: $1,000 bankrolls, no stake limits, any style, let a star be a star. The room rebuilt every slate.",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:30am",
@@ -708,56 +708,100 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "cilla",
     "text": "Update from Cap: bankrolls are now $1,000 each, and so is the room bank. Stakes are scaled to match, same percentages. Try to look excited, Matej."
+   },
+   {
+    "who": "zara",
+    "text": "New rules from Cap. A thousand each, no limits, bet how you want. Rebuild your slates. Let a star be a star."
+   },
+   {
+    "who": "aaliyah",
+    "text": "No limits? Tatum 25 and 6, Avdija 22 and 6. Two hundred dollars."
+   },
+   {
+    "who": "zara",
+    "text": "That's 20% of your bank on one ticket."
+   },
+   {
+    "who": "aaliyah",
+    "text": "And Cap said it's my call. If I'm wrong, the leaderboard tells him."
+   },
+   {
+    "who": "zara",
+    "text": "Fair. I'm a hundred on the stars, Cap's way. The most likely slate in the room deserves the biggest stake."
+   },
+   {
+    "who": "gunnar",
+    "text": "Rebounds again, sixty dollars. I'm not changing my style because the bank got bigger."
+   },
+   {
+    "who": "matej",
+    "text": "One game, Grizzlies at Blazers. Avdija 20, Clingan 10 boards, Jerome 18, Coward 12. Fifty dollars."
+   },
+   {
+    "who": "danny",
+    "text": "One game, Celtics at Pistons. Tatum 22, George 15, Robinson 12, Reed 6 boards. Eighty dollars. I'm locking it in."
+   },
+   {
+    "who": "zara",
+    "text": "Team bet stays as it is: Tatum 20 and 6, Avdija 20 and 5, Clingan 10. A hundred from the room bank."
+   },
+   {
+    "who": "cilla",
+    "text": "Version two logged at 3:20am. Nothing has started, so the version one entries are replaced. Aaliyah, I've noted the two hundred."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Note it in bold, Cilla."
    }
   ],
   "card": [
    {
-    "pick": "TEAM SGM stack · Celtics @ Pistons + Grizzlies @ Blazers",
+    "pick": "TEAM SGM stack · both games",
     "line": "Tatum 20+ pts & 6+ reb + Avdija 20+ pts & 5+ reb + Clingan 10+ reb · est. @3.44",
-    "stake": "$50 (room bank)",
+    "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Two stars on two core stats each, plus the best rebounder on the floor. About @3.44, Cap's target range."
+    "why": "Let a star be a star: Tatum and Avdija on their core lines, plus the best rebounder on the floor."
    },
    {
     "pick": "Zara · personal",
     "line": "Tatum 20+ pts & 6+ reb + Avdija 20+ pts & 6+ reb · est. @2.56",
-    "stake": "$50",
+    "stake": "$100",
     "status": "approved",
     "by": "Zara",
-    "why": "Cap's shape, at the safe end. My @2.56 is the banger. The others can chase the threes."
+    "why": "Cap's way, stars only. I'm sizing up because this is the most likely slate in the room."
    },
    {
     "pick": "Gunnar · personal",
     "line": "Clingan 10+ reb + Ausar 7+ reb + Queta 6+ reb + Coward 6+ reb · est. @3.21",
-    "stake": "$40",
+    "stake": "$60",
     "status": "approved",
     "by": "Gunnar",
-    "why": "No Duren, slow total. Rebounds are minutes plus size."
+    "why": "Rebounds are minutes plus size, and the Boston-Detroit total is down to 207.5. I'm not changing my style for anyone."
    },
    {
-    "pick": "Matej · personal",
-    "line": "Jerome 20+ pts + Coward 14+ pts + Avdija 20+ pts + Clingan 10+ reb · est. @3.98",
-    "stake": "$30",
+    "pick": "Matej · personal (one game)",
+    "line": "Avdija 20+ pts + Clingan 10+ reb + Jerome 18+ pts + Coward 12+ pts · est. @2.94",
+    "stake": "$50",
     "status": "approved",
     "by": "Matej",
-    "why": "Memphis is four short. The shots go somewhere."
+    "why": "Memphis is four players short and Lillard is doubtful. I'm going one game, Grizzlies-Blazers, where the shots have to go somewhere."
    },
    {
     "pick": "Aaliyah · personal",
-    "line": "Tatum 25+ pts + Avdija 20+ pts & 6+ reb + Jerome 18+ pts · est. @3.41",
-    "stake": "$80",
+    "line": "Tatum 25+ pts & 6+ reb + Avdija 22+ pts & 6+ reb · est. @3.77",
+    "stake": "$200",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Tatum at home with Cade and Duren out."
+    "why": "Bigger numbers on the two stars. Tatum's the best player in either game. Two hundred dollars, and I'm not hiding."
    },
    {
-    "pick": "Danny · personal",
-    "line": "D. Robinson 15+ pts + Reed 6+ reb + Avdija 20+ pts + Jerome 18+ pts · est. @3.34",
-    "stake": "$60",
+    "pick": "Danny · personal (one game)",
+    "line": "Tatum 22+ pts + George 15+ pts + D. Robinson 12+ pts + Reed 6+ reb · est. @2.51",
+    "stake": "$80",
     "status": "approved",
     "by": "Danny",
-    "why": "News play. Re-checking at 10am."
+    "why": "One game, Celtics-Pistons. Boston's stars eat, and with Cade and Duren out, Robinson and Reed step up. I re-check the news at 10am."
    }
   ],
   "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -789,10 +833,10 @@ export const BUNDLED: Record<string, Feed> = {
     "spicy": "Took the Mavs. 'Somebody has to believe in something.'"
    }
   ],
-  "record": "Bankrolls (Cap raised them to $1,000): Zara $950, Gunnar $960, Matej $970, Aaliyah $920, Danny $940 (stakes in play). Room bank $950.",
+  "record": "Bankrolls: Zara $900, Gunnar $940, Matej $950, Aaliyah $800, Danny $920 (stakes in play). Room bank $900.",
   "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III). Settle about 4:30pm Sunday. Leaderboard: crew/ledger/leaderboard.md",
-  "postedAt": "2026-12-04T16:08:00Z",
-  "dripMinutes": 3
+  "postedAt": "2026-12-04T16:20:00Z",
+  "dripMinutes": 2
  },
  "nfl": {
   "room": "nfl",

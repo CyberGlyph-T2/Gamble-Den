@@ -9,9 +9,9 @@ def sgm(legs):  # legs: list of (player,stat,thr). same-player pairs get correla
 S={
  "zara":[("Tatum","pts",20),("Tatum","reb",6),("Avdija","pts",20),("Avdija","reb",6)],
  "gunnar":[("Clingan","reb",10),("Ausar","reb",7),("Queta","reb",6),("Coward","reb",6)],
- "matej":[("Jerome","pts",20),("Coward","pts",14),("Avdija","pts",20),("Clingan","reb",10)],
- "aaliyah":[("Tatum","pts",25),("Avdija","pts",20),("Avdija","reb",6),("Jerome","pts",18)],
- "danny":[("DRobinson","pts",15),("Reed","reb",6),("Avdija","pts",20),("Jerome","pts",18)],
+ "matej":[("Avdija","pts",20),("Clingan","reb",10),("Jerome","pts",18),("Coward","pts",12)],
+ "aaliyah":[("Tatum","pts",25),("Tatum","reb",6),("Avdija","pts",22),("Avdija","reb",6)],
+ "danny":[("Tatum","pts",22),("George","pts",15),("DRobinson","pts",12),("Reed","reb",6)],
  "team":[("Tatum","pts",20),("Tatum","reb",6),("Avdija","pts",20),("Avdija","reb",5),("Clingan","reb",10)],
 }
 out={}
