@@ -36,12 +36,13 @@ export const POSES: Pose[] = ["front", "talk", "walk1", "walk2", "back", "sit"];
 export type Staff = {
   id: string;
   name: string;
-  role: "boss" | "director" | "analyst";
+  role: "boss" | "director" | "analyst" | "reception";
   title: string;
   bio: string;
   sprite: string; // 6-frame strip, 16x24 per frame, in POSES order
   seat: string;
   pose: Pose;
+  behindCounter?: boolean; // hide the legs behind a bar or desk
 };
 
 export type Room = {
@@ -104,8 +105,8 @@ export const ROOMS: Room[] = [
   {
     id: "lobby",
     name: "The Den",
-    floor: "Lobby",
-    tagline: "The original den. Reception, darts, pinball and the first two desks.",
+    floor: "Your office",
+    tagline: "Your personal office and the front of the building. Kiko runs the bar and the front desk.",
     accent: "#ff3ea5",
     image: "/assets/den.png",
     stations: [
@@ -117,11 +118,12 @@ export const ROOMS: Room[] = [
       { id: "reception", name: "Reception", kind: "lounge", blurb: "Front of house. A receptionist will greet you here in a later phase.", box: [36, 64, 24, 28] },
       { id: "pinball", name: "Pinball machine", kind: "play", blurb: "Arcade table for cooling off between slates.", box: [66, 25, 9, 28] },
       { id: "fridge", name: "Bar fridge", kind: "lounge", blurb: "Glass-door fridge, always stocked.", box: [74, 23, 9, 26] },
-      { id: "bar", name: "The bar", kind: "lounge", blurb: "Three stools and a top shelf. Post-game recaps happen here.", box: [83, 13, 17, 41] },
+      { id: "bar", name: "The bar", kind: "lounge", blurb: "Kiko's bar. Three stools, a top shelf, and every message from Tash on a pink sticky note.", box: [83, 13, 17, 41] },
       { id: "lounge", name: "Lounge", kind: "lounge", blurb: "Chesterfield sofa and coffee table for film study and big games.", box: [67, 56, 33, 35] },
     ],
     seats: [
-      { id: "reception-spot", station: "reception", label: "Receptionist", role: "reception", x: 48, y: 80, facing: "right" },
+      { id: "reception-spot", station: "reception", label: "Front desk", role: "reception", x: 48, y: 80, facing: "right" },
+      { id: "behind-bar", station: "bar", label: "Behind the bar", role: "reception", x: 92, y: 48, facing: "left" },
       { id: "desk-1-chair", station: "desk-1", label: "Desk 1 chair", role: "guest", x: 17, y: 73, facing: "left" },
       { id: "desk-2-chair", station: "desk-2", label: "Desk 2 chair", role: "guest", x: 25, y: 57, facing: "left" },
       { id: "oche", station: "dartboard", label: "Dart throw line", role: "guest", x: 36, y: 56, facing: "left" },
@@ -223,6 +225,12 @@ const NRL_STAFF: Staff[] = [
 ];
 
 for (const r of ROOMS) {
+  if (r.id === "lobby") {
+    r.staff = [
+      { id: "kiko", name: "Kiko", role: "reception", title: "Bartender · Front desk", bio: "Pink clown, Osaka-born and Gold Coast raised. Mixes your drinks, logs every message from Tash on a pink sticky note and gets the directors to the boardroom on time.", sprite: "/assets/sprites/lobby/kiko.png", seat: "behind-bar", pose: "front", behindCounter: true },
+    ];
+    r.sheet = "/assets/team-bar.png";
+  }
   if (r.id === "boardroom") {
     r.staff = [
       { id: "tash", name: "Tash Boudreaux", role: "boss", title: "Head Boss", bio: "New Orleans to Newtown. Ex point guard and coach who runs every director like a locker room: nicknames, a brass bell for every winner, and no excuses. Love you, but I'll bench you.", sprite: "/assets/sprites/boss/tash.png", seat: "boss-spot", pose: "front" },

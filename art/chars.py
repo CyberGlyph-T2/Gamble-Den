@@ -41,6 +41,22 @@ def draw(c, pose):
         rect(d, bx0, 13, bx1, 13, c["hoops"][1])
     if c.get("trim"):
         rect(d, 6, 10, 9, 10, c["trim"])
+    if c.get("bikini"):
+        pk, dot = c["bikini"]
+        rect(d, bx0, 10, bx1, 17, c["skin_body"])
+        if not back or True:
+            rect(d, bx0, 11, bx1, 12, pk)
+        rect(d, bx0, 16, bx1, 17, pk)
+        for (px, py) in ((bx0 + 1, 11), (bx1 - 1, 12), (bx0 + 2, 16), (bx1 - 2, 17)):
+            d.point((px, py), fill=dot)
+        if not side and not back:
+            d.point((7, 12), fill=c["skin_body"]); d.point((8, 12), fill=c["skin_body"])
+    if c.get("ruff"):
+        a, b = c["ruff"]
+        for x in range(bx0, bx1 + 1):
+            d.point((x, 10), fill=a if x % 2 else b)
+        for x in range(bx0 + 1, bx1):
+            d.point((x, 9), fill=b if x % 2 else a)
     if c.get("jacket") and not back and not side:
         rect(d, bx0, 10, 6, 17, c["jacket"]); rect(d, 9, 10, bx1, 17, c["jacket"])
     # arms
@@ -66,6 +82,7 @@ def draw(c, pose):
         if style == "bun": rect(d, 6, 0, 9, 1, hair)
         if style == "cap_back": rect(d, 5, 1, 10, 3, c["cap"]); rect(d, 6, 4, 9, 5, c["cap"])
         if style == "curls": rect(d, 3, 0, 12, 9, hair); rect(d, 4, 10, 11, 10, hair)
+        if style == "space_buns": rect(d, 2, 0, 4, 3, hair); rect(d, 11, 0, 13, 3, hair); rect(d, 7, 0, 8, 0, c["bow"])
     else:
         if style == "short": rect(d, 5, 1, 10, 2, hair); rect(d, 5, 3, 5, 4, hair)
         if style == "bald_grey": rect(d, 5, 3, 5, 5, hair); rect(d, 10, 3, 10, 5, hair); rect(d, 6, 1, 9, 1, skin)
@@ -75,6 +92,14 @@ def draw(c, pose):
         if style == "bun": rect(d, 5, 1, 10, 2, hair); rect(d, 6, 0, 9, 0, hair)
         if style == "mullet": rect(d, 5, 1, 10, 2, hair); rect(d, 4, 4, 4, 9, hair); rect(d, 11, 4, 11, 9, hair)
         if style == "buzz": rect(d, 5, 1, 10, 1, hair)
+        if style == "space_buns":
+            rect(d, 5, 1, 10, 2, hair); d.point((5, 3), fill=hair); d.point((10, 3), fill=hair)
+            if side:
+                rect(d, 4, 0, 6, 3, hair)
+            else:
+                rect(d, 2, 0, 4, 3, hair); rect(d, 11, 0, 13, 3, hair)
+                d.point((3, 1), fill=c["hair_hi"]); d.point((12, 1), fill=c["hair_hi"])
+            rect(d, 6, 0, 9, 0, c["bow"]); d.point((7, 0), fill=(255, 255, 255)) if not side else None
         if style == "curls":
             if side:
                 rect(d, 4, 0, 10, 2, hair); rect(d, 3, 1, 6, 9, hair)
@@ -95,6 +120,10 @@ def draw(c, pose):
             else: rect(d, 5, 4, 10, 4, OUT); d.point((7, 5), fill=OUT); d.point((8, 5), fill=OUT)
         if c.get("stache"):
             rect(d, 6 if not side else 8, 7, 9 if not side else 10, 7, c["stache"])
+        if c.get("cheeks") and not side:
+            d.point((5, 6), fill=c["cheeks"]); d.point((10, 6), fill=c["cheeks"])
+        if c.get("nose"):
+            d.point((8 if not side else 10, 6), fill=c["nose"])
         mouth_y = 8 if c.get("stache") else 7
         if pose == "talk":
             rect(d, 7, mouth_y, 8, mouth_y, (150, 50, 50))
@@ -161,6 +190,15 @@ BOSS = [
          top=(231, 181, 60), jacket=(30, 30, 38), pants=(22, 22, 28), shoes=(231, 181, 60), bell=True),
 ]
 
+PINK, PINK_HI, WHITE_P = (255, 126, 182), (255, 179, 212), (255, 255, 255)
+LOBBY = [
+    dict(id="kiko", name="KIKO", full="Kiko 'Bubbles' Hartley", role="BARTENDER . FRONT DESK",
+         lines=["Pink clown, Osaka-born, Gold Coast raised.", "Runs your bar and Tash's messages, logged", "on pink sticky notes and always on time.", "Yatta! Bell time, Tash!"],
+         skin=(253, 240, 244), skin_body=(242, 205, 180), hair=PINK, hair_hi=PINK_HI, style="space_buns", bow=(255, 79, 154),
+         cheeks=(255, 79, 154), nose=(255, 79, 154), ruff=(PINK, WHITE_P), bikini=((255, 95, 162), WHITE_P),
+         top=(242, 205, 180), pants=(242, 205, 180), shoes=(255, 95, 162), coffee=False),
+]
+
 def strip(c):
     s = Image.new("RGBA", (FW * len(POSES), FH), (0, 0, 0, 0))
     for i, p in enumerate(POSES):
@@ -204,6 +242,11 @@ if __name__ == "__main__":
     os.makedirs(os.path.join(out, "sprites", "boss"), exist_ok=True)
     for c in BOSS:
         strip(c).save(os.path.join(out, "sprites", "boss", c["id"] + ".png"))
+    os.makedirs(os.path.join(out, "sprites", "lobby"), exist_ok=True)
+    for c in LOBBY:
+        strip(c).save(os.path.join(out, "sprites", "lobby", c["id"] + ".png"))
+    sheet(LOBBY, "THE BAR", "YOUR OFFICE . BARTENDER AND RECEPTIONIST", (255, 126, 182),
+          os.path.join(out, "team-bar.png"))
     sheet(BOSS, "HEAD BOSS", "RUNS EVERY DIRECTOR . REPORTS TO THE OWNER", (231, 181, 60),
           os.path.join(out, "team-boss.png"))
     sheet(NRL_TEAM, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66),

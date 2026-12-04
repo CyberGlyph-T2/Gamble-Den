@@ -177,7 +177,7 @@ function RoomView({ room }: { room: Room }) {
                       <Sprite
                         key={p.id}
                         person={p}
-                        className={`den-sprite den-sprite--${p.pose}`}
+                        className={`den-sprite den-sprite--${p.pose}${p.behindCounter ? " den-sprite--behind" : ""}`}
                         style={{ left: `${seat.x}%`, top: `${seat.y}%` }}
                       />
                     );

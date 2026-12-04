@@ -297,3 +297,4 @@ html, body { background: var(--den-ink); }
 .den-team-name span { font-family: "VT323", monospace; font-weight: 400; font-size: 16px; color: var(--den-brass); margin-left: 4px; }
 .den-team-bio { margin: 2px 0 0; font-size: 12.5px; line-height: 1.45; color: #cfd9d3; }
 @media (prefers-reduced-motion: reduce) { .den-sprite--sit, .den-sprite--front { animation: none; } }
+.den-sprite--behind { clip-path: inset(0 0 29% 0); }
