@@ -175,6 +175,7 @@ export const ROOMS: Room[] = [
     seats: [
       { id: "owner", station: "head", label: "Your head chair", role: "owner", x: 86, y: 66, facing: "left" },
       { id: "boss-spot", station: "head", label: "Head Boss, at your right hand", role: "boss", x: 77, y: 74, facing: "left" },
+      { id: "books-spot", station: "head", label: "The accountant, with the books", role: "guest", x: 69, y: 78, facing: "left" },
       { id: "dir-1", station: "table", label: "Director seat 1", role: "director", x: 29, y: 55, facing: "left" },
       { id: "dir-2", station: "table", label: "Director seat 2", role: "director", x: 42, y: 55, facing: "left" },
       { id: "dir-3", station: "table", label: "Director seat 3", role: "director", x: 54, y: 55, facing: "left" },
@@ -317,6 +318,7 @@ for (const r of ROOMS) {
   if (r.id === "boardroom") {
     r.staff = [
       { id: "tash", name: "Tash Boudreaux", role: "boss", title: "Head Boss", bio: "New Orleans to Newtown. Ex point guard and coach who runs every director like a locker room: nicknames, a brass bell for every winner, and no excuses. Love you, but I'll bench you.", sprite: "/assets/sprites/boss/tash.png", seat: "boss-spot", pose: "front" },
+      { id: "cilla", name: "Cilla Ng", role: "guest", title: "Accountant · The books", bio: "Priscilla “Cilla” Ng. Penang-born CPA and ex finance director at a wagering company, hired by Tash. Tracks every win, loss and unit in every room. Nothing in this building is sexier than a ledger that balances.", sprite: "/assets/sprites/boss/cilla.png", seat: "books-spot", pose: "front" },
     ];
     r.sheet = "/assets/team-boss.png";
   }

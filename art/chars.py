@@ -264,6 +264,10 @@ BOSS = [
          lines=["New Orleans to Newtown. Ex point guard", "and coach. Runs every director like a", "locker room: nicknames, bells, trophies.", "Love you, but I'll bench you."],
          skin=(123, 74, 45), hair=(34, 23, 26), hair_hi=(74, 53, 48), style="curls", earrings=(245, 205, 74),
          top=(231, 181, 60), jacket=(30, 30, 38), pants=(22, 22, 28), shoes=(231, 181, 60), bell=True),
+    dict(id="cilla", name="CILLA", full="Priscilla 'Cilla' Ng", role="ACCOUNTANT . THE BOOKS",
+         lines=["Penang-born CPA, ex finance director", "at a wagering company. Tracks every", "win, loss and unit in every room.", "Nothing is sexier than a ledger that balances."],
+         skin=(232, 196, 160), hair=(20, 16, 18), hair_hi=(50, 44, 48), style="short", glasses=True, glasses_col=(201, 162, 74), studs=(231, 181, 60),
+         top=(240, 236, 226), jacket=(20, 34, 74), trim=(231, 181, 60), pants=(14, 24, 54), shoes=(20, 20, 22), phone=True),
 ]
 
 PINK, PINK_HI, WHITE_P = (255, 126, 182), (255, 179, 212), (255, 255, 255)
@@ -579,7 +583,7 @@ if __name__ == "__main__":
         for c in team:
             strip(c).save(os.path.join(out, "sprites", folder, c["id"] + ".png"))
         sheet(team, title, sub, acc, os.path.join(out, fn))
-    sheet(BOSS, "HEAD BOSS", "RUNS EVERY DIRECTOR . REPORTS TO THE OWNER", (231, 181, 60),
+    sheet(BOSS, "HEAD OFFICE", "THE HEAD BOSS AND THE BOOKS . REPORT TO THE OWNER", (231, 181, 60),
           os.path.join(out, "team-boss.png"))
     if False: sheet(NRL_TEAM, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66),
           os.path.join(out, "team-nrl.png"))
