@@ -201,6 +201,8 @@ def draw(c, pose):
             d.point((7, mouth_y), fill=(120, 60, 50)); d.point((8, mouth_y), fill=(120, 60, 50))
     if c.get("chain") and not back and not side:
         rect(d, 6, 10, 9, 10, c["chain"]); d.point((7, 11), fill=c["chain"]); d.point((8, 11), fill=c["chain"])
+    if c.get("pencil") and not back:
+        rect(d, 11 if not side else 6, 2, 11 if not side else 6, 4, (236, 196, 80)); d.point((11 if not side else 6, 5), fill=(40, 30, 20))
     if c.get("studs") and not back and not side:
         d.point((4, 6), fill=c["studs"]); d.point((11, 6), fill=c["studs"])
     if c.get("earrings") and not back:
@@ -413,6 +415,28 @@ NHL_TEAM = [
          skin=(244, 216, 196), hair=(232, 220, 168), hair_hi=(246, 238, 200), style="long", glasses=True, glasses_col=(201, 162, 74),
          top=(200, 16, 46), jacket=(4, 30, 66), pants=(2, 20, 48), shoes=(20, 20, 22), coffee=True),
 ]
+RACING_TEAM = [
+    dict(id="wazza", name="WAZZA", full="Warwick 'Wazza' Hayes", role="DIRECTOR",
+         lines=["Scone strapper turned ratings man.", "Forty years around stables and", "the dogs. Pencil behind the ear,", "form guide in the back pocket."],
+         skin=(232, 184, 150), hair=(138, 138, 138), style="cap_fwd", cap=(26, 58, 106), brim=(14, 40, 72), stache=(154, 138, 122), pencil=True,
+         top=(232, 224, 200), collar=(200, 192, 168), pants=(110, 96, 70), shoes=(80, 50, 30), clipboard=True),
+    dict(id="ahmed", name="AHMED", full="Ahmed Yousef", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Ex wagering trader who prices", "every runner before the market", "does. Charcoal suit, red tie.", "Runs the room when Wazza's out."],
+         skin=(200, 148, 106), hair=(20, 16, 16), hair_hi=(46, 36, 32), style="short", stubble=(70, 52, 44), glasses=True,
+         top=(255, 255, 255), jacket=(42, 42, 58), tie=(200, 16, 46), pants=(26, 26, 40), shoes=(20, 20, 22), coffee=True),
+    dict(id="anjali", name="ANJALI", full="Dr Anjali Rao", role="ANALYST . FITNESS AND VET",
+         lines=["Equine vet from Hyderabad who", "reads fitness from a parade lap.", "Spots a sore horse before", "the stewards do."],
+         skin=(176, 122, 82), hair=(20, 16, 16), hair_hi=(48, 42, 42), style="long", studs=(255, 255, 255),
+         top=(42, 106, 74), qzip=(26, 74, 50), pants=(60, 56, 48), shoes=(80, 50, 30)),
+    dict(id="lenny", name="LENNY", full="Lenny Mifsud", role="ANALYST . GREYHOUNDS",
+         lines=["Greyhound man from a Maltese", "racing family. Knows every box,", "every bend, every trainer.", "Loud, warm, never wrong on Wenty."],
+         skin=(226, 176, 138), hair=(58, 44, 38), hair_hi=(90, 74, 68), style="short", stubble=(90, 70, 60), chain=(255, 210, 0),
+         top=(10, 79, 160), collar=(255, 210, 0), pants=(40, 40, 50), shoes=(240, 240, 240), phone=True),
+    dict(id="aiko", name="AIKO", full="Aiko Fujimoto", role="ANALYST . SPEED MAPS",
+         lines=["Ex-jockey from Kyoto who reads", "speed maps and pace.", "Knows who leads, who sits,", "and who's going to get trapped."],
+         skin=(242, 214, 192), hair=(20, 16, 18), hair_hi=(48, 42, 46), style="short", studs=(255, 255, 255),
+         top=(176, 18, 58), hood=(128, 10, 40), pants=(30, 30, 36), shoes=(240, 240, 240)),
+]
 CRICKET_TEAM = [
     dict(id="marlon", name="MARLON", full="Marlon Clarke", role="DIRECTOR",
          lines=["Bajan ex-curator from Bridgetown", "who reads the pitch before the", "toss. Big laugh, bigger beard.", "Tea is at the interval, no exceptions."],
@@ -503,6 +527,7 @@ if __name__ == "__main__":
         ("nrl", NRL_HIRED, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66), "team-nrl.png"),
         ("mlb", MLB_TEAM, "MLB ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . BANANA BALL WELCOME", (94, 200, 255), "team-mlb.png"),
         ("nhl", NHL_TEAM, "NHL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . KNIGHTS HOUSE", (185, 151, 91), "team-nhl.png"),
+        ("racing", RACING_TEAM, "RACING ROOM . TASH'S ROOM", "1 DIRECTOR + 4 ANALYSTS . PICKED BY THE HEAD BOSS", (231, 198, 107), "team-racing.png"),
         ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . THE PAVILION", (232, 222, 196), "team-cricket.png")]:
         os.makedirs(os.path.join(out, "sprites", folder), exist_ok=True)
         for c in team:

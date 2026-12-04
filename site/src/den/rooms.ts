@@ -153,7 +153,7 @@ export const ROOMS: Room[] = [
   sportRoom("ufc", "UFC Room", "Fight desk. Loud, funny and always arguing about the judges.", "#ff6b1a", "/assets/ufc.png",
     { name: "Belt wall", blurb: "The championship belt and a permanent question for the judges." }),
   {
-    ...sportRoom("racing", "Racing Room", "Dogs and horses, one shared team. Form guides, binoculars and a very chill vibe.", "#e7c66b", "/assets/racing.png", { name: "Form guide", blurb: "Today's runners, barriers and boxes. Chalked up by hand." }),
+    ...sportRoom("racing", "Racing Room", "Tash's room. Dogs and horses, one shared team she picked herself. Form guides, binoculars and a very chill vibe.", "#e7c66b", "/assets/racing.png", { name: "Form guide", blurb: "Today's runners, barriers and boxes. Chalked up by hand." }, { title: "Tash's Room", sub: "Hand-picked by the Head Boss", colors: ["#e7c66b", "#1e1e26", "#ffffff"], emblem: "🏇" }),
     floor: "Track floor",
   },
   sportRoom("cricket", "Cricket Room", "The pavilion. Tests, ODIs, T20 leagues and tea at the interval.", "#e8dec4", "/assets/cricket.png",
@@ -243,6 +243,14 @@ const NHL_STAFF: Staff[] = [
   { id: "sanna", name: "Sanna", role: "analyst", title: "Analyst · Expected goals", bio: "Dr Sanna Virtanen. Finnish expected-goals modeller from Tampere. Tash's pick for the fifth desk. Birthday 6 December.", sprite: "/assets/sprites/nhl/sanna.png", seat: "analyst-d", pose: "sit" },
 ];
 
+const RACING_STAFF: Staff[] = [
+  { id: "wazza", name: "Wazza", role: "director", title: "Director", bio: "Warwick “Wazza” Hayes. Scone strapper turned ratings man, with forty years around stables and the dogs. Pencil behind the ear.", sprite: "/assets/sprites/racing/wazza.png", seat: "huddle", pose: "front" },
+  { id: "ahmed", name: "Ahmed", role: "analyst", title: "Analyst · Deputy director", bio: "Ahmed Yousef. Ex wagering trader who prices every runner before the market does. Runs the room when Wazza is out.", sprite: "/assets/sprites/racing/ahmed.png", seat: "analyst-a", pose: "sit" },
+  { id: "anjali", name: "Anjali", role: "analyst", title: "Analyst · Fitness and vet", bio: "Dr Anjali Rao. Equine vet from Hyderabad who reads fitness from a parade lap.", sprite: "/assets/sprites/racing/anjali.png", seat: "analyst-b", pose: "sit" },
+  { id: "lenny", name: "Lenny", role: "analyst", title: "Analyst · Greyhounds", bio: "Lenny Mifsud. Greyhound man from a Maltese racing family who knows every box, bend and trainer.", sprite: "/assets/sprites/racing/lenny.png", seat: "analyst-c", pose: "sit" },
+  { id: "aiko", name: "Aiko", role: "analyst", title: "Analyst · Speed maps", bio: "Aiko Fujimoto. Ex-jockey from Kyoto who reads speed maps: who leads, who sits and who gets trapped.", sprite: "/assets/sprites/racing/aiko.png", seat: "analyst-d", pose: "sit" },
+];
+
 const CRICKET_STAFF: Staff[] = [
   { id: "marlon", name: "Marlon", role: "director", title: "Director", bio: "Marlon Clarke. Bajan ex-curator from Bridgetown who reads the pitch before the toss.", sprite: "/assets/sprites/cricket/marlon.png", seat: "huddle", pose: "front" },
   { id: "rahul", name: "Rahul", role: "analyst", title: "Analyst · Deputy director", bio: "Rahul Menon. Ex Ranji player from Kochi who ran an IPL analysis team. Royals pink. Runs the room when Marlon is out.", sprite: "/assets/sprites/cricket/rahul.png", seat: "analyst-a", pose: "sit" },
@@ -321,6 +329,10 @@ for (const r of ROOMS) {
   if (r.id === "nhl") {
     r.staff = NHL_STAFF;
     r.sheet = "/assets/team-nhl.png";
+  }
+  if (r.id === "racing") {
+    r.staff = RACING_STAFF;
+    r.sheet = "/assets/team-racing.png";
   }
   if (r.id === "cricket") {
     r.staff = CRICKET_STAFF;
