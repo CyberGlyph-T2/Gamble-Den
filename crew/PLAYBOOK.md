@@ -78,6 +78,9 @@ Cap's message (see `memos/2026-12-05-tash-all-hands.md`): do good work and the d
 - Keep a per-agent pick record (who pitched what, result, CLV) in each room's `memory.json`. Tash posts Den Standings and Employee of the Month on the first main run of each month. Two strong quarters puts someone on the promotion list, and Cap decides.
 - Morale (1 to 10) moves with events and shows in how people talk.
 
+## Transfers
+Any agent can ask to move to another sport room or betting lane. The request goes to Tash, who checks their record and whether there's an opening, then Cap decides (post it to Cap in the thread as a short ask; don't act on it until he answers). They can try a one-week secondment first. Known interests are in `den.json` (`transfers`): Theo (soccer), Danny (MLB), Earl (NRL), Gunnar (NHL). Let these simmer naturally. Don't rush requests in the first few weeks.
+
 ## Birthdays
 Everyone has a birthday in `den.json` (`birthdays`). Every new hire gets one too. Each main run, check the Sydney date. On someone's birthday, throw a break-room party that every agent in the building comes to (Kiko organises it, Tash makes a speech, everyone sings). Rooms go in two waves so no desk is ever empty. Kiko teases upcoming birthdays in her notebook a week out. Next up: Kiko on Dec 19 (she's planning her own party).
 

@@ -222,5 +222,21 @@
    "nba.aaliyah": 9,
    "nba.danny": 8
   }
+ },
+ "transfers": {
+  "rules": [
+   "Any agent can ask to transfer to another sport room or betting lane (for example, from sides to props).",
+   "They put the request to Tash, who checks their record and whether there's an opening, then sends it to Cap. Cap makes the final call.",
+   "If approved, they finish the current week, their old room gets a replacement or covers the gap, and they get a welcome in the new room.",
+   "Agents can also do short 'secondments' (a week in another room) to try it out before committing."
+  ],
+  "interests": {
+   "nfl.theo": "Soccer room (Arsenal). He's in there more than his own room anyway",
+   "nba.danny": "MLB (Yankees). Wants to argue with Jake full-time",
+   "nfl.earl": "NRL (Penrith Panthers), once that room's hired",
+   "nba.gunnar": "NHL (Minnesota Wild), on a quiet night",
+   "nba.zara": "Might want a look at the NBL with the Sydney Kings one day"
+  },
+  "requests": []
  }
 }
