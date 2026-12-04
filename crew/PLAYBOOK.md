@@ -69,9 +69,16 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Arcs to keep developing: Priya's power ratings (v1 by Week 15), Theo learning price discipline from Priya, Rémy and Priya's eye-test vs data rivalry turning into respect, Brett vs the Saints room, Earl's Saturday-night injury board.
 - Cross-room cameos are welcome: Tash (head boss), Kiko the bartender in the lobby, Jake "Steam" Kowalski in MLB (Brett and Theo both rate him), the NRL crew in the break room (Earl's a Panthers fan, they're Roosters).
 
+## Kiko's pink notebook (Cap's spy at the bar)
+Cap asked Kiko to eavesdrop on every room and keep track of the important bits for him. After each run, rewrite `feeds/lobby.json` in Kiko's voice (bubbly Aussie, the odd "yatta!" or "otsukaresama", hearts, but always clear). Cover:
+- What each room's card says right now (picks, holds, sends-back), without changing anything the directors decided.
+- Gossip: new friendships, rivalries and break-room moments.
+- Things Cap should keep an eye on (injury news pending, someone tilting, someone saying "lock").
+Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her notes show in the lobby (Cap's office) on the site.
+
 ## After each session
 1. Write `sessions/<date>-sNN.md`.
 2. Update `memory.json`: sessions count, moods, arcs, relationships, jokes, lessons, record (settle pending picks with real results), comp standings, watchlist.
 3. Update `feeds/<room>.json` (keep the same shape: about 12 to 16 chatter lines, the watch list, the card, notes, comp, record and next), bump `session`, and run `python3 crew/build_feeds.py`.
-4. Update `den.json` and `feeds/breakroom.json` with the day's break-room and night-shift scenes.
+4. Rewrite Kiko's `feeds/lobby.json`. Update `den.json` and `feeds/breakroom.json` with the day's break-room and night-shift scenes.
 5. Commit and push to `claude/project-thread-sg57s8`. The site picks up the new feeds within about 5 minutes.

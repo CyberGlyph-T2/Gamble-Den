@@ -1,0 +1,69 @@
+{
+ "room": "lobby",
+ "session": 1,
+ "title": "Kiko's pink notebook · Sat 5 Dec",
+ "when": "Sat 5 Dec 2026",
+ "speakers": [
+  {
+   "id": "kiko",
+   "name": "Kiko",
+   "role": "Bar and front desk",
+   "color": "#ff7ab6"
+  }
+ ],
+ "headline": "Everything I overheard today, babe. Pink sticky notes for the important bits. 💗",
+ "watch": [
+  {
+   "game": "💗 NFL room: their first card is upstairs",
+   "lesson": "Three picks, one on hold. Rémy's favourite is the Saints under, which he says hurts him. Priya ran it because Rémy's not allowed near Saints games."
+  },
+  {
+   "game": "💗 NBA room: small card, on purpose",
+   "lesson": "One live (Wemby over points, only at 29.5 or lower). One waiting on news: Hawks +1.5 only if Embiid or LeBron sits."
+  },
+  {
+   "game": "👀 Gossip",
+   "lesson": "Priya invited Theo to pull up a chair after hours. Nobody's seen her do that before. Earl and Aaliyah bonded at 3am over her knee."
+  },
+  {
+   "game": "⚠️ Keep an eye on",
+   "lesson": "Brett's 28-3 mug keeps landing on Rémy's desk. Danny nearly said 'lock' twice. Theo filmed the brisket."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "kiko",
+   "text": "Overheard at the NFL desk: Rémy and Priya agreed on something (the Saints' fourth downs). I've put a heart sticker on the calendar."
+  },
+  {
+   "who": "kiko",
+   "text": "Brett conceded a point to Rémy. Priya logged it in her bad-takes doc. Brett is NOT happy it's written down."
+  },
+  {
+   "who": "kiko",
+   "text": "Earl's up at 3am for the US injury reports. He's praying for Rudolph's ankles. Not on the pick, babe, the ankles."
+  },
+  {
+   "who": "kiko",
+   "text": "NBA room: Zara's running a lolly book on the tipping comp. Danny's 5-to-1 to come last. I'm taking that bet in Freddos."
+  },
+  {
+   "who": "kiko",
+   "text": "Gunnar told the room to look at the under in his own Wolves game. 'I'm loyal, not stupid.' I'm putting it on a T-shirt."
+  },
+  {
+   "who": "kiko",
+   "text": "Things to watch before Monday: Shough, Jacobs, Watson, Caleb, Loveland, and the Texans' pass rushers. Earl brings the final word on Saturday night."
+  },
+  {
+   "who": "kiko",
+   "text": "Gave Theo's Jordan 4s a 7. He's still upset. Pink drinks fix everything."
+  }
+ ],
+ "card": [],
+ "directorNote": "",
+ "bossNote": "",
+ "comp": [],
+ "record": "",
+ "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗"
+}

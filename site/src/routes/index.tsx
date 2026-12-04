@@ -360,7 +360,8 @@ function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
   const tabs: Array<"chat" | "card" | "comp"> = cardOnly
     ? ["card"]
     : (["chat", "card", "comp"] as const).filter((t) => t === "chat" || (t === "card" ? feed.card.length : feed.comp.length) > 0);
-  const roomLabel = feed.room === "breakroom" ? "Break room log" : "Room feed";
+  const roomLabel =
+    feed.room === "breakroom" ? "Break room log" : feed.room === "lobby" ? "Kiko's pink notebook" : "Room feed";
   return (
     <section className="den-feed" aria-label="Room feed">
       <div className="den-feed-head">
@@ -391,7 +392,7 @@ function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
       {tab === "chat" && (
         <>
           <div className="den-feed-watch">
-            <div className="den-feed-sub">{feed.room === "breakroom" ? "Who stepped out" : "Watch party"}</div>
+            <div className="den-feed-sub">{feed.room === "breakroom" ? "Who stepped out" : feed.room === "lobby" ? "Sticky notes for Cap" : "Watch party"}</div>
             {feed.watch.map((w) => (
               <div key={w.game} className="den-feed-watch-row">
                 <b>{w.game}</b>
