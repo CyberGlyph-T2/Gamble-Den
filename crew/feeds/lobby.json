@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 3,
+ "session": 4,
  "title": "Kiko's pink notebook · Sat 5 Dec",
- "when": "Sat 5 Dec, 4:00am",
+ "when": "Sat 5 Dec 2026, 6:00am",
  "speakers": [
   {
    "id": "kiko",
@@ -73,19 +73,15 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Cap, there's a new desk beside my bar. Grace. HR. Green pens and a bowl of lollies."
+   "text": "6am, Cap. Sun's up. Priya's in with a coffee the size of her head."
   },
   {
    "who": "kiko",
-   "text": "Tank walked past it twice and didn't take a lolly either time. Guilty conscience, I reckon."
+   "text": "Everyone's got a little memory page now, a diary about their colleagues. Tank's says Grace scares him. I didn't write that, he did. Well. It's on file."
   },
   {
    "who": "kiko",
-   "text": "NBA room had a little tiff over the new slate checker. Matej took the hint, Aaliyah didn't. That's not a fight, that's a bet. Good energy."
-  },
-  {
-   "who": "kiko",
-   "text": "Sanna's birthday is tomorrow. I've ordered the cinnamon buns. Grace says she's running it, so I'm 'helping'."
+   "text": "Cinnamon buns are ordered for Sanna tomorrow. Grace has made a seating plan. A seating plan, Cap."
   }
  ],
  "card": [],
@@ -94,6 +90,6 @@
  "comp": [],
  "record": "",
  "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗",
- "postedAt": "2026-12-04T17:02:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-04T19:00:00Z",
+ "dripMinutes": 20
 }

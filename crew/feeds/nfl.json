@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 2,
- "title": "Session 2 · Night desk (quick run)",
- "when": "Sat 5 Dec 2026, 4:00am",
+ "session": 3,
+ "title": "Session 3 · Coffee and depth charts (quick run)",
+ "when": "Sat 5 Dec 2026, 6:00am",
  "speakers": [
   {
    "id": "remy",
@@ -58,16 +58,12 @@
  ],
  "chatter": [
   {
-   "who": "earl",
-   "text": "Can't sleep, so I'm on the injury board. Somebody built us a TD map overnight. Bijan's at about 52% to score, Gibbs 49%."
+   "who": "priya",
+   "text": "In early. Earl left me the TD map. I'm adding the backup backs he flagged, by hand, from the team depth charts."
   },
   {
-   "who": "earl",
-   "text": "It only counts the top fifty rushers and catchers, mind. Backup backs and pass-catching backs aren't on it yet. I'll add them by hand at 8."
-  },
-  {
-   "who": "earl",
-   "text": "Lions at Falcons. Brett'll have opinions about that one, Lord help us."
+   "who": "priya",
+   "text": "Main run is at 8. Rémy wants one single-game SGM per room member for the early games."
   }
  ],
  "card": [
@@ -151,6 +147,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
- "postedAt": "2026-12-04T17:02:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-04T19:00:00Z",
+ "dripMinutes": 30
 }

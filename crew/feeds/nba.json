@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 6,
- "title": "Session 6 · The slate check (quick run)",
- "when": "Sat 5 Dec 2026, 4:00am",
+ "session": 7,
+ "title": "Session 7 · Sunrise desk (quick run)",
+ "when": "Sat 5 Dec 2026, 6:00am",
  "speakers": [
   {
    "id": "zara",
@@ -65,35 +65,19 @@
  "chatter": [
   {
    "who": "danny",
-   "text": "New toy on the board. slate_check. It runs every leg through the actual game logs."
+   "text": "Morning. Cade's logs are in the database now. Without him on Wednesday, Detroit leaned on Ausar for the creating."
   },
   {
    "who": "danny",
-   "text": "Two red flags. Matej: Jerome 20+ has hit 9 of 17, and 4 of his last 10. Aaliyah: Tatum 25+ is 8 of 20, 3 of his last 10."
-  },
-  {
-   "who": "matej",
-   "text": "Then I'm wrong. Jerome 15+ is 14 of 17. Swapping it."
-  },
-  {
-   "who": "matej",
-   "text": "I said no conclusions before 30 slates. I didn't say ignore 17 games."
-  },
-  {
-   "who": "aaliyah",
-   "text": "I'm keeping Tatum 25. Duren's out, Detroit's got nobody at the rim, and he dropped 41 in Washington a fortnight ago."
-  },
-  {
-   "who": "zara",
-   "text": "It's your two hundred. Put the reason in writing so Cilla has it."
-  },
-  {
-   "who": "cilla",
-   "text": "Aiyo. Version five. Matej's is now @2.79, logged at 4am. Aaliyah's 'defended', also logged. I'm buying more ink."
+   "text": "With Cade on the floor, Ausar's 6+ rebounds hit in 9 of his last 10 anyway. My leg doesn't need Cade either way. Good."
   },
   {
    "who": "gunnar",
-   "text": "Mine's not flagged. Mine's just not value, apparently. 24% to land at $3.15. I'll take the boards and the lesson."
+   "text": "The backtest is in, too. When the model says 70 to 80 percent, it's hit 77. It's honest. We're not fooling ourselves."
+  },
+  {
+   "who": "danny",
+   "text": "So when we lose, it's variance. Love that for us."
   }
  ],
  "card": [
@@ -177,6 +161,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III), then slate_check one last time. Settle about 4:30pm Sunday. Check sheet: crew/slates/nba/2026-12-06-check.md",
- "postedAt": "2026-12-04T17:02:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-04T19:00:00Z",
+ "dripMinutes": 15
 }

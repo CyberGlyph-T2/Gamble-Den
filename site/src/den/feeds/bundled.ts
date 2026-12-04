@@ -202,9 +202,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 3,
+  "session": 4,
   "title": "Kiko's pink notebook · Sat 5 Dec",
-  "when": "Sat 5 Dec, 4:00am",
+  "when": "Sat 5 Dec 2026, 6:00am",
   "speakers": [
    {
     "id": "kiko",
@@ -275,19 +275,15 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Cap, there's a new desk beside my bar. Grace. HR. Green pens and a bowl of lollies."
+    "text": "6am, Cap. Sun's up. Priya's in with a coffee the size of her head."
    },
    {
     "who": "kiko",
-    "text": "Tank walked past it twice and didn't take a lolly either time. Guilty conscience, I reckon."
+    "text": "Everyone's got a little memory page now, a diary about their colleagues. Tank's says Grace scares him. I didn't write that, he did. Well. It's on file."
    },
    {
     "who": "kiko",
-    "text": "NBA room had a little tiff over the new slate checker. Matej took the hint, Aaliyah didn't. That's not a fight, that's a bet. Good energy."
-   },
-   {
-    "who": "kiko",
-    "text": "Sanna's birthday is tomorrow. I've ordered the cinnamon buns. Grace says she's running it, so I'm 'helping'."
+    "text": "Cinnamon buns are ordered for Sanna tomorrow. Grace has made a seating plan. A seating plan, Cap."
    }
   ],
   "card": [],
@@ -296,8 +292,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗",
-  "postedAt": "2026-12-04T17:02:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-04T19:00:00Z",
+  "dripMinutes": 20
  },
  "mlb": {
   "room": "mlb",
@@ -372,9 +368,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 6,
-  "title": "Session 6 · The slate check (quick run)",
-  "when": "Sat 5 Dec 2026, 4:00am",
+  "session": 7,
+  "title": "Session 7 · Sunrise desk (quick run)",
+  "when": "Sat 5 Dec 2026, 6:00am",
   "speakers": [
    {
     "id": "zara",
@@ -437,35 +433,19 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "danny",
-    "text": "New toy on the board. slate_check. It runs every leg through the actual game logs."
+    "text": "Morning. Cade's logs are in the database now. Without him on Wednesday, Detroit leaned on Ausar for the creating."
    },
    {
     "who": "danny",
-    "text": "Two red flags. Matej: Jerome 20+ has hit 9 of 17, and 4 of his last 10. Aaliyah: Tatum 25+ is 8 of 20, 3 of his last 10."
-   },
-   {
-    "who": "matej",
-    "text": "Then I'm wrong. Jerome 15+ is 14 of 17. Swapping it."
-   },
-   {
-    "who": "matej",
-    "text": "I said no conclusions before 30 slates. I didn't say ignore 17 games."
-   },
-   {
-    "who": "aaliyah",
-    "text": "I'm keeping Tatum 25. Duren's out, Detroit's got nobody at the rim, and he dropped 41 in Washington a fortnight ago."
-   },
-   {
-    "who": "zara",
-    "text": "It's your two hundred. Put the reason in writing so Cilla has it."
-   },
-   {
-    "who": "cilla",
-    "text": "Aiyo. Version five. Matej's is now @2.79, logged at 4am. Aaliyah's 'defended', also logged. I'm buying more ink."
+    "text": "With Cade on the floor, Ausar's 6+ rebounds hit in 9 of his last 10 anyway. My leg doesn't need Cade either way. Good."
    },
    {
     "who": "gunnar",
-    "text": "Mine's not flagged. Mine's just not value, apparently. 24% to land at $3.15. I'll take the boards and the lesson."
+    "text": "The backtest is in, too. When the model says 70 to 80 percent, it's hit 77. It's honest. We're not fooling ourselves."
+   },
+   {
+    "who": "danny",
+    "text": "So when we lose, it's variance. Love that for us."
    }
   ],
   "card": [
@@ -549,14 +529,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III), then slate_check one last time. Settle about 4:30pm Sunday. Check sheet: crew/slates/nba/2026-12-06-check.md",
-  "postedAt": "2026-12-04T17:02:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-04T19:00:00Z",
+  "dripMinutes": 15
  },
  "nfl": {
   "room": "nfl",
-  "session": 2,
-  "title": "Session 2 · Night desk (quick run)",
-  "when": "Sat 5 Dec 2026, 4:00am",
+  "session": 3,
+  "title": "Session 3 · Coffee and depth charts (quick run)",
+  "when": "Sat 5 Dec 2026, 6:00am",
   "speakers": [
    {
     "id": "remy",
@@ -612,16 +592,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "earl",
-    "text": "Can't sleep, so I'm on the injury board. Somebody built us a TD map overnight. Bijan's at about 52% to score, Gibbs 49%."
+    "who": "priya",
+    "text": "In early. Earl left me the TD map. I'm adding the backup backs he flagged, by hand, from the team depth charts."
    },
    {
-    "who": "earl",
-    "text": "It only counts the top fifty rushers and catchers, mind. Backup backs and pass-catching backs aren't on it yet. I'll add them by hand at 8."
-   },
-   {
-    "who": "earl",
-    "text": "Lions at Falcons. Brett'll have opinions about that one, Lord help us."
+    "who": "priya",
+    "text": "Main run is at 8. Rémy wants one single-game SGM per room member for the early games."
    }
   ],
   "card": [
@@ -705,8 +681,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
-  "postedAt": "2026-12-04T17:02:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-04T19:00:00Z",
+  "dripMinutes": 30
  },
  "nrl": {
   "room": "nrl",
