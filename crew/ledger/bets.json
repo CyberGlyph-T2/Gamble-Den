@@ -298,9 +298,9 @@
  ],
  "bankroll_rules": {
   "start": 1000,
-  "max_stake": "10% of current balance per bet",
-  "no_chasing": "No raising stakes after a loss to win it back. Cilla flags it and it goes in the review",
-  "bust": "A busted bankroll stays busted. That's a real result, not a quiet reset. Cap decides on any top-up",
-  "pending": "Money staked on pending bets is held out of the balance"
+  "stakes": "Full autonomy (Cap): each analyst bets their pretend $1,000 however they want. No max stake, no sizing rules. Results decide jobs and promotions",
+  "bust": "A busted bankroll stays busted. That's a real result. Cap decides on any top-up",
+  "pending": "Money staked on pending bets is held out of the balance",
+  "tracked": "Cilla still records stake size and stake changes after losses, so Cap can see each analyst's money management in the numbers"
  }
 }
