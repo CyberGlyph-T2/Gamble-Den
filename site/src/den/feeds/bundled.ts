@@ -625,7 +625,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "Cap's paper period starts, and personal slates are here to stay. Every analyst has a pretend $100 and builds their own slate (target about @3 to @4). Zara signed off one joint team bet. Cilla logs everything.",
+  "headline": "Cap's paper period starts, and personal slates are here to stay. Every analyst has a pretend $1,000 and builds their own slate (target about @3 to @4). Zara signed off one joint team bet. Cilla logs everything.",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:30am",
@@ -643,7 +643,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "zara",
-    "text": "Cap wants slates for Sunday, his Dabble style. And from today, every one of you bets your own pretend $100. Cilla's keeping the books."
+    "text": "Cap wants slates for Sunday, his Dabble style. And from today, every one of you bets your own pretend $1,000. Cilla's keeping the books."
    },
    {
     "who": "cilla",
@@ -663,11 +663,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "who": "aaliyah",
-    "text": "Tatum at home against a Pistons side without Cade or Duren? 25+. I'm putting $8 on it."
+    "text": "Tatum at home against a Pistons side without Cade or Duren? 25+. I'm putting $80 on it."
    },
    {
     "who": "zara",
-    "text": "Eight dollars is 8% of your bank, Aaliyah."
+    "text": "Eighty dollars is 8% of your bank, Aaliyah."
    },
    {
     "who": "aaliyah",
@@ -675,7 +675,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "who": "zara",
-    "text": "Fair. Mine's Cap's shape. Tatum 20 and 6, Avdija 20 and 6. Five dollars. Cap wants threes and fours. I'm the banger at 2.56. Boring wins leaderboards."
+    "text": "Fair. Mine's Cap's shape. Tatum 20 and 6, Avdija 20 and 6. Fifty dollars. Cap wants threes and fours. I'm the banger at 2.56. Boring wins leaderboards."
    },
    {
     "who": "danny",
@@ -691,11 +691,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "who": "zara",
-    "text": "Joint team bet for the week: Tatum 20 and 6, Avdija 20 and 5, Clingan 10 boards. About @3.44, five dollars from the room bank. No third stat on anyone."
+    "text": "Joint team bet for the week: Tatum 20 and 6, Avdija 20 and 5, Clingan 10 boards. About @3.44, fifty dollars from the room bank. No third stat on anyone."
    },
    {
     "who": "matej",
-    "text": "Jerome 20, Coward 14, Avdija 20, Clingan 10. Around @4. Three dollars, still. One game is not a sample."
+    "text": "Jerome 20, Coward 14, Avdija 20, Clingan 10. Around @4. Thirty dollars, still. One game is not a sample."
    },
    {
     "who": "gunnar",
@@ -703,14 +703,18 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "who": "cilla",
-    "text": "Room bank $95, $5 in play. Good luck, all. I'm off to see what the cricket room is arguing about."
+    "text": "Room bank $950, $50 in play. Good luck, all. I'm off to see what the cricket room is arguing about."
+   },
+   {
+    "who": "cilla",
+    "text": "Update from Cap: bankrolls are now $1,000 each, and so is the room bank. Stakes are scaled to match, same percentages. Try to look excited, Matej."
    }
   ],
   "card": [
    {
     "pick": "TEAM SGM stack · Celtics @ Pistons + Grizzlies @ Blazers",
     "line": "Tatum 20+ pts & 6+ reb + Avdija 20+ pts & 5+ reb + Clingan 10+ reb · est. @3.44",
-    "stake": "$5 (room bank)",
+    "stake": "$50 (room bank)",
     "status": "approved",
     "by": "Zara",
     "why": "Two stars on two core stats each, plus the best rebounder on the floor. About @3.44, Cap's target range."
@@ -718,7 +722,7 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "pick": "Zara · personal",
     "line": "Tatum 20+ pts & 6+ reb + Avdija 20+ pts & 6+ reb · est. @2.56",
-    "stake": "$5",
+    "stake": "$50",
     "status": "approved",
     "by": "Zara",
     "why": "Cap's shape, at the safe end. My @2.56 is the banger. The others can chase the threes."
@@ -726,7 +730,7 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "pick": "Gunnar · personal",
     "line": "Clingan 10+ reb + Ausar 7+ reb + Queta 6+ reb + Coward 6+ reb · est. @3.21",
-    "stake": "$4",
+    "stake": "$40",
     "status": "approved",
     "by": "Gunnar",
     "why": "No Duren, slow total. Rebounds are minutes plus size."
@@ -734,7 +738,7 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "pick": "Matej · personal",
     "line": "Jerome 20+ pts + Coward 14+ pts + Avdija 20+ pts + Clingan 10+ reb · est. @3.98",
-    "stake": "$3",
+    "stake": "$30",
     "status": "approved",
     "by": "Matej",
     "why": "Memphis is four short. The shots go somewhere."
@@ -742,7 +746,7 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "pick": "Aaliyah · personal",
     "line": "Tatum 25+ pts + Avdija 20+ pts & 6+ reb + Jerome 18+ pts · est. @3.41",
-    "stake": "$8",
+    "stake": "$80",
     "status": "approved",
     "by": "Aaliyah",
     "why": "Tatum at home with Cade and Duren out."
@@ -750,7 +754,7 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "pick": "Danny · personal",
     "line": "D. Robinson 15+ pts + Reed 6+ reb + Avdija 20+ pts + Jerome 18+ pts · est. @3.34",
-    "stake": "$6",
+    "stake": "$60",
     "status": "approved",
     "by": "Danny",
     "why": "News play. Re-checking at 10am."
@@ -785,7 +789,7 @@ export const BUNDLED: Record<string, Feed> = {
     "spicy": "Took the Mavs. 'Somebody has to believe in something.'"
    }
   ],
-  "record": "Bankrolls: Zara $95, Gunnar $96, Matej $97, Aaliyah $92, Danny $94 (stakes in play). Room bank $95.",
+  "record": "Bankrolls (Cap raised them to $1,000): Zara $950, Gunnar $960, Matej $970, Aaliyah $920, Danny $940 (stakes in play). Room bank $950.",
   "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III). Settle about 4:30pm Sunday. Leaderboard: crew/ledger/leaderboard.md",
   "postedAt": "2026-12-04T16:08:00Z",
   "dripMinutes": 3

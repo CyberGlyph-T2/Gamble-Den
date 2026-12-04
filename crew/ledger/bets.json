@@ -1,5 +1,5 @@
 {
- "about": "Cilla's ledger. Every bet, every analyst, every room. Cap's paper period: no real money. Each analyst has a pretend $100 bankroll and bets it as if it were real (their own stakes). Each room's joint team bets use a separate $100 room bank. Logged BEFORE the start or it doesn't count. Settled from real box scores. ledger.py builds leaderboard.md.",
+ "about": "Cilla's ledger. Every bet, every analyst, every room. Cap's paper period: no real money. Each analyst has a pretend $1,000 bankroll and bets it as if it were real (their own stakes). Each room's joint team bets use a separate $1,000 room bank. Logged BEFORE the start or it doesn't count. Settled from real box scores. ledger.py builds leaderboard.md.",
  "bets": [
   {
    "id": "NBA-20261206-zara",
@@ -46,7 +46,7 @@
    "est_price": 2.56,
    "status": "pending",
    "real_money": false,
-   "stake": 5,
+   "stake": 50,
    "returned": null
   },
   {
@@ -94,7 +94,7 @@
    "est_price": 3.21,
    "status": "pending",
    "real_money": false,
-   "stake": 4,
+   "stake": 40,
    "returned": null
   },
   {
@@ -141,7 +141,7 @@
    "est_price": 3.98,
    "status": "pending",
    "real_money": false,
-   "stake": 3,
+   "stake": 30,
    "returned": null
   },
   {
@@ -189,7 +189,7 @@
    "est_price": 3.41,
    "status": "pending",
    "real_money": false,
-   "stake": 8,
+   "stake": 80,
    "returned": null
   },
   {
@@ -237,7 +237,7 @@
    "est_price": 3.34,
    "status": "pending",
    "real_money": false,
-   "stake": 6,
+   "stake": 60,
    "returned": null
   },
   {
@@ -292,12 +292,12 @@
    "est_price": 3.44,
    "status": "pending",
    "real_money": false,
-   "stake": 5,
+   "stake": 50,
    "returned": null
   }
  ],
  "bankroll_rules": {
-  "start": 100,
+  "start": 1000,
   "max_stake": "10% of current balance per bet",
   "no_chasing": "No raising stakes after a loss to win it back. Cilla flags it and it goes in the review",
   "bust": "A busted bankroll stays busted. That's a real result, not a quiet reset. Cap decides on any top-up",
