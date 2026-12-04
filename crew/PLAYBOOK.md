@@ -276,3 +276,10 @@ Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her
 - Comps: Thursday quiz teams come from `python3 crew/comps/community.py draw <date>` (fair, mixed rooms). Log results with `quiz`, and log FIFA/2K games with `match`. COMMUNITY.md is the table. Month-end: `python3 crew/ledger/aotm.py <YYYY-MM>` scores Analyst of the Month, and Tash announces it. Praise goes in reports as `PRAISE -> room.name` so it counts.
 - More tools: `crew/nhl/leaders.py` (NHL prop map: anytime goal, points, SOG), `crew/soccer/leaders.py <league>` (scorer map), `crew/backtest.py <room>` (weekly: is the pricing model honest?), `crew/me_files.py` (gives any new hire a `_me.md`).
 - NFL: before any slate, run `python3 crew/nfl/td_map.py` with fresh ESPN leader rows and build single-game SGMs from the map's main scorers.
+
+## NBA daily slates (Cap, 5 Dec: "the NBA is on daily, I'd like them daily")
+- **Every NBA game day gets slates**: one room team bet plus a personal slate from each analyst (Zara, Gunnar, Matej, Aaliyah, Danny), built on that day's games ("the daily spread").
+- **When:** build at the **7pm main run the night before** (US games tip roughly 10am to 2pm Sydney). The **8am run re-checks injuries** and runs `slate_check.py`, and any swap is logged as a new version before the first tip. **Settle at the next 7pm run** with `ledger/settle.py`, then each analyst writes a line in their lessons file.
+- Get the day's games from ESPN's NBA schedule. Pull fresh game logs for every player on a slate (`stats_import.py`), then run `nba/stars.py` and `slate_check.py`.
+- Stakes are each analyst's call (full autonomy), from their own $1,000 bankroll. Bust stays bust. If a bankroll gets thin, that's a lesson, not a top-up.
+- Files: `slates/nba/<date>.md`, bets `NBA-<YYYYMMDD>-<who>`. Pre-game only. Research, not guarantees. Gambling Help Online 1800 858 858.
