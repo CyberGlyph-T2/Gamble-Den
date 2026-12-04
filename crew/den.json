@@ -374,6 +374,27 @@
    "age": 29,
    "retires_in": 2064,
    "note": "Afternoon tea with scones (jam first, apparently) and a Middlesex flag"
+  },
+  {
+   "who": "nrl.mo",
+   "date": "07-21",
+   "age": 41,
+   "retires_in": 2052,
+   "note": "Lebanese sweets from Lakemba, and the ref's whistle gets confiscated for the day"
+  },
+  {
+   "who": "nhl.sanna",
+   "date": "12-06",
+   "age": 40,
+   "retires_in": 2052,
+   "note": "TOMORROW (6 Dec 2026), turning 41, two days after being hired. Finnish korvapuusti (cinnamon buns) and a sauna joke. Kiko is panic-planning"
+  },
+  {
+   "who": "cricket.thandi",
+   "date": "07-11",
+   "age": 31,
+   "retires_in": 2062,
+   "note": "Bunny chow, and the Proteas anthem"
   }
  ],
  "birthday_rules": [
@@ -440,7 +461,10 @@
    "cricket.marlon": "Director",
    "cricket.rahul": "Deputy Director",
    "cricket.fatima": "Analyst",
-   "cricket.immy": "Analyst"
+   "cricket.immy": "Analyst",
+   "nrl.mo": "Analyst",
+   "nhl.sanna": "Analyst",
+   "cricket.thandi": "Analyst"
   },
   "ambitions": {
    "nfl.theo": "Senior Analyst by March",
@@ -495,7 +519,10 @@
    "cricket.marlon": 8,
    "cricket.rahul": 8,
    "cricket.fatima": 8,
-   "cricket.immy": 9
+   "cricket.immy": 9,
+   "nrl.mo": 8,
+   "nhl.sanna": 8,
+   "cricket.thandi": 8
   }
  },
  "transfers": {
