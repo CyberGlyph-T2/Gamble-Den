@@ -34,14 +34,14 @@ dep={}
 for w,r in rows.items():
     d=dep.setdefault(r['room'],dict(staked=0.0,ret=0.0,won=0,lost=0,odds=[],n=0))
     d['staked']+=r['staked']; d['ret']+=r['ret']; d['won']+=r['won']; d['lost']+=r['lost']; d['odds']+=r['odds']; d['n']+=r['n']
-out+=["","## Departments (room bank + all analysts combined)","","| # | Room | Bets | Won-Lost | Hit % | Break-even % | P/L | ROI |","|---|---|---|---|---|---|---|---|"]
-act=sorted([k for k in dep if dep[k]['n']],key=lambda k:-(dep[k]['ret']-dep[k]['staked']))
+out+=["","## Departments (room bank + all analysts combined)","","Only rooms whose sport is in season are ranked (Cap: 'make it fair'). Ranked by **ROI**, not raw dollars, so busy and quiet rooms compare fairly.","","| # | Room | Bets | Won-Lost | Hit % | Break-even % | P/L | ROI |","|---|---|---|---|---|---|---|---|"]
+act=sorted([k for k in dep if dep[k]['n']],key=lambda k:-((dep[k]['ret']-dep[k]['staked'])/dep[k]['staked'] if dep[k]['staked'] else 0))
 for i,k in enumerate(act,1):
     d=dep[k]; st=d['won']+d['lost']; pl=d['ret']-d['staked']
     be=f"{100*sum(1/o for o in d['odds'])/len(d['odds']):.0f}%" if d['odds'] else "-"
     out.append(f"| {i} | {k.upper()} | {d['n']} | {d['won']}-{d['lost']} | {(100*d['won']/st if st else 0):.0f}% | {be} | {'+' if pl>=0 else '-'}${abs(pl):.2f} | {(100*pl/d['staked'] if d['staked'] else 0):+.0f}% |")
 for k in ROOMS:
-    if k not in act: out.append(f"| - | {k.upper()} | inactive (no bets yet / off-season) | | | | | |")
+    if k not in act: out.append(f"| - | {k.upper()} | not ranked: off-season or no bets yet | | | | | |")
 out+=["","Cap checks this table. The directors of lagging rooms should be ready to explain what's going on."]
 open(os.path.join(H,'leaderboard.md'),'w').write("\n".join(out)+"\n")
 print("\n".join(out))

@@ -15,17 +15,19 @@ Break-even % is the hit rate you need at your average price (the average of 1/od
 
 ## Departments (room bank + all analysts combined)
 
+Only rooms whose sport is in season are ranked (Cap: 'make it fair'). Ranked by **ROI**, not raw dollars, so busy and quiet rooms compare fairly.
+
 | # | Room | Bets | Won-Lost | Hit % | Break-even % | P/L | ROI |
 |---|---|---|---|---|---|---|---|
 | 1 | NBA | 6 | 0-0 | 0% | - | +$0.00 | +0% |
-| - | NFL | inactive (no bets yet / off-season) | | | | | |
-| - | TENNIS | inactive (no bets yet / off-season) | | | | | |
-| - | NRL | inactive (no bets yet / off-season) | | | | | |
-| - | MLB | inactive (no bets yet / off-season) | | | | | |
-| - | NHL | inactive (no bets yet / off-season) | | | | | |
-| - | CRICKET | inactive (no bets yet / off-season) | | | | | |
-| - | RACING | inactive (no bets yet / off-season) | | | | | |
-| - | UFC | inactive (no bets yet / off-season) | | | | | |
-| - | SOCCER | inactive (no bets yet / off-season) | | | | | |
+| - | NFL | not ranked: off-season or no bets yet | | | | | |
+| - | TENNIS | not ranked: off-season or no bets yet | | | | | |
+| - | NRL | not ranked: off-season or no bets yet | | | | | |
+| - | MLB | not ranked: off-season or no bets yet | | | | | |
+| - | NHL | not ranked: off-season or no bets yet | | | | | |
+| - | CRICKET | not ranked: off-season or no bets yet | | | | | |
+| - | RACING | not ranked: off-season or no bets yet | | | | | |
+| - | UFC | not ranked: off-season or no bets yet | | | | | |
+| - | SOCCER | not ranked: off-season or no bets yet | | | | | |
 
 Cap checks this table. The directors of lagging rooms should be ready to explain what's going on.
