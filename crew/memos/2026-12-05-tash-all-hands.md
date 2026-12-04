@@ -49,3 +49,11 @@ Now get back to work. Theo, phone down.
 - **Danny:** ...So "lock" isn't a fireable offence, right?
 - **Tash:** It's a dollar in the jar. Keep going and we'll talk.
 - **Earl:** (quietly, to Theo) Do it right and you've got nothing to fear, young man.
+- **Zara:** Good. I've fired people before. I'd rather promote them. Danny, that was a joke. Mostly.
+- **Priya:** (goes quiet, opens her spreadsheet, adds a column called "process score")
+- **Theo:** (later, to Earl, phone actually in his pocket) Be honest. Am I the one they're talking about?
+- **Earl:** Not if you check the injury report before you post, son.
+- **Gunnar:** Oh, that's different. (Then he stays an extra hour redrawing his Clippers rotation chart.)
+- **Aaliyah:** Pressure's a privilege. I've played for coaches who cut people on a Tuesday.
+- **Matej:** Fair system. Finally, someone measures the right thing.
+- **Rémy:** Nobody in my room gets fired, bébés, because nobody in my room is lazy. Right? RIGHT?
