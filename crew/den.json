@@ -346,6 +346,34 @@
    "age": 63,
    "retires_in": 2030,
    "note": "Greek Orthodox. Spanakopita and a Cubs cake, which Jake 'accidentally' drops. Retires 23 Feb 2030 (his 67th)"
+  },
+  {
+   "who": "cricket.marlon",
+   "date": "05-23",
+   "age": 47,
+   "retires_in": 2046,
+   "note": "Bajan flying fish and cou-cou. The cake is shaped like a pitch, and he checks it for cracks"
+  },
+  {
+   "who": "cricket.rahul",
+   "date": "11-08",
+   "age": 52,
+   "retires_in": 2041,
+   "note": "Dal baati and a Rajasthan Royals pink cake"
+  },
+  {
+   "who": "cricket.fatima",
+   "date": "02-17",
+   "age": 38,
+   "retires_in": 2055,
+   "note": "Biryani, and a dew-point forecast for the party"
+  },
+  {
+   "who": "cricket.immy",
+   "date": "04-10",
+   "age": 29,
+   "retires_in": 2064,
+   "note": "Afternoon tea with scones (jam first, apparently) and a Middlesex flag"
   }
  ],
  "birthday_rules": [
@@ -408,7 +436,11 @@
    "nhl.matty": "Director",
    "nhl.marc": "Deputy Director",
    "nhl.darnell": "Analyst",
-   "nhl.kayla": "Analyst"
+   "nhl.kayla": "Analyst",
+   "cricket.marlon": "Director",
+   "cricket.rahul": "Deputy Director",
+   "cricket.fatima": "Analyst",
+   "cricket.immy": "Analyst"
   },
   "ambitions": {
    "nfl.theo": "Senior Analyst by March",
@@ -459,7 +491,11 @@
    "nhl.matty": 8,
    "nhl.marc": 8,
    "nhl.darnell": 8,
-   "nhl.kayla": 9
+   "nhl.kayla": 9,
+   "cricket.marlon": 8,
+   "cricket.rahul": 8,
+   "cricket.fatima": 8,
+   "cricket.immy": 9
   }
  },
  "transfers": {

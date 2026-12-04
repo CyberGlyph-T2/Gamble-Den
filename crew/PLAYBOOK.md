@@ -52,6 +52,12 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Story hook: a 22-year-old running a room with a 54-year-old deputy. Marc handles the people side and quietly coaches Matty on leading.
 - Sources: NHL.com (scores, game logs, injuries), Daily Faceoff (starting goalies, lines), Natural Stat Trick and MoneyPuck (xG, free), and free odds pages.
 
+## Cricket room (in season: Australian summer)
+- Crew: Marlon Clarke (47, director, ex-Kensington Oval and Sydney curator: pitches and conditions, West Indies), Rahul Menon (52, deputy, ex-Ranji player and IPL analysis lead: T20/ODI matchups, venues, phases; runs the process, Rajasthan Royals), Dr Fatima Qureshi (38, ball-by-ball model, first-innings totals, toss and dew, Pakistan), Immy Blackwood (29, bowler-versus-batter matchups, Middlesex). One desk is open. Profiles: project files `cricket-interviews/`.
+- **First session has not run yet:** the next main run should hold it (intros, a real recent match replayed through the scorecard and ball-by-ball, and the first card if there's a real fixture in the next day or two: Tests, BBL, internationals).
+- Rules: Marlon's pitch report first. Fatima's model number. Toss and dew check for night games (picks can be conditional on the toss, but pre-match only). Immy's matchup check. Rahul runs the process and the pre-mortem.
+- Sources: ESPNcricinfo (scorecards, ball-by-ball, pitch reports), cricket.com.au, BBL and ICC sites, BOM weather, and free odds pages.
+
 ## NFL weekly beats (Sydney time)
 | When | Session | What happens |
 |---|---|---|
