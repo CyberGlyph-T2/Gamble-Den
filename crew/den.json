@@ -430,6 +430,41 @@
    "age": 27,
    "retires_in": 2066,
    "note": "Sakura mochi. Kiko co-hosts"
+  },
+  {
+   "who": "ufc.ray",
+   "date": "03-30",
+   "age": 51,
+   "retires_in": 2042,
+   "note": "Carne asada and a trophy belt made of cake"
+  },
+  {
+   "who": "ufc.tank",
+   "date": "08-22",
+   "age": 58,
+   "retires_in": 2035,
+   "note": "A press conference-style roast. Tank does a staredown with the cake"
+  },
+  {
+   "who": "ufc.tav",
+   "date": "11-04",
+   "age": 38,
+   "retires_in": 2055,
+   "note": "Samoan umu feast, and the whole building learns a siva dance"
+  },
+  {
+   "who": "ufc.carla",
+   "date": "07-25",
+   "age": 29,
+   "retires_in": 2064,
+   "note": "Brazilian brigadeiros and an armbar demonstration (on a pillow)"
+  },
+  {
+   "who": "ufc.hannah",
+   "date": "09-09",
+   "age": 36,
+   "retires_in": 2057,
+   "note": "A weigh-in joke: the cake is 'on weight'"
   }
  ],
  "birthday_rules": [
@@ -504,7 +539,12 @@
    "racing.ahmed": "Deputy Director",
    "racing.anjali": "Analyst",
    "racing.lenny": "Analyst",
-   "racing.aiko": "Analyst"
+   "racing.aiko": "Analyst",
+   "ufc.ray": "Director",
+   "ufc.tank": "Deputy Director",
+   "ufc.tav": "Analyst",
+   "ufc.carla": "Analyst",
+   "ufc.hannah": "Analyst"
   },
   "ambitions": {
    "nfl.theo": "Senior Analyst by March",
@@ -570,7 +610,12 @@
    "racing.ahmed": 8,
    "racing.anjali": 8,
    "racing.lenny": 8,
-   "racing.aiko": 8
+   "racing.aiko": 8,
+   "ufc.ray": 9,
+   "ufc.tank": 9,
+   "ufc.tav": 9,
+   "ufc.carla": 9,
+   "ufc.hannah": 9
   }
  },
  "transfers": {
@@ -593,6 +638,7 @@
   "nrl.raine retires 9 Oct 2027. Tash shortlists her replacement in early Sept 2027, and Cap hires",
   "mlb.gus (Cody's mentor, part-time) retires 23 Feb 2030",
   "mlb.dale 2033",
-  "nfl.earl 2035"
+  "nfl.earl 2035",
+  "ufc.tank retires 22 Aug 2035"
  ]
 }

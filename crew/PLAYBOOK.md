@@ -65,6 +65,12 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Racing runs nearly every day in Australia, so this room is busy on weekend mornings and Friday nights.
 - Sources: Racing Australia and racenet free pages (fields, form, scratchings), Racing NSW and Racing Victoria stewards' reports, the GRV and GRNSW greyhound sites (fields, box draws), the BOM track weather, and free odds pages.
 
+## UFC room (a funny crew, fight weeks)
+- Crew: Ray Delgado (51, director, style matchups and game plans, signs off every bet), Tank Moloney (58, deputy and Cap's call: fighter psychology, staredowns, press conferences, morale; runs the room when Ray's out. His betting record is only okay, so Ray and Hannah check his calls), Tav Leaupepe (38, fight camps, injuries, short-notice fights), Carla Ferreira (29, grappling and submission props), Dr Hannah Okafor (36, Tash's pick: weight cuts and weigh-ins). Profiles: project files `ufc-interviews/`.
+- **First session has not run yet:** the next main run should hold it, looking at the next real UFC card (fight week, if it's this week).
+- Rules: Ray signs off every bet. Hannah's weigh-in check (no final pick before weigh-ins on fight cards). Tav's camp and injury check. Carla on method and submission props. Pre-fight only. This room is the funniest in the building, so keep it loud.
+- Sources: UFC.com (events, results, weigh-ins), ESPN MMA, Tapology and Sherdog (records), MMA Junkie and MMA Fighting news, and free odds pages.
+
 ## NFL weekly beats (Sydney time)
 | When | Session | What happens |
 |---|---|---|
