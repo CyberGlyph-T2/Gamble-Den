@@ -1,0 +1,89 @@
+{
+ "room": "breakroom",
+ "session": 1,
+ "title": "Break room and night shift",
+ "when": "Sat 5 Dec 2026",
+ "speakers": [
+  {
+   "id": "theo",
+   "name": "Theo · NFL",
+   "role": "",
+   "color": "#2ec4b6"
+  },
+  {
+   "id": "kiko",
+   "name": "Kiko · Bar",
+   "role": "",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "earl",
+   "name": "Earl · NFL",
+   "role": "",
+   "color": "#ffb52e"
+  },
+  {
+   "id": "aaliyah",
+   "name": "Aaliyah · NBA",
+   "role": "",
+   "color": "#f2c14e"
+  },
+  {
+   "id": "danny",
+   "name": "Danny · NBA",
+   "role": "",
+   "color": "#ff7a2e"
+  }
+ ],
+ "headline": "Every room always has someone working. One person per room on break at a time. Late-night solo workers visit other rooms.",
+ "watch": [
+  {
+   "game": "8:40pm · Theo (NFL) on break",
+   "lesson": "Kiko rates his Jordan 4s a 7. The Trainer Ratings board begins."
+  },
+  {
+   "game": "3:10am · Aaliyah (NBA) on break, Earl (NFL) on the early shift",
+   "lesson": "Twenty-five minutes on knee rehab and reading 'questionable' tags. Instant respect."
+  },
+  {
+   "game": "3:40am · Night-shift visit: Danny (NBA) in the NFL room",
+   "lesson": "Danny sets up Earl's news alerts for the injury reports. Two night-shift partners."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "theo",
+   "text": "Kiko. Rate my trainers."
+  },
+  {
+   "who": "kiko",
+   "text": "Seven. The laces are doing too much."
+  },
+  {
+   "who": "earl",
+   "text": "Young lady, you're loading that left knee wrong. Weight in the heel."
+  },
+  {
+   "who": "aaliyah",
+   "text": "Deadass. How'd you know?"
+  },
+  {
+   "who": "earl",
+   "text": "Bodies don't lie. You favour it on the first step."
+  },
+  {
+   "who": "danny",
+   "text": "Yo, Big Smoke. How'd you know Loveland was a doubtful before they listed it?"
+  },
+  {
+   "who": "earl",
+   "text": "Cart, not a walk-off. Knee, not ankle. Sit down, young man. Two of us is better than one at 4am."
+  }
+ ],
+ "card": [],
+ "directorNote": "",
+ "bossNote": "",
+ "comp": [],
+ "record": "",
+ "next": "Not yet met: Rémy and Gunnar (two coaches), Priya and Zara (two ex-pricing people), Brett and Zara (trouble)."
+}

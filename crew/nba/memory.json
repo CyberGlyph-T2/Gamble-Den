@@ -1,0 +1,58 @@
+{
+  "room": "nba",
+  "updated": "2026-12-05",
+  "sessions": 1,
+  "crew": {
+    "zara": {"name": "Zara Haddad", "job": "Director", "lane": "Pricing: our price vs theirs, stale Aussie lines in the Sydney morning window", "team": "Spurs, Sydney Kings (recused on Spurs sides)", "mood": "Sharp. Running a lolly book on the tipping comp.", "arc": "Learning to lead with Gunnar beside her. Sent back her own room's pick on day one."},
+    "gunnar": {"name": "Gunnar \"Gus\" Lindqvist", "job": "Deputy director + analyst", "lane": "Rotations, rest risk, schedule spots. Runs Spurs games for Zara.", "team": "Timberwolves (recused on Wolves sides)", "mood": "Hurting: Ant is out and the Wolves shoot 69.6% from the line.", "arc": "'Loyal, not stupid.' Bringing a Clippers scouting report."},
+    "matej": {"name": "Matej Kos", "job": "Analyst", "lane": "Lineups, on/off, pace", "team": "Lakers (reluctantly), Slovenia", "mood": "Dry. Conceded his Spurs -8.5 was a terrible bet.", "arc": "Thursday data hour. Aaliyah plans to rate his jump shot."},
+    "aaliyah": {"name": "Aaliyah Brooks", "job": "Analyst", "lane": "Player props, minutes, legs and fatigue", "team": "Warriors, Aces (recused on Warriors sides)", "mood": "Hyped. Wemby over approved.", "arc": "New friendship with Earl (NFL) over knee rehab and injury reads."},
+    "danny": {"name": "Danny Reyes", "job": "Analyst", "lane": "Breaking news, late scratches, minutes", "team": "Knicks, Yankees (recused on Knicks sides)", "mood": "Wired. Five phones. Nearly said 'lock'.", "arc": "Night-shift partnership with Earl in the NFL room. Tash's lock jar is watching him."}
+  },
+  "relationships": [
+    {"a": "zara", "b": "gunnar", "score": 1, "note": "She calls him a homer. He calls himself loyal, not stupid. Mutual respect is forming."},
+    {"a": "zara", "b": "matej", "score": 2, "note": "Data family. Agreed on Spurs -8.5 being no edge."},
+    {"a": "zara", "b": "aaliyah", "score": 1, "note": "Zara sent her on the first break."},
+    {"a": "zara", "b": "danny", "score": 0, "note": "'You were gonna say lock.' He's 5-to-1 to finish last in her book."},
+    {"a": "gunnar", "b": "matej", "score": 1, "note": "Both lineup people. Gunnar's graph paper vs Matej's IDs."},
+    {"a": "gunnar", "b": "danny", "score": 1, "note": "Danny loved the Minnesota bars."},
+    {"a": "matej", "b": "aaliyah", "score": 0, "note": "Data vs feel. She's rating his jump shot by Monday."},
+    {"a": "matej", "b": "danny", "score": -1, "note": "East Coast loud vs Slovenian silence."},
+    {"a": "aaliyah", "b": "danny", "score": 1, "note": "Both loud. Both competitive."},
+    {"a": "gunnar", "b": "aaliyah", "score": 1, "note": "He ran her Wemby pitch and approved it."}
+  ],
+  "running_jokes": [
+    "Danny almost says 'lock' and Tash's lock jar ($1 a time)",
+    "Matej's Slovenian coffee 'is legal in Slovenia'",
+    "Gunnar: 'Oh, that's different.' 'Oh, for cute.'",
+    "Zara runs a lolly book on the tipping comp",
+    "Danny tips against all evidence (took the Mavs)"
+  ],
+  "house_rules": [
+    "Our price first, then the market price. No edge, no bet (Zara)",
+    "Every prop needs a minutes projection and a matchup reason (Aaliyah)",
+    "Lineup check on every pick (Matej)",
+    "Scouting report with rest and schedule spot before any number (Gunnar)",
+    "News-driven picks are conditional: if the line already moved, don't chase (Zara and Danny)",
+    "Nobody bets a side involving their own team (Spurs: Zara, Wolves: Gunnar, Lakers: Matej, Warriors: Aaliyah, Knicks: Danny)",
+    "Weekly cap 5 units. Paper units only. No chasing"
+  ],
+  "lessons": [
+    {"from": "MEM 114-109 MIN (Nov 27)", "lesson": "Without Edwards, MIN's closing lineups fade (21-6 run against). MIN FT 69.6% (league-worst): lean unders in Wolves games."}
+  ],
+  "record": {"wins": 0, "losses": 0, "pushes": 0, "units": 0.0, "pending": [
+    {"id": "cup-qf-1", "pick": "ATL +1.5 vs PHI (CONDITIONAL on Embiid/LeBron OUT before move)", "stake": 1.0, "by": "danny"},
+    {"id": "cup-qf-2", "pick": "Wembanyama over points (only at 29.5 or lower)", "stake": 0.5, "by": "aaliyah"}
+  ]},
+  "comp": {
+    "standings": {"zara": 0, "gunnar": 0, "matej": 0, "aaliyah": 0, "danny": 0},
+    "cupQF": {
+      "zara": {"PHI@ATL": "ATL", "SAS@DAL": "SAS", "BOS@DET": "DET", "MEM@POR": "MEM"},
+      "gunnar": {"PHI@ATL": "PHI", "SAS@DAL": "SAS", "BOS@DET": "DET", "MEM@POR": "MEM"},
+      "matej": {"PHI@ATL": "ATL", "SAS@DAL": "SAS", "BOS@DET": "BOS", "MEM@POR": "POR"},
+      "aaliyah": {"PHI@ATL": "PHI", "SAS@DAL": "SAS", "BOS@DET": "DET", "MEM@POR": "MEM"},
+      "danny": {"PHI@ATL": "ATL", "SAS@DAL": "DAL", "BOS@DET": "DET", "MEM@POR": "MEM"}
+    }
+  },
+  "watchlist": ["Embiid and LeBron status (PHI)", "Castle status (SAS)", "Wemby points line", "Anthony Edwards return (MIN)", "LaMelo Ball ankle (MIN)", "Clippers at Wolves scouting report", "Celtics at Pistons and Grizzlies at Blazers lines"]
+}

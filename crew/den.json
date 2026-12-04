@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-05",
+  "about": "Building-wide state: shifts, the break room, and relationships across rooms. Each room keeps its own memory in <room>/memory.json.",
+  "shift_rules": [
+    "Every room always has at least one person working. Normally at least 3 of 5 are at their desks.",
+    "At most one person per room is on break at a time. Spread breaks across the day so the break room never gets crowded (usually 1 to 3 people from different rooms).",
+    "Night shift: when a room is down to one person late at night, they can visit another room's lone worker and learn from each other.",
+    "The NBA room works Sydney mornings and middays (US games). The NFL room works evenings, with Earl on the early shift for injury reports."
+  ],
+  "on_break_now": [],
+  "cross_room": [
+    {"a": "nfl.earl", "b": "nba.aaliyah", "score": 2, "note": "Knee rehab and injury reads at 3am. Instant respect."},
+    {"a": "nfl.earl", "b": "nba.danny", "score": 1, "note": "Night-shift partners. Danny set up Earl's news alerts."},
+    {"a": "nfl.theo", "b": "lobby.kiko", "score": 1, "note": "Trainer-ratings rivalry. Theo got a 7."},
+    {"a": "nfl.remy", "b": "nba.gunnar", "score": 0, "note": "Not met yet. Destined: two coaches."},
+    {"a": "nfl.priya", "b": "nba.zara", "score": 0, "note": "Not met yet. Two ex-pricing people."},
+    {"a": "nfl.brett", "b": "nba.zara", "score": 0, "note": "Not met yet. Zara thinks Brett 'thinks he invented betting against the public'."},
+    {"a": "nfl.theo", "b": "nba.aaliyah", "score": 0, "note": "Not met yet. The props desk crew."},
+    {"a": "nba.danny", "b": "mlb.jake", "score": 0, "note": "Not met yet. New York vs Chicago."}
+  ],
+  "corkboard": ["Trainer Ratings (by Kiko): Theo 7/10", "Tash's lock jar: $0 (Danny on notice)"]
+}

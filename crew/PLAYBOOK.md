@@ -1,14 +1,35 @@
-# NFL Room playbook
+# Den crew playbook (NFL and NBA rooms, break room)
 
-How a room session runs. A scheduled session follows this file from top to bottom. Everything uses free public sources. No paid APIs, no logins, no paywalls, and no Higgsfield credits.
+How room sessions run. The NFL section below is the template, and the NBA room follows the same flow with its own lanes (see "NBA room"). A scheduled session follows this file from top to bottom. Everything uses free public sources. No paid APIs, no logins, no paywalls, and no Higgsfield credits.
 
 ## Files
-- `memory.json` holds the room's memory: crew moods and arcs, relationship scores (-5 to +5), running jokes, house rules, lessons from watch parties, the pick record, and the tipping comp. **Read it first. Update it last.**
+- `den.json` holds building-wide state: shift rules, who is on break, relationships across rooms, and the corkboard.
+- `breakroom/<date>.md` holds the break room and night-shift scenes for each day.
+- `feeds/<room>.json` (nfl, nba, breakroom) is what the den site shows live. The site reads these straight from GitHub, so pushing them updates the site with no deploy. Run `python3 crew/build_feeds.py` to refresh the bundled fallback copy too.
+- `nfl/memory.json` and `nba/memory.json` holds the room's memory: crew moods and arcs, relationship scores (-5 to +5), running jokes, house rules, lessons from watch parties, the pick record, and the tipping comp. **Read it first. Update it last.**
 - `sessions/YYYY-MM-DD-sNN.md` holds one file per session, written in character. Read the last two before writing a new one so the story continues.
-- `../../site/src/den/feeds/nfl.ts` is what the den site shows in the NFL room (latest card, chatter, comp, record). Regenerate it each session.
 - The crew's full profiles live in the project files: `nfl-directors/data1.js` (Rémy, Priya, Earl) and `data2.js` (Theo, Brett). Tash's brief: `head-boss/tash-boudreaux-agent-brief.md`.
 
-## Session types (Sydney time)
+## Daily rhythm (Sydney time, every day)
+| Run | NFL room | NBA room | Break room |
+|---|---|---|---|
+| **Morning (about 8:30am)** | Light: Earl's overnight injury and news check. On Tuesdays, the weekend review and watch party | Main session: last night's results, watch party, today's slate and card (US games tip about 10am to 2pm Sydney) | One person from one room steps out |
+| **Midday (about 1:30pm)** | Light: line moves and research notes | Pre-tip news window: Danny's news desk, conditional picks trigger or die before tip-off | Lunch hang: 1 to 3 people from different rooms |
+| **Evening (about 7:30pm)** | Main session: debate, card, Rémy's sign-offs (Saturday is the final card) | Light: tomorrow's early slate and Gunnar's scouting reports | After-hours scene |
+| **Late night (about 11:30pm)** | Night shift: one person on, often Earl for the US injury reports | Night shift: one person on for overnight news | Solo workers visit each other's rooms |
+
+## Shift rules (Cap's orders)
+- Every room always has someone working, and normally at least 3 of the 5 are at their desks.
+- At most one person per room is on break at a time. Spread breaks out so the break room never gets crowded.
+- Late at night, a lone worker can visit another room's lone worker and learn from them (for example, Danny learning injury reads from Earl).
+- Rotate who takes breaks so everyone gets chances to meet people from other rooms. Track meetings in `den.json`.
+
+## NBA room
+- Crew: Zara (director, pricing, Spurs fan), Gunnar (deputy, rotations and rest, Wolves fan, runs Spurs games for Zara), Matej (lineups and on/off, reluctant Lakers fan), Aaliyah (props, minutes and legs, Warriors fan), Danny (breaking news and late scratches, Knicks fan). Profiles: project files `nba-interviews/data1.js` and `data2.js`.
+- Rules: Zara's price first, then the market's ("no edge, no bet"). Gunnar's scouting report covers rest, back-to-backs and the fourth game in six nights. Matej runs a lineup check. Aaliyah needs a minutes projection for every prop. News-driven picks are conditional, and if the line already moved, we don't chase.
+- Sources: NBA.com injury report and schedule, ESPN NBA news and box scores, Basketball Reference (game logs, on/off, head-to-head), free odds pages (Sportbusy, SI, Covers, Action Network), Plain Text Sports for schedules, and Sleeper's free API for NBA stats where available.
+
+## NFL weekly beats (Sydney time)
 | When | Session | What happens |
 |---|---|---|
 | Tuesday evening | **Review and watch party** | Score last week's card and the tipping comp. Replay 2 or 3 real games from the weekend through box scores and play-by-play. Log lessons. Settle bets and grudges. |
@@ -34,6 +55,7 @@ How a room session runs. A scheduled session follows this file from top to botto
 7. After hours: a short scene that moves a relationship (friendship, rivalry, mentoring, a running joke).
 
 ## House rules (never break)
+- Pre-game only. Cap doesn't do live or in-play betting, so the rooms work on pre-game picks, props and parlays. Brett reads the pre-game market. He doesn't do in-play.
 - Research, not guarantees. Always say so on the card.
 - Paper units only (1u = 1% of money you can afford to lose). Weekly cap 5 units. No chasing losses. No "get back" parlays.
 - Nobody bets a side involving their own team (Rémy: Saints, Earl: Steelers, Theo: Jaguars, Brett: Falcons, Priya: Ravens). Priya handles Saints games.
@@ -50,5 +72,6 @@ How a room session runs. A scheduled session follows this file from top to botto
 ## After each session
 1. Write `sessions/<date>-sNN.md`.
 2. Update `memory.json`: sessions count, moods, arcs, relationships, jokes, lessons, record (settle pending picks with real results), comp standings, watchlist.
-3. Regenerate `site/src/den/feeds/nfl.ts` from the new session.
-4. Commit and push.
+3. Update `feeds/<room>.json` (keep the same shape: about 12 to 16 chatter lines, the watch list, the card, notes, comp, record and next), bump `session`, and run `python3 crew/build_feeds.py`.
+4. Update `den.json` and `feeds/breakroom.json` with the day's break-room and night-shift scenes.
+5. Commit and push to `claude/project-thread-sg57s8`. The site picks up the new feeds within about 5 minutes.

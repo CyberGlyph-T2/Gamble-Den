@@ -2,7 +2,8 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type CSSProperties } from "react";
 import denCss from "../den/den.css?url";
 import { POSES, ROOMS, type Kind, type Room, type Staff } from "../den/rooms";
-import { FEEDS, NFL_FEED, type Feed } from "../den/feeds/nfl";
+import { useFeed } from "../den/feeds/live";
+import type { Feed } from "../den/feeds/types";
 
 type Search = { room?: string };
 
@@ -269,8 +270,14 @@ function RoomView({ room }: { room: Room }) {
           )}
         </div>
 
-        {FEEDS[room.id] && <RoomFeed feed={FEEDS[room.id]} />}
-        {room.id === "boardroom" && <RoomFeed feed={NFL_FEED} cardOnly />}
+        {room.id === "boardroom" ? (
+          <>
+            <LiveFeed room="nfl" cardOnly />
+            <LiveFeed room="nba" cardOnly />
+          </>
+        ) : (
+          <LiveFeed room={room.id} />
+        )}
 
         {room.image && station && (
           <>
@@ -340,23 +347,31 @@ function Sprite({
   );
 }
 
+function LiveFeed({ room, cardOnly }: { room: string; cardOnly?: boolean }) {
+  const feed = useFeed(room);
+  return feed ? <RoomFeed feed={feed} cardOnly={cardOnly} /> : null;
+}
+
 const STATUS_LABEL = { approved: "Approved", hold: "On hold", rejected: "Sent back" } as const;
 
 function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
   const who = (id: string) => feed.speakers.find((p) => p.id === id);
   const [tab, setTab] = useState<"chat" | "card" | "comp">(cardOnly ? "card" : "chat");
-  const tabs: Array<"chat" | "card" | "comp"> = cardOnly ? ["card"] : ["chat", "card", "comp"];
+  const tabs: Array<"chat" | "card" | "comp"> = cardOnly
+    ? ["card"]
+    : (["chat", "card", "comp"] as const).filter((t) => t === "chat" || (t === "card" ? feed.card.length : feed.comp.length) > 0);
+  const roomLabel = feed.room === "breakroom" ? "Break room log" : "Room feed";
   return (
     <section className="den-feed" aria-label="Room feed">
       <div className="den-feed-head">
         <span className="den-feed-live">
-          <i /> {cardOnly ? "On the big screen · NFL room" : "Room feed"}
+          <i /> {cardOnly ? `On the big screen · ${feed.room.toUpperCase()} room` : roomLabel}
         </span>
         <span className="den-mono">{feed.when}</span>
       </div>
       <div className="den-feed-title">{feed.title}</div>
       <p className="den-feed-copy">{feed.headline}</p>
-      {!cardOnly && (
+      {tabs.length > 1 && (
         <div className="den-feed-tabs" role="tablist">
           {tabs.map((t) => (
             <button
@@ -376,7 +391,7 @@ function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
       {tab === "chat" && (
         <>
           <div className="den-feed-watch">
-            <div className="den-feed-sub">Watch party</div>
+            <div className="den-feed-sub">{feed.room === "breakroom" ? "Who stepped out" : "Watch party"}</div>
             {feed.watch.map((w) => (
               <div key={w.game} className="den-feed-watch-row">
                 <b>{w.game}</b>
@@ -414,12 +429,14 @@ function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
               </div>
             ))}
           </div>
-          <blockquote className="den-feed-quote" style={cssVars({ "--who": who("remy")?.color ?? "#d3bc8d" })}>
-            <b>Rémy to Cap:</b> {feed.directorNote}
+          <blockquote className="den-feed-quote" style={cssVars({ "--who": feed.speakers[0]?.color ?? "#d3bc8d" })}>
+            <b>{feed.speakers[0]?.name} to Cap:</b> {feed.directorNote}
           </blockquote>
-          <blockquote className="den-feed-quote" style={cssVars({ "--who": who("tash")?.color ?? "#ff7ab6" })}>
-            <b>Tash:</b> {feed.bossNote}
-          </blockquote>
+          {feed.bossNote && (
+            <blockquote className="den-feed-quote" style={cssVars({ "--who": who("tash")?.color ?? "#ff7ab6" })}>
+              <b>Tash:</b> {feed.bossNote}
+            </blockquote>
+          )}
           <div className="den-feed-fine">
             Record: {feed.record}. Research, not guarantees. Paper units: 1u = 1% of money you can afford to lose. Never chase.
             Gambling Help Online 1800 858 858.
@@ -444,7 +461,7 @@ function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
             })}
         </div>
       )}
-      <div className="den-feed-next">Next: {feed.next}</div>
+      {feed.next && <div className="den-feed-next">Next: {feed.next}</div>}
     </section>
   );
 }

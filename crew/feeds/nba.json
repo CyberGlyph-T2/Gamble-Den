@@ -1,0 +1,170 @@
+{
+ "room": "nba",
+ "session": 1,
+ "title": "Session 1 · NBA Cup quarterfinals",
+ "when": "Sat 5 Dec 2026",
+ "speakers": [
+  {
+   "id": "zara",
+   "name": "Zara",
+   "role": "Director",
+   "color": "#5bbad5"
+  },
+  {
+   "id": "gunnar",
+   "name": "Gunnar",
+   "role": "Deputy",
+   "color": "#78be20"
+  },
+  {
+   "id": "matej",
+   "name": "Matej",
+   "role": "Lineups",
+   "color": "#9b7bff"
+  },
+  {
+   "id": "aaliyah",
+   "name": "Aaliyah",
+   "role": "Props",
+   "color": "#ffb52e"
+  },
+  {
+   "id": "danny",
+   "name": "Danny",
+   "role": "News desk",
+   "color": "#ff7a2e"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Head Boss",
+   "color": "#ff7ab6"
+  }
+ ],
+ "headline": "An overnight first shift. One watch party, four pitches, one approved, one waiting on news.",
+ "watch": [
+  {
+   "game": "Grizzlies 114, Wolves 109 (Nov 27)",
+   "lesson": "No Ant, so the closers fade late. MIN shoots 69.6% from the line, the league's worst. Lean unders in Wolves games."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "danny",
+   "text": "Yo. First day and nobody brought snacks?"
+  },
+  {
+   "who": "gunnar",
+   "text": "Oh, for cute. You're welcome."
+  },
+  {
+   "who": "zara",
+   "text": "Our price first, then the market price. No edge, no bet. Gunnar, especially you."
+  },
+  {
+   "who": "aaliyah",
+   "text": "What is that coffee? Is that legal?"
+  },
+  {
+   "who": "matej",
+   "text": "Slovenian. It is legal in Slovenia."
+  },
+  {
+   "who": "gunnar",
+   "text": "Fourteen for 23 at the line. Oh, that's different."
+  },
+  {
+   "who": "matej",
+   "text": "No, no, no. Look at the lineup. The 21-6 is fatigue, not luck."
+  },
+  {
+   "who": "zara",
+   "text": "Nobody adjusts for free throws. Habibi, that's an edge."
+  },
+  {
+   "who": "danny",
+   "text": "So I can't bet the Knicks? Not even a little?"
+  },
+  {
+   "who": "zara",
+   "text": "Yeah nah."
+  },
+  {
+   "who": "aaliyah",
+   "text": "29.5 or lower, I'm in. Hella value. Trust."
+  },
+  {
+   "who": "matej",
+   "text": "...Terrible bet. You're right. Next."
+  },
+  {
+   "who": "gunnar",
+   "text": "I'm loyal. I'm not stupid."
+  },
+  {
+   "who": "zara",
+   "text": "You were gonna say lock."
+  },
+  {
+   "who": "danny",
+   "text": "I was NOT gonna say lock."
+  }
+ ],
+ "card": [
+  {
+   "pick": "Hawks +1.5 vs 76ers",
+   "line": "+1.5 or better",
+   "stake": "1u",
+   "status": "hold",
+   "by": "Danny",
+   "why": "Only if Embiid or LeBron is ruled out before the line moves. If it's already moved, we don't chase."
+  },
+  {
+   "pick": "Wembanyama over points (at Mavs)",
+   "line": "only at 29.5 or lower",
+   "stake": "0.5u",
+   "status": "approved",
+   "by": "Aaliyah",
+   "why": "31.0 ppg, Dallas has no Lively at the rim, and it's a knockout game, so no rest risk."
+  },
+  {
+   "pick": "Spurs -8.5",
+   "line": "",
+   "stake": "",
+   "status": "rejected",
+   "by": "Matej",
+   "why": "Our price is about Spurs by 7. No edge, no bet."
+  }
+ ],
+ "directorNote": "Cap. Small card, on purpose. We wait for the news, then we move before the book does. If the news doesn't come, we don't bet.",
+ "bossNote": "Short and sharp. Danny, if I hear 'lock' in my building, that's a dollar in the jar.",
+ "comp": [
+  {
+   "id": "zara",
+   "points": 0,
+   "spicy": "Running a lolly book. Danny is 5-to-1 to finish last."
+  },
+  {
+   "id": "gunnar",
+   "points": 0,
+   "spicy": "Quiet, methodical tips."
+  },
+  {
+   "id": "matej",
+   "points": 0,
+   "spicy": "Took Boston and Portland. 'The model says so.'"
+  },
+  {
+   "id": "aaliyah",
+   "points": 0,
+   "spicy": "'I win this once and you'll never hear the end of it.'"
+  },
+  {
+   "id": "danny",
+   "points": 0,
+   "spicy": "Took the Mavs. 'Somebody has to believe in something.'"
+  }
+ ],
+ "record": "0-0 · 0.5u live, 1u conditional",
+ "next": "Sunday morning: Cup quarterfinal results, Celtics at Pistons, and Gunnar's Clippers scouting report."
+}
