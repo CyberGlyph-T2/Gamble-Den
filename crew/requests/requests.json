@@ -1,0 +1,181 @@
+{
+ "requests": [
+  {
+   "id": "REQ-001",
+   "who": "nfl.earl",
+   "room": "nfl",
+   "what": "A proper ergonomic office chair",
+   "why": "Fifty-eight years and a dodgy lower back from thirty years of Sunday film sessions. I'm not asking for a recliner. Yet.",
+   "status": "with_cap",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "nfl.earl",
+     "note": "Fifty-eight years and a dodgy lower back from thirty years of Sunday film sessions. I'm not asking for a recliner. Yet.",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "director_backed",
+     "note": "Rémy: 'Mon ami Earl has earned a good chair. I back it.'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "with_cap",
+     "note": "Tash: 'Lord, give the man a chair. Approved from me, Cap.'",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "REQ-002",
+   "who": "nrl.mo",
+   "room": "nrl",
+   "what": "A small quiet booth or phone pod in the NRL room",
+   "why": "Sometimes I need ten minutes with a door shut to think straight. It'd help me do my best work.",
+   "status": "with_cap",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "nrl.mo",
+     "note": "Sometimes I need ten minutes with a door shut to think straight. It'd help me do my best work.",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "director_backed",
+     "note": "Paddy: 'If it helps Mo, it helps the room. Backed.'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "with_cap",
+     "note": "Tash: 'Yes. Quietly. Nobody makes a fuss about it.'",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "REQ-003",
+   "who": "nba.danny",
+   "room": "nba",
+   "what": "A second monitor for the news desk",
+   "why": "One screen for the injury feeds and one for the slate. Right now I'm alt-tabbing like a lunatic at 9am.",
+   "status": "with_cap",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "nba.danny",
+     "note": "One screen for the injury feeds and one for the slate. Right now I'm alt-tabbing like a lunatic at 9am.",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "director_backed",
+     "note": "Zara: 'Faster news is faster edges. Backed.'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "with_cap",
+     "note": "Tash: 'Approved from me.'",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "REQ-004",
+   "who": "lobby.kiko",
+   "room": "lobby",
+   "what": "A karaoke machine for the bar",
+   "why": "For birthdays! Sanna's tomorrow and I want everyone singing. Grace says she sings in a choir. I NEED to hear that.",
+   "status": "with_cap",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "lobby.kiko",
+     "note": "For birthdays! Sanna's tomorrow and I want everyone singing. Grace says she sings in a choir. I NEED to hear that.",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "with_cap",
+     "note": "Kiko's outside the chain, so she went straight to Tash. Tash: 'Lord help us all. I'll pass it on, Cap. Your office, your call.'",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "REQ-005",
+   "who": "ufc.tav",
+   "room": "ufc",
+   "what": "A heavy bag in the corner of the UFC room",
+   "why": "Bro, when a fight ends I need to hit something that isn't Tank. Honestly, it's a safety measure.",
+   "status": "with_cap",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "ufc.tav",
+     "note": "Bro, when a fight ends I need to hit something that isn't Tank. Honestly, it's a safety measure.",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "director_backed",
+     "note": "Ray: 'Órale. Mats underneath, and no sparring at work.'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "with_cap",
+     "note": "Tash: 'Fine. If Tank gets hit with it, Grace hears about it.'",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "REQ-006",
+   "who": "racing.lenny",
+   "room": "racing",
+   "what": "A TV on the racing channel in the break room on Saturday nights",
+   "why": "So the dogs are on while people eat. Too easy. Half the den doesn't know what they're missing.",
+   "status": "with_tash",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "racing.lenny",
+     "note": "So the dogs are on while people eat. Too easy. Half the den doesn't know what they're missing.",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "director_backed",
+     "note": "Wazza: 'No worries. Good for the room.'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "with_tash",
+     "note": "Tash: 'Thinking about it. The break room TV is a shared resource, baby.'",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "REQ-007",
+   "who": "nhl.matty",
+   "room": "nhl",
+   "what": "A proper espresso machine for the NHL room",
+   "why": "Lowkey the break-room instant coffee is a crime. Six of us are running on it at 3am.",
+   "status": "with_cap",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "nhl.matty",
+     "note": "Lowkey the break-room instant coffee is a crime. Six of us are running on it at 3am.",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "director_backed",
+     "note": "Matty is the director, so Marc-André signed as deputy: 'Oui. Tabarnak, that coffee.'",
+     "date": "2026-12-04"
+    },
+    {
+     "status": "with_cap",
+     "note": "Tash: 'One machine, shared with the boardroom, or one per room? Cap's call.'",
+     "date": "2026-12-04"
+    }
+   ]
+  }
+ ]
+}
