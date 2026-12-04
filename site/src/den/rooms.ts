@@ -216,6 +216,14 @@ export const ROOMS: Room[] = [
   },
 ];
 
+const NFL_STAFF: Staff[] = [
+  { id: "remy", name: "Rémy", role: "director", title: "Director", bio: "Rémy “Boudin” Thibodeaux. Cajun trench coach from bayou country, 26 years of high-school football and two state titles. Says a Hail Mary before kickoff.", sprite: "/assets/sprites/nfl/remy.png", seat: "huddle", pose: "front" },
+  { id: "priya-v", name: "Priya", role: "analyst", title: "Analyst · Deputy director", bio: "Priya Venkataraman. The analytics assassin: a stats PhD who used to price games for the books and now beats the line. Runs the room when Rémy is out.", sprite: "/assets/sprites/nfl/priya-v.png", seat: "analyst-a", pose: "sit" },
+  { id: "earl", name: "Earl", role: "analyst", title: "Analyst · Injuries", bio: "Earl “Big Smoke” Washington. Ex Arena defensive tackle and 20-year college physio. Spots a bad ankle in warm-ups and runs a smokehouse stall at Penrith markets.", sprite: "/assets/sprites/nfl/earl.png", seat: "analyst-b", pose: "sit" },
+  { id: "brett", name: "Brett", role: "analyst", title: "Analyst · Contrarian", bio: "Brett Calloway. Ex hedge-fund volatility trader and long-suffering Falcons fan. Bets against the crowd and argues with everyone.", sprite: "/assets/sprites/nfl/brett.png", seat: "analyst-c", pose: "sit" },
+  { id: "theo", name: "Theo", role: "analyst", title: "Analyst · Player props", bio: "Theo Okonkwo. Peckham's prop-bet prodigy who fell for the NFL at Wembley aged 14. LSE economics and a tracked record on player props.", sprite: "/assets/sprites/nfl/theo.png", seat: "analyst-d", pose: "sit" },
+];
+
 const NRL_STAFF: Staff[] = [
   { id: "gazza", name: "Gazza", role: "director", title: "Director", bio: "Ex-coach, 30 years on the sideline. Calm, old school, demands receipts. Nothing reaches the boardroom without his sign-off.", sprite: "/assets/sprites/nrl/gazza.png", seat: "huddle", pose: "front" },
   { id: "bec", name: "Bec", role: "analyst", title: "Analyst · Models", bio: "The numbers brain. Builds a model for everything and trusts none of the hype. Bickers with Mick daily.", sprite: "/assets/sprites/nrl/bec.png", seat: "analyst-a", pose: "sit" },
@@ -236,6 +244,10 @@ for (const r of ROOMS) {
       { id: "tash", name: "Tash Boudreaux", role: "boss", title: "Head Boss", bio: "New Orleans to Newtown. Ex point guard and coach who runs every director like a locker room: nicknames, a brass bell for every winner, and no excuses. Love you, but I'll bench you.", sprite: "/assets/sprites/boss/tash.png", seat: "boss-spot", pose: "front" },
     ];
     r.sheet = "/assets/team-boss.png";
+  }
+  if (r.id === "nfl") {
+    r.staff = NFL_STAFF;
+    r.sheet = "/assets/team-nfl.png";
   }
   if (r.id === "nrl") {
     r.staff = NRL_STAFF;
