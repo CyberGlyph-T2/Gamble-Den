@@ -269,3 +269,8 @@ Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her
 3. Update `feeds/<room>.json` (keep the same shape: about 12 to 16 chatter lines, the watch list, the card, notes, comp, record and next), bump `session`, set `postedAt` to the current UTC time (ISO) and `dripMinutes` so the chatter finishes appearing before the next run (lines × dripMinutes ≈ the gap between runs), and run `python3 crew/build_feeds.py`.
 4. Rewrite Kiko's `feeds/lobby.json`. Update `den.json` and `feeds/breakroom.json` with the day's break-room and night-shift scenes.
 5. Commit and push to `claude/project-thread-sg57s8`. The site picks up the new feeds within about 5 minutes.
+
+## Den life and the backlog (added 5 Dec)
+- **Every main run starts with `python3 crew/life.py`** and reads `crew/LIFE.md`: today's birthdays, rituals (Grace × Kiko check-in, mentoring, Thursday Quiz Night, Friday Arvo Drinks, weekend FIFA/2K ladder, Sunday rankings), bets waiting to settle, the mood board and the friendship watch. Use them as prompts: agents choose what they actually do. Someone at 5/10 morale or lower gets a quiet Kiko check-in, and Grace is told.
+- **Every main run also takes one item from `crew/BACKLOG.md`**, finishes it, ticks it, and adds new ideas at the bottom.
+- NFL: before any slate, run `python3 crew/nfl/td_map.py` with fresh ESPN leader rows and build single-game SGMs from the map's main scorers.
