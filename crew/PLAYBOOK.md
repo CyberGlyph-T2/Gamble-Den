@@ -289,5 +289,6 @@ Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her
   - `Christian McCaffrey  Anytime TD + 40+ Rush Yds`
   - `George Kittle        40+ Rec Yds`
   - `SGM @1.86 (est.) · $100 → returns $186.00`
+- **Blurb under every slip (Cap):** one or two sentences, written like a sports-article preview ("Gibbs is the league's touchdown machine and Bijan should get 20-plus carries at home."). No stat dumps. Store it as `blurb` on the bet in bets.json.
 - Short forms: Anytime TD, 70+ Rec Yds, 50+ Rush Yds, 225+ Pass Yds, 5+ Receptions, 20+ Pts, 8+ Reb, 6+ Ast, 2+ Threes, 1+ Blk, 30+ PRA, Anytime Goal, 1+ Point, 3+ SOG. Scorer legs go first.
 - After logging (and after every new version or settle), run `python3 crew/slates/slips.py <room> <date>`. It writes `slates/<room>/<date>-slips.md`, puts the slips at the top of the slate file and rewrites the feed's card lines in slip form ("Player: leg + leg · Player: leg · @price").

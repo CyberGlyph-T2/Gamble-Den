@@ -3,7 +3,8 @@ Each bet becomes a clean slip: legs grouped by player in short form, then price,
   Christian McCaffrey: Anytime TD + 40+ Rush Yds
   George Kittle: 40+ Rec Yds
   SGM @1.86 (est.) · $100 → returns $186.00
-Reasoning and log stats go BELOW the slips, never mixed in.
+Under each slip: a 1-2 sentence "blurb" (bets.json field) written like a sports-article preview, not a stats dump.
+The long reasoning and log stats go further down, under "The workings".
   python3 crew/slates/slips.py <room> <YYYY-MM-DD>   → writes slates/<room>/<date>-slips.md, prepends slips to <date>.md,
                                                       and rewrites the room feed's card lines in slip form
 Use slip_lines(bet) from any script that shows a bet."""
@@ -35,6 +36,7 @@ def slip_lines(bet):
     w=max(len(p) for p,_ in grouped(bet))
     for p,ms in grouped(bet): L.append(f"{p.ljust(w)}  {' + '.join(ms)}")
     L+=[f"{kind} @{price:.2f}{est} · ${bet['stake']:.0f} → returns ${bet['stake']*price:,.2f}","```"]
+    if bet.get('blurb'): L.append(f"*{bet['blurb']}*")
     return L
 def main(room,date):
     B=[b for b in json.load(open(f"{H}/ledger/bets.json"))['bets'] if b['room']==room and date.replace('-','') in b['id']]

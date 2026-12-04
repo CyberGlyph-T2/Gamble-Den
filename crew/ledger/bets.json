@@ -42,7 +42,8 @@
    "stake": 150,
    "returned": null,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
-   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
+   "blurb": "The safest ticket in the building. Three players who've cleared these marks in 85–90% of their games, at a short price with a big stake."
   },
   {
    "id": "NBA-20261206-gunnar",
@@ -92,7 +93,8 @@
    "stake": 60,
    "returned": null,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
-   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
+   "blurb": "A rebounding raid. With Duren sidelined and a low Celtics–Pistons total, Gunnar's betting on missed shots and long boards."
   },
   {
    "id": "NBA-20261206-matej",
@@ -141,7 +143,8 @@
    "stake": 50,
    "returned": null,
    "note": "v5 (Sat 4am): Jerome 20+ swapped to 15+ after slate_check flagged it (9/17 season, 4/10 L10). Logged before any game. v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
-   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
+   "blurb": "A one-game play on Grizzlies–Blazers. Memphis is short-handed, so Jerome and Coward get the shots, and Matej trimmed Jerome to 15+ after the logs said 20 was a stretch."
   },
   {
    "id": "NBA-20261206-aaliyah",
@@ -191,7 +194,8 @@
    "stake": 200,
    "returned": null,
    "note": "v4 kept (Sat 4am): slate_check flagged Tatum 25+ (8/20 season). Aaliyah defended it in the room (Duren out, Pistons thin at the rim) and kept it. Her call. v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
-   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
+   "blurb": "Aaliyah's swinging for the fences. Tatum dropped 41 a fortnight ago, and she reckons a Detroit side with nobody at the rim lets him do it again."
   },
   {
    "id": "NBA-20261206-danny",
@@ -247,7 +251,8 @@
    "stake": 100,
    "returned": null,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
-   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
+   "blurb": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren."
   },
   {
    "id": "NBA-20261206-team",
@@ -304,7 +309,8 @@
    "stake": 100,
    "returned": null,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
-   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
+   "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
+   "blurb": "Tatum and Avdija carry their teams most nights, and Clingan has owned the glass with Detroit's Duren out of the picture. The room's backing its stars to do star things."
   },
   {
    "id": "NFL-20261207-team",
@@ -352,7 +358,8 @@
    "stake": 100,
    "returned": null,
    "note": "Room bet. CMC has scored in 10 of 11; Kittle 40+ in 7 of 10.",
-   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
+   "blurb": "McCaffrey has found the end zone in 10 of 11 games, and Kittle's been the Niners' safety valve all season. The room's riding San Francisco's two engines in New York."
   },
   {
    "id": "NFL-20261207-priya",
@@ -400,7 +407,8 @@
    "stake": 120,
    "returned": null,
    "note": "Both WR1s plus Dallas's goal-line back. Shootout script, total in the high 40s.",
-   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
+   "blurb": "Seattle–Dallas shapes as a shootout. Priya's backing both No. 1 receivers to get going, plus Javonte Williams, Dallas's goal-line hammer."
   },
   {
    "id": "NFL-20261207-earl",
@@ -457,7 +465,8 @@
    "stake": 80,
    "returned": null,
    "note": "Both healthy, both full practice. The 49ers run their offence through these two.",
-   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
+   "blurb": "Both of them practised in full, and the 49ers run their whole offence through these two. Earl's playing it safe and short."
   },
   {
    "id": "NFL-20261207-brett",
@@ -505,7 +514,8 @@
    "stake": 60,
    "returned": null,
    "note": "Cook is questionable (illness). If Cook sits, Allen runs it in himself. Contrarian, but it's in the logs: 7 of 11.",
-   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
+   "blurb": "James Cook is battling illness. If he can't go, Josh Allen becomes the Bills' goal-line back himself, and Brett's betting on the big man to do it all."
   },
   {
    "id": "NFL-20261207-theo",
@@ -553,7 +563,8 @@
    "stake": 100,
    "returned": null,
    "note": "Gibbs scored in 10 of 11. Brett's recused from this game (Falcons), so Theo built it alone.",
-   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
+   "blurb": "Gibbs is the league's touchdown machine, St. Brown is Goff's favourite target, and Bijan should get 20-plus carries at home. Theo built this one solo, since Brett's off the Falcons."
   },
   {
    "id": "NFL-20261207-remy",
@@ -610,7 +621,8 @@
    "stake": 100,
    "returned": null,
    "note": "Director's slate. JSN 100+ and a TD in 8 of 11 games together.",
-   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
+   "blurb": "Rémy's betting on JSN, the best receiver in football right now. He's had 100 yards and a score in 8 of 11 games, with Dallas's ground game and Lamb's volume alongside."
   }
  ],
  "bankroll_rules": {
