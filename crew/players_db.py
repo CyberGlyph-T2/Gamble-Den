@@ -36,6 +36,8 @@ def main():
     if cmd=="add":
         new=json.load(open(sys.argv[4])); have={(g['date'],g.get('opp')) for g in pl.get('logs',[])}
         pl.setdefault('logs',[]).extend(g for g in new if (g['date'],g.get('opp')) not in have)
+        t=[g.get('team') for g in sorted(pl['logs'],key=lambda g:g['date']) if g.get('team')]
+        if t: pl['team']=t[-1]
         pl['summary']=summary(room,name,P); pl['volatile']=any(v.get('cv') and v['cv']>0.4 for k,v in pl['summary'].items() if k in('pts','rec_yds','rush_yds'))
         json.dump(P,open(p,'w'),indent=1,ensure_ascii=False); print(json.dumps(pl['summary'],indent=1))
     elif cmd=="report": print(json.dumps(pl.get('summary') or summary(room,name,P),indent=1))
