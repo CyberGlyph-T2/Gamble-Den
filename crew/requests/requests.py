@@ -2,6 +2,8 @@
 and what I can do to make their time working for me better").
 Path: agent → their director (backs it or not, with a reason) → Tash (adds her view) → Cap decides.
 Statuses: raised · director_backed · director_declined · with_tash · questioned · with_cap · approved · declined · done.
+HARD LIMITS (Cap, 5 Dec): decline on sight anything illegal, hacking or bypassing blocks, spending real money,
+touching Cap's real life or accounts, contacting outsiders, in-play betting, or anything nefarious. See PLAYBOOK.
 Tash's test (Cap, 5 Dec): before approving, does it help the den make money, or lift morale, to a reasonable extent?
 If neither, she questions the asker ("why do you want this?") and decides on the answer.
 Anything Cap approves becomes part of the den: it gets mentioned in the room from then on, and the site
