@@ -249,10 +249,8 @@ for (const r of ROOMS) {
     r.staff = NFL_STAFF;
     r.sheet = "/assets/team-nfl.png";
   }
-  if (r.id === "nrl") {
-    r.staff = NRL_STAFF;
-    r.sheet = "/assets/team-nrl.png";
-  }
+  // NRL crew not hired yet: the old Gazza/Bec/Mick/Priya/Junior set was a style preview only.
+  void NRL_STAFF;
 }
 
 export const ROOM_IDS = ROOMS.map((r) => r.id);
