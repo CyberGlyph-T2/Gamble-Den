@@ -396,9 +396,27 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Gunnar",
     "role": "NBA",
     "color": "#78be20"
+   },
+   {
+    "id": "mo",
+    "name": "Mo",
+    "role": "NRL",
+    "color": "#f68b1f"
+   },
+   {
+    "id": "lenny",
+    "name": "Lenny",
+    "role": "Racing · dogs",
+    "color": "#0057b8"
+   },
+   {
+    "id": "raine",
+    "name": "Raine",
+    "role": "NRL",
+    "color": "#003b73"
    }
   ],
-  "headline": "Cap called a party in his office. 52 agents in two waves, one pinball machine, Tash refereeing, Kiko on the bar. Earl (58) won the whole thing.",
+  "headline": "Cap called a party in his office. Everyone came in one wave (no live sport on), with one pinball machine, Tash refereeing and Kiko on the bar. Earl (58) won the whole thing.",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -424,7 +442,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Cap's orders, darlings! Party in the big office. Pinball Cup. Wave one now, wave two at half past, and nobody leaves their room empty."
+    "text": "Cap's orders, darlings! Party in the big office, everyone at once, since nothing's on right now. Pinball Cup. Bar's open, lollies are on Grace."
    },
    {
     "who": "tash",
@@ -467,6 +485,26 @@ export const BUNDLED: Record<string, Feed> = {
     "text": "You two are the Undefeated Club now. Badges are on the corkboard."
    },
    {
+    "who": "kiko",
+    "text": "(Mo's by the end of the bar, nursing a lemon squash. I slid him a coaster and didn't make a fuss.)"
+   },
+   {
+    "who": "lenny",
+    "text": "Mo, isn't it? Westie too? I'm Parra. Don't hold it against me, brus."
+   },
+   {
+    "who": "mo",
+    "text": "With respect, mate, I'll hold it against you a little. Tigers since I was six."
+   },
+   {
+    "who": "lenny",
+    "text": "Ha! Fair. That 2005 Grand Final, though."
+   },
+   {
+    "who": "mo",
+    "text": "Don't. I'll get emotional at a work party."
+   },
+   {
     "who": "tank",
     "text": "Kiko, me and you, doubles side-game, for the fun of it? You flip, I yell at the ball."
    },
@@ -481,6 +519,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kwame",
     "text": "...Fair. It's a ginger beer, not an apology."
+   },
+   {
+    "who": "raine",
+    "text": "Mo, love, come do a doubles game with me. You flip, I'll talk. Nobody's watching, they're all crowded round Earl."
+   },
+   {
+    "who": "mo",
+    "text": "...Alright. One game."
+   },
+   {
+    "who": "raine",
+    "text": "Eight hundred thousand! The Thursday night ref stats man has hands. Who knew?"
+   },
+   {
+    "who": "grace",
+    "text": "(Later, on the quiet couch.) Lolly, my dear? No questions. Just a lolly."
+   },
+   {
+    "who": "mo",
+    "text": "Thanks, Grace. Big rooms aren't my thing. Courtrooms are fine. Weird, I know."
+   },
+   {
+    "who": "grace",
+    "text": "Not weird. A courtroom has rules. A party doesn't. Sawa. Sit as long as you like."
    },
    {
     "who": "samira",
@@ -538,7 +600,7 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
   "postedAt": "2026-12-04T23:15:00Z",
-  "dripMinutes": 3
+  "dripMinutes": 2
  },
  "mlb": {
   "room": "mlb",

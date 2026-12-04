@@ -120,6 +120,13 @@
      "note": "Tash hired her. Grace reports to Tash. Mutual respect: 'Let's sit down' meets 'We don't chase, we reload.'"
     },
     {
+     "with": "nrl.mo",
+     "name": "Mo",
+     "score": 1,
+     "level": "Friendly",
+     "note": "She lets him talk at his own pace."
+    },
+    {
      "with": "nrl.raine",
      "name": "Raine",
      "score": 0,
@@ -958,7 +965,29 @@
   "nrl.mo": {
    "name": "Mo",
    "morale": 8,
-   "friends": []
+   "friends": [
+    {
+     "with": "nrl.raine",
+     "name": "Raine",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Raine walked him over to the pinball machine for a doubles game at the party. 'Come on, love, you flip, I'll talk.'"
+    },
+    {
+     "with": "racing.lenny",
+     "name": "Lenny",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Two Western Sydney blokes. Eels v Tigers, but neighbours."
+    },
+    {
+     "with": "lobby.grace",
+     "name": "Grace",
+     "score": 1,
+     "level": "Friendly",
+     "note": "She lets him talk at his own pace."
+    }
+   ]
   },
   "nrl.paddy": {
    "name": "Paddy",
@@ -997,6 +1026,13 @@
      "score": 2,
      "level": "Mates",
      "note": "Mentor and mentee. 1994 form binder gifted."
+    },
+    {
+     "with": "nrl.mo",
+     "name": "Mo",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Raine walked him over to the pinball machine for a doubles game at the party. 'Come on, love, you flip, I'll talk.'"
     },
     {
      "with": "lobby.grace",
@@ -1038,7 +1074,15 @@
   "racing.lenny": {
    "name": "Lenny",
    "morale": 8,
-   "friends": []
+   "friends": [
+    {
+     "with": "nrl.mo",
+     "name": "Mo",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Two Western Sydney blokes. Eels v Tigers, but neighbours."
+    }
+   ]
   },
   "racing.wazza": {
    "name": "Wazza",

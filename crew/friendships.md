@@ -109,6 +109,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 **Grace** (lobby, morale 8/10)
 - `██████░░░░` Friendly with Kiko
 - `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Mo
 - `█████░░░░░` Colleagues with Raine
 - `█████░░░░░` Colleagues with Rahul
 - `█████░░░░░` Colleagues with Cilla
@@ -248,6 +249,11 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███████░░░` Mates with Raine
 - `██████░░░░` Friendly with Paddy
 
+**Mo** (nrl, morale 8/10)
+- `██████░░░░` Friendly with Raine
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Grace
+
 **Paddy** (nrl, morale 8/10)
 - `███████░░░` Mates with Rémy
 - `██████░░░░` Friendly with Jarrah
@@ -255,10 +261,14 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 
 **Raine** (nrl, morale 8/10)
 - `███████░░░` Mates with Jarrah
+- `██████░░░░` Friendly with Mo
 - `█████░░░░░` Colleagues with Grace
 
 **Wei** (nrl, morale 7/10)
 - `█████░░░░░` Colleagues with Paddy
+
+**Lenny** (racing, morale 8/10)
+- `██████░░░░` Friendly with Mo
 
 **Samira** (soccer, morale 8/10)
 - `█████░░░░░` Colleagues with Theo

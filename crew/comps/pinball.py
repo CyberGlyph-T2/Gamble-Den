@@ -2,7 +2,7 @@
 Fair and reproducible: the seed is the date. Everyone plays a 3-ball qualifier, the top 16 go to a knockout
 (1 v 16, 8 v 9 ...), and every match is one game, highest score wins. Skill nudges are small (±10%) and
 come only from character sheets (reflexes, gamers, people who've played before). Luck dominates,
-like real pinball. Two waves so no room is ever empty.
+like real pinball. Usually two waves so no room is empty; the 5 Dec cup was one wave (Cap: no live sport on).
   python3 crew/comps/pinball.py 2026-12-05      → comps/pinball-<date>.json + comps/pinball-<date>.md"""
 import json,os,random,sys,math
 H=os.path.dirname(os.path.abspath(__file__)); C=os.path.dirname(H)
