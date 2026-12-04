@@ -609,5 +609,112 @@ export const BUNDLED: Record<string, Feed> = {
   "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
   "postedAt": "2026-12-04T14:40:00Z",
   "dripMinutes": 4
+ },
+ "tennis": {
+  "room": "tennis",
+  "session": 1,
+  "title": "Session 1 · Off-season camp",
+  "when": "Sat 5 Dec 2026",
+  "speakers": [
+   {
+    "id": "kwame",
+    "name": "Kwame",
+    "role": "Director",
+    "color": "#9bd17a"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía",
+    "role": "Deputy",
+    "color": "#e8743b"
+   },
+   {
+    "id": "yuki",
+    "name": "Yuki",
+    "role": "Challengers",
+    "color": "#ff9ecb"
+   },
+   {
+    "id": "jasper",
+    "name": "Jasper",
+    "role": "Weather",
+    "color": "#5bbad5"
+   },
+   {
+    "id": "rosa",
+    "name": "Rosa",
+    "role": "Draws",
+    "color": "#f2c14e"
+   }
+  ],
+  "headline": "Off-season camp. No bets until the United Cup on 1 January. Homework handed out.",
+  "watch": [
+   {
+    "game": "United Cup from 1 Jan · AO 17 to 31 Jan",
+    "lesson": "The first card comes with the United Cup. No betting on exhibitions: 'They're for the cheque, not the trophy.'"
+   },
+   {
+    "game": "Homework",
+    "lesson": "Kwame: Elo model 'Abedi 1.0'. Lucía: coaching changes and injuries. Jasper: January heat and wind. Rosa: entry lists. Yuki: AO qualifying."
+   }
+  ],
+  "chatter": [
+   {
+    "who": "rosa",
+    "text": "Bienvenidos! Name tags, mijos. I ran tournaments with 400 staff. I can run five of you."
+   },
+   {
+    "who": "kwame",
+    "text": "Why did the tennis player bring a ladder? To reach the high-level game."
+   },
+   {
+    "who": "jasper",
+    "text": "Bro. That's a hit rate of zero."
+   },
+   {
+    "who": "kwame",
+    "text": "Logged."
+   },
+   {
+    "who": "yuki",
+    "text": "Sumimasen. Is anyone else doing the 3am shift? I can do the 3am shift."
+   },
+   {
+    "who": "lucia",
+    "text": "This jar of clay stays. It's a rule."
+   },
+   {
+    "who": "kwame",
+    "text": "Is the clay in the model?"
+   },
+   {
+    "who": "lucia",
+    "text": "The clay IS the model, Kwame."
+   },
+   {
+    "who": "jasper",
+    "text": "January is my month, bro. Heat policy, wind on the outside courts, roofs."
+   },
+   {
+    "who": "rosa",
+    "text": "Exhibitions are for the cheque, mijo. Not the trophy."
+   },
+   {
+    "who": "kwame",
+    "text": "The model's not excited. Neither am I. First card at the United Cup."
+   },
+   {
+    "who": "rosa",
+    "text": "My birthday's the 12th. Jasper and Kiko share the 19th. Ándale, I'm running a joint party."
+   }
+  ],
+  "card": [],
+  "directorNote": "",
+  "bossNote": "",
+  "comp": [],
+  "record": "No picks until 1 Jan (off-season)",
+  "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
+  "postedAt": "2026-12-04T15:10:00Z",
+  "dripMinutes": 4
  }
 };

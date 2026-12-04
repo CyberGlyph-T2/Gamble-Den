@@ -5,7 +5,7 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 ## Files
 - `den.json` holds building-wide state: shift rules, who is on break, relationships across rooms, and the corkboard.
 - `breakroom/<date>.md` holds the break room and night-shift scenes for each day.
-- `feeds/<room>.json` (nfl, nba, breakroom) is what the den site shows live. The site reads these straight from GitHub, so pushing them updates the site with no deploy. Run `python3 crew/build_feeds.py` to refresh the bundled fallback copy too.
+- `feeds/<room>.json` (nfl, nba, tennis, breakroom, lobby) is what the den site shows live. The site reads these straight from GitHub, so pushing them updates the site with no deploy. Run `python3 crew/build_feeds.py` to refresh the bundled fallback copy too.
 - `nfl/memory.json` and `nba/memory.json` holds the room's memory: crew moods and arcs, relationship scores (-5 to +5), running jokes, house rules, lessons from watch parties, the pick record, and the tipping comp. **Read it first. Update it last.**
 - `sessions/YYYY-MM-DD-sNN.md` holds one file per session, written in character. Read the last two before writing a new one so the story continues.
 - The crew's full profiles live in the project files: `nfl-directors/data1.js` (Rémy, Priya, Earl) and `data2.js` (Theo, Brett). Tash's brief: `head-boss/tash-boudreaux-agent-brief.md`.
@@ -30,6 +30,11 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Crew: Zara (director, pricing, Spurs fan), Gunnar (deputy, rotations and rest, Wolves fan, runs Spurs games for Zara), Matej (lineups and on/off, reluctant Lakers fan), Aaliyah (props, minutes and legs, Warriors fan), Danny (breaking news and late scratches, Knicks fan). Profiles: project files `nba-interviews/data1.js` and `data2.js`.
 - Rules: Zara's price first, then the market's ("no edge, no bet"). Gunnar's scouting report covers rest, back-to-backs and the fourth game in six nights. Matej runs a lineup check. Aaliyah needs a minutes projection for every prop. News-driven picks are conditional, and if the line already moved, we don't chase.
 - Sources: NBA.com injury report and schedule, ESPN NBA news and box scores, Basketball Reference (game logs, on/off, head-to-head), free odds pages (Sportbusy, SI, Covers, Action Network), Plain Text Sports for schedules, and Sleeper's free API for NBA stats where available.
+
+## Tennis room
+- Crew: Kwame (director, surface-adjusted Elo and serve/return model, dad jokes), Lucía (deputy, tour knowledge, conditions, injuries), Yuki (Challenger/ITF, qualifying, travel, integrity), Jasper (weather: wind, heat, humidity, roofs), Rosa (draws, order of play, turnarounds, appearance fees). Profiles: project files `tennis-interviews/`.
+- Season: off-season until the United Cup on 1 Jan 2027, and the AO runs 17 to 31 Jan. No exhibition bets. Before January, sessions are prep (model building, news, coaching changes, entry lists, weather outlooks) and banter. From January, run cards like the other rooms. Tennis runs nearly around the clock in season, so the late-night and morning runs matter.
+- Sources: ATP and WTA sites (calendar, entry lists, order of play), tournament sites (AO, United Cup), Tennis Abstract (Elo, serve and return stats), free odds pages, and weather.gov.au (BOM) for Australian events.
 
 ## NFL weekly beats (Sydney time)
 | When | Session | What happens |

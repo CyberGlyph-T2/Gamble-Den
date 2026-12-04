@@ -10,7 +10,6 @@ export function useFeed(room: string): Feed | undefined {
   const [feed, setFeed] = useState<Feed | undefined>(BUNDLED[room]);
   useEffect(() => {
     setFeed(BUNDLED[room]);
-    if (!BUNDLED[room]) return;
     let alive = true;
     fetch(`${RAW}/${room}.json?t=${Math.floor(Date.now() / 300000)}`)
       .then((r) => (r.ok ? r.json() : null))

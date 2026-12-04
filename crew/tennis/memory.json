@@ -1,0 +1,119 @@
+{
+ "room": "tennis",
+ "updated": "2026-12-05",
+ "sessions": 1,
+ "crew": {
+  "kwame": {
+   "name": "Dr Kwame Asante",
+   "job": "Director",
+   "lane": "Surface-adjusted Elo, serve and return model, point-by-point sims",
+   "fav": "Djokovic, Wimbledon",
+   "mood": "Calm. Building 'Abedi 1.0'.",
+   "arc": "Dad jokes with a logged hit rate (currently 0%)."
+  },
+  "lucia": {
+   "name": "Lucía Ferrer",
+   "job": "Deputy director + analyst",
+   "lane": "Tour knowledge, surfaces, conditions, injuries, coaching changes",
+   "fav": "Nadal, Roland-Garros",
+   "mood": "Passionate. Clay jar installed.",
+   "arc": "Wants to meet Rémy (two coaches who cook)."
+  },
+  "yuki": {
+   "name": "Yuki Tanabe",
+   "job": "Analyst",
+   "lane": "Challenger/ITF markets, qualifying, travel fatigue, integrity",
+   "fav": "Naomi Osaka, Kei Nishikori",
+   "mood": "Shy, eager. Volunteered for 3am.",
+   "arc": "Bonded with Kiko over Japan."
+  },
+  "jasper": {
+   "name": "Jasper Nguyen",
+   "job": "Analyst",
+   "lane": "Weather and conditions: wind, heat, humidity, roofs",
+   "fav": "Alex de Minaur, Western Sydney Wanderers",
+   "mood": "Hyped for the Australian summer.",
+   "arc": "Western Sydney bro bond with Danny (NBA)."
+  },
+  "rosa": {
+   "name": "Rosa Villanueva",
+   "job": "Analyst",
+   "lane": "Draws, order of play, turnarounds, appearance-fee motivation",
+   "fav": "Agassi, Chivas",
+   "mood": "Running the room's logistics already.",
+   "arc": "Planning a joint birthday party (Dec 12 hers, Dec 19 Jasper and Kiko)."
+  }
+ },
+ "relationships": [
+  {
+   "a": "kwame",
+   "b": "lucia",
+   "score": 2,
+   "note": "Lab vs training camp. 'The clay IS the model.'"
+  },
+  {
+   "a": "kwame",
+   "b": "jasper",
+   "score": 1,
+   "note": "Jasper heckles the dad jokes."
+  },
+  {
+   "a": "yuki",
+   "b": "jasper",
+   "score": 2,
+   "note": "Split the 3am shift."
+  },
+  {
+   "a": "rosa",
+   "b": "lucia",
+   "score": 2,
+   "note": "Natural allies."
+  },
+  {
+   "a": "rosa",
+   "b": "kwame",
+   "score": 1,
+   "note": "She brings tamales. He logs them."
+  }
+ ],
+ "running_jokes": [
+  "Kwame's dad-joke hit rate spreadsheet",
+  "Lucía's clay jar is non-negotiable",
+  "Rosa's walkie-talkie (no one else has one)",
+  "Yuki bows to the screen"
+ ],
+ "house_rules": [
+  "Model price first, no edge no bet (Kwame)",
+  "Conditions check: heat, wind, roof, ball (Jasper)",
+  "Schedule and motivation check (Rosa)",
+  "Integrity first: pass on odd low-tier line moves (Yuki)",
+  "Pre-match only",
+  "No exhibitions",
+  "Weekly cap 5u, paper units, no chasing"
+ ],
+ "lessons": [],
+ "record": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "units": 0.0,
+  "pending": []
+ },
+ "comp": {
+  "standings": {
+   "kwame": 0,
+   "lucia": 0,
+   "yuki": 0,
+   "jasper": 0,
+   "rosa": 0
+  }
+ },
+ "watchlist": [
+  "United Cup from 1 Jan 2027",
+  "AO 17-31 Jan 2027",
+  "Abedi 1.0 model",
+  "January heat outlook",
+  "Off-season coaching changes and injuries",
+  "AO qualifying entries"
+ ]
+}

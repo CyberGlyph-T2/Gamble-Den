@@ -56,6 +56,36 @@
    "b": "mlb.jake",
    "score": 0,
    "note": "Not met yet. New York vs Chicago."
+  },
+  {
+   "a": "tennis.yuki",
+   "b": "lobby.kiko",
+   "score": 2,
+   "note": "Japan talk at the bar. Alcohol-free Koshien Highball at 2am."
+  },
+  {
+   "a": "tennis.jasper",
+   "b": "nba.danny",
+   "score": 1,
+   "note": "Western Sydney bros. 'Cabramatta and the Bronx are basically the same.'"
+  },
+  {
+   "a": "tennis.lucia",
+   "b": "nfl.remy",
+   "score": 0,
+   "note": "Not met yet. Two coaches who cook."
+  },
+  {
+   "a": "tennis.kwame",
+   "b": "nfl.priya",
+   "score": 0,
+   "note": "Not met yet. Data family."
+  },
+  {
+   "a": "tennis.jasper",
+   "b": "nfl.earl",
+   "score": 0,
+   "note": "Not met yet. Weather nerds."
   }
  ],
  "corkboard": [
@@ -154,6 +184,41 @@
    "note": "Gumbo for 40, a second line around the office, Tabasco on the cake",
    "age": 54,
    "retires_in": 2039
+  },
+  {
+   "who": "tennis.kwame",
+   "date": "03-14",
+   "age": 42,
+   "retires_in": 2051,
+   "note": "Jollof, plus a dad-joke roast with the hit rate on a slide"
+  },
+  {
+   "who": "tennis.lucia",
+   "date": "06-02",
+   "age": 39,
+   "retires_in": 2054,
+   "note": "Ensaïmada from Mallorca and a 'Vamos!' chant"
+  },
+  {
+   "who": "tennis.yuki",
+   "date": "10-27",
+   "age": 28,
+   "retires_in": 2065,
+   "note": "Onigiri tower, and Kiko does a karaoke duet"
+  },
+  {
+   "who": "tennis.jasper",
+   "date": "12-19",
+   "age": 30,
+   "retires_in": 2062,
+   "note": "Bánh mì cake. Shares the day with Kiko, so it's a joint party"
+  },
+  {
+   "who": "tennis.rosa",
+   "date": "12-12",
+   "age": 41,
+   "retires_in": 2051,
+   "note": "She runs her own party with a walkie-talkie. Tamales"
   }
  ],
  "birthday_rules": [
@@ -198,7 +263,12 @@
    "nba.gunnar": "Deputy Director",
    "nba.matej": "Analyst",
    "nba.aaliyah": "Analyst",
-   "nba.danny": "Analyst"
+   "nba.danny": "Analyst",
+   "tennis.kwame": "Director",
+   "tennis.lucia": "Deputy Director",
+   "tennis.yuki": "Analyst",
+   "tennis.jasper": "Analyst",
+   "tennis.rosa": "Analyst"
   },
   "ambitions": {
    "nfl.theo": "Senior Analyst by March",
@@ -231,7 +301,12 @@
    "nba.gunnar": 7,
    "nba.matej": 8,
    "nba.aaliyah": 9,
-   "nba.danny": 9
+   "nba.danny": 9,
+   "tennis.kwame": 8,
+   "tennis.lucia": 9,
+   "tennis.yuki": 8,
+   "tennis.jasper": 9,
+   "tennis.rosa": 9
   }
  },
  "transfers": {
