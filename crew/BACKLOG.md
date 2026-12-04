@@ -8,9 +8,10 @@ Every MAIN run (8am, 1pm, 7pm, 11pm) picks the top unticked item it can finish i
 - [x] NBA: Cap's named stars loaded (Giannis, Wemby, Brunson, KAT, Shai) + nba/stars.py star board (5 Dec)
 - [x] NBA stars added: Jokic, Luka, Cade, Edwards (only 4 games, check his status) (5 Dec)
 - [ ] NBA: logs for every other team's top 2 stars (ESPN roster page → id → gamelog)
-- [ ] NBA: opponent-allowed splits (pts/reb allowed to position), to feed vs-opponent context
+- [ ] NBA: opponent-allowed splits. ESPN opponent page has no team names in WebFetch; try basketball-reference or team pages
 - [ ] NFL: RB receiving and WR depth beyond the top 50 (team stats pages), red-zone touches if a free page has them
-- [ ] NFL: per-player weekly game logs for the main TD scorers in the games Cap likes (single-game SGMs)
+- [x] nfl/logs_import.py + logs for Gibbs, St. Brown, Bijan, London; td_map prefers logs. FOUND: ESPN leader pages mis-match names and stats (Gibbs 9 vs 16 rush TDs) (5 Dec)
+- [ ] NFL: pull logs for every main scorer in Week 14 games before the 8am slate (leader-page rows are unreliable)
 - [x] backtest.py: walk-forward backtest of price.py on 19 players' logs. Model is well calibrated (said 60-70% → hit 68%, 80-90% → 87%). Best CVs pts .34, reb .34, ast .50, pra .24, all within noise of current, so unchanged (5 Dec). Re-run weekly.
 - [ ] Calibration on SETTLED legs: after 20, compare est_hit vs actual in ledger.py's Brier table
 - [x] slate_check: teammate check on shared dates (move together / compete / independent). First finding: Jerome+Coward compete (7/16 vs 51%) (5 Dec)

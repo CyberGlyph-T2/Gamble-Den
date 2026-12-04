@@ -1,18 +1,18 @@
 # NFL TD scorer map, 2026-wk14
 
-Source: ESPN season stat leaders (top 50 rushers, top 50 receivers), so depth players outside the top 50 are missing: check the depth chart and injuries before using it. Anytime estimate = Poisson on TDs/game, shrunk 25% to a league baseline. Fair price = 1/est. **Pre-game only. Research, not guarantees.** Gambling Help Online 1800 858 858.
+Source: ESPN season stat leaders (top 50 rushers, top 50 receivers), so depth players outside the top 50 are missing: check the depth chart and injuries before using it. Players marked ✓ use their real game logs (games with a TD, shrunk with a 4-game prior). Others use the leader pages, whose name/stat matching is UNRELIABLE (Gibbs showed 9 rush TDs there vs 16 in his log): pull the log before betting any unmarked player. Fair price = 1/est. **Pre-game only. Research, not guarantees.** Gambling Help Online 1800 858 858.
 
 
 ## DET @ ATL
 
 | Team | Player | Pos | TD (rush/rec) | TD/g | Touches/g | Rec yds/g | Rush yds/g | Anytime est | Fair $ |
 |---|---|---|---|---|---|---|---|---|---|
-| DET | Jahmyr Gibbs | RB | 9 (9/0) | 0.82 | 22.1 | 0.0 | 118.5 | 49% | $2.04 |
-| DET | Amon-Ra St. Brown | WR | 8 (0/8) | 0.73 | 7.0 | 85.3 | 0.0 | 46% | $2.17 |
+| DET | Jahmyr Gibbs ✓ | RB | 18 (16/2) | 1.64 | 26.6 | 41.0 | 118.5 | 75% | $1.33 |
+| DET | Amon-Ra St. Brown ✓ | WR | 8 (0/8) | 0.73 | 7.2 | 85.3 | 0.8 | 41% | $2.44 |
 | DET | Jameson Williams | WR | 6 (0/6) | 0.55 | 3.8 | 61.7 | 0.0 | 39% | $2.56 |
 | DET | Sam LaPorta | TE | 4 (0/4) | 0.36 | 3.9 | 47.4 | 0.0 | 30% | $3.33 |
-| ATL | Bijan Robinson | RB | 10 (10/0) | 0.91 | 19.3 | 0.0 | 100.2 | 52% | $1.92 |
-| ATL | Drake London | WR | 1 (0/1) | 0.09 | 5.1 | 82.6 | 0.0 | 14% | $7.14 |
+| ATL | Bijan Robinson ✓ | RB | 8 (7/1) | 0.73 | 22.6 | 26.2 | 100.2 | 48% | $2.08 |
+| ATL | Drake London ✓ | WR | 1 (0/1) | 0.1 | 5.2 | 80.1 | 0.4 | 16% | $6.25 |
 
 ## JAX @ CHI
 

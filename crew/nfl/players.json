@@ -7,13 +7,270 @@
    "gp": 11,
    "rush_att": 243,
    "rush_yds": 1303,
-   "rush_td": 9,
-   "tot_td": 9,
-   "td_pg": 0.82,
-   "touches_pg": 22.1,
-   "rec_yds_pg": 0.0,
+   "rush_td": 16,
+   "tot_td": 18,
+   "td_pg": 1.64,
+   "touches_pg": 26.6,
+   "rec_yds_pg": 41.0,
    "rush_yds_pg": 118.5,
-   "anytime_est": 0.49
+   "anytime_est": 0.75,
+   "logs": [
+    {
+     "date": "2026-g11",
+     "opp": "CHI",
+     "rush_att": 21,
+     "rush_yds": 205,
+     "rush_td": 3,
+     "rec": 5,
+     "tgt": 5,
+     "rec_yds": 47,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 3,
+     "scrim_yds": 252
+    },
+    {
+     "date": "2026-g10",
+     "opp": "TB",
+     "rush_att": 23,
+     "rush_yds": 98,
+     "rush_td": 2,
+     "rec": 4,
+     "tgt": 5,
+     "rec_yds": 20,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 2,
+     "scrim_yds": 118
+    },
+    {
+     "date": "2026-g09",
+     "opp": "NE",
+     "rush_att": 22,
+     "rush_yds": 153,
+     "rush_td": 2,
+     "rec": 7,
+     "tgt": 8,
+     "rec_yds": 99,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 2,
+     "scrim_yds": 252
+    },
+    {
+     "date": "2026-g08",
+     "opp": "MIA",
+     "rush_att": 20,
+     "rush_yds": 74,
+     "rush_td": 1,
+     "rec": 0,
+     "tgt": 1,
+     "rec_yds": 0,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 1,
+     "scrim_yds": 74
+    },
+    {
+     "date": "2026-g07",
+     "opp": "MIN",
+     "rush_att": 23,
+     "rush_yds": 153,
+     "rush_td": 1,
+     "rec": 2,
+     "tgt": 4,
+     "rec_yds": 15,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 1,
+     "scrim_yds": 168
+    },
+    {
+     "date": "2026-g06",
+     "opp": "GB",
+     "rush_att": 29,
+     "rush_yds": 116,
+     "rush_td": 0,
+     "rec": 5,
+     "tgt": 6,
+     "rec_yds": 27,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 0,
+     "scrim_yds": 143
+    },
+    {
+     "date": "2026-g05",
+     "opp": "ARI",
+     "rush_att": 25,
+     "rush_yds": 151,
+     "rush_td": 2,
+     "rec": 5,
+     "tgt": 6,
+     "rec_yds": 56,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 2,
+     "scrim_yds": 207
+    },
+    {
+     "date": "2026-g04",
+     "opp": "CAR",
+     "rush_att": 15,
+     "rush_yds": 46,
+     "rush_td": 1,
+     "rec": 4,
+     "tgt": 7,
+     "rec_yds": 31,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 1,
+     "scrim_yds": 77
+    },
+    {
+     "date": "2026-g03",
+     "opp": "NYJ",
+     "rush_att": 20,
+     "rush_yds": 99,
+     "rush_td": 2,
+     "rec": 7,
+     "tgt": 8,
+     "rec_yds": 65,
+     "rec_td": 1,
+     "team": "DET",
+     "td": 3,
+     "scrim_yds": 164
+    },
+    {
+     "date": "2026-g02",
+     "opp": "BUF",
+     "rush_att": 16,
+     "rush_yds": 52,
+     "rush_td": 0,
+     "rec": 6,
+     "tgt": 8,
+     "rec_yds": 61,
+     "rec_td": 1,
+     "team": "DET",
+     "td": 1,
+     "scrim_yds": 113
+    },
+    {
+     "date": "2026-g01",
+     "opp": "NO",
+     "rush_att": 29,
+     "rush_yds": 156,
+     "rush_td": 2,
+     "rec": 5,
+     "tgt": 5,
+     "rec_yds": 30,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 2,
+     "scrim_yds": 186
+    }
+   ],
+   "summary": {
+    "rush_yds": {
+     "avg": 118.5,
+     "median": 116,
+     "sd": 47.5,
+     "cv": 0.4,
+     "l5": 136.6,
+     "l10": 114.7,
+     "hit": {
+      "20+": {
+       "season": "11/11",
+       "l10": "10/10",
+       "l5": "5/5"
+      },
+      "30+": {
+       "season": "11/11",
+       "l10": "10/10",
+       "l5": "5/5"
+      },
+      "40+": {
+       "season": "11/11",
+       "l10": "10/10",
+       "l5": "5/5"
+      },
+      "50+": {
+       "season": "10/11",
+       "l10": "9/10",
+       "l5": "5/5"
+      },
+      "60+": {
+       "season": "9/11",
+       "l10": "8/10",
+       "l5": "5/5"
+      },
+      "70+": {
+       "season": "9/11",
+       "l10": "8/10",
+       "l5": "5/5"
+      }
+     }
+    },
+    "rec_yds": {
+     "avg": 41,
+     "median": 31,
+     "sd": 26.7,
+     "cv": 0.65,
+     "l5": 36.2,
+     "l10": 42.1,
+     "hit": {
+      "20+": {
+       "season": "9/11",
+       "l10": "8/10",
+       "l5": "3/5"
+      },
+      "30+": {
+       "season": "7/11",
+       "l10": "6/10",
+       "l5": "2/5"
+      },
+      "40+": {
+       "season": "5/11",
+       "l10": "5/10",
+       "l5": "2/5"
+      },
+      "50+": {
+       "season": "4/11",
+       "l10": "4/10",
+       "l5": "1/5"
+      },
+      "70+": {
+       "season": "1/11",
+       "l10": "1/10",
+       "l5": "1/5"
+      },
+      "100+": {
+       "season": "0/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      }
+     }
+    },
+    "td": {
+     "avg": 1.6,
+     "median": 2,
+     "sd": 0.9,
+     "cv": 0.54,
+     "l5": 1.8,
+     "l10": 1.6,
+     "hit": {
+      "1+": {
+       "season": "10/11",
+       "l10": "9/10",
+       "l5": "5/5"
+      }
+     }
+    }
+   },
+   "volatile": true,
+   "src": "logs",
+   "rec_td": 2,
+   "scored_in": "10/11"
   },
   "James Cook III": {
    "team": "BUF",
@@ -27,7 +284,8 @@
    "touches_pg": 21.9,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 107.0,
-   "anytime_est": 0.39
+   "anytime_est": 0.39,
+   "src": "leaders"
   },
   "Bijan Robinson": {
    "team": "ATL",
@@ -35,13 +293,270 @@
    "gp": 11,
    "rush_att": 212,
    "rush_yds": 1102,
-   "rush_td": 10,
-   "tot_td": 10,
-   "td_pg": 0.91,
-   "touches_pg": 19.3,
-   "rec_yds_pg": 0.0,
+   "rush_td": 7,
+   "tot_td": 8,
+   "td_pg": 0.73,
+   "touches_pg": 22.6,
+   "rec_yds_pg": 26.2,
    "rush_yds_pg": 100.2,
-   "anytime_est": 0.52
+   "anytime_est": 0.48,
+   "logs": [
+    {
+     "date": "2026-g11",
+     "opp": "MIN",
+     "rush_att": 27,
+     "rush_yds": 151,
+     "rush_td": 1,
+     "rec": 2,
+     "tgt": 2,
+     "rec_yds": 32,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 1,
+     "scrim_yds": 183
+    },
+    {
+     "date": "2026-g10",
+     "opp": "KC",
+     "rush_att": 16,
+     "rush_yds": 71,
+     "rush_td": 1,
+     "rec": 4,
+     "tgt": 5,
+     "rec_yds": 6,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 1,
+     "scrim_yds": 77
+    },
+    {
+     "date": "2026-g09",
+     "opp": "CIN",
+     "rush_att": 19,
+     "rush_yds": 100,
+     "rush_td": 1,
+     "rec": 6,
+     "tgt": 7,
+     "rec_yds": 47,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 1,
+     "scrim_yds": 147
+    },
+    {
+     "date": "2026-g08",
+     "opp": "TB",
+     "rush_att": 19,
+     "rush_yds": 76,
+     "rush_td": 0,
+     "rec": 0,
+     "tgt": 1,
+     "rec_yds": 0,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 76
+    },
+    {
+     "date": "2026-g07",
+     "opp": "SF",
+     "rush_att": 20,
+     "rush_yds": 63,
+     "rush_td": 0,
+     "rec": 5,
+     "tgt": 5,
+     "rec_yds": 59,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 122
+    },
+    {
+     "date": "2026-g06",
+     "opp": "CHI",
+     "rush_att": 9,
+     "rush_yds": 61,
+     "rush_td": 0,
+     "rec": 2,
+     "tgt": 2,
+     "rec_yds": -8,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 53
+    },
+    {
+     "date": "2026-g05",
+     "opp": "BAL",
+     "rush_att": 17,
+     "rush_yds": 86,
+     "rush_td": 0,
+     "rec": 4,
+     "tgt": 7,
+     "rec_yds": 32,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 118
+    },
+    {
+     "date": "2026-g04",
+     "opp": "NO",
+     "rush_att": 19,
+     "rush_yds": 145,
+     "rush_td": 2,
+     "rec": 1,
+     "tgt": 2,
+     "rec_yds": 2,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 2,
+     "scrim_yds": 147
+    },
+    {
+     "date": "2026-g03",
+     "opp": "GB",
+     "rush_att": 29,
+     "rush_yds": 194,
+     "rush_td": 2,
+     "rec": 2,
+     "tgt": 2,
+     "rec_yds": 19,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 2,
+     "scrim_yds": 213
+    },
+    {
+     "date": "2026-g02",
+     "opp": "CAR",
+     "rush_att": 16,
+     "rush_yds": 72,
+     "rush_td": 0,
+     "rec": 3,
+     "tgt": 4,
+     "rec_yds": 9,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 81
+    },
+    {
+     "date": "2026-g01",
+     "opp": "PIT",
+     "rush_att": 21,
+     "rush_yds": 83,
+     "rush_td": 0,
+     "rec": 8,
+     "tgt": 10,
+     "rec_yds": 90,
+     "rec_td": 1,
+     "team": "ATL",
+     "td": 1,
+     "scrim_yds": 173
+    }
+   ],
+   "summary": {
+    "rush_yds": {
+     "avg": 100.2,
+     "median": 83,
+     "sd": 41.6,
+     "cv": 0.42,
+     "l5": 92.2,
+     "l10": 101.9,
+     "hit": {
+      "20+": {
+       "season": "11/11",
+       "l10": "10/10",
+       "l5": "5/5"
+      },
+      "30+": {
+       "season": "11/11",
+       "l10": "10/10",
+       "l5": "5/5"
+      },
+      "40+": {
+       "season": "11/11",
+       "l10": "10/10",
+       "l5": "5/5"
+      },
+      "50+": {
+       "season": "11/11",
+       "l10": "10/10",
+       "l5": "5/5"
+      },
+      "60+": {
+       "season": "11/11",
+       "l10": "10/10",
+       "l5": "5/5"
+      },
+      "70+": {
+       "season": "9/11",
+       "l10": "8/10",
+       "l5": "4/5"
+      }
+     }
+    },
+    "rec_yds": {
+     "avg": 26.2,
+     "median": 19,
+     "sd": 28.4,
+     "cv": 1.08,
+     "l5": 28.8,
+     "l10": 19.8,
+     "hit": {
+      "20+": {
+       "season": "5/11",
+       "l10": "4/10",
+       "l5": "3/5"
+      },
+      "30+": {
+       "season": "5/11",
+       "l10": "4/10",
+       "l5": "3/5"
+      },
+      "40+": {
+       "season": "3/11",
+       "l10": "2/10",
+       "l5": "2/5"
+      },
+      "50+": {
+       "season": "2/11",
+       "l10": "1/10",
+       "l5": "1/5"
+      },
+      "70+": {
+       "season": "1/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "100+": {
+       "season": "0/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      }
+     }
+    },
+    "td": {
+     "avg": 0.7,
+     "median": 1,
+     "sd": 0.7,
+     "cv": 1.03,
+     "l5": 0.6,
+     "l10": 0.7,
+     "hit": {
+      "1+": {
+       "season": "6/11",
+       "l10": "5/10",
+       "l5": "3/5"
+      }
+     }
+    }
+   },
+   "volatile": true,
+   "src": "logs",
+   "rec_td": 1,
+   "scored_in": "6/11"
   },
   "Bucky Irving": {
    "team": "TB",
@@ -55,7 +570,8 @@
    "touches_pg": 18.2,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 94.3,
-   "anytime_est": 0.49
+   "anytime_est": 0.49,
+   "src": "leaders"
   },
   "Chuba Hubbard": {
    "team": "CAR",
@@ -69,7 +585,8 @@
    "touches_pg": 19.4,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 93.5,
-   "anytime_est": 0.39
+   "anytime_est": 0.39,
+   "src": "leaders"
   },
   "Jonathan Taylor": {
    "team": "IND",
@@ -83,7 +600,8 @@
    "touches_pg": 17.4,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 74.4,
-   "anytime_est": 0.44
+   "anytime_est": 0.44,
+   "src": "leaders"
   },
   "Derrick Henry": {
    "team": "BAL",
@@ -97,7 +615,8 @@
    "touches_pg": 18.2,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 73.0,
-   "anytime_est": 0.29
+   "anytime_est": 0.29,
+   "src": "leaders"
   },
   "Kenneth Walker III": {
    "team": "KC",
@@ -111,7 +630,8 @@
    "touches_pg": 19.9,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 109.0,
-   "anytime_est": 0.51
+   "anytime_est": 0.51,
+   "src": "leaders"
   },
   "Javonte Williams": {
    "team": "DAL",
@@ -125,7 +645,8 @@
    "touches_pg": 18.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 71.7,
-   "anytime_est": 0.24
+   "anytime_est": 0.24,
+   "src": "leaders"
   },
   "Tony Pollard": {
    "team": "TEN",
@@ -139,7 +660,8 @@
    "touches_pg": 16.6,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 73.9,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Jaylen Warren": {
    "team": "PIT",
@@ -153,7 +675,8 @@
    "touches_pg": 14.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 72.1,
-   "anytime_est": 0.43
+   "anytime_est": 0.43,
+   "src": "leaders"
   },
   "Braelon Allen": {
    "team": "NYJ",
@@ -167,7 +690,8 @@
    "touches_pg": 13.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 63.9,
-   "anytime_est": 0.29
+   "anytime_est": 0.29,
+   "src": "leaders"
   },
   "Blake Corum": {
    "team": "LAR",
@@ -181,7 +705,8 @@
    "touches_pg": 12.3,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 66.5,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "D'Andre Swift": {
    "team": "CHI",
@@ -195,7 +720,8 @@
    "touches_pg": 16.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 62.9,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Ollie Gordon II": {
    "team": "MIA",
@@ -209,7 +735,8 @@
    "touches_pg": 14.0,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 61.2,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "Omarion Hampton": {
    "team": "LAC",
@@ -223,7 +750,8 @@
    "touches_pg": 14.5,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 60.3,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Kyren Williams": {
    "team": "LAR",
@@ -237,7 +765,8 @@
    "touches_pg": 13.7,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 60.2,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Bhayshul Tuten": {
    "team": "JAX",
@@ -251,7 +780,8 @@
    "touches_pg": 15.8,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 64.2,
-   "anytime_est": 0.21
+   "anytime_est": 0.21,
+   "src": "leaders"
   },
   "Christian McCaffrey": {
    "team": "SF",
@@ -269,7 +799,8 @@
    "touches_pg": 17.0,
    "rec_yds_pg": 42.7,
    "rush_yds_pg": 56.6,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "Aaron Jones Sr.": {
    "team": "MIN",
@@ -283,7 +814,8 @@
    "touches_pg": 13.0,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 53.7,
-   "anytime_est": 0.14
+   "anytime_est": 0.14,
+   "src": "leaders"
   },
   "Cam Skattebo": {
    "team": "NYG",
@@ -297,7 +829,8 @@
    "touches_pg": 14.3,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 58.3,
-   "anytime_est": 0.15
+   "anytime_est": 0.15,
+   "src": "leaders"
   },
   "Rhamondre Stevenson": {
    "team": "NE",
@@ -311,7 +844,8 @@
    "touches_pg": 11.5,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 46.5,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Ashton Jeanty": {
    "team": "LV",
@@ -329,7 +863,8 @@
    "touches_pg": 16.9,
    "rec_yds_pg": 47.8,
    "rush_yds_pg": 41.8,
-   "anytime_est": 0.33
+   "anytime_est": 0.33,
+   "src": "leaders"
   },
   "Tyler Allgeier": {
    "team": "ARI",
@@ -343,7 +878,8 @@
    "touches_pg": 10.2,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 40.8,
-   "anytime_est": 0.24
+   "anytime_est": 0.24,
+   "src": "leaders"
   },
   "Chase Brown": {
    "team": "CIN",
@@ -357,7 +893,8 @@
    "touches_pg": 11.9,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 43.1,
-   "anytime_est": 0.07
+   "anytime_est": 0.07,
+   "src": "leaders"
   },
   "Quinshon Judkins": {
    "team": "CLE",
@@ -371,7 +908,8 @@
    "touches_pg": 13.8,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 46.5,
-   "anytime_est": 0.15
+   "anytime_est": 0.15,
+   "src": "leaders"
   },
   "Woody Marks": {
    "team": "HOU",
@@ -385,7 +923,8 @@
    "touches_pg": 11.4,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 40.4,
-   "anytime_est": 0.07
+   "anytime_est": 0.07,
+   "src": "leaders"
   },
   "Emanuel Wilson": {
    "team": "SEA",
@@ -399,7 +938,8 @@
    "touches_pg": 13.9,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 50.4,
-   "anytime_est": 0.16
+   "anytime_est": 0.16,
+   "src": "leaders"
   },
   "Emmett Johnson": {
    "team": "KC",
@@ -413,7 +953,8 @@
    "touches_pg": 8.0,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 35.4,
-   "anytime_est": 0.07
+   "anytime_est": 0.07,
+   "src": "leaders"
   },
   "Saquon Barkley": {
    "team": "PHI",
@@ -427,7 +968,8 @@
    "touches_pg": 10.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 42.0,
-   "anytime_est": 0.29
+   "anytime_est": 0.29,
+   "src": "leaders"
   },
   "Breece Hall": {
    "team": "NYJ",
@@ -441,7 +983,8 @@
    "touches_pg": 15.4,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 53.4,
-   "anytime_est": 0.17
+   "anytime_est": 0.17,
+   "src": "leaders"
   },
   "Kaelon Black": {
    "team": "SF",
@@ -455,7 +998,8 @@
    "touches_pg": 8.0,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 33.6,
-   "anytime_est": 0.2
+   "anytime_est": 0.2,
+   "src": "leaders"
   },
   "Jayden Daniels": {
    "team": "WSH",
@@ -469,7 +1013,8 @@
    "touches_pg": 5.9,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 40.2,
-   "anytime_est": 0.34
+   "anytime_est": 0.34,
+   "src": "leaders"
   },
   "Mike Washington Jr.": {
    "team": "LV",
@@ -483,7 +1028,8 @@
    "touches_pg": 8.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 29.9,
-   "anytime_est": 0.19
+   "anytime_est": 0.19,
+   "src": "leaders"
   },
   "Kyle Monangai": {
    "team": "CHI",
@@ -497,7 +1043,8 @@
    "touches_pg": 12.7,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 59.5,
-   "anytime_est": 0.29
+   "anytime_est": 0.29,
+   "src": "leaders"
   },
   "Justice Hill": {
    "team": "BAL",
@@ -511,7 +1058,8 @@
    "touches_pg": 4.2,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 29.5,
-   "anytime_est": 0.29
+   "anytime_est": 0.29,
+   "src": "leaders"
   },
   "Jordan Mason": {
    "team": "MIN",
@@ -525,7 +1073,8 @@
    "touches_pg": 11.9,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 48.1,
-   "anytime_est": 0.17
+   "anytime_est": 0.17,
+   "src": "leaders"
   },
   "Josh Allen": {
    "team": "BUF",
@@ -539,7 +1088,8 @@
    "touches_pg": 6.6,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 30.3,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Jonah Coleman": {
    "team": "DEN",
@@ -553,7 +1103,8 @@
    "touches_pg": 12.3,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 46.9,
-   "anytime_est": 0.07
+   "anytime_est": 0.07,
+   "src": "leaders"
   },
   "J.K. Dobbins": {
    "team": "DEN",
@@ -567,7 +1118,8 @@
    "touches_pg": 9.9,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 32.4,
-   "anytime_est": 0.07
+   "anytime_est": 0.07,
+   "src": "leaders"
   },
   "Kenny Gainwell": {
    "team": "TB",
@@ -581,7 +1133,8 @@
    "touches_pg": 6.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 29.2,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Jacory Croskey-Merritt": {
    "team": "WSH",
@@ -595,7 +1148,8 @@
    "touches_pg": 13.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 43.9,
-   "anytime_est": 0.26
+   "anytime_est": 0.26,
+   "src": "leaders"
   },
   "Chris Rodriguez Jr.": {
    "team": "JAX",
@@ -609,7 +1163,8 @@
    "touches_pg": 6.8,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 27.2,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Corey Kiner": {
    "team": "NE",
@@ -623,7 +1178,8 @@
    "touches_pg": 6.1,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 27.0,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Deshaun Watson": {
    "team": "CLE",
@@ -637,7 +1193,8 @@
    "touches_pg": 6.3,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 29.2,
-   "anytime_est": 0.32
+   "anytime_est": 0.32,
+   "src": "leaders"
   },
   "Seth McGowan": {
    "team": "IND",
@@ -651,7 +1208,8 @@
    "touches_pg": 5.3,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 26.5,
-   "anytime_est": 0.2
+   "anytime_est": 0.2,
+   "src": "leaders"
   },
   "Rachaad White": {
    "team": "WSH",
@@ -665,7 +1223,8 @@
    "touches_pg": 6.9,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 28.7,
-   "anytime_est": 0.15
+   "anytime_est": 0.15,
+   "src": "leaders"
   },
   "Rico Dowdle": {
    "team": "PIT",
@@ -679,7 +1238,8 @@
    "touches_pg": 8.4,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 35.8,
-   "anytime_est": 0.16
+   "anytime_est": 0.16,
+   "src": "leaders"
   },
   "Samaje Perine": {
    "team": "CIN",
@@ -693,7 +1253,8 @@
    "touches_pg": 6.5,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 25.7,
-   "anytime_est": 0.07
+   "anytime_est": 0.07,
+   "src": "leaders"
   },
   "David Montgomery": {
    "team": "HOU",
@@ -707,7 +1268,8 @@
    "touches_pg": 13.0,
    "rec_yds_pg": 0.0,
    "rush_yds_pg": 40.0,
-   "anytime_est": 0.07
+   "anytime_est": 0.07,
+   "src": "leaders"
   },
   "Jaxon Smith-Njigba": {
    "team": "SEA",
@@ -722,7 +1284,8 @@
    "touches_pg": 7.8,
    "rec_yds_pg": 122.3,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.55
+   "anytime_est": 0.55,
+   "src": "leaders"
   },
   "CeeDee Lamb": {
    "team": "DAL",
@@ -737,7 +1300,8 @@
    "touches_pg": 7.9,
    "rec_yds_pg": 103.5,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.47
+   "anytime_est": 0.47,
+   "src": "leaders"
   },
   "Chris Olave": {
    "team": "NO",
@@ -752,7 +1316,8 @@
    "touches_pg": 6.8,
    "rec_yds_pg": 90.5,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.2
+   "anytime_est": 0.2,
+   "src": "leaders"
   },
   "Christian Watson": {
    "team": "GB",
@@ -767,7 +1332,8 @@
    "touches_pg": 5.1,
    "rec_yds_pg": 89.2,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.46
+   "anytime_est": 0.46,
+   "src": "leaders"
   },
   "Amon-Ra St. Brown": {
    "team": "DET",
@@ -779,10 +1345,267 @@
    "rec_td": 8,
    "tot_td": 8,
    "td_pg": 0.73,
-   "touches_pg": 7.0,
+   "touches_pg": 7.2,
    "rec_yds_pg": 85.3,
-   "rush_yds_pg": 0.0,
-   "anytime_est": 0.46
+   "rush_yds_pg": 0.8,
+   "anytime_est": 0.41,
+   "logs": [
+    {
+     "date": "2026-g12",
+     "opp": "CHI",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 7,
+     "tgt": 10,
+     "rec_yds": 146,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 0,
+     "scrim_yds": 146
+    },
+    {
+     "date": "2026-g11",
+     "opp": "TB",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 5,
+     "tgt": 6,
+     "rec_yds": 37,
+     "rec_td": 1,
+     "team": "DET",
+     "td": 1,
+     "scrim_yds": 37
+    },
+    {
+     "date": "2026-g10",
+     "opp": "NE",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 4,
+     "tgt": 5,
+     "rec_yds": 98,
+     "rec_td": 2,
+     "team": "DET",
+     "td": 2,
+     "scrim_yds": 98
+    },
+    {
+     "date": "2026-g09",
+     "opp": "MIA",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 8,
+     "tgt": 10,
+     "rec_yds": 86,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 0,
+     "scrim_yds": 86
+    },
+    {
+     "date": "2026-g08",
+     "opp": "MIN",
+     "rush_att": 1,
+     "rush_yds": 10,
+     "rush_td": 0,
+     "rec": 7,
+     "tgt": 8,
+     "rec_yds": 46,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 0,
+     "scrim_yds": 56
+    },
+    {
+     "date": "2026-g07",
+     "opp": "GB",
+     "rush_att": 1,
+     "rush_yds": -1,
+     "rush_td": 0,
+     "rec": 9,
+     "tgt": 11,
+     "rec_yds": 153,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 0,
+     "scrim_yds": 152
+    },
+    {
+     "date": "2026-g05",
+     "opp": "ARI",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 6,
+     "tgt": 11,
+     "rec_yds": 69,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 0,
+     "scrim_yds": 69
+    },
+    {
+     "date": "2026-g04",
+     "opp": "CAR",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 8,
+     "tgt": 11,
+     "rec_yds": 75,
+     "rec_td": 0,
+     "team": "DET",
+     "td": 0,
+     "scrim_yds": 75
+    },
+    {
+     "date": "2026-g03",
+     "opp": "NYJ",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 4,
+     "tgt": 8,
+     "rec_yds": 19,
+     "rec_td": 1,
+     "team": "DET",
+     "td": 1,
+     "scrim_yds": 19
+    },
+    {
+     "date": "2026-g02",
+     "opp": "BUF",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 9,
+     "tgt": 13,
+     "rec_yds": 142,
+     "rec_td": 2,
+     "team": "DET",
+     "td": 2,
+     "scrim_yds": 142
+    },
+    {
+     "date": "2026-g01",
+     "opp": "NO",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 10,
+     "tgt": 14,
+     "rec_yds": 67,
+     "rec_td": 2,
+     "team": "DET",
+     "td": 2,
+     "scrim_yds": 67
+    }
+   ],
+   "summary": {
+    "rush_yds": {
+     "avg": 0.8,
+     "median": 0,
+     "sd": 2.9,
+     "cv": 3.57,
+     "l5": 2,
+     "l10": 0.9,
+     "hit": {
+      "20+": {
+       "season": "0/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "30+": {
+       "season": "0/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "40+": {
+       "season": "0/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "50+": {
+       "season": "0/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "60+": {
+       "season": "0/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "70+": {
+       "season": "0/11",
+       "l10": "0/10",
+       "l5": "0/5"
+      }
+     }
+    },
+    "rec_yds": {
+     "avg": 85.3,
+     "median": 75,
+     "sd": 43.3,
+     "cv": 0.51,
+     "l5": 82.6,
+     "l10": 87.1,
+     "hit": {
+      "20+": {
+       "season": "10/11",
+       "l10": "9/10",
+       "l5": "5/5"
+      },
+      "30+": {
+       "season": "10/11",
+       "l10": "9/10",
+       "l5": "5/5"
+      },
+      "40+": {
+       "season": "9/11",
+       "l10": "8/10",
+       "l5": "4/5"
+      },
+      "50+": {
+       "season": "8/11",
+       "l10": "7/10",
+       "l5": "3/5"
+      },
+      "70+": {
+       "season": "6/11",
+       "l10": "6/10",
+       "l5": "3/5"
+      },
+      "100+": {
+       "season": "3/11",
+       "l10": "3/10",
+       "l5": "1/5"
+      }
+     }
+    },
+    "td": {
+     "avg": 0.7,
+     "median": 0,
+     "sd": 0.9,
+     "cv": 1.19,
+     "l5": 0.6,
+     "l10": 0.6,
+     "hit": {
+      "1+": {
+       "season": "5/11",
+       "l10": "4/10",
+       "l5": "2/5"
+      }
+     }
+    }
+   },
+   "volatile": true,
+   "src": "logs",
+   "rush_td": 0,
+   "scored_in": "5/11"
   },
   "Ja'Marr Chase": {
    "team": "CIN",
@@ -797,22 +1620,266 @@
    "touches_pg": 6.4,
    "rec_yds_pg": 84.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.43
+   "anytime_est": 0.43,
+   "src": "leaders"
   },
   "Drake London": {
    "team": "ATL",
    "pos": "WR",
-   "gp": 11,
+   "gp": 10,
    "rec": 56,
    "tgt": 90,
    "rec_yds": 909,
    "rec_td": 1,
    "tot_td": 1,
-   "td_pg": 0.09,
-   "touches_pg": 5.1,
-   "rec_yds_pg": 82.6,
-   "rush_yds_pg": 0.0,
-   "anytime_est": 0.14
+   "td_pg": 0.1,
+   "touches_pg": 5.2,
+   "rec_yds_pg": 80.1,
+   "rush_yds_pg": 0.4,
+   "anytime_est": 0.16,
+   "logs": [
+    {
+     "date": "2026-g10",
+     "opp": "KC",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 6,
+     "tgt": 12,
+     "rec_yds": 109,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 109
+    },
+    {
+     "date": "2026-g09",
+     "opp": "CIN",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 5,
+     "tgt": 5,
+     "rec_yds": 68,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 68
+    },
+    {
+     "date": "2026-g08",
+     "opp": "TB",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 1,
+     "tgt": 6,
+     "rec_yds": 8,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 8
+    },
+    {
+     "date": "2026-g07",
+     "opp": "SF",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 7,
+     "tgt": 10,
+     "rec_yds": 66,
+     "rec_td": 1,
+     "team": "ATL",
+     "td": 1,
+     "scrim_yds": 66
+    },
+    {
+     "date": "2026-g06",
+     "opp": "CHI",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 4,
+     "tgt": 10,
+     "rec_yds": 62,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 62
+    },
+    {
+     "date": "2026-g05",
+     "opp": "BAL",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 7,
+     "tgt": 11,
+     "rec_yds": 118,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 118
+    },
+    {
+     "date": "2026-g04",
+     "opp": "NO",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 5,
+     "tgt": 6,
+     "rec_yds": 96,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 96
+    },
+    {
+     "date": "2026-g03",
+     "opp": "GB",
+     "rush_att": 0,
+     "rush_yds": 0,
+     "rush_td": 0,
+     "rec": 9,
+     "tgt": 10,
+     "rec_yds": 194,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 194
+    },
+    {
+     "date": "2026-g02",
+     "opp": "CAR",
+     "rush_att": 1,
+     "rush_yds": -2,
+     "rush_td": 0,
+     "rec": 4,
+     "tgt": 5,
+     "rec_yds": 51,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 49
+    },
+    {
+     "date": "2026-g01",
+     "opp": "PIT",
+     "rush_att": 1,
+     "rush_yds": 6,
+     "rush_td": 0,
+     "rec": 2,
+     "tgt": 5,
+     "rec_yds": 29,
+     "rec_td": 0,
+     "team": "ATL",
+     "td": 0,
+     "scrim_yds": 35
+    }
+   ],
+   "summary": {
+    "rush_yds": {
+     "avg": 0.4,
+     "median": 0.0,
+     "sd": 2.0,
+     "cv": 4.9,
+     "l5": 0,
+     "l10": 0.4,
+     "hit": {
+      "20+": {
+       "season": "0/10",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "30+": {
+       "season": "0/10",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "40+": {
+       "season": "0/10",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "50+": {
+       "season": "0/10",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "60+": {
+       "season": "0/10",
+       "l10": "0/10",
+       "l5": "0/5"
+      },
+      "70+": {
+       "season": "0/10",
+       "l10": "0/10",
+       "l5": "0/5"
+      }
+     }
+    },
+    "rec_yds": {
+     "avg": 80.1,
+     "median": 67.0,
+     "sd": 49.8,
+     "cv": 0.62,
+     "l5": 62.6,
+     "l10": 80.1,
+     "hit": {
+      "20+": {
+       "season": "9/10",
+       "l10": "9/10",
+       "l5": "4/5"
+      },
+      "30+": {
+       "season": "8/10",
+       "l10": "8/10",
+       "l5": "4/5"
+      },
+      "40+": {
+       "season": "8/10",
+       "l10": "8/10",
+       "l5": "4/5"
+      },
+      "50+": {
+       "season": "8/10",
+       "l10": "8/10",
+       "l5": "4/5"
+      },
+      "70+": {
+       "season": "4/10",
+       "l10": "4/10",
+       "l5": "1/5"
+      },
+      "100+": {
+       "season": "3/10",
+       "l10": "3/10",
+       "l5": "1/5"
+      }
+     }
+    },
+    "td": {
+     "avg": 0.1,
+     "median": 0.0,
+     "sd": 0.3,
+     "cv": 3.0,
+     "l5": 0.2,
+     "l10": 0.1,
+     "hit": {
+      "1+": {
+       "season": "1/10",
+       "l10": "1/10",
+       "l5": "1/5"
+      }
+     }
+    }
+   },
+   "volatile": true,
+   "src": "logs",
+   "rush_td": 0,
+   "scored_in": "1/10"
   },
   "Zay Flowers": {
    "team": "BAL",
@@ -827,7 +1894,8 @@
    "touches_pg": 5.6,
    "rec_yds_pg": 81.4,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "Matthew Golden": {
    "team": "GB",
@@ -842,7 +1910,8 @@
    "touches_pg": 5.4,
    "rec_yds_pg": 81.1,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.35
+   "anytime_est": 0.35,
+   "src": "leaders"
   },
   "Tee Higgins": {
    "team": "CIN",
@@ -857,7 +1926,8 @@
    "touches_pg": 5.5,
    "rec_yds_pg": 86.7,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.45
+   "anytime_est": 0.45,
+   "src": "leaders"
   },
   "George Pickens": {
    "team": "DAL",
@@ -872,7 +1942,8 @@
    "touches_pg": 5.6,
    "rec_yds_pg": 77.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.39
+   "anytime_est": 0.39,
+   "src": "leaders"
   },
   "Malik Nabers": {
    "team": "NYG",
@@ -887,7 +1958,8 @@
    "touches_pg": 6.3,
    "rec_yds_pg": 74.9,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Tetairoa McMillan": {
    "team": "CAR",
@@ -902,7 +1974,8 @@
    "touches_pg": 5.5,
    "rec_yds_pg": 73.5,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "Garrett Wilson": {
    "team": "NYJ",
@@ -917,7 +1990,8 @@
    "touches_pg": 5.2,
    "rec_yds_pg": 69.6,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Trey McBride": {
    "team": "ARI",
@@ -932,7 +2006,8 @@
    "touches_pg": 7.8,
    "rec_yds_pg": 63.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.37
+   "anytime_est": 0.37,
+   "src": "leaders"
   },
   "Parker Washington": {
    "team": "JAX",
@@ -947,7 +2022,8 @@
    "touches_pg": 4.4,
    "rec_yds_pg": 74.8,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.41
+   "anytime_est": 0.41,
+   "src": "leaders"
   },
   "Puka Nacua": {
    "team": "LAR",
@@ -962,7 +2038,8 @@
    "touches_pg": 10.0,
    "rec_yds_pg": 102.1,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.4
+   "anytime_est": 0.4,
+   "src": "leaders"
   },
   "Luther Burden III": {
    "team": "CHI",
@@ -977,7 +2054,8 @@
    "touches_pg": 4.9,
    "rec_yds_pg": 63.5,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "Jameson Williams": {
    "team": "DET",
@@ -992,7 +2070,8 @@
    "touches_pg": 3.8,
    "rec_yds_pg": 61.7,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.39
+   "anytime_est": 0.39,
+   "src": "leaders"
   },
   "Brock Bowers": {
    "team": "LV",
@@ -1007,7 +2086,8 @@
    "touches_pg": 6.2,
    "rec_yds_pg": 84.5,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.47
+   "anytime_est": 0.47,
+   "src": "leaders"
   },
   "Rome Odunze": {
    "team": "CHI",
@@ -1022,7 +2102,8 @@
    "touches_pg": 3.8,
    "rec_yds_pg": 60.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.25
+   "anytime_est": 0.25,
+   "src": "leaders"
   },
   "Travis Kelce": {
    "team": "KC",
@@ -1037,7 +2118,8 @@
    "touches_pg": 4.1,
    "rec_yds_pg": 59.7,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "George Kittle": {
    "team": "SF",
@@ -1052,7 +2134,8 @@
    "touches_pg": 4.5,
    "rec_yds_pg": 58.7,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.46
+   "anytime_est": 0.46,
+   "src": "leaders"
   },
   "Isaiah Likely": {
    "team": "NYG",
@@ -1067,7 +2150,8 @@
    "touches_pg": 5.2,
    "rec_yds_pg": 58.2,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.43
+   "anytime_est": 0.43,
+   "src": "leaders"
   },
   "Nico Collins": {
    "team": "HOU",
@@ -1082,7 +2166,8 @@
    "touches_pg": 5.1,
    "rec_yds_pg": 70.9,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.44
+   "anytime_est": 0.44,
+   "src": "leaders"
   },
   "Justin Jefferson": {
    "team": "MIN",
@@ -1097,7 +2182,8 @@
    "touches_pg": 5.5,
    "rec_yds_pg": 62.7,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.32
+   "anytime_est": 0.32,
+   "src": "leaders"
   },
   "Tre Tucker": {
    "team": "LV",
@@ -1112,7 +2198,8 @@
    "touches_pg": 3.1,
    "rec_yds_pg": 51.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.29
+   "anytime_est": 0.29,
+   "src": "leaders"
   },
   "Carnell Tate": {
    "team": "TEN",
@@ -1127,7 +2214,8 @@
    "touches_pg": 4.9,
    "rec_yds_pg": 68.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.22
+   "anytime_est": 0.22,
+   "src": "leaders"
   },
   "Jalen Coker": {
    "team": "CAR",
@@ -1142,7 +2230,8 @@
    "touches_pg": 4.1,
    "rec_yds_pg": 60.2,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.32
+   "anytime_est": 0.32,
+   "src": "leaders"
   },
   "Harold Fannin Jr.": {
    "team": "CLE",
@@ -1157,7 +2246,8 @@
    "touches_pg": 4.5,
    "rec_yds_pg": 54.2,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "Khalil Shakir": {
    "team": "BUF",
@@ -1172,7 +2262,8 @@
    "touches_pg": 3.7,
    "rec_yds_pg": 52.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.14
+   "anytime_est": 0.14,
+   "src": "leaders"
   },
   "Mike Evans": {
    "team": "SF",
@@ -1187,7 +2278,8 @@
    "touches_pg": 4.4,
    "rec_yds_pg": 71.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.37
+   "anytime_est": 0.37,
+   "src": "leaders"
   },
   "Jakobi Meyers": {
    "team": "JAX",
@@ -1202,7 +2294,8 @@
    "touches_pg": 3.5,
    "rec_yds_pg": 50.3,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.2
+   "anytime_est": 0.2,
+   "src": "leaders"
   },
   "DeVonta Smith": {
    "team": "PHI",
@@ -1217,7 +2310,8 @@
    "touches_pg": 7.0,
    "rec_yds_pg": 91.8,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.44
+   "anytime_est": 0.44,
+   "src": "leaders"
   },
   "Michael Wilson": {
    "team": "ARI",
@@ -1232,7 +2326,8 @@
    "touches_pg": 5.7,
    "rec_yds_pg": 60.7,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.22
+   "anytime_est": 0.22,
+   "src": "leaders"
   },
   "Denzel Boston": {
    "team": "CLE",
@@ -1247,7 +2342,8 @@
    "touches_pg": 3.3,
    "rec_yds_pg": 52.3,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.27
+   "anytime_est": 0.27,
+   "src": "leaders"
   },
   "Sam LaPorta": {
    "team": "DET",
@@ -1262,7 +2358,8 @@
    "touches_pg": 3.9,
    "rec_yds_pg": 47.4,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "KC Concepcion": {
    "team": "CLE",
@@ -1277,7 +2374,8 @@
    "touches_pg": 4.1,
    "rec_yds_pg": 47.3,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.14
+   "anytime_est": 0.14,
+   "src": "leaders"
   },
   "Malachi Fields": {
    "team": "NYG",
@@ -1292,7 +2390,8 @@
    "touches_pg": 2.5,
    "rec_yds_pg": 46.8,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.2
+   "anytime_est": 0.2,
+   "src": "leaders"
   },
   "Dalton Kincaid": {
    "team": "BUF",
@@ -1307,7 +2406,8 @@
    "touches_pg": 3.4,
    "rec_yds_pg": 50.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.21
+   "anytime_est": 0.21,
+   "src": "leaders"
   },
   "Stefon Diggs": {
    "team": "WSH",
@@ -1322,7 +2422,8 @@
    "touches_pg": 4.7,
    "rec_yds_pg": 49.7,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.41
+   "anytime_est": 0.41,
+   "src": "leaders"
   },
   "Devaughn Vele": {
    "team": "NO",
@@ -1337,7 +2438,8 @@
    "touches_pg": 4.3,
    "rec_yds_pg": 43.8,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.3
+   "anytime_est": 0.3,
+   "src": "leaders"
   },
   "DJ Moore": {
    "team": "BUF",
@@ -1352,7 +2454,8 @@
    "touches_pg": 3.7,
    "rec_yds_pg": 53.4,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.34
+   "anytime_est": 0.34,
+   "src": "leaders"
   },
   "Michael Mayer": {
    "team": "LV",
@@ -1367,7 +2470,8 @@
    "touches_pg": 3.9,
    "rec_yds_pg": 40.1,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.19
+   "anytime_est": 0.19,
+   "src": "leaders"
   },
   "Davante Adams": {
    "team": "LAR",
@@ -1382,7 +2486,8 @@
    "touches_pg": 5.0,
    "rec_yds_pg": 80.0,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.44
+   "anytime_est": 0.44,
+   "src": "leaders"
   },
   "Antonio Williams": {
    "team": "WSH",
@@ -1397,7 +2502,8 @@
    "touches_pg": 3.7,
    "rec_yds_pg": 43.6,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.2
+   "anytime_est": 0.2,
+   "src": "leaders"
   },
   "Josh Downs": {
    "team": "KC",
@@ -1412,7 +2518,8 @@
    "touches_pg": 3.5,
    "rec_yds_pg": 39.9,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.19
+   "anytime_est": 0.19,
+   "src": "leaders"
   },
   "Ryan Flournoy": {
    "team": "DAL",
@@ -1427,7 +2534,8 @@
    "touches_pg": 3.2,
    "rec_yds_pg": 39.8,
    "rush_yds_pg": 0.0,
-   "anytime_est": 0.24
+   "anytime_est": 0.24,
+   "src": "leaders"
   }
  },
  "todo": "Build at the 8am main run: Week 13 starters' TDs, red-zone touches and targets, yards, last-4 form, vs-opponent history (pair with td-map.json).",
