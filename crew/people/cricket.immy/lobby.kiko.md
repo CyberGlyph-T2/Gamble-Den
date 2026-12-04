@@ -8,6 +8,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Prickly** (-2). Prickly after two years. Rough patch: Immy bickered with Kiko about Hanshin Tigers, Gold Coast Titans, and neither backed down.
 
 ## Conversations we've been in together (newest last)

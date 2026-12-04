@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M3: Matty felt I talked over them in a meeting, twice.
+- Y1 M7: I remembered Anjali's mum's name and asked after her.
+- Y1 M10: Yuki stayed late to help me hit a deadline.
+- Y2 M11: Matty fell out with me over a fantasy trade.
+- Y2 M11: Matty argued with me over a call and it got personal.

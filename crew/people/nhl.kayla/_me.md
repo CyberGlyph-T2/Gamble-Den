@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M6: Tav felt I talked over them in a meeting, twice.
+- Y1 M8: I covered Tank's shift when Tank was crook, no questions asked.
+- Y2 M5: Priya bickered with me about Edmonton Oilers, and neither backed down.
+- Y2 M7: Tav got sledged by me after a bad week and didn't laugh.
+- Y2 M10: I carpooled with Paddy for a month while Paddy's car was in the shop.

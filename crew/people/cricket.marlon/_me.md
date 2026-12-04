@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: Naomi stayed late to help me hit a deadline.
+- Y1 M2: Priya clashed with me over the office aircon. It got petty.
+- Y1 M12: Naomi shared a 2am pizza with me on the night desk.
+- Y2 M1: I remembered Naomi's mum's name and asked after her.
+- Y2 M5: Naomi felt I talked over them in a meeting, twice.

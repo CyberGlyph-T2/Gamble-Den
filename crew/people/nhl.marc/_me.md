@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: I clashed with Ji-woo over the office aircon. It got petty.
+- Y1 M3: I felt Ji-woo talked over them in a meeting, twice.
+- Y1 M6: I bickered with Lucía about Rafael Nadal, and neither backed down.
+- Y1 M7: I got sledged by Grace after a bad week and didn't laugh.
+- Y1 M10: I covered Rahul's shift when Rahul was crook, no questions asked.

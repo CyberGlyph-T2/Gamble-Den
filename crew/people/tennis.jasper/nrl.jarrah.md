@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Friendly** (+1). Friendly after two years. Good times: Jarrah teamed up with Jasper at quiz night and won the pink trophy; Jarrah helped Jasper rebuild a model that broke the night before a big slate. Rough patch: Jarrah argued with Jasper over a call and it got personal.
 
 ## Conversations we've been in together (newest last)

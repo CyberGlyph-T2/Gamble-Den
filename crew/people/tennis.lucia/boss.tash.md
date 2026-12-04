@@ -8,6 +8,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Friendly** (+1). Friendly after two years. Good times: Tash teamed up with Lucía at quiz night and won the pink trophy; Tash backed Lucía in a room argument, and Lucía turned out to be right. Rough patch: Tash bickered with Lucía about Rafael Nadal, and neither backed down.
 
 ## Conversations we've been in together (newest last)

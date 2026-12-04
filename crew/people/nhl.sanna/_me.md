@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M6: I went to a game with Tank on a day off.
+- Y1 M8: Priya sent me a meme at exactly the right moment.
+- Y1 M9: I backed Callum in a room argument, and Callum turned out to be right.
+- Y1 M10: I covered Ray's shift when Ray was crook, no questions asked.
+- Y2 M12: I helped Matty rebuild a model that broke the night before a big slate.

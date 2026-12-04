@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Mates** (+2). Mates after two years. Good times: Wazza found out they both love gardening (obviously). They lost an hour to it in the break room; Marlon covered Wazza's shift when Wazza was crook, no questions asked.
 
 ## Conversations we've been in together (newest last)

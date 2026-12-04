@@ -15,3 +15,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: Hannah bickered with me about Saints, LSU, Pelicans, Roosters (hates the Falcons), and neither backed down.
+- Y1 M8: I felt Brett took credit for their research.
+- Y1 M8: I talked Jasper down after a horror losing week.
+- Y1 M10: I got sledged by Hannah after a bad week and didn't laugh.
+- Y2 M12: Brett felt I took credit for their research.

@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M10: Naomi felt I talked over them in a meeting, twice.
+- Y2 M4: Jake felt I took credit for their research.
+- Y2 M4: Rafi stayed late to help me hit a deadline.
+- Y2 M7: Jake fell out with me over a fantasy trade.
+- Y2 M9: Danny argued with me over a call and it got personal.

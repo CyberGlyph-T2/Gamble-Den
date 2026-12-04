@@ -16,3 +16,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: I went to a game with Rosa on a day off.
+- Y1 M6: Marc-André bickered with me about Rafael Nadal, and neither backed down.
+- Y1 M10: I teamed up with Matej at quiz night and won the pink trophy.
+- Y2 M9: Matej talked me down after a horror losing week.
+- Y2 M11: Raine felt I took credit for their research.

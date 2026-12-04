@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: Marc-André clashed with me over the office aircon. It got petty.
+- Y1 M3: Marc-André felt I talked over them in a meeting, twice.
+- Y2 M1: Samira felt I talked over them in a meeting, twice.
+- Y2 M5: Callum sent me a meme at exactly the right moment.
+- Y2 M11: Kenny went to a game with me on a day off.

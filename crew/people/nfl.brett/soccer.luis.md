@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Friendly** (+1). Friendly after two years. Good times: Brett carpooled with Luis for a month while Luis's car was in the shop; Brett backed Luis in a room argument, and Luis turned out to be right. Rough patch: Luis fell out with Brett over a fantasy trade.
 
 ## Conversations we've been in together (newest last)

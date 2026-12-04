@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Colleagues** (+0). Colleagues after two years. Good times: Yuki found out they both love beading. They lost an hour to it in the break room. Rough patch: Yuki clashed with Kayla over the office aircon. It got petty.
 
 ## Conversations we've been in together (newest last)

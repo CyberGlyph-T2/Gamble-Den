@@ -49,31 +49,209 @@
    "a": "kwame",
    "b": "lucia",
    "score": 2,
-   "note": "Lab vs training camp. 'The clay IS the model.'"
+   "note": "Lab vs training camp. 'The clay IS the model.'",
+   "timeskip": []
   },
   {
    "a": "kwame",
    "b": "jasper",
    "score": 1,
-   "note": "Jasper heckles the dad jokes."
+   "note": "Friendly after two years. Good times: Jasper remembered Kwame's mum's name and asked after her; Kwame helped Jasper rebuild a model that broke the night before a big slate. Rough patch: Jasper felt Kwame talked over them in a meeting, twice.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Kwame covered Jasper's shift when Jasper was crook, no questions asked"
+    },
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Jasper bickered with Kwame about Novak Djokovic, and neither backed down"
+    },
+    {
+     "when": "Y1 M6",
+     "change": -1,
+     "why": "Kwame felt Jasper talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y1 M10",
+     "change": 1,
+     "why": "Jasper remembered Kwame's mum's name and asked after her"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Jasper felt Kwame talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Kwame helped Jasper rebuild a model that broke the night before a big slate"
+    }
+   ]
   },
   {
    "a": "yuki",
    "b": "jasper",
-   "score": 2,
-   "note": "Split the 3am shift."
+   "score": 1,
+   "note": "Friendly after two years. Good times: Jasper stayed late to help Yuki hit a deadline. Rough patch: Yuki bickered with Jasper about Alex de Minaur, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": 1,
+     "why": "Jasper stayed late to help Yuki hit a deadline"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Jasper felt Yuki took credit for their research"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Yuki bickered with Jasper about Alex de Minaur, and neither backed down"
+    }
+   ]
   },
   {
    "a": "rosa",
    "b": "lucia",
-   "score": 2,
-   "note": "Natural allies."
+   "score": 1,
+   "note": "Friendly after two years. Good times: Lucía went to a game with Rosa on a day off. Rough patch: Rosa felt Lucía took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Lucía bickered with Rosa about Andre Agassi, and neither backed down"
+    },
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Lucía went to a game with Rosa on a day off"
+    },
+    {
+     "when": "Y2 M3",
+     "change": -1,
+     "why": "Rosa felt Lucía took credit for their research"
+    }
+   ]
   },
   {
    "a": "rosa",
    "b": "kwame",
-   "score": 1,
-   "note": "She brings tamales. He logs them."
+   "score": 0,
+   "note": "Colleagues after two years. Rough patch: Rosa bickered with Kwame about Novak Djokovic, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Rosa bickered with Kwame about Novak Djokovic, and neither backed down"
+    }
+   ]
+  },
+  {
+   "a": "rosa",
+   "b": "yuki",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Rosa sent Yuki a meme at exactly the right moment; Yuki apologised to Rosa, properly. Rough patch: Rosa argued with Yuki over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M8",
+     "change": 1,
+     "why": "Rosa sent Yuki a meme at exactly the right moment"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Rosa clashed with Yuki over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M8",
+     "change": -1,
+     "why": "Rosa argued with Yuki over a call and it got personal"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Yuki apologised to Rosa, properly"
+    }
+   ]
+  },
+  {
+   "a": "lucia",
+   "b": "yuki",
+   "score": 2,
+   "note": "Mates after two years. Good times: Lucía stayed late to help Yuki hit a deadline; Yuki carpooled with Lucía for a month while Lucía's car was in the shop. Rough patch: Lucía bickered with Yuki about Naomi Osaka, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Lucía bickered with Yuki about Naomi Osaka, and neither backed down"
+    },
+    {
+     "when": "Y1 M10",
+     "change": 1,
+     "why": "Lucía covered Yuki's shift when Yuki was crook, no questions asked"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Lucía stayed late to help Yuki hit a deadline"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Yuki carpooled with Lucía for a month while Lucía's car was in the shop"
+    }
+   ]
+  },
+  {
+   "a": "jasper",
+   "b": "rosa",
+   "score": -3,
+   "note": "Rivals after two years. Rough patch: Jasper Rosa ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Jasper bickered with Rosa about Andre Agassi, and neither backed down"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Rosa Jasper ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Jasper Rosa ate their clearly labelled lunch from the fridge"
+    }
+   ]
+  },
+  {
+   "a": "jasper",
+   "b": "lucia",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Lucía covered Jasper's shift when Jasper was crook, no questions asked. Rough patch: Lucía fell out with Jasper over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M6",
+     "change": 1,
+     "why": "Lucía covered Jasper's shift when Jasper was crook, no questions asked"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Lucía fell out with Jasper over a fantasy trade"
+    }
+   ]
+  },
+  {
+   "a": "kwame",
+   "b": "yuki",
+   "score": 0,
+   "note": "",
+   "timeskip": []
   }
  ],
  "running_jokes": [

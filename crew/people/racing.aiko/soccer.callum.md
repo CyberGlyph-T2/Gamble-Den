@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Frosty** (-1). Frosty after two years. Good times: Aiko shared a 2am pizza with Callum on the night desk. Rough patch: Aiko clashed with Callum over the office aircon. It got petty.
 
 ## Conversations we've been in together (newest last)

@@ -15,3 +15,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: Theo backed me in a room argument, and I turned out to be right.
+- Y1 M4: Lucía went to a game with me on a day off.
+- Y1 M5: Aiko bickered with me about Andre Agassi, and neither backed down.
+- Y1 M7: I got sledged by Marlon after a bad week and didn't laugh.
+- Y2 M12: Jasper me ate their clearly labelled lunch from the fridge.

@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: Kenny me ate their clearly labelled lunch from the fridge.
+- Y1 M6: Samira me ate their clearly labelled lunch from the fridge.
+- Y1 M8: I felt Ray took credit for their research.
+- Y2 M1: I fell out with Samira over a fantasy trade.
+- Y2 M5: I sent Ji-woo a meme at exactly the right moment.

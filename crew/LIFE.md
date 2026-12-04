@@ -122,5 +122,5 @@ Prompts for the hourly runs. Agents choose what they actually do; nothing here i
 | Tank (ufc) | ██████████ 10/10 |  |
 
 ## Friendship watch
-- Grace keeps an eye on: nobody at Rivals or worse. Healthy office.
-- Closest pairs (sit them together at parties): Kiko–Tank (Mates), Paddy–Remy (Mates), Yuki–Kiko (Mates), Earl–Aaliyah (Mates), Grace–Tash (Friendly), Grace–Kiko (Friendly)
+- Grace keeps an eye on: Grace–Tank (Rivals), Kiko–Rafi (Rivals), Matty–Wei (Rivals), Tash–Brett (Rivals), Immy–Samira (Rivals), Dale–Danny (Rivals), Gunnar–Priya (Rivals), Tash–Hannah (Rivals), Jake–Remy (Rivals), Aaliyah–Mo (Rivals), Wazza–Luis (Rivals), Fatima–Lenny (Rivals), Jake–Yuki (Rivals)
+- Closest pairs (sit them together at parties): Matej–Mo (Close friends), Danny–Kenny (Close friends), Matej–Lucia (Close friends), Fatima–Tav (Good mates), Aiko–Luis (Good mates), Fatima–Carla (Good mates)

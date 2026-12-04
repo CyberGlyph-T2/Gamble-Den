@@ -22,3 +22,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M1: Priya helped me rebuild a model that broke the night before a big slate.
+- Y1 M3: I helped Priya rebuild a model that broke the night before a big slate.
+- Y1 M7: I remembered Priya's mum's name and asked after her.
+- Y2 M3: I carpooled with Priya for a month while Priya's car was in the shop.
+- Y2 M6: Priya felt I took credit for their research.

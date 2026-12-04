@@ -13,6 +13,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Colleagues** (+0). Colleagues after two years. Good times: Gunnar teamed up with Aiko at quiz night and won the pink trophy; Gunnar helped Aiko rebuild a model that broke the night before a big slate. Rough patch: Aiko bickered with Gunnar about Minnesota Timberwolves, and neither backed down.
 
 ## Conversations we've been in together (newest last)

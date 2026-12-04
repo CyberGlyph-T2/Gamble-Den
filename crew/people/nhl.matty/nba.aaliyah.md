@@ -13,6 +13,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Colleagues** (+0). Colleagues after two years. Good times: Aaliyah laughed with Matty about the old fight. Water under the bridge. Rough patch: Matty argued with Aaliyah over a call and it got personal.
 
 ## Conversations we've been in together (newest last)

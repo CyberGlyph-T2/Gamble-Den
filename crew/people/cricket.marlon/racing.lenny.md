@@ -12,7 +12,7 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Colleagues** (+0). Colleagues after two years. Good times: Lenny went to a game with Marlon on a day off; Marlon shared a 2am pizza with Lenny on the night desk. Rough patch: Marlon bickered with Lenny about Wentworth Park, and neither backed down.
 
 ## Conversations we've been in together (newest last)
 

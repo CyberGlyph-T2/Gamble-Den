@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: I bickered with Tash about Saints, LSU, Pelicans, Roosters (hates the Falcons), and neither backed down.
+- Y1 M7: Rosa me ate their clearly labelled lunch from the fridge.
+- Y1 M10: Tash got sledged by me after a bad week and didn't laugh.
+- Y1 M11: Ray argued with me over a call and it got personal.
+- Y1 M11: I felt Tank took credit for their research.

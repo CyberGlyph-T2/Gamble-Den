@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M5: I went to a game with Fatima on a day off.
+- Y1 M7: Darnell remembered my mum's name and asked after her.
+- Y1 M8: Fatima talked me down after a horror losing week.
+- Y1 M11: Tash got sledged by me after a bad week and didn't laugh.
+- Y1 M12: I remembered Fatima's mum's name and asked after her.

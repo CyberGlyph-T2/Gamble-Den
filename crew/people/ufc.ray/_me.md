@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: I bickered with Tav about Robert Whittaker, and neither backed down.
+- Y1 M3: Paddy found out they both love coaching kids' wrestling. They lost an hour to it in the break room.
+- Y1 M7: Marlon me ate their clearly labelled lunch from the fridge.
+- Y1 M10: Sanna covered my shift when I was crook, no questions asked.
+- Y1 M12: Paddy sent me a meme at exactly the right moment.

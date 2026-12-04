@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M9: Yuki shared a 2am pizza with me on the night desk.
+- Y2 M1: I clashed with Aiko over the office aircon. It got petty.
+- Y2 M6: I bickered with Paddy about Canterbury-Bankstown Bulldogs, and neither backed down.
+- Y2 M10: I clashed with Matty over the office aircon. It got petty.
+- Y2 M10: I fell out with Mo over a fantasy trade.

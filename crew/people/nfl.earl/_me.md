@@ -21,3 +21,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: Rémy remembered my mum's name and asked after her.
+- Y1 M8: I clashed with Theo over the office aircon. It got petty.
+- Y1 M11: Rémy felt I took credit for their research.
+- Y2 M8: Priya argued with me over a call and it got personal.
+- Y2 M8: I sent Rémy a meme at exactly the right moment.

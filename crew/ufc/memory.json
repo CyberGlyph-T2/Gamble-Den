@@ -15,7 +15,248 @@
   "carla",
   "hannah"
  ],
- "relationships": [],
+ "relationships": [
+  {
+   "a": "carla",
+   "b": "hannah",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Carla finally cleared the air with Hannah over a beer (lemon squash for some). Rough patch: Hannah Carla ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": -1,
+     "why": "Hannah felt Carla talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Carla finally cleared the air with Hannah over a beer (lemon squash for some)"
+    },
+    {
+     "when": "Y2 M9",
+     "change": -1,
+     "why": "Hannah Carla ate their clearly labelled lunch from the fridge"
+    }
+   ]
+  },
+  {
+   "a": "hannah",
+   "b": "ray",
+   "score": -2,
+   "note": "Prickly after two years. Good times: Ray apologised to Hannah, properly; Hannah finally cleared the air with Ray over a beer (lemon squash for some). Rough patch: Hannah argued with Ray over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Hannah got sledged by Ray after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Ray argued with Hannah over a call and it got personal"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Ray apologised to Hannah, properly"
+    },
+    {
+     "when": "Y2 M6",
+     "change": 1,
+     "why": "Hannah finally cleared the air with Ray over a beer (lemon squash for some)"
+    },
+    {
+     "when": "Y2 M9",
+     "change": -1,
+     "why": "Ray clashed with Hannah over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Hannah argued with Ray over a call and it got personal"
+    }
+   ]
+  },
+  {
+   "a": "carla",
+   "b": "tav",
+   "score": -2,
+   "note": "Prickly after two years. Rough patch: Carla clashed with Tav over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": -1,
+     "why": "Tav clashed with Carla over the office aircon. It got petty"
+    },
+    {
+     "when": "Y1 M9",
+     "change": -1,
+     "why": "Carla clashed with Tav over the office aircon. It got petty"
+    }
+   ]
+  },
+  {
+   "a": "carla",
+   "b": "ray",
+   "score": 2,
+   "note": "Mates after two years. Good times: Carla teamed up with Ray at quiz night and won the pink trophy; Carla carpooled with Ray for a month while Ray's car was in the shop. Rough patch: Ray clashed with Carla over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M8",
+     "change": -1,
+     "why": "Ray clashed with Carla over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Carla laughed with Ray about the old fight. Water under the bridge"
+    },
+    {
+     "when": "Y2 M3",
+     "change": 1,
+     "why": "Carla teamed up with Ray at quiz night and won the pink trophy"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Carla carpooled with Ray for a month while Ray's car was in the shop"
+    }
+   ]
+  },
+  {
+   "a": "ray",
+   "b": "tav",
+   "score": 2,
+   "note": "Mates after two years. Good times: Tav shared a 2am pizza with Ray on the night desk; Tav went to a game with Ray on a day off. Rough patch: Ray bickered with Tav about Robert Whittaker, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": -1,
+     "why": "Ray got sledged by Tav after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y1 M2",
+     "change": -1,
+     "why": "Ray bickered with Tav about Robert Whittaker, and neither backed down"
+    },
+    {
+     "when": "Y1 M10",
+     "change": 1,
+     "why": "Tav apologised to Ray, properly"
+    },
+    {
+     "when": "Y1 M11",
+     "change": 1,
+     "why": "Ray finally cleared the air with Tav over a beer (lemon squash for some)"
+    },
+    {
+     "when": "Y1 M12",
+     "change": 1,
+     "why": "Tav shared a 2am pizza with Ray on the night desk"
+    },
+    {
+     "when": "Y2 M10",
+     "change": 1,
+     "why": "Tav went to a game with Ray on a day off"
+    }
+   ]
+  },
+  {
+   "a": "tank",
+   "b": "tav",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Tank carpooled with Tav for a month while Tav's car was in the shop. Rough patch: Tav felt Tank talked over them in a meeting, twice.",
+   "timeskip": [
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Tank carpooled with Tav for a month while Tav's car was in the shop"
+    },
+    {
+     "when": "Y2 M3",
+     "change": -1,
+     "why": "Tav Tank ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M10",
+     "change": -1,
+     "why": "Tav felt Tank talked over them in a meeting, twice"
+    }
+   ]
+  },
+  {
+   "a": "carla",
+   "b": "tank",
+   "score": -1,
+   "note": "Frosty after two years. Rough patch: Carla felt Tank took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y2 M4",
+     "change": -1,
+     "why": "Carla felt Tank took credit for their research"
+    }
+   ]
+  },
+  {
+   "a": "hannah",
+   "b": "tav",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Hannah apologised to Tav, properly. Rough patch: Tav argued with Hannah over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Tav argued with Hannah over a call and it got personal"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Hannah apologised to Tav, properly"
+    }
+   ]
+  },
+  {
+   "a": "hannah",
+   "b": "tank",
+   "score": -2,
+   "note": "Prickly after two years. Rough patch: Hannah felt Tank took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Tank bickered with Hannah about Israel Adesanya, and neither backed down"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Hannah felt Tank took credit for their research"
+    }
+   ]
+  },
+  {
+   "a": "ray",
+   "b": "tank",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Ray sent Tank a meme at exactly the right moment; Ray teamed up with Tank at quiz night and won the pink trophy. Rough patch: Ray Tank ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Ray sent Tank a meme at exactly the right moment"
+    },
+    {
+     "when": "Y2 M3",
+     "change": 1,
+     "why": "Ray teamed up with Tank at quiz night and won the pink trophy"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Ray Tank ate their clearly labelled lunch from the fridge"
+    }
+   ]
+  }
+ ],
  "running_jokes": [],
  "house_rules": [
   "Pre-game only",

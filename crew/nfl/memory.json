@@ -48,62 +48,232 @@
   {
    "a": "remy",
    "b": "priya",
-   "score": 0,
-   "note": "Eye test vs data. Agreed on the Saints' fourth downs. Argued the Lions' 4th-and-4."
-  },
-  {
-   "a": "remy",
-   "b": "earl",
-   "score": 4,
-   "note": "Instant friends. Same game from opposite sides of the ball."
-  },
-  {
-   "a": "remy",
-   "b": "brett",
    "score": -2,
-   "note": "The 28-3 mug on Rémy's desk. Saints vs Falcons forever. Rémy took his beer money anyway."
+   "note": "Prickly after two years. Good times: Priya stayed late to help Rémy hit a deadline. Rough patch: Priya bickered with Rémy about New Orleans Saints, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y2 M3",
+     "change": -1,
+     "why": "Priya clashed with Rémy over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Priya stayed late to help Rémy hit a deadline"
+    },
+    {
+     "when": "Y2 M10",
+     "change": -1,
+     "why": "Rémy bickered with Priya about Baltimore Ravens, and neither backed down"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Priya bickered with Rémy about New Orleans Saints, and neither backed down"
+    }
+   ]
+  },
+  {
+   "a": "remy",
+   "b": "earl",
+   "score": 5,
+   "note": "Best friends after two years. Good times: Rémy remembered Earl's mum's name and asked after her; Earl sent Rémy a meme at exactly the right moment. Rough patch: Rémy felt Earl took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Rémy remembered Earl's mum's name and asked after her"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Rémy felt Earl took credit for their research"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Earl sent Rémy a meme at exactly the right moment"
+    }
+   ]
+  },
+  {
+   "a": "remy",
+   "b": "brett",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Rémy shared a 2am pizza with Brett on the night desk.",
+   "timeskip": [
+    {
+     "when": "Y2 M9",
+     "change": 1,
+     "why": "Rémy shared a 2am pizza with Brett on the night desk"
+    }
+   ]
   },
   {
    "a": "remy",
    "b": "theo",
-   "score": 1,
-   "note": "Fond of the kid. Makes him log the real line."
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Rémy covered Theo's shift when Theo was crook, no questions asked; Theo remembered Rémy's mum's name and asked after her. Rough patch: Theo bickered with Rémy about New Orleans Saints, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": 1,
+     "why": "Rémy covered Theo's shift when Theo was crook, no questions asked"
+    },
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Theo felt Rémy talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Theo got sledged by Rémy after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Theo remembered Rémy's mum's name and asked after her"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Theo bickered with Rémy about New Orleans Saints, and neither backed down"
+    }
+   ]
   },
   {
    "a": "priya",
    "b": "earl",
-   "score": 0,
-   "note": "Polite. Earl's injury read backed her under."
+   "score": -3,
+   "note": "Rivals after two years. Rough patch: Priya argued with Earl over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Earl got sledged by Priya after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M1",
+     "change": -1,
+     "why": "Earl argued with Priya over a call and it got personal"
+    },
+    {
+     "when": "Y2 M8",
+     "change": -1,
+     "why": "Priya argued with Earl over a call and it got personal"
+    }
+   ]
   },
   {
    "a": "priya",
    "b": "brett",
-   "score": 2,
-   "note": "Mutual respect for numbers. 'Being early isn't being right.' She logged his concession."
+   "score": 4,
+   "note": "Close friends after two years. Good times: Priya helped Brett rebuild a model that broke the night before a big slate; Priya teamed up with Brett at quiz night and won the pink trophy.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": 1,
+     "why": "Priya helped Brett rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Priya teamed up with Brett at quiz night and won the pink trophy"
+    }
+   ]
   },
   {
    "a": "priya",
    "b": "theo",
-   "score": 2,
-   "note": "She invited him to learn her usage work after hours. First time she's let anyone in."
+   "score": 4,
+   "note": "Close friends after two years. Good times: Theo remembered Priya's mum's name and asked after her; Theo carpooled with Priya for a month while Priya's car was in the shop. Rough patch: Priya felt Theo took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": 1,
+     "why": "Priya helped Theo rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y1 M3",
+     "change": 1,
+     "why": "Theo helped Priya rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Theo argued with Priya over a call and it got personal"
+    },
+    {
+     "when": "Y1 M7",
+     "change": 1,
+     "why": "Theo remembered Priya's mum's name and asked after her"
+    },
+    {
+     "when": "Y2 M3",
+     "change": 1,
+     "why": "Theo carpooled with Priya for a month while Priya's car was in the shop"
+    },
+    {
+     "when": "Y2 M6",
+     "change": -1,
+     "why": "Priya felt Theo took credit for their research"
+    }
+   ]
   },
   {
    "a": "earl",
    "b": "brett",
-   "score": 0,
-   "note": "Neutral. Earl's wind check is a condition on Brett's pick."
+   "score": 1,
+   "note": "Friendly after two years. Good times: Earl went to a game with Brett on a day off.",
+   "timeskip": [
+    {
+     "when": "Y2 M9",
+     "change": 1,
+     "why": "Earl went to a game with Brett on a day off"
+    }
+   ]
   },
   {
    "a": "earl",
    "b": "theo",
-   "score": -1,
-   "note": "'Phone away, young man.' Theo said one smart thing (short-week QB yards) and Earl noticed."
+   "score": -3,
+   "note": "Rivals after two years. Rough patch: Earl clashed with Theo over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Theo felt Earl talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y1 M8",
+     "change": -1,
+     "why": "Earl clashed with Theo over the office aircon. It got petty"
+    }
+   ]
   },
   {
    "a": "brett",
    "b": "theo",
-   "score": 1,
-   "note": "Brett roasts Theo's props pricing. Both like the Jaguars this week."
+   "score": 2,
+   "note": "Mates after two years. Good times: Theo helped Brett rebuild a model that broke the night before a big slate; Theo shared a 2am pizza with Brett on the night desk. Rough patch: Brett argued with Theo over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": 1,
+     "why": "Theo helped Brett rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y1 M6",
+     "change": 1,
+     "why": "Theo shared a 2am pizza with Brett on the night desk"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Brett argued with Theo over a call and it got personal"
+    }
+   ]
   }
  ],
  "running_jokes": [

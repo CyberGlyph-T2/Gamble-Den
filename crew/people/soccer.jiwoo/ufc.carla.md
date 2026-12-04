@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Colleagues** (+0). Colleagues after two years. Good times: Ji-woo helped Carla rebuild a model that broke the night before a big slate; Ji-woo went to a game with Carla on a day off. Rough patch: Ji-woo got sledged by Carla after a bad week and didn't laugh.
 
 ## Conversations we've been in together (newest last)

@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Friendly** (+1). Friendly after two years. Good times: Lucía remembered Carla's mum's name and asked after her; Carla found out they both love sailing on the harbour. They lost an hour to it in the break room. Rough patch: Carla fell out with Lucía over a fantasy trade.
 
 ## Conversations we've been in together (newest last)

@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M11: I clashed with Wazza over the office aircon. It got petty.
+- Y1 M12: I carpooled with Kenny for a month while Kenny's car was in the shop.
+- Y2 M7: Aiko went to a game with me on a day off.
+- Y2 M8: I argued with Wazza over a call and it got personal.
+- Y2 M10: I stayed late to help Aiko hit a deadline.

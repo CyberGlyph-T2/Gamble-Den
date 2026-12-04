@@ -18,3 +18,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M6: Sanna went to a game with me on a day off.
+- Y1 M7: I Luis ate their clearly labelled lunch from the fridge.
+- Y1 M8: Kayla covered my shift when I was crook, no questions asked.
+- Y1 M9: I felt Matej talked over them in a meeting, twice.
+- Y2 M4: Grace got sledged by me after a bad week and didn't laugh.

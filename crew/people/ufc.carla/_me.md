@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M6: Rahul felt I took credit for their research.
+- Y1 M7: I found out they both love badminton. They lost an hour to it in the break room.
+- Y1 M7: I backed Fatima in a room argument, and Fatima turned out to be right.
+- Y1 M12: Fatima helped me rebuild a model that broke the night before a big slate.
+- Y2 M1: I covered Fatima's shift when Fatima was crook, no questions asked.

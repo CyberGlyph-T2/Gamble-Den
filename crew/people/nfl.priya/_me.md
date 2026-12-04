@@ -20,3 +20,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M3: Theo helped me rebuild a model that broke the night before a big slate.
+- Y1 M4: I teamed up with Brett at quiz night and won the pink trophy.
+- Y1 M7: Theo remembered my mum's name and asked after her.
+- Y2 M3: Theo carpooled with me for a month while my car was in the shop.
+- Y2 M6: I felt Theo took credit for their research.

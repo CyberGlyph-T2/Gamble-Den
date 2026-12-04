@@ -15,3 +15,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M1: Jasper stayed late to help me hit a deadline.
+- Y1 M2: I argued with Aaliyah over a call and it got personal.
+- Y1 M6: I stayed late to help Gunnar hit a deadline.
+- Y1 M9: I shared a 2am pizza with Wei on the night desk.
+- Y2 M9: I got sledged by Jake after a bad week and didn't laugh.

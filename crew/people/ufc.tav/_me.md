@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: Ray bickered with me about Robert Whittaker, and neither backed down.
+- Y1 M2: I went to a game with Lenny on a day off.
+- Y1 M4: I carpooled with Danny for a month while Danny's car was in the shop.
+- Y2 M4: I covered Fatima's shift when Fatima was crook, no questions asked.
+- Y2 M7: I got sledged by Kayla after a bad week and didn't laugh.

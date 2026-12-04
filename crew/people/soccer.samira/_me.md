@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M5: Ji-woo fell out with me over a fantasy trade.
+- Y2 M1: Callum fell out with me over a fantasy trade.
+- Y2 M1: I felt Ji-woo talked over them in a meeting, twice.
+- Y2 M11: I felt Immy talked over them in a meeting, twice.
+- Y2 M12: I got sledged by Luis after a bad week and didn't laugh.

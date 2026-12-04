@@ -20,3 +20,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: I talked Paddy down after a horror losing week.
+- Y1 M4: I remembered Earl's mum's name and asked after her.
+- Y1 M11: I felt Earl took credit for their research.
+- Y2 M5: I backed Paddy in a room argument, and Paddy turned out to be right.
+- Y2 M8: Earl sent me a meme at exactly the right moment.

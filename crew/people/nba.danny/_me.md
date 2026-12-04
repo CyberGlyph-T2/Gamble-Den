@@ -7,3 +7,10 @@
 ## Moments I remember
 - 2026-12-05 3am: Cap's slates. I brought the injury news (Cade, Duren, Lillard). Said "lock" (Cap allows it).
 - 2026-12-05 2:45am: the Caleb argument with Earl, settled with a handshake.
+
+## Two years together (time-skip memories)
+- Y1 M1: Gunnar talked me down after a horror losing week.
+- Y1 M1: I sent Gunnar a meme at exactly the right moment.
+- Y2 M2: Kenny talked me down after a horror losing week.
+- Y2 M8: Kenny stayed late to help me hit a deadline.
+- Y2 M9: I argued with Dale over a call and it got personal.

@@ -16,3 +16,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: Rémy talked me down after a horror losing week.
+- Y1 M11: Raine carpooled with me for a month while my car was in the shop.
+- Y1 M11: Raine helped me rebuild a model that broke the night before a big slate.
+- Y1 M12: I sent Ray a meme at exactly the right moment.
+- Y2 M5: Rémy backed me in a room argument, and I turned out to be right.

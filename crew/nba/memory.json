@@ -49,61 +49,246 @@
    "a": "zara",
    "b": "gunnar",
    "score": 1,
-   "note": "She calls him a homer. He calls himself loyal, not stupid. Mutual respect is forming."
+   "note": "Friendly after two years. Good times: Gunnar talked Zara down after a horror losing week. Rough patch: Zara got sledged by Gunnar after a bad week and didn't laugh.",
+   "timeskip": [
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Zara got sledged by Gunnar after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Gunnar talked Zara down after a horror losing week"
+    }
+   ]
   },
   {
    "a": "zara",
    "b": "matej",
    "score": 2,
-   "note": "Data family. Agreed on Spurs -8.5 being no edge."
+   "note": "Mates after two years. Good times: Matej shared a 2am pizza with Zara on the night desk; Matej helped Zara rebuild a model that broke the night before a big slate. Rough patch: Zara clashed with Matej over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": 1,
+     "why": "Matej shared a 2am pizza with Zara on the night desk"
+    },
+    {
+     "when": "Y1 M9",
+     "change": -1,
+     "why": "Zara clashed with Matej over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M3",
+     "change": 1,
+     "why": "Matej helped Zara rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y2 M6",
+     "change": -1,
+     "why": "Zara clashed with Matej over the office aircon. It got petty"
+    }
+   ]
   },
   {
    "a": "zara",
    "b": "aaliyah",
    "score": 1,
-   "note": "Zara sent her on the first break."
+   "note": "Friendly after two years. Good times: Aaliyah helped Zara rebuild a model that broke the night before a big slate. Rough patch: Zara felt Aaliyah took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Aaliyah helped Zara rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Zara felt Aaliyah took credit for their research"
+    }
+   ]
   },
   {
    "a": "zara",
    "b": "danny",
-   "score": 0,
-   "note": "'You were gonna say lock.' He's 5-to-1 to finish last in her book."
+   "score": 1,
+   "note": "Friendly after two years. Good times: Danny covered Zara's shift when Zara was crook, no questions asked; Danny covered Zara's shift when Zara was crook, no questions asked. Rough patch: Zara bickered with Danny about New York Knicks, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Danny teamed up with Zara at quiz night and won the pink trophy"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Danny clashed with Zara over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M10",
+     "change": 1,
+     "why": "Danny covered Zara's shift when Zara was crook, no questions asked"
+    },
+    {
+     "when": "Y2 M11",
+     "change": 1,
+     "why": "Danny covered Zara's shift when Zara was crook, no questions asked"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Zara bickered with Danny about New York Knicks, and neither backed down"
+    }
+   ]
   },
   {
    "a": "gunnar",
    "b": "matej",
-   "score": 1,
-   "note": "Both lineup people. Gunnar's graph paper vs Matej's IDs."
+   "score": -1,
+   "note": "Frosty after two years. Rough patch: Gunnar clashed with Matej over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Matej fell out with Gunnar over a fantasy trade"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Gunnar clashed with Matej over the office aircon. It got petty"
+    }
+   ]
   },
   {
    "a": "gunnar",
    "b": "danny",
-   "score": 1,
-   "note": "Danny loved the Minnesota bars."
+   "score": -1,
+   "note": "Frosty after two years. Good times: Gunnar talked Danny down after a horror losing week; Danny sent Gunnar a meme at exactly the right moment. Rough patch: Danny bickered with Gunnar about Minnesota Timberwolves, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": 1,
+     "why": "Gunnar talked Danny down after a horror losing week"
+    },
+    {
+     "when": "Y1 M1",
+     "change": 1,
+     "why": "Danny sent Gunnar a meme at exactly the right moment"
+    },
+    {
+     "when": "Y1 M1",
+     "change": -1,
+     "why": "Danny got sledged by Gunnar after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M3",
+     "change": -1,
+     "why": "Gunnar Danny ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Gunnar Danny ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Danny bickered with Gunnar about Minnesota Timberwolves, and neither backed down"
+    }
+   ]
   },
   {
    "a": "matej",
    "b": "aaliyah",
-   "score": 0,
-   "note": "Data vs feel. She's rating his jump shot by Monday."
+   "score": -3,
+   "note": "Rivals after two years. Good times: Matej laughed with Aaliyah about the old fight. Water under the bridge. Rough patch: Matej clashed with Aaliyah over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": -1,
+     "why": "Aaliyah got sledged by Matej after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Matej felt Aaliyah took credit for their research"
+    },
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Aaliyah fell out with Matej over a fantasy trade"
+    },
+    {
+     "when": "Y1 M6",
+     "change": 1,
+     "why": "Matej laughed with Aaliyah about the old fight. Water under the bridge"
+    },
+    {
+     "when": "Y1 M7",
+     "change": -1,
+     "why": "Matej clashed with Aaliyah over the office aircon. It got petty"
+    }
+   ]
   },
   {
    "a": "matej",
    "b": "danny",
    "score": -1,
-   "note": "East Coast loud vs Slovenian silence."
+   "note": "Frosty after two years. Good times: Danny carpooled with Matej for a month while Matej's car was in the shop; Matej shared a 2am pizza with Danny on the night desk. Rough patch: Matej felt Danny took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M7",
+     "change": -1,
+     "why": "Matej argued with Danny over a call and it got personal"
+    },
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Danny carpooled with Matej for a month while Matej's car was in the shop"
+    },
+    {
+     "when": "Y2 M6",
+     "change": -1,
+     "why": "Matej felt Danny took credit for their research"
+    },
+    {
+     "when": "Y2 M7",
+     "change": 1,
+     "why": "Matej shared a 2am pizza with Danny on the night desk"
+    }
+   ]
   },
   {
    "a": "aaliyah",
    "b": "danny",
-   "score": 1,
-   "note": "Both loud. Both competitive."
+   "score": 2,
+   "note": "Mates after two years. Good times: Danny shared a 2am pizza with Aaliyah on the night desk.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": 1,
+     "why": "Danny shared a 2am pizza with Aaliyah on the night desk"
+    }
+   ]
   },
   {
    "a": "gunnar",
    "b": "aaliyah",
    "score": 1,
-   "note": "He ran her Wemby pitch and approved it."
+   "note": "Friendly after two years. Good times: Aaliyah backed Gunnar in a room argument, and Gunnar turned out to be right. Rough patch: Gunnar got sledged by Aaliyah after a bad week and didn't laugh.",
+   "timeskip": [
+    {
+     "when": "Y1 M7",
+     "change": 1,
+     "why": "Aaliyah backed Gunnar in a room argument, and Gunnar turned out to be right"
+    },
+    {
+     "when": "Y2 M4",
+     "change": -1,
+     "why": "Gunnar got sledged by Aaliyah after a bad week and didn't laugh"
+    }
+   ]
   }
  ],
  "running_jokes": [

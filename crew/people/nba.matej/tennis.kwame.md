@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Friendly** (+1). Friendly after two years. Good times: Kwame helped Matej rebuild a model that broke the night before a big slate; Kwame found out they both love hiking (misses the julian alps). They lost an hour to it in the break room. Rough patch: Matej clashed with Kwame over the office aircon. It got petty.
 
 ## Conversations we've been in together (newest last)

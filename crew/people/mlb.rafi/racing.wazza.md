@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Friendly** (+1). Friendly after two years. Good times: Wazza backed Rafi in a room argument, and Rafi turned out to be right; Rafi talked Wazza down after a horror losing week.
 
 ## Conversations we've been in together (newest last)

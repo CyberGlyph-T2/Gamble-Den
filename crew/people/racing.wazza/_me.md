@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: I remembered Immy's mum's name and asked after her.
+- Y1 M9: I fell out with Luis over a fantasy trade.
+- Y1 M11: I Mo ate their clearly labelled lunch from the fridge.
+- Y1 M11: Luis clashed with me over the office aircon. It got petty.
+- Y2 M8: Luis argued with me over a call and it got personal.

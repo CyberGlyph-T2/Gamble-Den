@@ -15,3 +15,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: I found out they both love coaching kids in redfern. They lost an hour to it in the break room.
+- Y1 M11: I carpooled with Paddy for a month while Paddy's car was in the shop.
+- Y1 M11: I helped Paddy rebuild a model that broke the night before a big slate.
+- Y2 M6: Paddy clashed with me over the office aircon. It got petty.
+- Y2 M7: I got sledged by Ahmed after a bad week and didn't laugh.

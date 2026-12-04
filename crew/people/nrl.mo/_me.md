@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y2 M5: Jarrah talked me down after a horror losing week.
+- Y2 M6: Jarrah stayed late to help me hit a deadline.
+- Y2 M9: Aaliyah felt I talked over them in a meeting, twice.
+- Y2 M10: Jarrah carpooled with me for a month while my car was in the shop.
+- Y2 M12: Matej carpooled with me for a month while my car was in the shop.

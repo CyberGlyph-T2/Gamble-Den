@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: I bickered with Kiko about Hanshin Tigers, Gold Coast Titans, and neither backed down.
+- Y2 M8: I felt Theo talked over them in a meeting, twice.
+- Y2 M8: I carpooled with Cody for a month while Cody's car was in the shop.
+- Y2 M10: Rahul found out they both love club cricket. They lost an hour to it in the break room.
+- Y2 M11: Samira felt I talked over them in a meeting, twice.

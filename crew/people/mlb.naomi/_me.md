@@ -16,3 +16,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M11: I bickered with Rafi about Boston Red Sox, and neither backed down.
+- Y1 M12: I shared a 2am pizza with Marlon on the night desk.
+- Y2 M1: Marlon remembered my mum's name and asked after her.
+- Y2 M5: I felt Marlon talked over them in a meeting, twice.
+- Y2 M10: Rafi bickered with me about New York Mets, and neither backed down.

@@ -18,3 +18,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M5: I Ahmed ate their clearly labelled lunch from the fridge.
+- Y1 M7: Immy shared a 2am pizza with me on the night desk.
+- Y1 M8: I covered Kenny's shift when Kenny was crook, no questions asked.
+- Y2 M8: Immy carpooled with me for a month while my car was in the shop.
+- Y2 M8: Rafi teamed up with me at quiz night and won the pink trophy.

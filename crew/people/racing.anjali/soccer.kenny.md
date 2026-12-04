@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Colleagues** (+0). Colleagues after two years. Good times: Anjali covered Kenny's shift when Kenny was crook, no questions asked. Rough patch: Anjali bickered with Kenny about Manchester United, and neither backed down.
 
 ## Conversations we've been in together (newest last)

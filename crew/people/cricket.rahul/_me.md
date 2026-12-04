@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M6: I felt Carla took credit for their research.
+- Y1 M10: Marc-André covered my shift when I was crook, no questions asked.
+- Y1 M12: Kiko got sledged by me after a bad week and didn't laugh.
+- Y1 M12: Aaliyah me ate their clearly labelled lunch from the fridge.
+- Y2 M10: I found out they both love club cricket. They lost an hour to it in the break room.

@@ -19,3 +19,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M2: Aiko helped me rebuild a model that broke the night before a big slate.
+- Y1 M4: Immy bickered with me about Hanshin Tigers, Gold Coast Titans, and neither backed down.
+- Y1 M5: Grace stayed late to help me hit a deadline.
+- Y1 M8: Paddy talked me down after a horror losing week.
+- Y2 M12: I fell out with Rafi over a fantasy trade.

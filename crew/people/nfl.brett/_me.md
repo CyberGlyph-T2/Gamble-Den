@@ -21,3 +21,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M1: Theo helped me rebuild a model that broke the night before a big slate.
+- Y1 M3: Priya helped me rebuild a model that broke the night before a big slate.
+- Y1 M4: Priya teamed up with me at quiz night and won the pink trophy.
+- Y1 M6: Theo shared a 2am pizza with me on the night desk.
+- Y2 M12: I felt Tash took credit for their research.

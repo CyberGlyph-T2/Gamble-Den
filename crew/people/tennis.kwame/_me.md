@@ -17,3 +17,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M3: I helped Marlon rebuild a model that broke the night before a big slate.
+- Y1 M4: I covered Jasper's shift when Jasper was crook, no questions asked.
+- Y1 M9: Cilla bickered with me about Novak Djokovic, and neither backed down.
+- Y2 M2: Priya carpooled with me for a month while my car was in the shop.
+- Y2 M5: I helped Matej rebuild a model that broke the night before a big slate.

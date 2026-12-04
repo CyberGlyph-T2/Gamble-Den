@@ -8,7 +8,7 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Friendly** (+1). Friendly after two years. Good times: Kiko teamed up with Samira at quiz night and won the pink trophy; Kiko helped Samira rebuild a model that broke the night before a big slate. Rough patch: Kiko fell out with Samira over a fantasy trade.
 
 ## Conversations we've been in together (newest last)
 

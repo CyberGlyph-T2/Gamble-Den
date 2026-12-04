@@ -15,3 +15,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M11: Naomi bickered with me about Boston Red Sox, and neither backed down.
+- Y2 M4: I stayed late to help Dale hit a deadline.
+- Y2 M8: I teamed up with Cody at quiz night and won the pink trophy.
+- Y2 M10: I bickered with Naomi about New York Mets, and neither backed down.
+- Y2 M10: Fatima argued with me over a call and it got personal.

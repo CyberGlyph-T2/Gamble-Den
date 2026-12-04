@@ -17,3 +17,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M1: I bickered with Gus about Chicago Cubs, and neither backed down.
+- Y2 M4: I felt Dale took credit for their research.
+- Y2 M7: I fell out with Dale over a fantasy trade.
+- Y2 M9: Yuki got sledged by me after a bad week and didn't laugh.
+- Y2 M12: I bickered with Rémy about New Orleans Saints, and neither backed down.

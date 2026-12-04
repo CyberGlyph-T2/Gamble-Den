@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M1: Jake bickered with me about Chicago Cubs, and neither backed down.
+- Y1 M7: I got sledged by Matty after a bad week and didn't laugh.
+- Y1 M7: I covered Jasper's shift when Jasper was crook, no questions asked.
+- Y1 M9: I argued with Jake over a call and it got personal.
+- Y1 M9: I found out they both love coaching kids at fairfield baseball club. They lost an hour to it in the break room.

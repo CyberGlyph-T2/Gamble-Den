@@ -19,3 +19,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: Matej sent me a meme at exactly the right moment.
+- Y1 M4: I backed Matej in a room argument, and Matej turned out to be right.
+- Y1 M5: I talked Mo down after a horror losing week.
+- Y2 M4: I got sledged by Tank after a bad week and didn't laugh.
+- Y2 M6: Gunnar went to a game with me on a day off.

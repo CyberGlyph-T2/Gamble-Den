@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M8: I talked Anjali down after a horror losing week.
+- Y1 M12: I helped Carla rebuild a model that broke the night before a big slate.
+- Y1 M12: Anjali remembered my mum's name and asked after her.
+- Y2 M1: Carla covered my shift when I was crook, no questions asked.
+- Y2 M4: Tav covered my shift when I was crook, no questions asked.

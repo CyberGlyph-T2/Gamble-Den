@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Frosty** (-1). Frosty after two years. Good times: Brett found out they both love fishing. They lost an hour to it in the break room. Rough patch: Wazza bickered with Brett about Atlanta Falcons, and neither backed down.
 
 ## Conversations we've been in together (newest last)

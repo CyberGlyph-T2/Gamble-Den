@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M4: Earl talked me down after a horror losing week.
+- Y1 M5: Cody me ate their clearly labelled lunch from the fridge.
+- Y1 M8: Lenny talked me down after a horror losing week.
+- Y1 M9: I covered Lenny's shift when Lenny was crook, no questions asked.
+- Y2 M7: Raine got sledged by me after a bad week and didn't laugh.

@@ -14,3 +14,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M12: Luis carpooled with me for a month while my car was in the shop.
+- Y2 M2: I talked Danny down after a horror losing week.
+- Y2 M8: I stayed late to help Danny hit a deadline.
+- Y2 M11: I went to a game with Ji-woo on a day off.
+- Y2 M12: I backed Luis in a room argument, and Luis turned out to be right.

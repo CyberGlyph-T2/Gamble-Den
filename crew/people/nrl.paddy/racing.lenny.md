@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Friendly** (+1). Friendly after two years. Good times: Lenny talked Paddy down after a horror losing week; Paddy teamed up with Lenny at quiz night and won the pink trophy. Rough patch: Paddy bickered with Lenny about Wentworth Park, and neither backed down.
 
 ## Conversations we've been in together (newest last)

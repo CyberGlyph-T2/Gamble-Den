@@ -17,3 +17,10 @@
 
 ## Moments I remember
 - (first person, dated, from real logs only)
+
+## Two years together (time-skip memories)
+- Y1 M1: I stayed late to help Yuki hit a deadline.
+- Y1 M4: Kwame covered my shift when I was crook, no questions asked.
+- Y1 M5: I Immy ate their clearly labelled lunch from the fridge.
+- Y1 M7: Gus covered my shift when I was crook, no questions asked.
+- Y2 M12: I Rosa ate their clearly labelled lunch from the fridge.

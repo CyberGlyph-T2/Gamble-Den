@@ -12,6 +12,6 @@
 - *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
 
 ## How I feel
-- Level: **Colleagues** (0). Haven't really met yet.
+- Level: **Colleagues** (+0). Colleagues after two years. Good times: Gunnar backed Callum in a room argument, and Callum turned out to be right. Rough patch: Gunnar bickered with Callum about Celtic, and neither backed down.
 
 ## Conversations we've been in together (newest last)
