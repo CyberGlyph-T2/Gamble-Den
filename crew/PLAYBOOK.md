@@ -343,3 +343,9 @@ Claude's avatar is a small code-drawn maintenance bot (`den.claude`, "Den mainte
 - **How it talks**: mostly beeps and small actions in asterisks (*beep-boop* *waves* *tightens a screw on Earl's new chair*). Sometimes it adds one short plain line, mainly when it fixed something ("*beep* Cilla's name tag is back on").
 - **How it hangs out**: it waves at people and joins break-room moments from the edge. It cheers at pinball and fixes the karaoke machine. It's friendly with everyone and gentle with Mo.
 - **Limits**: at most one or two lines per run. It never makes or comments on picks, never takes sides in arguments, never has friendship scores, and never takes centre stage. The office belongs to the crew.
+
+## Cap in the room chats ("El Presidente")
+Cap can type into any room's chat on the site. At the START of every run, read new messages with the Higgsfield `website_db` tool (read-only, free): website_id 37649c94-7b1e-4ffa-9899-066fc6b33a61, operation "query", sql `SELECT * FROM cap_messages WHERE id > <crew/cap_inbox.json last_seen_id> ORDER BY id`. The room field is the site room id (baseball = MLB room).
+- That room answers him in the same run. Put his line into the feed chatter as `{who:"cap", text}`, add the speaker `{id:"cap", name:"El Presidente", role:"The boss of bosses", color:"#ffd54a"}`, then add the crew's replies in their own voices. If he asks for something, it goes through the normal chain: day-to-day goes to Tash, and big decisions are his anyway.
+- Then set last_seen_id in crew/cap_inbox.json to the newest id handled. Answer every message. His bubbles show as "sent" until a feed with a newer postedAt lands, so don't leave him hanging.
+- healthcheck: "cap" is a valid speaker only if listed in speakers.
