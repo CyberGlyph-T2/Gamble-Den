@@ -1,0 +1,120 @@
+{
+ "updated": "2026-12-05",
+ "source": "ESPN team stats pages (season per-game), ESPN injuries",
+ "schema": "name: {team, role, min, pts, reb, ast, fg3m?, last5:[], last10:[], hit_rates:{'20+ pts':'x/y'}, vs_opponent:{}, injury, volatile:bool}",
+ "players": {
+  "Jayson Tatum": {
+   "team": "BOS",
+   "min": 34.5,
+   "pts": 26.4,
+   "reb": 6.9,
+   "ast": 6.9,
+   "fg3m": 2.7,
+   "gp": 19
+  },
+  "Paul George": {
+   "team": "BOS",
+   "min": 30.0,
+   "pts": 19.2,
+   "reb": 5.2,
+   "ast": 3.9,
+   "fg3m": 3.2,
+   "gp": 17
+  },
+  "Neemias Queta": {
+   "team": "BOS",
+   "min": 23.7,
+   "pts": 10.6,
+   "reb": 7.5,
+   "ast": 2.0,
+   "gp": 20
+  },
+  "Cade Cunningham": {
+   "team": "DET",
+   "min": 34.8,
+   "pts": 24.2,
+   "reb": 5.1,
+   "ast": 8.3,
+   "gp": 15,
+   "injury": "knee, game-time decision (3 Dec)"
+  },
+  "Ausar Thompson": {
+   "team": "DET",
+   "min": 29.5,
+   "pts": 10.8,
+   "reb": 8.2,
+   "ast": 5.5,
+   "gp": 19
+  },
+  "Duncan Robinson": {
+   "team": "DET",
+   "min": 29.8,
+   "pts": 16.5,
+   "reb": 1.8,
+   "ast": 2.1,
+   "gp": 13
+  },
+  "Paul Reed": {
+   "team": "DET",
+   "min": 25.9,
+   "pts": 11.9,
+   "reb": 7.2,
+   "ast": 2.2,
+   "gp": 19
+  },
+  "Deni Avdija": {
+   "team": "POR",
+   "min": 32.1,
+   "pts": 23.7,
+   "reb": 7.1,
+   "ast": 5.9,
+   "gp": 19
+  },
+  "Damian Lillard": {
+   "team": "POR",
+   "min": 29.9,
+   "pts": 20.9,
+   "reb": 3.2,
+   "ast": 4.2,
+   "gp": 18,
+   "injury": "calf, out Thu; Sun status unknown"
+  },
+  "Donovan Clingan": {
+   "team": "POR",
+   "min": 27.1,
+   "pts": 11.5,
+   "reb": 11.3,
+   "ast": 2.1,
+   "gp": 21
+  },
+  "Ty Jerome": {
+   "team": "MEM",
+   "min": 29.4,
+   "pts": 22.6,
+   "reb": 3.4,
+   "ast": 5.0,
+   "gp": 17
+  },
+  "Cedric Coward": {
+   "team": "MEM",
+   "min": 28.8,
+   "pts": 16.0,
+   "reb": 7.9,
+   "ast": 3.3,
+   "gp": 21
+  },
+  "Zach Edey": {
+   "team": "MEM",
+   "min": 19.8,
+   "pts": 8.6,
+   "reb": 7.0,
+   "ast": 0.9,
+   "gp": 16
+  },
+  "Klay Thompson": {
+   "volatile": true,
+   "note": "Cap's warning: boom-or-bust. Out of safe stacks."
+  }
+ },
+ "todo": "Add last-5/last-10 logs, milestone hit rates and vs-opponent splits from ESPN game logs at the 8am main run. Then cover every team's stars across the league."
+}
