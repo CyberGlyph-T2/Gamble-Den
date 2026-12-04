@@ -437,6 +437,28 @@ RACING_TEAM = [
          skin=(242, 214, 192), hair=(20, 16, 18), hair_hi=(48, 42, 46), style="short", studs=(255, 255, 255),
          top=(176, 18, 58), hood=(128, 10, 40), pants=(30, 30, 36), shoes=(240, 240, 240)),
 ]
+UFC_TEAM = [
+    dict(id="ray", name="RAY", full="Ray Delgado", role="DIRECTOR",
+         lines=["New Mexico fight coach who", "reads styles like scripture.", "Whistle on, arguments off.", "Has opinions about every judge."],
+         skin=(200, 148, 106), hair=(58, 48, 48), style="buzz", goatee=(58, 48, 48),
+         top=(26, 26, 26), qzip=(200, 16, 46), pants=(30, 30, 36), shoes=(20, 20, 22), whistle=True, clipboard=True),
+    dict(id="tank", name="TANK", full="Dennis 'Tank' Moloney", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Ex-bouncer and boxing trainer", "from Geelong. Built like a door,", "laughs like a foghorn.", "Runs the room when Ray's out."],
+         skin=(240, 196, 162), hair=(122, 90, 58), style="bald", shine=(255, 220, 190), beard=(122, 90, 58), wide=1, chain=(220, 220, 230),
+         top=(10, 42, 106), plaid=(6, 28, 72), pants=(50, 50, 60), shoes=(30, 24, 20), coffee=True),
+    dict(id="tav", name="TAV", full="Tav Leaupepe", role="ANALYST . FIGHT CAMPS",
+         lines=["Samoan ex-pro heavyweight from", "Logan who knows every camp,", "every coach and every injury", "nobody's admitting to."],
+         skin=(154, 100, 64), hair=(20, 16, 16), style="buzz", beard=(20, 16, 16), wide=1, chain=(242, 193, 78),
+         top=(74, 42, 106), hood=(50, 28, 74), pants=(30, 30, 36), shoes=(242, 193, 78)),
+    dict(id="carla", name="CARLA", full="Carla Ferreira", role="ANALYST . GRAPPLING",
+         lines=["BJJ black belt who prices", "submissions. Knows exactly", "how long anyone survives on", "their back. Fun until you tap."],
+         skin=(200, 148, 106), hair=(42, 26, 20), hair_hi=(74, 48, 36), style="long", earrings=(231, 181, 60),
+         top=(138, 21, 56), collar=(96, 16, 40), pants=(30, 30, 36), shoes=(240, 240, 240), phone=True),
+    dict(id="hannah", name="HANNAH", full="Dr Hannah Okafor", role="ANALYST . WEIGHT CUTS",
+         lines=["Fight dietitian who reads weight", "cuts from the scales. Knows who", "drained too hard to last.", "Tash's pick for this room."],
+         skin=(90, 54, 34), hair=(20, 16, 16), hair_hi=(46, 36, 32), style="curls", glasses=True, studs=(255, 255, 255),
+         top=(240, 236, 226), jacket=(0, 135, 81), pants=(0, 96, 58), shoes=(20, 20, 22)),
+]
 CRICKET_TEAM = [
     dict(id="marlon", name="MARLON", full="Marlon Clarke", role="DIRECTOR",
          lines=["Bajan ex-curator from Bridgetown", "who reads the pitch before the", "toss. Big laugh, bigger beard.", "Tea is at the interval, no exceptions."],
@@ -528,6 +550,7 @@ if __name__ == "__main__":
         ("mlb", MLB_TEAM, "MLB ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . BANANA BALL WELCOME", (94, 200, 255), "team-mlb.png"),
         ("nhl", NHL_TEAM, "NHL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . KNIGHTS HOUSE", (185, 151, 91), "team-nhl.png"),
         ("racing", RACING_TEAM, "RACING ROOM . TASH'S ROOM", "1 DIRECTOR + 4 ANALYSTS . PICKED BY THE HEAD BOSS", (231, 198, 107), "team-racing.png"),
+        ("ufc", UFC_TEAM, "UFC ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ARGUING ABOUT THE JUDGES", (255, 107, 26), "team-ufc.png"),
         ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . THE PAVILION", (232, 222, 196), "team-cricket.png")]:
         os.makedirs(os.path.join(out, "sprites", folder), exist_ok=True)
         for c in team:

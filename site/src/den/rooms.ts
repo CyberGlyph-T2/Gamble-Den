@@ -251,6 +251,14 @@ const RACING_STAFF: Staff[] = [
   { id: "aiko", name: "Aiko", role: "analyst", title: "Analyst · Speed maps", bio: "Aiko Fujimoto. Ex-jockey from Kyoto who reads speed maps: who leads, who sits and who gets trapped.", sprite: "/assets/sprites/racing/aiko.png", seat: "analyst-d", pose: "sit" },
 ];
 
+const UFC_STAFF: Staff[] = [
+  { id: "ray", name: "Ray", role: "director", title: "Director", bio: "Ray Delgado. New Mexico fight coach who reads styles like scripture. Has opinions about every judge.", sprite: "/assets/sprites/ufc/ray.png", seat: "huddle", pose: "front" },
+  { id: "tank", name: "Tank", role: "analyst", title: "Analyst · Deputy director", bio: "Dennis “Tank” Moloney. Ex-bouncer and boxing trainer from Geelong who laughs like a foghorn. Runs the room when Ray is out.", sprite: "/assets/sprites/ufc/tank.png", seat: "analyst-a", pose: "sit" },
+  { id: "tav", name: "Tav", role: "analyst", title: "Analyst · Fight camps", bio: "Tav Leaupepe. Samoan ex-pro heavyweight from Logan who knows every camp, coach and injury nobody is admitting to.", sprite: "/assets/sprites/ufc/tav.png", seat: "analyst-b", pose: "sit" },
+  { id: "carla", name: "Carla", role: "analyst", title: "Analyst · Grappling", bio: "Carla Ferreira. BJJ black belt who prices submissions and knows how long anyone survives on their back.", sprite: "/assets/sprites/ufc/carla.png", seat: "analyst-c", pose: "sit" },
+  { id: "hannah", name: "Hannah", role: "analyst", title: "Analyst · Weight cuts", bio: "Dr Hannah Okafor. Fight dietitian who reads weight cuts from the scales. Tash's pick for the room.", sprite: "/assets/sprites/ufc/hannah.png", seat: "analyst-d", pose: "sit" },
+];
+
 const CRICKET_STAFF: Staff[] = [
   { id: "marlon", name: "Marlon", role: "director", title: "Director", bio: "Marlon Clarke. Bajan ex-curator from Bridgetown who reads the pitch before the toss.", sprite: "/assets/sprites/cricket/marlon.png", seat: "huddle", pose: "front" },
   { id: "rahul", name: "Rahul", role: "analyst", title: "Analyst · Deputy director", bio: "Rahul Menon. Ex Ranji player from Kochi who ran an IPL analysis team. Royals pink. Runs the room when Marlon is out.", sprite: "/assets/sprites/cricket/rahul.png", seat: "analyst-a", pose: "sit" },
@@ -333,6 +341,10 @@ for (const r of ROOMS) {
   if (r.id === "racing") {
     r.staff = RACING_STAFF;
     r.sheet = "/assets/team-racing.png";
+  }
+  if (r.id === "ufc") {
+    r.staff = UFC_STAFF;
+    r.sheet = "/assets/team-ufc.png";
   }
   if (r.id === "cricket") {
     r.staff = CRICKET_STAFF;
