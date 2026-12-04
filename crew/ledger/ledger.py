@@ -30,18 +30,29 @@ for i,(w,r) in enumerate(sorted(rows.items(),key=key),1):
     out.append(f"| {i} | {name(w)} | {r['room'].upper()} | ${bal:.2f}{bust} | ${r['held']:.2f} | {r['n']} | {r['won']}-{r['lost']} | {(100*r['won']/settled if settled else 0):.0f}% | {be} | {beat} | {r['lh']}/{r['lt']} | {'+' if pl>=0 else '-'}${abs(pl):.2f} | {(100*pl/r['staked'] if r['staked'] else 0):+.0f}% |")
 out+=["","Break-even % is the hit rate you need at your average price (the average of 1/odds; @1.50 needs 67%, @3.00 needs 33%). Short prices are fine: what matters is beating your own break-even. Leg hit rate is the fairest early signal. Slate results swing a lot on small samples (Matej's rule: no conclusions before about 30 slates each)."]
 ROOMS=["nfl","nba","tennis","nrl","mlb","nhl","cricket","racing","ufc","soccer"]
-dep={}
-for w,r in rows.items():
-    d=dep.setdefault(r['room'],dict(staked=0.0,ret=0.0,won=0,lost=0,odds=[],n=0))
-    d['staked']+=r['staked']; d['ret']+=r['ret']; d['won']+=r['won']; d['lost']+=r['lost']; d['odds']+=r['odds']; d['n']+=r['n']
-out+=["","## Departments (room bank + all analysts combined)","","Only rooms whose sport is in season are ranked (Cap: 'make it fair'). Ranked by **ROI**, not raw dollars, so busy and quiet rooms compare fairly.","","| # | Room | Bets | Won-Lost | Hit % | Break-even % | P/L | ROI |","|---|---|---|---|---|---|---|---|"]
-act=sorted([k for k in dep if dep[k]['n']],key=lambda k:-((dep[k]['ret']-dep[k]['staked'])/dep[k]['staked'] if dep[k]['staked'] else 0))
-for i,k in enumerate(act,1):
-    d=dep[k]; st=d['won']+d['lost']; pl=d['ret']-d['staked']
+from datetime import datetime, timedelta, timezone
+now=datetime.now(timezone.utc)
+def agg(bets):
+    dep={}
+    for b in bets:
+        d=dep.setdefault(b['room'],dict(staked=0.0,ret=0.0,won=0,lost=0,odds=[],n=0)); d['n']+=1
+        if b['status'] in('won','lost'):
+            d['staked']+=b['stake']; d['ret']+=b.get('returned') or 0; d[b['status']]+=1; d['odds'].append(b.get('actual_price') or b['est_price'])
+    return dep
+def roi(d): return (d['ret']-d['staked'])/d['staked'] if d['staked'] else 0
+def line(i,k,d):
+    st=d['won']+d['lost']; pl=d['ret']-d['staked']
     be=f"{100*sum(1/o for o in d['odds'])/len(d['odds']):.0f}%" if d['odds'] else "-"
-    out.append(f"| {i} | {k.upper()} | {d['n']} | {d['won']}-{d['lost']} | {(100*d['won']/st if st else 0):.0f}% | {be} | {'+' if pl>=0 else '-'}${abs(pl):.2f} | {(100*pl/d['staked'] if d['staked'] else 0):+.0f}% |")
-for k in ROOMS:
-    if k not in act: out.append(f"| - | {k.upper()} | not ranked: off-season or no bets yet | | | | | |")
-out+=["","Cap checks this table. The directors of lagging rooms should be ready to explain what's going on."]
+    return f"| {i} | {k.upper()} | {d['n']} | {d['won']}-{d['lost']} | {(100*d['won']/st if st else 0):.0f}% | {be} | {100*roi(d):+.0f}% | {'+' if pl>=0 else '-'}${abs(pl):.2f} |"
+H2="| # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |"; SEP="|---|---|---|---|---|---|---|---|"
+week=[b for b in B if datetime.fromisoformat(b['logged_at'].replace('Z','+00:00'))>=now-timedelta(days=7)]
+dw=agg(week); act=sorted([k for k in dw if dw[k]['n']],key=lambda k:-roi(dw[k]))
+out+=["","## Departments: current week (in-season rooms only, ranked by ROI)","","Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap's rule). Ranked by ROI, not raw dollars.","",H2,SEP]
+out+=[line(i,k,dw[k]) for i,k in enumerate(act,1)] or ["| - | none yet | | | | | | |"]
+dy=agg(B); allr=sorted(ROOMS,key=lambda k:-roi(dy.get(k,dict(staked=0,ret=0))))
+out+=["","## Departments: full-year standings (every room, all season long)","","Every room is on the table all year. Off-season rooms sit at 0 until their season starts. Ranked by ROI.","",H2,SEP]
+z=dict(staked=0.0,ret=0.0,won=0,lost=0,odds=[],n=0)
+out+=[line(i,k,dy.get(k,z)) for i,k in enumerate(allr,1)]
+out+=["","Cap checks these tables. The directors of lagging rooms should be ready to explain what's going on."]
 open(os.path.join(H,'leaderboard.md'),'w').write("\n".join(out)+"\n")
 print("\n".join(out))

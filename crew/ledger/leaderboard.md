@@ -13,21 +13,29 @@ Pretend money only (Cap's paper period). Every analyst started with a $100 bankr
 
 Break-even % is the hit rate you need at your average price (the average of 1/odds; @1.50 needs 67%, @3.00 needs 33%). Short prices are fine: what matters is beating your own break-even. Leg hit rate is the fairest early signal. Slate results swing a lot on small samples (Matej's rule: no conclusions before about 30 slates each).
 
-## Departments (room bank + all analysts combined)
+## Departments: current week (in-season rooms only, ranked by ROI)
 
-Only rooms whose sport is in season are ranked (Cap: 'make it fair'). Ranked by **ROI**, not raw dollars, so busy and quiet rooms compare fairly.
+Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap's rule). Ranked by ROI, not raw dollars.
 
-| # | Room | Bets | Won-Lost | Hit % | Break-even % | P/L | ROI |
+| # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |
 |---|---|---|---|---|---|---|---|
-| 1 | NBA | 6 | 0-0 | 0% | - | +$0.00 | +0% |
-| - | NFL | not ranked: off-season or no bets yet | | | | | |
-| - | TENNIS | not ranked: off-season or no bets yet | | | | | |
-| - | NRL | not ranked: off-season or no bets yet | | | | | |
-| - | MLB | not ranked: off-season or no bets yet | | | | | |
-| - | NHL | not ranked: off-season or no bets yet | | | | | |
-| - | CRICKET | not ranked: off-season or no bets yet | | | | | |
-| - | RACING | not ranked: off-season or no bets yet | | | | | |
-| - | UFC | not ranked: off-season or no bets yet | | | | | |
-| - | SOCCER | not ranked: off-season or no bets yet | | | | | |
+| 1 | NBA | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 
-Cap checks this table. The directors of lagging rooms should be ready to explain what's going on.
+## Departments: full-year standings (every room, all season long)
+
+Every room is on the table all year. Off-season rooms sit at 0 until their season starts. Ranked by ROI.
+
+| # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |
+|---|---|---|---|---|---|---|---|
+| 1 | NFL | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 2 | NBA | 6 | 0-0 | 0% | - | +0% | +$0.00 |
+| 3 | TENNIS | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 4 | NRL | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 5 | MLB | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 6 | NHL | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 7 | CRICKET | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 8 | RACING | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 9 | UFC | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 10 | SOCCER | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+
+Cap checks these tables. The directors of lagging rooms should be ready to explain what's going on.
