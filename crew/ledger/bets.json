@@ -7,7 +7,7 @@
    "who": "nba.zara",
    "type": "personal",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:20:00Z",
+   "logged_at": "2026-12-04T16:30:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
     "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
@@ -16,39 +16,32 @@
    "legs": [
     {
      "player": "Jayson Tatum",
-     "milestone": "20+ Points",
-     "season_avg": 26.4,
-     "est_hit": 0.81,
-     "result": "pending"
-    },
-    {
-     "player": "Jayson Tatum",
-     "milestone": "6+ Rebounds",
-     "season_avg": 6.9,
-     "est_hit": 0.7,
-     "result": "pending"
-    },
-    {
-     "player": "Deni Avdija",
-     "milestone": "20+ Points",
-     "season_avg": 23.7,
+     "milestone": "35+ Pts+Reb+Ast",
+     "season_avg": 40.2,
      "est_hit": 0.72,
      "result": "pending"
     },
     {
      "player": "Deni Avdija",
-     "milestone": "6+ Rebounds",
-     "season_avg": 7.1,
-     "est_hit": 0.72,
+     "milestone": "30+ Pts+Reb+Ast",
+     "season_avg": 36.7,
+     "est_hit": 0.79,
+     "result": "pending"
+    },
+    {
+     "player": "Donovan Clingan",
+     "milestone": "20+ Pts+Reb+Ast",
+     "season_avg": 24.9,
+     "est_hit": 0.82,
      "result": "pending"
     }
    ],
-   "est_price": 2.56,
+   "est_price": 1.92,
    "status": "pending",
    "real_money": false,
-   "stake": 100,
+   "stake": 150,
    "returned": null,
-   "note": "v2: rebuilt under Cap's new rules ($1,000, full autonomy). Replaced v1 before any game started"
+   "note": "v3: rebuilt with the wider market menu (PRA etc.) before any game started"
   },
   {
    "id": "NBA-20261206-gunnar",
@@ -105,7 +98,7 @@
    "who": "nba.matej",
    "type": "personal",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:20:00Z",
+   "logged_at": "2026-12-04T16:30:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
     "Grizzlies @ Trail Blazers (Sun 6 Dec, 2:00pm Sydney)"
@@ -113,9 +106,23 @@
    "legs": [
     {
      "player": "Deni Avdija",
-     "milestone": "20+ Points",
-     "season_avg": 23.7,
+     "milestone": "32+ Pts+Reb+Ast",
+     "season_avg": 36.7,
      "est_hit": 0.72,
+     "result": "pending"
+    },
+    {
+     "player": "Ty Jerome",
+     "milestone": "25+ Pts+Reb+Ast",
+     "season_avg": 31.0,
+     "est_hit": 0.81,
+     "result": "pending"
+    },
+    {
+     "player": "Cedric Coward",
+     "milestone": "20+ Pts+Reb+Ast",
+     "season_avg": 27.2,
+     "est_hit": 0.88,
      "result": "pending"
     },
     {
@@ -124,28 +131,14 @@
      "season_avg": 11.3,
      "est_hit": 0.66,
      "result": "pending"
-    },
-    {
-     "player": "Ty Jerome",
-     "milestone": "18+ Points",
-     "season_avg": 22.6,
-     "est_hit": 0.77,
-     "result": "pending"
-    },
-    {
-     "player": "Cedric Coward",
-     "milestone": "12+ Points",
-     "season_avg": 16.0,
-     "est_hit": 0.83,
-     "result": "pending"
     }
    ],
-   "est_price": 2.94,
+   "est_price": 2.64,
    "status": "pending",
    "real_money": false,
    "stake": 50,
    "returned": null,
-   "note": "v2: rebuilt under Cap's new rules ($1,000, full autonomy). Replaced v1 before any game started"
+   "note": "v3: rebuilt with the wider market menu (PRA etc.) before any game started"
   },
   {
    "id": "NBA-20261206-aaliyah",
@@ -202,7 +195,7 @@
    "who": "nba.danny",
    "type": "personal",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:20:00Z",
+   "logged_at": "2026-12-04T16:30:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
     "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)"
@@ -210,23 +203,23 @@
    "legs": [
     {
      "player": "Jayson Tatum",
-     "milestone": "22+ Points",
-     "season_avg": 26.4,
-     "est_hit": 0.73,
+     "milestone": "35+ Pts+Reb+Ast",
+     "season_avg": 40.2,
+     "est_hit": 0.72,
      "result": "pending"
     },
     {
      "player": "Paul George",
-     "milestone": "15+ Points",
-     "season_avg": 19.2,
-     "est_hit": 0.79,
+     "milestone": "22+ Pts+Reb+Ast",
+     "season_avg": 28.3,
+     "est_hit": 0.84,
      "result": "pending"
     },
     {
-     "player": "Duncan Robinson",
-     "milestone": "12+ Points",
-     "season_avg": 16.5,
-     "est_hit": 0.84,
+     "player": "Ausar Thompson",
+     "milestone": "18+ Pts+Reb+Ast",
+     "season_avg": 24.5,
+     "est_hit": 0.88,
      "result": "pending"
     },
     {
@@ -237,12 +230,12 @@
      "result": "pending"
     }
    ],
-   "est_price": 2.51,
+   "est_price": 2.29,
    "status": "pending",
    "real_money": false,
-   "stake": 80,
+   "stake": 100,
    "returned": null,
-   "note": "v2: rebuilt under Cap's new rules ($1,000, full autonomy). Replaced v1 before any game started"
+   "note": "v3: rebuilt with the wider market menu (PRA etc.) before any game started"
   },
   {
    "id": "NBA-20261206-team",
@@ -250,7 +243,7 @@
    "who": "nba.team",
    "type": "team",
    "logged_by": "Cilla",
-   "logged_at": "2026-12-04T16:20:00Z",
+   "logged_at": "2026-12-04T16:30:00Z",
    "lock": "2026-12-06T00:30:00Z (first tip)",
    "games": [
     "Celtics @ Pistons (Sun 6 Dec, 11:30am Sydney)",
@@ -259,30 +252,16 @@
    "legs": [
     {
      "player": "Jayson Tatum",
-     "milestone": "20+ Points",
-     "season_avg": 26.4,
-     "est_hit": 0.81,
-     "result": "pending"
-    },
-    {
-     "player": "Jayson Tatum",
-     "milestone": "6+ Rebounds",
-     "season_avg": 6.9,
-     "est_hit": 0.7,
+     "milestone": "32+ Pts+Reb+Ast",
+     "season_avg": 40.2,
+     "est_hit": 0.82,
      "result": "pending"
     },
     {
      "player": "Deni Avdija",
-     "milestone": "20+ Points",
-     "season_avg": 23.7,
-     "est_hit": 0.72,
-     "result": "pending"
-    },
-    {
-     "player": "Deni Avdija",
-     "milestone": "5+ Rebounds",
-     "season_avg": 7.1,
-     "est_hit": 0.83,
+     "milestone": "30+ Pts+Reb+Ast",
+     "season_avg": 36.7,
+     "est_hit": 0.79,
      "result": "pending"
     },
     {
@@ -291,14 +270,21 @@
      "season_avg": 11.3,
      "est_hit": 0.66,
      "result": "pending"
+    },
+    {
+     "player": "Ausar Thompson",
+     "milestone": "18+ Pts+Reb+Ast",
+     "season_avg": 24.5,
+     "est_hit": 0.88,
+     "result": "pending"
     }
    ],
-   "est_price": 3.44,
+   "est_price": 2.38,
    "status": "pending",
    "real_money": false,
    "stake": 100,
    "returned": null,
-   "note": "v2: rebuilt under Cap's new rules ($1,000, full autonomy). Replaced v1 before any game started"
+   "note": "v3: rebuilt with the wider market menu (PRA etc.) before any game started"
   }
  ],
  "bankroll_rules": {

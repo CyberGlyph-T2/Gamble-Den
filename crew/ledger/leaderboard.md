@@ -4,11 +4,11 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 
 | # | Analyst | Room | Bankroll | In play | Slates | Won-Lost | Slate hit % | Break-even % | Beating the price? | Legs hit | P/L | ROI |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Zara | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 1 | Zara | NBA | $850.00 | $150.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 2 | Gunnar | NBA | $940.00 | $60.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 3 | Matej | NBA | $950.00 | $50.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 4 | Aaliyah | NBA | $800.00 | $200.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 5 | Danny | NBA | $920.00 | $80.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 5 | Danny | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 6 | NBA room bank (joint bets) | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 
 Break-even % is the hit rate you need at your average price (the average of 1/odds; @1.50 needs 67%, @3.00 needs 33%). Short prices are fine: what matters is beating your own break-even. Leg hit rate is the fairest early signal. Slate results swing a lot on small samples (Matej's rule: no conclusions before about 30 slates each).
