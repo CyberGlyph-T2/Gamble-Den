@@ -265,5 +265,22 @@
   "Anderson Jr., Hunter, Al-Shaair (HOU)",
   "Gibbs' actual rushing line",
   "Priya's power ratings v1 by Week 15"
- ]
+ ],
+ "cap_trusted_names": {
+  "note": "Cap's 'star' names he's happy to back for an anytime TD when the TD chance looks high (not a must-play list; injury and role checks still apply; single-game SGMs preferred)",
+  "players": [
+   "Jahmyr Gibbs",
+   "Bhayshul Tuten",
+   "Jonathan Taylor",
+   "Ashton Jeanty",
+   "Chuba Hubbard",
+   "Christian McCaffrey",
+   "CeeDee Lamb",
+   "George Pickens",
+   "Parker Washington",
+   "Jaxon Smith-Njigba",
+   "George Kittle"
+  ],
+  "added": "2026-12-05"
+ }
 }
