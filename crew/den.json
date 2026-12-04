@@ -91,8 +91,15 @@
   {
    "a": "tennis.jasper",
    "b": "nfl.earl",
-   "score": 0,
-   "note": "Not met yet. Weather nerds."
+   "score": 1,
+   "note": "Not met yet. Weather nerds.",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": 1,
+     "why": "Pinball Cup final: Earl won by 11,300 points. Jasper shook his hand and demanded a rematch. Earl: 'Any time, son.'"
+    }
+   ]
   },
   {
    "a": "nrl.paddy",
@@ -285,12 +292,40 @@
    "score": 0,
    "note": "Not met yet. Two people who write everything down.",
    "history": []
+  },
+  {
+   "a": "nhl.matty",
+   "b": "mlb.cody",
+   "score": 1,
+   "note": "Two young guns who talked big and bombed at pinball. Now they've got a club.",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": 1,
+     "why": "Both crashed out of the Pinball Cup qualifying (28th and 53rd). They commiserated at the bar, and Kiko named them 'the Undefeated Club'."
+    }
+   ]
+  },
+  {
+   "a": "cricket.marlon",
+   "b": "tennis.kwame",
+   "score": 1,
+   "note": "Pinball upset turned into a friendship.",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": 1,
+     "why": "Marlon knocked out Kwame (the top qualifier at 9.9M) in the quarters. Kwame bought him a ginger beer."
+    }
+   ]
   }
  ],
  "corkboard": [
   "Trainer Ratings (by Kiko): Theo 7/10",
   "Pink sticky note from Cap: 'Danny can say lock.' Lock jar retired (Tash: 'Lord.')",
-  "Pink sticky note from Cap to Theo: 'You're chill, my bro. Check the injury reports and get amongst it.'"
+  "Pink sticky note from Cap to Theo: 'You're chill, my bro. Check the injury reports and get amongst it.'",
+  "🏆 PINBALL CUP (5 Dec, Cap's office): Earl is champion. 58 years young. Beat Jasper by 11,300 in the final. His name is on the marquee.",
+  "Kiko's sticker board: 'Undefeated Club' badge to Matty and Cody. Brett got a second Ice Queen sticker for gloating."
  ],
  "birthdays": [
   {

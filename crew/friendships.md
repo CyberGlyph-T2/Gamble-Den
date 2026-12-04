@@ -100,6 +100,9 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `██████░░░░` Friendly with Grace
 - `█████░░░░░` Colleagues with Kiko
 
+**Marlon** (cricket, morale 8/10)
+- `██████░░░░` Friendly with Kwame
+
 **Rahul** (cricket, morale 8/10)
 - `█████░░░░░` Colleagues with Grace
 
@@ -122,6 +125,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 **Cody** (mlb, morale 10/10)
 - `███████░░░` Mates with Rafi
 - `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Matty
 - `█████░░░░░` Colleagues with Jake
 - `█████░░░░░` Colleagues with Theo
 
@@ -202,9 +206,9 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `█████████░` Close friends with Rémy
 - `███████░░░` Mates with Aaliyah
 - `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Jasper
 - `█████░░░░░` Colleagues with Priya
 - `█████░░░░░` Colleagues with Brett
-- `█████░░░░░` Colleagues with Jasper
 - `█████░░░░░` Colleagues with Dale
 - `████░░░░░░` Frosty with Theo
 
@@ -237,6 +241,9 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `█████░░░░░` Colleagues with Cody
 - `████░░░░░░` Frosty with Earl
 
+**Matty** (nhl, morale 8/10)
+- `██████░░░░` Friendly with Cody
+
 **Jarrah** (nrl, morale 9/10)
 - `███████░░░` Mates with Raine
 - `██████░░░░` Friendly with Paddy
@@ -260,12 +267,13 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███████░░░` Mates with Yuki
 - `██████░░░░` Friendly with Kwame
 - `██████░░░░` Friendly with Danny
-- `█████░░░░░` Colleagues with Earl
+- `██████░░░░` Friendly with Earl
 
 **Kwame** (tennis, morale 8/10)
 - `███████░░░` Mates with Lucía
 - `██████░░░░` Friendly with Jasper
 - `██████░░░░` Friendly with Rosa
+- `██████░░░░` Friendly with Marlon
 - `█████░░░░░` Colleagues with Priya
 
 **Lucía** (tennis, morale 9/10)

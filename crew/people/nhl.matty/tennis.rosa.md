@@ -15,3 +15,11 @@
 - Level: **Colleagues** (0). Haven't really met yet.
 
 ## Conversations we've been in together (newest last)
+
+<!-- breakroom s4 2026-12-04T22:00:00Z -->
+### Sat 5 Dec 2026, 9:00am: Saturday morning: the new faces (breakroom). Present: Matty, Lenny, Rosa
+- **Rosa · Tennis:** New people! Lenny, you're the dogs man? My abuela had a greyhound in Juárez called Relámpago.
+- **Lenny:** Too easy. Was he quick?
+- **Rosa · Tennis:** Lightning. Slept 22 hours a day.
+- **Lenny:** That's every greyhound, brus. Couch potatoes with a turbo.
+- **Matty:** Who's on the FIFA ladder? I'm taking challengers. Lowkey undefeated. Lowkey because I haven't played yet.

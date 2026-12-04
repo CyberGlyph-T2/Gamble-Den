@@ -15,3 +15,10 @@
 - Level: **Colleagues** (0). Haven't really met yet.
 
 ## Conversations we've been in together (newest last)
+
+<!-- soccer s2 2026-12-04T23:00:00Z -->
+### Sat 5 Dec 2026, 10:00am: Session 2 · Team news (quick run) (soccer). Present: Callum, Jiwoo, Luis
+- **Ji-woo:** Team news drops an hour before kickoff. For tonight's Chelsea v Liverpool I'll have Isak's minutes check ready.
+- **Callum:** Liverpool concede from corners. Pure weakness. If Chelsea get six corners, someone big scores with his head.
+- **Luis:** Slates at 1pm, hombre. Bring numbers, not napkins.
+- **Callum:** The napkin IS numbers.

@@ -26,3 +26,8 @@
 - **Naomi:** Danny's a Yankees fan? Oh, we're going to have problems.
 - **Cody:** Pretend $100 each! I've got a spreadsheet ready and no games till spring. Painful.
 - **Jake:** Hot stove only. Patience is a position, kid.
+
+<!-- mlb s2 2026-12-04T18:00:00Z -->
+### Sat 5 Dec 2026, 5:00am: Session 2 · Hot stove, 5am (quick run) (mlb). Present: Cody, Dale
+- **Dale:** Ballpark notes: I'm rebuilding the park-factor sheet before spring training. Free data, no hurry.
+- **Cody:** Gus says Monday is staking night. I've got 3 questions written down already.

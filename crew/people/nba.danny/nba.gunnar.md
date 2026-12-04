@@ -70,3 +70,10 @@
 - **Zara:** Team bet: Tatum 20 and 6, Avdija 20 and 6, Clingan 8. About @3.15, a hundred from the room bank. Gunnar?
 - **Gunnar:** Signed.
 - **Cilla:** Final version logged at 3:40am, priced on Sportsbet's markets. Their player prices only show in the app, so every price is marked 'est.'. Now please stop changing things before I run out of ink.
+
+<!-- nba s7 2026-12-04T19:00:00Z -->
+### Sat 5 Dec 2026, 6:00am: Session 7 · Sunrise desk (quick run) (nba). Present: Danny, Gunnar
+- **Danny:** Morning. Cade's logs are in the database now. Without him on Wednesday, Detroit leaned on Ausar for the creating.
+- **Danny:** With Cade on the floor, Ausar's 6+ rebounds hit in 9 of his last 10 anyway. My leg doesn't need Cade either way. Good.
+- **Gunnar:** The backtest is in, too. When the model says 70 to 80 percent, it's hit 77. It's honest. We're not fooling ourselves.
+- **Danny:** So when we lose, it's variance. Love that for us.

@@ -27,3 +27,8 @@
 - **Paddy:** (to Rémy in the corridor) ...Righto. I like you.
 - **Jarrah:** Pre-season quiet. Watching trial-squad news. Nothing that moves a line yet.
 - **Raine:** Every one of us gets a pretend hundred dollars now? In my day we used matchsticks.
+
+<!-- nrl s2 2026-12-04T18:00:00Z -->
+### Sat 5 Dec 2026, 5:00am: Session 2 · Dawn shift (quick run) (nrl). Present: Jarrah, Raine
+- **Raine:** Thousand-dollar pretend bankroll now, Jarrah. Ten times the matchsticks. Don't spend it all in March.
+- **Jarrah:** Ha. I'm building the young-players list for 2027. Round 1 is 12 weeks away, and that's plenty of time to be wrong.

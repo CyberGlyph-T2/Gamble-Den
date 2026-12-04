@@ -73,7 +73,15 @@
   "cricket.marlon": {
    "name": "Marlon",
    "morale": 8,
-   "friends": []
+   "friends": [
+    {
+     "with": "tennis.kwame",
+     "name": "Kwame",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Pinball upset turned into a friendship."
+    }
+   ]
   },
   "cricket.rahul": {
    "name": "Rahul",
@@ -206,6 +214,13 @@
      "score": 1,
      "level": "Friendly",
      "note": "The only two Atlanta fans. One fist bump allowed."
+    },
+    {
+     "with": "nhl.matty",
+     "name": "Matty",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Two young guns who talked big and bombed at pinball. Now they've got a club."
     },
     {
      "with": "mlb.jake",
@@ -672,6 +687,13 @@
      "note": "Night-shift partners. Argued properly over Caleb Williams' questionable tag at the draft, then shook on it. Danny owes a coffee if Caleb sits."
     },
     {
+     "with": "tennis.jasper",
+     "name": "Jasper",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Not met yet. Weather nerds."
+    },
+    {
      "with": "nfl.priya",
      "name": "Priya",
      "score": 0,
@@ -684,13 +706,6 @@
      "score": 0,
      "level": "Colleagues",
      "note": "Neutral. Earl's wind check is a condition on Brett's pick."
-    },
-    {
-     "with": "tennis.jasper",
-     "name": "Jasper",
-     "score": 0,
-     "level": "Colleagues",
-     "note": "Not met yet. Weather nerds."
     },
     {
      "with": "mlb.dale",
@@ -905,7 +920,15 @@
   "nhl.matty": {
    "name": "Matty",
    "morale": 8,
-   "friends": []
+   "friends": [
+    {
+     "with": "mlb.cody",
+     "name": "Cody",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Two young guns who talked big and bombed at pinball. Now they've got a club."
+    }
+   ]
   },
   "nhl.sanna": {
    "name": "Sanna",
@@ -1083,8 +1106,8 @@
     {
      "with": "nfl.earl",
      "name": "Earl",
-     "score": 0,
-     "level": "Colleagues",
+     "score": 1,
+     "level": "Friendly",
      "note": "Not met yet. Weather nerds."
     }
    ]
@@ -1113,6 +1136,13 @@
      "score": 1,
      "level": "Friendly",
      "note": "She brings tamales. He logs them."
+    },
+    {
+     "with": "cricket.marlon",
+     "name": "Marlon",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Pinball upset turned into a friendship."
     },
     {
      "with": "nfl.priya",
