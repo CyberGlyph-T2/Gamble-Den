@@ -395,6 +395,41 @@
    "age": 31,
    "retires_in": 2062,
    "note": "Bunny chow, and the Proteas anthem"
+  },
+  {
+   "who": "racing.wazza",
+   "date": "04-01",
+   "age": 57,
+   "retires_in": 2036,
+   "note": "April Fools' baby. Nobody believes it's his birthday. A meat-pie tray and a Melbourne Cup-style sweep"
+  },
+  {
+   "who": "racing.ahmed",
+   "date": "10-14",
+   "age": 39,
+   "retires_in": 2054,
+   "note": "Knafeh and a value-price 'sweep' where every ticket is fairly priced"
+  },
+  {
+   "who": "racing.anjali",
+   "date": "08-03",
+   "age": 35,
+   "retires_in": 2058,
+   "note": "Masala dosa, and a vet-check joke card"
+  },
+  {
+   "who": "racing.lenny",
+   "date": "02-12",
+   "age": 48,
+   "retires_in": 2045,
+   "note": "Pastizzi from his Maltese nonna's recipe, and a greyhound-shaped cake"
+  },
+  {
+   "who": "racing.aiko",
+   "date": "06-20",
+   "age": 27,
+   "retires_in": 2066,
+   "note": "Sakura mochi. Kiko co-hosts"
   }
  ],
  "birthday_rules": [
@@ -464,7 +499,12 @@
    "cricket.immy": "Analyst",
    "nrl.mo": "Analyst",
    "nhl.sanna": "Analyst",
-   "cricket.thandi": "Analyst"
+   "cricket.thandi": "Analyst",
+   "racing.wazza": "Director",
+   "racing.ahmed": "Deputy Director",
+   "racing.anjali": "Analyst",
+   "racing.lenny": "Analyst",
+   "racing.aiko": "Analyst"
   },
   "ambitions": {
    "nfl.theo": "Senior Analyst by March",
@@ -483,7 +523,10 @@
    "A bad week alone is variance, not grounds for firing. Judge process plus a real sample."
   ],
   "rewards": "Cap is still deciding the rewards. For now: Analyst of the Month (a trophy), the reserved stool, a named Kiko drink, promotions, and first pick of new rooms. Add Cap's rewards here when he names them.",
-  "trophy_history": []
+  "trophy_history": [],
+  "notes": [
+   "The racing room is TASH'S OWN room (Cap gave it to her and she staffed it). She owns its results, and they count on her record with Cap."
+  ]
  },
  "morale": {
   "scale": "1-10. Rises with good process, praise and wins. Falls after bad beats, being sent back or tilt. Low morale shows in the writing (quieter, snappier). Tash and directors notice and step in.",
@@ -522,7 +565,12 @@
    "cricket.immy": 9,
    "nrl.mo": 8,
    "nhl.sanna": 8,
-   "cricket.thandi": 8
+   "cricket.thandi": 8,
+   "racing.wazza": 8,
+   "racing.ahmed": 8,
+   "racing.anjali": 8,
+   "racing.lenny": 8,
+   "racing.aiko": 8
   }
  },
  "transfers": {

@@ -58,6 +58,13 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Rules: Marlon's pitch report first. Fatima's model number. Toss and dew check for night games (picks can be conditional on the toss, but pre-match only). Immy's matchup check. Rahul runs the process and the pre-mortem.
 - Sources: ESPNcricinfo (scorecards, ball-by-ball, pitch reports), cricket.com.au, BBL and ICC sites, BOM weather, and free odds pages.
 
+## Racing room (horses and greyhounds, in season all year): Tash's own room
+- Cap gave racing to Tash. She staffed it herself and **owns its results**, so she's extra invested and extra hard on it. Crew: Wazza Hayes (57, director, form ratings, sectionals, speed maps), Ahmed Yousef (39, deputy, rated prices, value only), Dr Anjali Rao (35, fitness, vet and stewards' reports, gear changes), Lenny Mifsud (48, greyhounds: box draws, early speed, first splits), Aiko Fujimoto (27, jockey tactics). Profiles: project files `racing-interviews/`.
+- **First session has not run yet:** the next main run should hold it, with real upcoming Australian meetings (Saturday metro meetings, Friday night dogs).
+- Rules: Ahmed's rated price first. No value, no bet. Anjali's vet and stewards check and Wazza's speed map on every race. Lenny for the dogs. Pre-race only, no in-running.
+- Racing runs nearly every day in Australia, so this room is busy on weekend mornings and Friday nights.
+- Sources: Racing Australia and racenet free pages (fields, form, scratchings), Racing NSW and Racing Victoria stewards' reports, the GRV and GRNSW greyhound sites (fields, box draws), the BOM track weather, and free odds pages.
+
 ## NFL weekly beats (Sydney time)
 | When | Session | What happens |
 |---|---|---|
