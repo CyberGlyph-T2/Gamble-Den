@@ -1,0 +1,211 @@
+# Hand-drawn pixel characters for The Den. Frames are 16x24; sheet is upscaled.
+import sys, os
+from PIL import Image, ImageDraw
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pixfont import draw_text, text_w
+
+FW, FH = 16, 24
+OUT = (24, 16, 14)
+
+def frame_img():
+    return Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
+
+def rect(d, x0, y0, x1, y1, c):
+    d.rectangle((x0, y0, x1, y1), fill=c)
+
+def draw(c, pose):
+    """pose: front, talk, walk1, walk2, back, sit"""
+    im = frame_img(); d = ImageDraw.Draw(im)
+    skin, hair, top, pants, shoe = c["skin"], c["hair"], c["top"], c["pants"], c["shoes"]
+    wide = c.get("wide", 0)
+    side = pose in ("walk1", "walk2")
+    back = pose in ("back", "sit")
+    bx0, bx1 = 4 - wide, 11 + wide
+    if side:
+        bx0, bx1 = 5 - wide // 2, 10 + wide // 2
+    # legs
+    if pose == "sit":
+        rect(d, 5, 18, 10, 19, pants)  # thighs hidden by chair, just a hint
+    elif side:
+        a = 1 if pose == "walk1" else -1
+        rect(d, 6 + a, 18, 7 + a, 22, pants); rect(d, 8 - a, 18, 9 - a, 22, pants)
+        rect(d, 6 + a, 23, 8 + a, 23, shoe); rect(d, 8 - a, 23, 10 - a, 23, shoe)
+    else:
+        rect(d, 5, 18, 7, 22, pants); rect(d, 8, 18, 10, 22, pants)
+        rect(d, 4, 23, 7, 23, shoe); rect(d, 8, 23, 11, 23, shoe)
+    # body
+    rect(d, bx0, 10, bx1, 17, top)
+    if c.get("hoops") and not side:
+        for y in (12, 15):
+            rect(d, bx0, y, bx1, y, c["hoops"][0])
+        rect(d, bx0, 13, bx1, 13, c["hoops"][1])
+    if c.get("trim"):
+        rect(d, 6, 10, 9, 10, c["trim"])
+    if c.get("jacket") and not back and not side:
+        rect(d, bx0, 10, 6, 17, c["jacket"]); rect(d, 9, 10, bx1, 17, c["jacket"])
+    # arms
+    if side:
+        rect(d, 7, 11, 8, 16, c.get("jacket", top)); rect(d, 7, 17, 8, 17, skin)
+    else:
+        ac = c.get("jacket", top)
+        rect(d, bx0 - 1, 11, bx0 - 1, 16, ac); rect(d, bx1 + 1, 11, bx1 + 1, 16, ac)
+        rect(d, bx0 - 1, 17, bx0 - 1, 17, skin); rect(d, bx1 + 1, 17, bx1 + 1, 17, skin)
+    # neck + head
+    rect(d, 7, 9, 8, 9, skin)
+    if side:
+        rect(d, 6, 2, 10, 8, skin)
+    else:
+        rect(d, 5, 2, 10, 8, skin)
+    # hair styles
+    style = c["style"]
+    if back:
+        rect(d, 5, 1, 10, 8, hair)
+        if style == "bald_grey": rect(d, 5, 1, 10, 3, skin); rect(d, 5, 4, 10, 8, hair)
+        if style == "mullet": rect(d, 5, 9, 10, 11, hair)
+        if style == "ponytail": rect(d, 7, 9, 8, 13, hair)
+        if style == "bun": rect(d, 6, 0, 9, 1, hair)
+        if style == "cap_back": rect(d, 5, 1, 10, 3, c["cap"]); rect(d, 6, 4, 9, 5, c["cap"])
+        if style == "curls": rect(d, 3, 0, 12, 9, hair); rect(d, 4, 10, 11, 10, hair)
+    else:
+        if style == "short": rect(d, 5, 1, 10, 2, hair); rect(d, 5, 3, 5, 4, hair)
+        if style == "bald_grey": rect(d, 5, 3, 5, 5, hair); rect(d, 10, 3, 10, 5, hair); rect(d, 6, 1, 9, 1, skin)
+        if style == "ponytail":
+            rect(d, 5, 1, 10, 3, hair)
+            rect(d, 11 if not side else 4, 3, 11 if not side else 5, 9, hair)
+        if style == "bun": rect(d, 5, 1, 10, 2, hair); rect(d, 6, 0, 9, 0, hair)
+        if style == "mullet": rect(d, 5, 1, 10, 2, hair); rect(d, 4, 4, 4, 9, hair); rect(d, 11, 4, 11, 9, hair)
+        if style == "buzz": rect(d, 5, 1, 10, 1, hair)
+        if style == "curls":
+            if side:
+                rect(d, 4, 0, 10, 2, hair); rect(d, 3, 1, 6, 9, hair)
+            else:
+                rect(d, 4, 0, 11, 2, hair); rect(d, 3, 1, 4, 9, hair); rect(d, 11, 1, 12, 9, hair)
+                d.point((5, 3), fill=hair); d.point((10, 3), fill=hair)
+            for (px, py) in ((4, 0), (8, 0), (12, 2), (3, 5), (12, 7)):
+                if not (side and px > 10): d.point((px, py), fill=c.get("hair_hi", hair))
+        if style == "cap_back":
+            rect(d, 5, 0, 10, 2, c["cap"]); rect(d, 9 if not side else 4, 3, 11 if not side else 5, 3, c["cap"])
+            rect(d, 4, 4, 4, 9, hair); rect(d, 11, 4, 11, 9, hair)
+        # face
+        ex = (6, 9) if not side else (9,)
+        for x in ex:
+            d.point((x, 5), fill=OUT)
+        if c.get("glasses"):
+            if side: rect(d, 8, 4, 10, 4, OUT)
+            else: rect(d, 5, 4, 10, 4, OUT); d.point((7, 5), fill=OUT); d.point((8, 5), fill=OUT)
+        if c.get("stache"):
+            rect(d, 6 if not side else 8, 7, 9 if not side else 10, 7, c["stache"])
+        mouth_y = 8 if c.get("stache") else 7
+        if pose == "talk":
+            rect(d, 7, mouth_y, 8, mouth_y, (150, 50, 50))
+        elif not side:
+            d.point((7, mouth_y), fill=(120, 60, 50)); d.point((8, mouth_y), fill=(120, 60, 50))
+    if c.get("earrings") and not back:
+        if side: d.point((7, 7), fill=c["earrings"])
+        else: d.point((4, 7), fill=c["earrings"]); d.point((11, 7), fill=c["earrings"])
+    if c.get("headband"):
+        rect(d, 5, 2, 10, 2, c["headband"])
+    if c.get("headset"):
+        rect(d, 4, 2, 4, 6, (40, 40, 44)); rect(d, 11, 2, 11, 6, (40, 40, 44)); rect(d, 5, 0, 10, 0, (40, 40, 44))
+        if not back: rect(d, 5, 7, 6, 7, (40, 40, 44))
+    # props (front poses only)
+    if pose in ("front", "talk"):
+        if c.get("clipboard"):
+            rect(d, 12, 12, 14, 16, (150, 100, 60)); rect(d, 12, 13, 14, 15, (240, 240, 230))
+        if c.get("whistle"):
+            d.point((8, 11), fill=(220, 220, 230))
+        if c.get("tie"):
+            rect(d, 7, 11, 8, 15, c["tie"])
+        if c.get("phone"):
+            rect(d, 12, 15, 13, 17, (30, 30, 34))
+        if c.get("bell"):
+            rect(d, 12, 14, 14, 16, (214, 170, 70)); d.point((13, 13), fill=(120, 80, 30)); d.point((13, 17), fill=(120, 80, 30))
+        if c.get("coffee"):
+            rect(d, 2, 15, 3, 17, (240, 240, 235))
+    if pose == "sit":
+        # chair back over the lower body
+        rect(d, 3, 14, 12, 23, (58, 60, 72)); rect(d, 3, 14, 12, 14, (44, 46, 56))
+    return im
+
+POSES = ["front", "talk", "walk1", "walk2", "back", "sit"]
+
+NAVY, RED, WHITE = (16, 36, 84), (210, 40, 46), (240, 240, 238)
+
+NRL_TEAM = [
+    dict(id="gazza", name="GAZZA", full="Gary 'Gazza' Doyle", role="DIRECTOR",
+         lines=["Ex-coach, 30 years on the sideline.", "Calm, old school, demands receipts.", "Nothing reaches the boardroom", "without his sign-off."],
+         skin=(232, 186, 150), hair=(190, 190, 196), style="bald_grey", stache=(190, 190, 196),
+         top=NAVY, trim=RED, pants=(60, 60, 70), shoes=(30, 30, 30), clipboard=True, whistle=True),
+    dict(id="bec", name="BEC", full="Rebecca 'Bec' Lee", role="ANALYST . MODELS",
+         lines=["The numbers brain. Builds a model", "for everything, trusts none of", "the hype. Bickers with Mick daily."],
+         skin=(236, 200, 168), hair=(30, 26, 30), style="ponytail", glasses=True,
+         top=WHITE, trim=RED, pants=(50, 60, 90), shoes=(240, 240, 240), coffee=True),
+    dict(id="mick", name="MICK", full="Mick Callahan", role="ANALYST . GUT FEEL",
+         lines=["Loud, funny, all hot takes.", "Reads form like nobody else.", "Best mates with Junior,", "nemesis of Bec's spreadsheets."],
+         skin=(240, 190, 150), hair=(170, 110, 50), style="cap_back", cap=RED,
+         top=NAVY, jacket=(30, 50, 110), pants=(30, 40, 80), shoes=(240, 240, 240), phone=True),
+    dict(id="priya", name="PRIYA", full="Priya Nair", role="ANALYST . LINES",
+         lines=["Line shopper. Always on the", "headset chasing the best price.", "Hates bad value. Gazza trusts", "her numbers most."],
+         skin=(170, 110, 80), hair=(26, 20, 22), style="bun", headset=True,
+         top=WHITE, jacket=RED, pants=(30, 30, 40), shoes=(30, 30, 30)),
+    dict(id="junior", name="JUNIOR", full="Tevita 'Junior' Fifita", role="ANALYST . TEAM NEWS",
+         lines=["Former junior rep forward.", "Knows every injury and team list", "first. Team hype man, gentle giant."],
+         skin=(150, 96, 66), hair=(20, 18, 18), style="buzz", headband=WHITE, wide=1,
+         top=NAVY, hoops=(RED, WHITE), pants=(40, 40, 50), shoes=(240, 240, 240)),
+]
+
+BOSS = [
+    dict(id="tash", name="TASH", full="Latasha 'Tash' Boudreaux", role="HEAD BOSS",
+         lines=["New Orleans to Newtown. Ex point guard", "and coach. Runs every director like a", "locker room: nicknames, bells, trophies.", "Love you, but I'll bench you."],
+         skin=(123, 74, 45), hair=(34, 23, 26), hair_hi=(74, 53, 48), style="curls", earrings=(245, 205, 74),
+         top=(231, 181, 60), jacket=(30, 30, 38), pants=(22, 22, 28), shoes=(231, 181, 60), bell=True),
+]
+
+def strip(c):
+    s = Image.new("RGBA", (FW * len(POSES), FH), (0, 0, 0, 0))
+    for i, p in enumerate(POSES):
+        s.paste(draw(c, p), (i * FW, 0))
+    return s
+
+def sheet(team, title, sub, accent, path):
+    SC = 5
+    rowh = FH * SC + 44
+    Wd, Hd = 1344, 110 + rowh * len(team) + 20
+    im = Image.new("RGB", (Wd, Hd), (11, 26, 21))
+    d = ImageDraw.Draw(im)
+    put = lambda x, y, col: d.point((x, y), fill=col)
+    for y in range(0, Hd, 8):
+        d.line((0, y, Wd, y), fill=(13, 30, 24))
+    draw_text(put, 40, 30, title, accent, 4)
+    draw_text(put, 42, 72, sub, (143, 167, 156), 2)
+    labels = ["IDLE", "TALK", "WALK", "WALK", "BACK", "AT DESK"]
+    for r, c in enumerate(team):
+        y0 = 110 + r * rowh
+        d.rectangle((30, y0, Wd - 30, y0 + rowh - 12), fill=(16, 38, 31), outline=(52, 92, 72))
+        # sprites
+        for i, p in enumerate(POSES):
+            fr = draw(c, p).resize((FW * SC, FH * SC), Image.NEAREST)
+            x = 44 + i * (FW * SC + 14)
+            d.rectangle((x - 4, y0 + 8, x + FW * SC + 3, y0 + 8 + FH * SC + 2), fill=(22, 50, 40))
+            im.paste(fr, (x, y0 + 10), fr)
+            draw_text(put, x + (FW * SC - text_w(labels[i])) // 2, y0 + FH * SC + 16, labels[i], (110, 140, 125), 1)
+        tx = 44 + 6 * (FW * SC + 14) + 20
+        draw_text(put, tx, y0 + 14, c["name"], accent if r == 0 else (239, 233, 220), 4)
+        draw_text(put, tx + text_w(c["name"], 4) + 16, y0 + 22, c["role"], (201, 162, 90), 2)
+        for k, line in enumerate(c["lines"]):
+            draw_text(put, tx, y0 + 54 + k * 18, line, (207, 217, 211), 2)
+    im.save(path)
+
+if __name__ == "__main__":
+    out = sys.argv[1] if len(sys.argv) > 1 else "."
+    os.makedirs(os.path.join(out, "sprites", "nrl"), exist_ok=True)
+    for c in NRL_TEAM:
+        strip(c).save(os.path.join(out, "sprites", "nrl", c["id"] + ".png"))
+    os.makedirs(os.path.join(out, "sprites", "boss"), exist_ok=True)
+    for c in BOSS:
+        strip(c).save(os.path.join(out, "sprites", "boss", c["id"] + ".png"))
+    sheet(BOSS, "HEAD BOSS", "RUNS EVERY DIRECTOR . REPORTS TO THE OWNER", (231, 181, 60),
+          os.path.join(out, "team-boss.png"))
+    sheet(NRL_TEAM, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66),
+          os.path.join(out, "team-nrl.png"))
+    print("ok")

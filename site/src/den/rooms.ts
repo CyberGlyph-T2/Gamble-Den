@@ -1,0 +1,238 @@
+// Building map for The Den. Every coordinate is a percentage of the room's
+// backdrop image (1344 x 752), so it scales with the scene at any size.
+// Phase 2 drops animated agents onto `seats`, matched by `role`.
+
+export type Kind = "work" | "play" | "lounge" | "decor";
+export type Role = "boss" | "director" | "analyst" | "owner" | "reception" | "guest";
+
+export type Station = {
+  id: string;
+  name: string;
+  kind: Kind;
+  blurb: string;
+  box: [number, number, number, number]; // left, top, width, height
+};
+
+export type Seat = {
+  id: string;
+  station: string;
+  label: string;
+  role: Role;
+  x: number; // feet position
+  y: number;
+  facing: "left" | "right";
+};
+
+export type Flair = {
+  title: string;
+  sub: string;
+  colors: [string, string, string];
+  emblem: string;
+};
+
+export type Pose = "front" | "talk" | "walk1" | "walk2" | "back" | "sit";
+export const POSES: Pose[] = ["front", "talk", "walk1", "walk2", "back", "sit"];
+
+export type Staff = {
+  id: string;
+  name: string;
+  role: "boss" | "director" | "analyst";
+  title: string;
+  bio: string;
+  sprite: string; // 6-frame strip, 16x24 per frame, in POSES order
+  seat: string;
+  pose: Pose;
+};
+
+export type Room = {
+  id: string;
+  name: string;
+  floor: string;
+  tagline: string;
+  accent: string;
+  image: string | null; // null = still under construction
+  team?: { director: number; analysts: number };
+  staff?: Staff[];
+  sheet?: string;
+  flair?: Flair;
+  stations: Station[];
+  seats: Seat[];
+};
+
+export const SCENE = { width: 1344, height: 752 } as const;
+
+function sportRoom(
+  id: string,
+  name: string,
+  tagline: string,
+  accent: string,
+  image: string | null,
+  wallFeature: { name: string; blurb: string },
+  flair?: Flair,
+): Room {
+  return {
+    id,
+    name,
+    floor: "Sport floor",
+    tagline,
+    accent,
+    image,
+    flair,
+    team: { director: 1, analysts: 4 },
+    stations: [
+      { id: "screens", name: "Big Board", kind: "work", blurb: "Live games, line movement and the slate of the day.", box: [32, 8, 35, 28] },
+      { id: "wall", name: wallFeature.name, kind: "decor", blurb: wallFeature.blurb, box: [15, 20, 16, 22] },
+      { id: "director", name: "Director's desk", kind: "work", blurb: "Raised desk where the director reviews every pick before it goes to the boardroom.", box: [68, 30, 26, 21] },
+      { id: "desk-a", name: "Analyst desk A", kind: "work", blurb: "Analyst station. Dual monitors for game logs, matchups and props.", box: [18, 47, 21, 19] },
+      { id: "desk-b", name: "Analyst desk B", kind: "work", blurb: "Analyst station. Dual monitors for lines, injuries and trends.", box: [59, 47, 22, 19] },
+      { id: "desk-c", name: "Analyst desk C", kind: "work", blurb: "Analyst station. Dual monitors for parlays and correlation checks.", box: [11, 65, 24, 28] },
+      { id: "desk-d", name: "Analyst desk D", kind: "work", blurb: "Analyst station. Dual monitors for weather, travel and situational spots.", box: [62, 65, 25, 28] },
+    ],
+    seats: [
+      { id: "director-chair", station: "director", label: "Director's chair", role: "director", x: 82, y: 43, facing: "left" },
+      { id: "analyst-a", station: "desk-a", label: "Analyst A", role: "analyst", x: 28, y: 64, facing: "left" },
+      { id: "analyst-b", station: "desk-b", label: "Analyst B", role: "analyst", x: 71, y: 64, facing: "left" },
+      { id: "analyst-c", station: "desk-c", label: "Analyst C", role: "analyst", x: 24, y: 90, facing: "left" },
+      { id: "analyst-d", station: "desk-d", label: "Analyst D", role: "analyst", x: 76, y: 90, facing: "left" },
+      { id: "huddle", station: "screens", label: "Huddle spot by the Big Board", role: "guest", x: 50, y: 56, facing: "right" },
+    ],
+  };
+}
+
+
+export const ROOMS: Room[] = [
+  {
+    id: "lobby",
+    name: "The Den",
+    floor: "Lobby",
+    tagline: "The original den. Reception, darts, pinball and the first two desks.",
+    accent: "#ff3ea5",
+    image: "/assets/den.png",
+    stations: [
+      { id: "big-board", name: "The Big Board", kind: "work", blurb: "Six-screen video wall for live games, line movement and the slate of the day.", box: [32, 10, 33, 28] },
+      { id: "desk-1", name: "Desk 1", kind: "work", blurb: "Spare desk for visiting analysts.", box: [2, 46, 21, 30] },
+      { id: "desk-2", name: "Desk 2", kind: "work", blurb: "Spare desk for visiting analysts.", box: [15, 36, 15, 23] },
+      { id: "neon", name: "The Den sign", kind: "decor", blurb: "House lights. When the sign is on, the building is open for research.", box: [17, 10, 14, 9] },
+      { id: "dartboard", name: "Dartboard", kind: "play", blurb: "Cabinet board for settling arguments about who had the better read.", box: [17, 20, 14, 15] },
+      { id: "reception", name: "Reception", kind: "lounge", blurb: "Front of house. A receptionist will greet you here in a later phase.", box: [36, 64, 24, 28] },
+      { id: "pinball", name: "Pinball machine", kind: "play", blurb: "Arcade table for cooling off between slates.", box: [66, 25, 9, 28] },
+      { id: "fridge", name: "Bar fridge", kind: "lounge", blurb: "Glass-door fridge, always stocked.", box: [74, 23, 9, 26] },
+      { id: "bar", name: "The bar", kind: "lounge", blurb: "Three stools and a top shelf. Post-game recaps happen here.", box: [83, 13, 17, 41] },
+      { id: "lounge", name: "Lounge", kind: "lounge", blurb: "Chesterfield sofa and coffee table for film study and big games.", box: [67, 56, 33, 35] },
+    ],
+    seats: [
+      { id: "reception-spot", station: "reception", label: "Receptionist", role: "reception", x: 48, y: 80, facing: "right" },
+      { id: "desk-1-chair", station: "desk-1", label: "Desk 1 chair", role: "guest", x: 17, y: 73, facing: "left" },
+      { id: "desk-2-chair", station: "desk-2", label: "Desk 2 chair", role: "guest", x: 25, y: 57, facing: "left" },
+      { id: "oche", station: "dartboard", label: "Dart throw line", role: "guest", x: 36, y: 56, facing: "left" },
+      { id: "pinball-spot", station: "pinball", label: "At the pinball machine", role: "guest", x: 70, y: 58, facing: "right" },
+      { id: "bar-stool", station: "bar", label: "Bar stool", role: "guest", x: 87, y: 57, facing: "right" },
+      { id: "sofa-left", station: "lounge", label: "Sofa, left", role: "guest", x: 82, y: 74, facing: "left" },
+      { id: "sofa-right", station: "lounge", label: "Sofa, right", role: "guest", x: 92, y: 75, facing: "left" },
+    ],
+  },
+  sportRoom("nrl", "NRL Room", "Rugby league desk. Tri-colour pride for the Roosters.", "#e8323c", "/assets/nrl.png",
+    { name: "Play whiteboard", blurb: "Set plays, kick chase patterns and edge defence notes." },
+    { title: "Easts to Win", sub: "Sydney Roosters house", colors: ["#0b2a5b", "#e8323c", "#ffffff"], emblem: "🐓" }),
+  sportRoom("nfl", "NFL Room", "Gridiron desk. Black and gold, Who Dat Nation.", "#d3bc8d", "/assets/nfl.png",
+    { name: "Chalkboard", blurb: "X and O diagrams for coverage reads and red zone tendencies." },
+    { title: "Who Dat", sub: "New Orleans Saints house", colors: ["#101820", "#d3bc8d", "#ffffff"], emblem: "⚜" }),
+  sportRoom("nba", "NBA Room", "Hoops desk under the northern lights. Timberwolves country.", "#5bbad5", "/assets/nba.png",
+    { name: "Play whiteboard", blurb: "Pick and roll coverages, rotations and pace notes. The wolf mural keeps watch." }, { title: "Howl", sub: "Minnesota Timberwolves house", colors: ["#0c2340", "#236192", "#78be20"], emblem: "🐺" }),
+  sportRoom("mlb", "MLB Room", "Baseball desk. Two-way greatness and a little bit of Banana Ball.", "#5ec8ff", "/assets/baseball.png",
+    { name: "Vintage scoreboard", blurb: "Old-school line scores, plus the bat rack and signed balls." },
+    { title: "Sho-Time", sub: "Ohtani corner · Banana Ball rules apply", colors: ["#1c3f94", "#f7d117", "#ffffff"], emblem: "⚾" }),
+  sportRoom("nhl", "NHL Room", "Hockey desk with a knight in the corner. Go Knights Go.", "#b9975b", "/assets/nhl.png",
+    { name: "Rink whiteboard", blurb: "Line combos, goalie starts and power play units. The knight in the corner approves." }, { title: "Go Knights Go", sub: "Vegas Golden Knights house", colors: ["#333f48", "#b9975b", "#000000"], emblem: "🛡" }),
+  sportRoom("soccer", "Soccer Room", "Football desk. Arsenal sympathies, open to all leagues.", "#ef0107", "/assets/soccer.png",
+    { name: "Scarf wall", blurb: "Red and white scarves from every away day." }, { title: "North London Corner", sub: "Arsenal leaning", colors: ["#ef0107", "#ffffff", "#063672"], emblem: "⚽" }),
+  sportRoom("tennis", "Tennis Room", "Members only. Grass court green, white linen and old money.", "#9bd17a", "/assets/tennis.png",
+    { name: "Trophy shelf", blurb: "Crossed rackets and silverware. Strictly whites only." }),
+  sportRoom("ufc", "UFC Room", "Fight desk. Loud, funny and always arguing about the judges.", "#ff6b1a", "/assets/ufc.png",
+    { name: "Belt wall", blurb: "The championship belt and a permanent question for the judges." }),
+  {
+    ...sportRoom("racing", "Racing Room", "Dogs and horses, one shared team. Form guides, binoculars and a very chill vibe.", "#e7c66b", "/assets/racing.png", { name: "Form guide", blurb: "Today's runners, barriers and boxes. Chalked up by hand." }),
+    floor: "Track floor",
+  },
+  {
+    id: "boardroom",
+    name: "Boardroom",
+    floor: "Top floor",
+    tagline: "Directors bring their final picks here. The head chair is yours.",
+    accent: "#f2c14e",
+    image: "/assets/boardroom.png",
+    stations: [
+      { id: "slip", name: "Final picks screen", kind: "work", blurb: "Where each director presents their approved picks to the boss.", box: [33, 12, 37, 33] },
+      { id: "table", name: "Boardroom table", kind: "work", blurb: "Eight chairs for the sport directors, one head chair for you.", box: [15, 50, 68, 26] },
+      { id: "head", name: "The head chair", kind: "work", blurb: "Your seat. Final approval happens here.", box: [80, 44, 13, 32] },
+      { id: "trophies", name: "Trophy wall", kind: "decor", blurb: "Hardware from every sport floor.", box: [17, 12, 14, 34] },
+      { id: "cart", name: "Whisky cart", kind: "lounge", blurb: "For toasting a winning slip.", box: [0, 44, 14, 28] },
+    ],
+    seats: [
+      { id: "owner", station: "head", label: "Your head chair", role: "owner", x: 86, y: 66, facing: "left" },
+      { id: "boss-spot", station: "head", label: "Head Boss, at your right hand", role: "boss", x: 77, y: 74, facing: "left" },
+      { id: "dir-1", station: "table", label: "Director seat 1", role: "director", x: 29, y: 55, facing: "left" },
+      { id: "dir-2", station: "table", label: "Director seat 2", role: "director", x: 42, y: 55, facing: "left" },
+      { id: "dir-3", station: "table", label: "Director seat 3", role: "director", x: 54, y: 55, facing: "left" },
+      { id: "dir-4", station: "table", label: "Director seat 4", role: "director", x: 65, y: 55, facing: "left" },
+      { id: "dir-5", station: "table", label: "Director seat 5", role: "director", x: 26, y: 82, facing: "left" },
+      { id: "dir-6", station: "table", label: "Director seat 6", role: "director", x: 41, y: 82, facing: "left" },
+      { id: "dir-7", station: "table", label: "Director seat 7", role: "director", x: 56, y: 82, facing: "left" },
+      { id: "dir-8", station: "table", label: "Director seat 8", role: "director", x: 72, y: 82, facing: "left" },
+    ],
+  },
+  {
+    id: "breakroom",
+    name: "Break Room",
+    floor: "Ground floor",
+    tagline: "Where analysts from every sport hang out, trade notes and make friends.",
+    accent: "#ff6b5b",
+    image: "/assets/breakroom.png",
+    stations: [
+      { id: "kitchen", name: "Kitchenette", kind: "lounge", blurb: "Coffee machine, microwave and the office fridge.", box: [4, 17, 30, 34] },
+      { id: "cork", name: "Corkboard", kind: "decor", blurb: "Notes, memes and the office calendar.", box: [34, 10, 15, 24] },
+      { id: "standings", name: "Fantasy standings", kind: "decor", blurb: "The office fantasy league. Bragging rights only.", box: [49, 10, 16, 26] },
+      { id: "pingpong", name: "Ping pong table", kind: "play", blurb: "Settles cross-sport rivalries.", box: [35, 45, 28, 17] },
+      { id: "table", name: "Lunch table", kind: "lounge", blurb: "Four chairs for lunch and gossip.", box: [33, 60, 26, 27] },
+      { id: "arcade", name: "Arcade cabinet", kind: "play", blurb: "High score board is hotly contested.", box: [66, 25, 8, 24] },
+      { id: "vending", name: "Vending machine", kind: "lounge", blurb: "Snacks and energy drinks.", box: [74, 23, 9, 25] },
+      { id: "couch", name: "Couch and TV", kind: "lounge", blurb: "Video games and whatever game is on.", box: [68, 46, 32, 34] },
+    ],
+    seats: [
+      { id: "coffee", station: "kitchen", label: "At the coffee machine", role: "guest", x: 17, y: 56, facing: "left" },
+      { id: "pong-left", station: "pingpong", label: "Ping pong, left end", role: "guest", x: 36, y: 62, facing: "right" },
+      { id: "pong-right", station: "pingpong", label: "Ping pong, right end", role: "guest", x: 62, y: 62, facing: "left" },
+      { id: "table-1", station: "table", label: "Lunch chair 1", role: "guest", x: 38, y: 70, facing: "right" },
+      { id: "table-2", station: "table", label: "Lunch chair 2", role: "guest", x: 56, y: 70, facing: "left" },
+      { id: "table-3", station: "table", label: "Lunch chair 3", role: "guest", x: 37, y: 86, facing: "right" },
+      { id: "table-4", station: "table", label: "Lunch chair 4", role: "guest", x: 57, y: 86, facing: "left" },
+      { id: "arcade-spot", station: "arcade", label: "At the arcade", role: "guest", x: 70, y: 52, facing: "right" },
+      { id: "beanbag", station: "couch", label: "Beanbag", role: "guest", x: 65, y: 60, facing: "right" },
+      { id: "couch-1", station: "couch", label: "Couch, left", role: "guest", x: 80, y: 70, facing: "right" },
+      { id: "couch-2", station: "couch", label: "Couch, right", role: "guest", x: 89, y: 70, facing: "right" },
+    ],
+  },
+];
+
+const NRL_STAFF: Staff[] = [
+  { id: "gazza", name: "Gazza", role: "director", title: "Director", bio: "Ex-coach, 30 years on the sideline. Calm, old school, demands receipts. Nothing reaches the boardroom without his sign-off.", sprite: "/assets/sprites/nrl/gazza.png", seat: "huddle", pose: "front" },
+  { id: "bec", name: "Bec", role: "analyst", title: "Analyst · Models", bio: "The numbers brain. Builds a model for everything and trusts none of the hype. Bickers with Mick daily.", sprite: "/assets/sprites/nrl/bec.png", seat: "analyst-a", pose: "sit" },
+  { id: "mick", name: "Mick", role: "analyst", title: "Analyst · Gut feel", bio: "Loud, funny, all hot takes. Reads form like nobody else. Best mates with Junior.", sprite: "/assets/sprites/nrl/mick.png", seat: "analyst-b", pose: "sit" },
+  { id: "priya", name: "Priya", role: "analyst", title: "Analyst · Lines", bio: "Line shopper, always on the headset chasing the best price. Gazza trusts her numbers most.", sprite: "/assets/sprites/nrl/priya.png", seat: "analyst-c", pose: "sit" },
+  { id: "junior", name: "Junior", role: "analyst", title: "Analyst · Team news", bio: "Former junior rep forward. Knows every injury and team list first. Team hype man, gentle giant.", sprite: "/assets/sprites/nrl/junior.png", seat: "analyst-d", pose: "sit" },
+];
+
+for (const r of ROOMS) {
+  if (r.id === "boardroom") {
+    r.staff = [
+      { id: "tash", name: "Tash Boudreaux", role: "boss", title: "Head Boss", bio: "New Orleans to Newtown. Ex point guard and coach who runs every director like a locker room: nicknames, a brass bell for every winner, and no excuses. Love you, but I'll bench you.", sprite: "/assets/sprites/boss/tash.png", seat: "boss-spot", pose: "front" },
+    ];
+    r.sheet = "/assets/team-boss.png";
+  }
+  if (r.id === "nrl") {
+    r.staff = NRL_STAFF;
+    r.sheet = "/assets/team-nrl.png";
+  }
+}
+
+export const ROOM_IDS = ROOMS.map((r) => r.id);
