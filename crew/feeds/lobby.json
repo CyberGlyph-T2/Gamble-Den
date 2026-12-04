@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 4,
+ "session": 5,
  "title": "Kiko's pink notebook · Sat 5 Dec",
- "when": "Sat 5 Dec 2026, 6:00am",
+ "when": "Sat 5 Dec 2026, 9:00am",
  "speakers": [
   {
    "id": "kiko",
@@ -47,7 +47,7 @@
    "color": "#f47920"
   }
  ],
- "headline": "A new desk next to the bar: Grace Mwangi, HR. Lolly bowl already full.",
+ "headline": "Five rooms opened this morning. Grace's first full day at the front desk.",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -73,15 +73,19 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "6am, Cap. Sun's up. Priya's in with a coffee the size of her head."
+   "text": "Full house this morning, Cap. Five new rooms opened their doors at 8. I gave everyone a welcome drink and a name tag."
+  },
+  {
+   "who": "grace",
+   "text": "Good morning, my dear. My first full day. The lolly bowl is full, and the door is open."
   },
   {
    "who": "kiko",
-   "text": "Everyone's got a little memory page now, a diary about their colleagues. Tank's says Grace scares him. I didn't write that, he did. Well. It's on file."
+   "text": "Tank came over for a lolly. Took two. Grace said nothing. He looked terrified. I loved it."
   },
   {
-   "who": "kiko",
-   "text": "Cinnamon buns are ordered for Sanna tomorrow. Grace has made a seating plan. A seating plan, Cap."
+   "who": "grace",
+   "text": "Sawa. One lolly or two, nobody is in trouble. That's how it starts."
   }
  ],
  "card": [],
@@ -90,6 +94,6 @@
  "comp": [],
  "record": "",
  "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗",
- "postedAt": "2026-12-04T19:00:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-04T22:00:00Z",
+ "dripMinutes": 15
 }

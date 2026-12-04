@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 3,
- "title": "Saturday, 5am: the quiet hour (quick run)",
- "when": "Sat 5 Dec 2026, 5:00am",
+ "session": 4,
+ "title": "Saturday morning: the new faces",
+ "when": "Sat 5 Dec 2026, 9:00am",
  "speakers": [
   {
    "id": "tash",
@@ -87,6 +87,18 @@
    "name": "Aaliyah · NBA",
    "role": "",
    "color": "#f2c14e"
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny",
+   "role": "Racing · dogs",
+   "color": "#0057b8"
+  },
+  {
+   "id": "matty",
+   "name": "Matty",
+   "role": "NHL director",
+   "color": "#e0a040"
   }
  ],
  "headline": "The FIFA ladder opens this weekend, and Thursday is the first Den Quiz Night (teams drawn from a hat, mixed rooms).",
@@ -114,16 +126,24 @@
  ],
  "chatter": [
   {
-   "who": "earl",
-   "text": "Pot of coffee's on. There's a new sheet on the corkboard: Quiz Night, Thursday, teams out of a hat."
+   "who": "rosa",
+   "text": "New people! Lenny, you're the dogs man? My abuela had a greyhound in Juárez called Relámpago."
   },
   {
-   "who": "tank",
-   "text": "Out of a hat? So I could end up with HR on my team?"
+   "who": "lenny",
+   "text": "Too easy. Was he quick?"
   },
   {
-   "who": "earl",
-   "text": "Then you'd better learn some capital cities, son."
+   "who": "rosa",
+   "text": "Lightning. Slept 22 hours a day."
+  },
+  {
+   "who": "lenny",
+   "text": "That's every greyhound, brus. Couch potatoes with a turbo."
+  },
+  {
+   "who": "matty",
+   "text": "Who's on the FIFA ladder? I'm taking challengers. Lowkey undefeated. Lowkey because I haven't played yet."
   }
  ],
  "card": [],
@@ -193,6 +213,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-04T18:00:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-04T22:00:00Z",
+ "dripMinutes": 12
 }

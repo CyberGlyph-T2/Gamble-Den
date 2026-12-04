@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 3,
-  "title": "Saturday, 5am: the quiet hour (quick run)",
-  "when": "Sat 5 Dec 2026, 5:00am",
+  "session": 4,
+  "title": "Saturday morning: the new faces",
+  "when": "Sat 5 Dec 2026, 9:00am",
   "speakers": [
    {
     "id": "tash",
@@ -91,6 +91,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Aaliyah · NBA",
     "role": "",
     "color": "#f2c14e"
+   },
+   {
+    "id": "lenny",
+    "name": "Lenny",
+    "role": "Racing · dogs",
+    "color": "#0057b8"
+   },
+   {
+    "id": "matty",
+    "name": "Matty",
+    "role": "NHL director",
+    "color": "#e0a040"
    }
   ],
   "headline": "The FIFA ladder opens this weekend, and Thursday is the first Den Quiz Night (teams drawn from a hat, mixed rooms).",
@@ -118,16 +130,24 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "earl",
-    "text": "Pot of coffee's on. There's a new sheet on the corkboard: Quiz Night, Thursday, teams out of a hat."
+    "who": "rosa",
+    "text": "New people! Lenny, you're the dogs man? My abuela had a greyhound in Juárez called Relámpago."
    },
    {
-    "who": "tank",
-    "text": "Out of a hat? So I could end up with HR on my team?"
+    "who": "lenny",
+    "text": "Too easy. Was he quick?"
    },
    {
-    "who": "earl",
-    "text": "Then you'd better learn some capital cities, son."
+    "who": "rosa",
+    "text": "Lightning. Slept 22 hours a day."
+   },
+   {
+    "who": "lenny",
+    "text": "That's every greyhound, brus. Couch potatoes with a turbo."
+   },
+   {
+    "who": "matty",
+    "text": "Who's on the FIFA ladder? I'm taking challengers. Lowkey undefeated. Lowkey because I haven't played yet."
    }
   ],
   "card": [],
@@ -197,8 +217,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-04T18:00:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-04T22:00:00Z",
+  "dripMinutes": 12
  },
  "cricket": {
   "room": "cricket",
@@ -289,9 +309,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 4,
+  "session": 5,
   "title": "Kiko's pink notebook · Sat 5 Dec",
-  "when": "Sat 5 Dec 2026, 6:00am",
+  "when": "Sat 5 Dec 2026, 9:00am",
   "speakers": [
    {
     "id": "kiko",
@@ -336,7 +356,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#f47920"
    }
   ],
-  "headline": "A new desk next to the bar: Grace Mwangi, HR. Lolly bowl already full.",
+  "headline": "Five rooms opened this morning. Grace's first full day at the front desk.",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -362,15 +382,19 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "6am, Cap. Sun's up. Priya's in with a coffee the size of her head."
+    "text": "Full house this morning, Cap. Five new rooms opened their doors at 8. I gave everyone a welcome drink and a name tag."
+   },
+   {
+    "who": "grace",
+    "text": "Good morning, my dear. My first full day. The lolly bowl is full, and the door is open."
    },
    {
     "who": "kiko",
-    "text": "Everyone's got a little memory page now, a diary about their colleagues. Tank's says Grace scares him. I didn't write that, he did. Well. It's on file."
+    "text": "Tank came over for a lolly. Took two. Grace said nothing. He looked terrified. I loved it."
    },
    {
-    "who": "kiko",
-    "text": "Cinnamon buns are ordered for Sanna tomorrow. Grace has made a seating plan. A seating plan, Cap."
+    "who": "grace",
+    "text": "Sawa. One lolly or two, nobody is in trouble. That's how it starts."
    }
   ],
   "card": [],
@@ -379,8 +403,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗",
-  "postedAt": "2026-12-04T19:00:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-04T22:00:00Z",
+  "dripMinutes": 15
  },
  "mlb": {
   "room": "mlb",
