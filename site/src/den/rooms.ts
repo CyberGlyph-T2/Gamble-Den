@@ -223,6 +223,7 @@ const NRL_HIRED: Staff[] = [
   { id: "wei", name: "Wei", role: "analyst", title: "Analyst · Deputy director", bio: "Liang Wei. Box Hill data scientist who prices tries for a living. Storm fan. Runs the room when Paddy is out.", sprite: "/assets/sprites/nrl/wei.png", seat: "analyst-a", pose: "sit" },
   { id: "jarrah", name: "Jarrah", role: "analyst", title: "Analyst · Juniors and pathways", bio: "Jarrah Simpson. Wiradjuri development officer who knows every kid coming through. Souths through and through.", sprite: "/assets/sprites/nrl/jarrah.png", seat: "analyst-b", pose: "sit" },
   { id: "raine", name: "Raine", role: "analyst", title: "Analyst · Mentor", bio: "Raine Fitzgerald. Retired principal with 40 years of form guides in exercise books. Sharks fan and the room's mentor. Retires 9 Oct 2027.", sprite: "/assets/sprites/nrl/raine.png", seat: "analyst-c", pose: "sit" },
+  { id: "mo", name: "Mo", role: "analyst", title: "Analyst · Referees and rules", bio: "Mohammed “Mo” Hamdan. Referee-stats lawyer from Concord who knows every whistle and every bunker call. Tash's pick for the fifth desk.", sprite: "/assets/sprites/nrl/mo.png", seat: "analyst-d", pose: "sit" },
 ];
 
 const MLB_STAFF: Staff[] = [
@@ -239,6 +240,7 @@ const NHL_STAFF: Staff[] = [
   { id: "marc-andre", name: "Marc-André", role: "analyst", title: "Analyst · Deputy director", bio: "Marc-André Gagnon. Québécois video coach from Trois-Rivières who reads systems. Habs red. Runs the room when Matty is out.", sprite: "/assets/sprites/nhl/marc-andre.png", seat: "analyst-a", pose: "sit" },
   { id: "darnell", name: "Darnell", role: "analyst", title: "Analyst · Goaltending", bio: "Darnell Jefferson. Ex-goalie from Scarborough who owns the goaltending edge. Leafs fan.", sprite: "/assets/sprites/nhl/darnell.png", seat: "analyst-b", pose: "sit" },
   { id: "kayla", name: "Kayla", role: "analyst", title: "Analyst · Shots and props", bio: "Kayla Morningstar. Cree ex-PWHL defender from Prince Albert who prices shots on goal. Oilers through and through.", sprite: "/assets/sprites/nhl/kayla.png", seat: "analyst-c", pose: "sit" },
+  { id: "sanna", name: "Sanna", role: "analyst", title: "Analyst · Expected goals", bio: "Dr Sanna Virtanen. Finnish expected-goals modeller from Tampere. Tash's pick for the fifth desk. Birthday 6 December.", sprite: "/assets/sprites/nhl/sanna.png", seat: "analyst-d", pose: "sit" },
 ];
 
 const CRICKET_STAFF: Staff[] = [
@@ -246,6 +248,7 @@ const CRICKET_STAFF: Staff[] = [
   { id: "rahul", name: "Rahul", role: "analyst", title: "Analyst · Deputy director", bio: "Rahul Menon. Ex Ranji player from Kochi who ran an IPL analysis team. Royals pink. Runs the room when Marlon is out.", sprite: "/assets/sprites/cricket/rahul.png", seat: "analyst-a", pose: "sit" },
   { id: "fatima", name: "Fatima", role: "analyst", title: "Analyst · Ball-by-ball model", bio: "Dr Fatima Qureshi. Statistician from Lahore with a ball-by-ball model for every format.", sprite: "/assets/sprites/cricket/fatima.png", seat: "analyst-b", pose: "sit" },
   { id: "immy", name: "Immy", role: "analyst", title: "Analyst · First hire", bio: "Immy Blackwood. Hackney cricket analyst who switched to baseball and came back. The pavilion's first hire.", sprite: "/assets/sprites/cricket/immy.png", seat: "analyst-c", pose: "sit" },
+  { id: "thandi", name: "Thandi", role: "analyst", title: "Analyst · Player markets", bio: "Thandi Nkosi. Soweto analyst who owns player markets: runs, wickets and sixes. Tash's pick for the fifth desk.", sprite: "/assets/sprites/cricket/thandi.png", seat: "analyst-d", pose: "sit" },
 ];
 
 const TENNIS_STAFF: Staff[] = [

@@ -360,6 +360,10 @@ NRL_HIRED = [
          lines=["Retired principal, 40 years of", "form guides in exercise books.", "Sharks fan, the room's mentor.", "Retires 9 Oct 2027. Big party planned."],
          skin=(242, 208, 186), hair=(207, 200, 189), hair_hi=(255, 255, 255), style="short", glasses=True, studs=(255, 255, 255), cheeks=(230, 170, 160),
          top=(255, 255, 255), jacket=(0, 169, 224), pants=(60, 64, 80), shoes=(90, 60, 40)),
+    dict(id="mo", name="MO", full="Mohammed 'Mo' Hamdan", role="ANALYST . REFEREES AND RULES",
+         lines=["Referee-stats lawyer from Concord.", "Knows every whistle and every", "bunker call. Friday prayers at", "Lakemba. Tigers orange tie."],
+         skin=(214, 162, 124), hair=(26, 20, 18), hair_hi=(58, 44, 38), style="short", beard=(26, 20, 18),
+         top=(255, 255, 255), jacket=(20, 20, 24), tie=(244, 121, 32), pants=(20, 20, 24), shoes=(20, 20, 22)),
 ]
 MLB_TEAM = [
     dict(id="rafi", name="RAFI", full="Rafi Mejia", role="DIRECTOR",
@@ -404,6 +408,10 @@ NHL_TEAM = [
          lines=["Cree ex-PWHL defender from", "Prince Albert. Prices shots on", "goal like nobody else.", "Oilers through and through."],
          skin=(184, 128, 88), hair=(20, 16, 18), hair_hi=(48, 42, 42), style="long", studs=(255, 255, 255),
          top=(4, 30, 66), hood=(2, 20, 48), trim=(255, 76, 0), pants=(30, 30, 36), shoes=(255, 76, 0)),
+    dict(id="sanna", name="SANNA", full="Dr Sanna Virtanen", role="ANALYST . EXPECTED GOALS",
+         lines=["Finnish expected-goals modeller", "from Tampere. Quiet, precise,", "never wrong about a shot map.", "Birthday on 6 December."],
+         skin=(244, 216, 196), hair=(232, 220, 168), hair_hi=(246, 238, 200), style="long", glasses=True, glasses_col=(201, 162, 74),
+         top=(200, 16, 46), jacket=(4, 30, 66), pants=(2, 20, 48), shoes=(20, 20, 22), coffee=True),
 ]
 CRICKET_TEAM = [
     dict(id="marlon", name="MARLON", full="Marlon Clarke", role="DIRECTOR",
@@ -422,6 +430,10 @@ CRICKET_TEAM = [
          lines=["Hackney cricket analyst who", "switched to baseball and came back.", "Phillies hoodie, cricket brain.", "The pavilion's first hire."],
          skin=(242, 208, 184), hair=(168, 48, 42), hair_hi=(200, 74, 58), style="short", studs=(255, 255, 255),
          top=(232, 24, 40), hood=(176, 16, 32), pants=(30, 30, 36), shoes=(240, 240, 240)),
+    dict(id="thandi", name="THANDI", full="Thandi Nkosi", role="ANALYST . PLAYER MARKETS",
+         lines=["Soweto analyst who owns player", "markets: runs, wickets, sixes.", "Sang in a Zion church choir.", "Proteas green and gold."],
+         skin=(90, 54, 34), hair=(20, 16, 16), hair_hi=(46, 36, 32), style="locs", earrings=(255, 182, 18),
+         top=(0, 122, 77), hood=(0, 90, 56), trim=(255, 182, 18), pants=(30, 30, 36), shoes=(255, 182, 18)),
 ]
 
 def strip(c):
@@ -488,10 +500,10 @@ if __name__ == "__main__":
     sheet(TENNIS_TEAM, "TENNIS ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . OLD MONEY HOUSE", (155, 209, 122),
           os.path.join(out, "team-tennis.png"))
     for folder, team, title, sub, acc, fn in [
-        ("nrl", NRL_HIRED, "NRL ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (232, 60, 66), "team-nrl.png"),
+        ("nrl", NRL_HIRED, "NRL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . ROOSTERS HOUSE", (232, 60, 66), "team-nrl.png"),
         ("mlb", MLB_TEAM, "MLB ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . BANANA BALL WELCOME", (94, 200, 255), "team-mlb.png"),
-        ("nhl", NHL_TEAM, "NHL ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (185, 151, 91), "team-nhl.png"),
-        ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (232, 222, 196), "team-cricket.png")]:
+        ("nhl", NHL_TEAM, "NHL ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . KNIGHTS HOUSE", (185, 151, 91), "team-nhl.png"),
+        ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . THE PAVILION", (232, 222, 196), "team-cricket.png")]:
         os.makedirs(os.path.join(out, "sprites", folder), exist_ok=True)
         for c in team:
             strip(c).save(os.path.join(out, "sprites", folder, c["id"] + ".png"))
