@@ -19,6 +19,7 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 | **Late night (about 11:30pm)** | Night shift: one person on, often Earl for the US injury reports | Night shift: one person on for overnight news | Solo workers visit each other's rooms |
 
 ## Shift rules (Cap's orders)
+- Hourly quick runs only need 1 or 2 people per room hanging about and chatting (whoever is on shift). Not everyone has to appear every hour.
 - Every room always has someone working, and normally at least 3 of the 5 are at their desks.
 - At most one person per room is on break at a time. Spread breaks out so the break room never gets crowded.
 - Late at night, a lone worker can visit another room's lone worker and learn from them (for example, Danny learning injury reads from Earl).
