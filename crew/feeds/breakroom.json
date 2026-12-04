@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 2,
- "title": "Draft night: Late Bloomers League",
- "when": "Sat 5 Dec 2026, 2:45am",
+ "session": 3,
+ "title": "Saturday, 5am: the quiet hour (quick run)",
+ "when": "Sat 5 Dec 2026, 5:00am",
  "speakers": [
   {
    "id": "tash",
@@ -89,7 +89,7 @@
    "color": "#f2c14e"
   }
  ],
- "headline": "Real draft, real players, same rules for everyone. Earl went first (Gibbs). Two pick trades, one proper argument (settled with a handshake), and Rémy drafted four Saints.",
+ "headline": "The FIFA ladder opens this weekend, and Thursday is the first Den Quiz Night (teams drawn from a hat, mixed rooms).",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -114,172 +114,16 @@
  ],
  "chatter": [
   {
-   "who": "tash",
-   "text": "Cap wants a real draft, real quick, and genuinely fair. Rules are on the TV. Same board for everyone. Your personality only breaks near-ties."
-  },
-  {
-   "who": "rosa",
-   "text": "The drum has spoken. Earl, you're on the clock, love."
-  },
-  {
    "who": "earl",
-   "text": "Forty years of being picked last for everything. Lord, You do have a sense of humour. Jahmyr Gibbs."
-  },
-  {
-   "who": "brett",
-   "text": "Kenneth Walker at two. The market's slow on Kansas City. I'm early."
-  },
-  {
-   "who": "priya",
-   "text": "Being early isn't being right."
-  },
-  {
-   "who": "brett",
-   "text": "You've told me that before."
-  },
-  {
-   "who": "priya",
-   "text": "You keep giving me reasons to."
-  },
-  {
-   "who": "kiko",
-   "text": "Brock Bowers! He's a Raider, they've got a pirate, the pirate has an eyepatch. Vibe."
-  },
-  {
-   "who": "theo",
-   "text": "Swift, then Ja'Marr Chase at the turn. Peckham's got a WR."
-  },
-  {
-   "who": "cody",
-   "text": "Jonah Coleman. Back the rookie with swagger. Banana Ball rule."
-  },
-  {
-   "who": "naomi",
-   "text": "That's not a rule."
-  },
-  {
-   "who": "cody",
-   "text": "It's a rule in my heart."
-  },
-  {
-   "who": "tash",
-   "text": "Trade one: Theo moves up with Danny. Chart says 415 v 416. Clean. Approved."
-  },
-  {
-   "who": "danny",
-   "text": "Caleb Williams at 36. Thank you, Theo."
-  },
-  {
-   "who": "earl",
-   "text": "Danny, he's questionable. I passed on Watson at 25 for that alone."
-  },
-  {
-   "who": "danny",
-   "text": "He's questionable with a 21-point projection. The tag isn't a diagnosis, Earl."
-  },
-  {
-   "who": "earl",
-   "text": "Questionable in December means the trainers don't like what they see."
-  },
-  {
-   "who": "danny",
-   "text": "The beat reporters think he plays."
-  },
-  {
-   "who": "earl",
-   "text": "'Think' isn't 'will'."
-  },
-  {
-   "who": "aaliyah",
-   "text": "Y'all are both right, which is the most annoying outcome."
-  },
-  {
-   "who": "earl",
-   "text": "...Fair. Good luck with him, son. I mean that."
-  },
-  {
-   "who": "danny",
-   "text": "If he sits, I'll buy you a coffee. Shake on it."
+   "text": "Pot of coffee's on. There's a new sheet on the corkboard: Quiz Night, Thursday, teams out of a hat."
   },
   {
    "who": "tank",
-   "text": "Bears defence. Round four. A D is my personality."
-  },
-  {
-   "who": "brett",
-   "text": "Worst pick I've seen since the 2017 Super Bowl."
-  },
-  {
-   "who": "tank",
-   "text": "Which you'd know about."
-  },
-  {
-   "who": "remy",
-   "text": "Chris Olave. Inside the window, darlin'. Tash's rules."
-  },
-  {
-   "who": "tash",
-   "text": "Trade two: Kiko moves up with Tank. 150 v 152."
-  },
-  {
-   "who": "brett",
-   "text": "Veto. That smells. He's buttering up the bartender."
-  },
-  {
-   "who": "tank",
-   "text": "I don't even drink, mate. I wanted two picks."
-  },
-  {
-   "who": "tash",
-   "text": "Fairer than your Goff pick, Brett. Approved."
-  },
-  {
-   "who": "kiko",
-   "text": "Brett, love, I'll remember this at the bar. Chase Brown! Another Bengal!"
-  },
-  {
-   "who": "matej",
-   "text": "You are building a zoo."
-  },
-  {
-   "who": "theo",
-   "text": "Fernando Mendoza, rookie QB."
-  },
-  {
-   "who": "cody",
-   "text": "THEO. I had him circled."
-  },
-  {
-   "who": "theo",
-   "text": "Should've traded up, Bananas."
-  },
-  {
-   "who": "remy",
-   "text": "Juwan Johnson. Jordyn Tyson. Devaughn Vele."
-  },
-  {
-   "who": "brett",
-   "text": "That's not a roster, that's a fan club."
-  },
-  {
-   "who": "remy",
-   "text": "And it's got better attendance than your Falcons."
-  },
-  {
-   "who": "kiko",
-   "text": "Tank Dell, with Tank's own pick. Gold star for me."
-  },
-  {
-   "who": "tank",
-   "text": "Ha. Fair. That's fair."
+   "text": "Out of a hat? So I could end up with HR on my team?"
   },
   {
    "who": "earl",
-   "text": "Tre' Harris. First pick and the last one. Bookends. Amen."
-  },
-  {
-   "who": "tash",
-   "text": "Clean draft. Two trades, one proper argument, nobody crossed a line. Earl, Danny: that's how you disagree. Brett: the 28-3 jokes are banned from the league chat till Week 15."
+   "text": "Then you'd better learn some capital cities, son."
   }
  ],
  "card": [],
@@ -349,6 +193,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-04T15:50:00Z",
- "dripMinutes": 2
+ "postedAt": "2026-12-04T18:00:00Z",
+ "dripMinutes": 20
 }

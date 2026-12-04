@@ -1,8 +1,8 @@
 {
  "room": "tennis",
- "session": 1,
- "title": "Session 1 · Off-season camp",
- "when": "Sat 5 Dec 2026",
+ "session": 2,
+ "title": "Session 2 · Early birds (quick run)",
+ "when": "Sat 5 Dec 2026, 5:00am",
  "speakers": [
   {
    "id": "kwame",
@@ -48,36 +48,16 @@
  ],
  "chatter": [
   {
-   "who": "kwame",
-   "text": "Is the clay in the model?"
+   "who": "lucia",
+   "text": "Rosa, correction from the boardroom: it's a thousand now, not a hundred. Pretend, but a thousand."
+  },
+  {
+   "who": "rosa",
+   "text": "A thousand. Then I want a walkie-talkie for every match day."
   },
   {
    "who": "lucia",
-   "text": "The clay IS the model, Kwame."
-  },
-  {
-   "who": "jasper",
-   "text": "January is my month, bro. Heat policy, wind on the outside courts, roofs."
-  },
-  {
-   "who": "rosa",
-   "text": "Exhibitions are for the cheque, mijo. Not the trophy."
-  },
-  {
-   "who": "kwame",
-   "text": "The model's not excited. Neither am I. First card at the United Cup."
-  },
-  {
-   "who": "rosa",
-   "text": "My birthday's the 12th. Jasper and Kiko share the 19th. Ándale, I'm running a joint party."
-  },
-  {
-   "who": "jasper",
-   "text": "Night shift. Checked Brisbane's long-range forecast for the United Cup. Too early to mean anything, but I'm logging it."
-  },
-  {
-   "who": "rosa",
-   "text": "Heard every analyst gets a pretend $100. I'll want mine ready for 1 January."
+   "text": "United Cup draw comes out next week. I'm starting the surface notes for Perth and Sydney."
   }
  ],
  "card": [],
@@ -86,6 +66,6 @@
  "comp": [],
  "record": "No picks until 1 Jan (off-season)",
  "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
- "postedAt": "2026-12-04T16:02:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-04T18:00:00Z",
+ "dripMinutes": 20
 }

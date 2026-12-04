@@ -1,8 +1,8 @@
 {
  "room": "nrl",
- "session": 1,
- "title": "Session 1 · Pre-season",
- "when": "Sat 5 Dec 2026",
+ "session": 2,
+ "title": "Session 2 · Dawn shift (quick run)",
+ "when": "Sat 5 Dec 2026, 5:00am",
  "speakers": [
   {
    "id": "paddy",
@@ -42,36 +42,12 @@
  ],
  "chatter": [
   {
-   "who": "paddy",
-   "text": "Dogs to Auckland on a Friday in Round 1. That's soft for us."
-  },
-  {
-   "who": "wei",
-   "text": "Storm in Vegas. No sample. Wide intervals."
+   "who": "raine",
+   "text": "Thousand-dollar pretend bankroll now, Jarrah. Ten times the matchsticks. Don't spend it all in March."
   },
   {
    "who": "jarrah",
-   "text": "The Perth Bears are the story. Kids who've never played first grade together. That's my lane."
-  },
-  {
-   "who": "raine",
-   "text": "The market overreacts to Round 1 every year. Let's prove it."
-  },
-  {
-   "who": "raine",
-   "text": "Jarrah, you've got a gift for reading people. Write it down, every week."
-  },
-  {
-   "who": "paddy",
-   "text": "(to Rémy in the corridor) ...Righto. I like you."
-  },
-  {
-   "who": "jarrah",
-   "text": "Pre-season quiet. Watching trial-squad news. Nothing that moves a line yet."
-  },
-  {
-   "who": "raine",
-   "text": "Every one of us gets a pretend hundred dollars now? In my day we used matchsticks."
+   "text": "Ha. I'm building the young-players list for 2027. Round 1 is 12 weeks away, and that's plenty of time to be wrong."
   }
  ],
  "card": [],
@@ -80,6 +56,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-04T16:02:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-04T18:00:00Z",
+ "dripMinutes": 30
 }

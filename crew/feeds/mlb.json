@@ -1,8 +1,8 @@
 {
  "room": "mlb",
- "session": 1,
- "title": "Session 1 · Hot stove",
- "when": "Sat 5 Dec 2026",
+ "session": 2,
+ "title": "Session 2 · Hot stove, 5am (quick run)",
+ "when": "Sat 5 Dec 2026, 5:00am",
  "speakers": [
   {
    "id": "rafi",
@@ -52,36 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "jake",
-   "text": "One arm is about 5 starts in 30. The line knows. Find me what it forgot."
-  },
-  {
-   "who": "rafi",
-   "text": "Mi hermano... my Red Sox traded Duran."
-  },
-  {
    "who": "dale",
-   "text": "Well, now. Short carpet. Ground balls'd die in here."
+   "text": "Ballpark notes: I'm rebuilding the park-factor sheet before spring training. Free data, no hurry."
   },
   {
    "who": "cody",
-   "text": "Is it weird we have an Ohtani shrine?"
-  },
-  {
-   "who": "rafi",
-   "text": "It's a room rule. You salute Sho-Time on the way in."
-  },
-  {
-   "who": "naomi",
-   "text": "Danny's a Yankees fan? Oh, we're going to have problems."
-  },
-  {
-   "who": "cody",
-   "text": "Pretend $100 each! I've got a spreadsheet ready and no games till spring. Painful."
-  },
-  {
-   "who": "jake",
-   "text": "Hot stove only. Patience is a position, kid."
+   "text": "Gus says Monday is staking night. I've got 3 questions written down already."
   }
  ],
  "card": [],
@@ -90,6 +66,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "More hot-stove moves. Spring training in Feb.",
- "postedAt": "2026-12-04T16:02:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-04T18:00:00Z",
+ "dripMinutes": 30
 }

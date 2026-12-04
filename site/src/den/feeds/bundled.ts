@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 2,
-  "title": "Draft night: Late Bloomers League",
-  "when": "Sat 5 Dec 2026, 2:45am",
+  "session": 3,
+  "title": "Saturday, 5am: the quiet hour (quick run)",
+  "when": "Sat 5 Dec 2026, 5:00am",
   "speakers": [
    {
     "id": "tash",
@@ -93,7 +93,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#f2c14e"
    }
   ],
-  "headline": "Real draft, real players, same rules for everyone. Earl went first (Gibbs). Two pick trades, one proper argument (settled with a handshake), and Rémy drafted four Saints.",
+  "headline": "The FIFA ladder opens this weekend, and Thursday is the first Den Quiz Night (teams drawn from a hat, mixed rooms).",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -118,172 +118,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "tash",
-    "text": "Cap wants a real draft, real quick, and genuinely fair. Rules are on the TV. Same board for everyone. Your personality only breaks near-ties."
-   },
-   {
-    "who": "rosa",
-    "text": "The drum has spoken. Earl, you're on the clock, love."
-   },
-   {
     "who": "earl",
-    "text": "Forty years of being picked last for everything. Lord, You do have a sense of humour. Jahmyr Gibbs."
-   },
-   {
-    "who": "brett",
-    "text": "Kenneth Walker at two. The market's slow on Kansas City. I'm early."
-   },
-   {
-    "who": "priya",
-    "text": "Being early isn't being right."
-   },
-   {
-    "who": "brett",
-    "text": "You've told me that before."
-   },
-   {
-    "who": "priya",
-    "text": "You keep giving me reasons to."
-   },
-   {
-    "who": "kiko",
-    "text": "Brock Bowers! He's a Raider, they've got a pirate, the pirate has an eyepatch. Vibe."
-   },
-   {
-    "who": "theo",
-    "text": "Swift, then Ja'Marr Chase at the turn. Peckham's got a WR."
-   },
-   {
-    "who": "cody",
-    "text": "Jonah Coleman. Back the rookie with swagger. Banana Ball rule."
-   },
-   {
-    "who": "naomi",
-    "text": "That's not a rule."
-   },
-   {
-    "who": "cody",
-    "text": "It's a rule in my heart."
-   },
-   {
-    "who": "tash",
-    "text": "Trade one: Theo moves up with Danny. Chart says 415 v 416. Clean. Approved."
-   },
-   {
-    "who": "danny",
-    "text": "Caleb Williams at 36. Thank you, Theo."
-   },
-   {
-    "who": "earl",
-    "text": "Danny, he's questionable. I passed on Watson at 25 for that alone."
-   },
-   {
-    "who": "danny",
-    "text": "He's questionable with a 21-point projection. The tag isn't a diagnosis, Earl."
-   },
-   {
-    "who": "earl",
-    "text": "Questionable in December means the trainers don't like what they see."
-   },
-   {
-    "who": "danny",
-    "text": "The beat reporters think he plays."
-   },
-   {
-    "who": "earl",
-    "text": "'Think' isn't 'will'."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Y'all are both right, which is the most annoying outcome."
-   },
-   {
-    "who": "earl",
-    "text": "...Fair. Good luck with him, son. I mean that."
-   },
-   {
-    "who": "danny",
-    "text": "If he sits, I'll buy you a coffee. Shake on it."
+    "text": "Pot of coffee's on. There's a new sheet on the corkboard: Quiz Night, Thursday, teams out of a hat."
    },
    {
     "who": "tank",
-    "text": "Bears defence. Round four. A D is my personality."
-   },
-   {
-    "who": "brett",
-    "text": "Worst pick I've seen since the 2017 Super Bowl."
-   },
-   {
-    "who": "tank",
-    "text": "Which you'd know about."
-   },
-   {
-    "who": "remy",
-    "text": "Chris Olave. Inside the window, darlin'. Tash's rules."
-   },
-   {
-    "who": "tash",
-    "text": "Trade two: Kiko moves up with Tank. 150 v 152."
-   },
-   {
-    "who": "brett",
-    "text": "Veto. That smells. He's buttering up the bartender."
-   },
-   {
-    "who": "tank",
-    "text": "I don't even drink, mate. I wanted two picks."
-   },
-   {
-    "who": "tash",
-    "text": "Fairer than your Goff pick, Brett. Approved."
-   },
-   {
-    "who": "kiko",
-    "text": "Brett, love, I'll remember this at the bar. Chase Brown! Another Bengal!"
-   },
-   {
-    "who": "matej",
-    "text": "You are building a zoo."
-   },
-   {
-    "who": "theo",
-    "text": "Fernando Mendoza, rookie QB."
-   },
-   {
-    "who": "cody",
-    "text": "THEO. I had him circled."
-   },
-   {
-    "who": "theo",
-    "text": "Should've traded up, Bananas."
-   },
-   {
-    "who": "remy",
-    "text": "Juwan Johnson. Jordyn Tyson. Devaughn Vele."
-   },
-   {
-    "who": "brett",
-    "text": "That's not a roster, that's a fan club."
-   },
-   {
-    "who": "remy",
-    "text": "And it's got better attendance than your Falcons."
-   },
-   {
-    "who": "kiko",
-    "text": "Tank Dell, with Tank's own pick. Gold star for me."
-   },
-   {
-    "who": "tank",
-    "text": "Ha. Fair. That's fair."
+    "text": "Out of a hat? So I could end up with HR on my team?"
    },
    {
     "who": "earl",
-    "text": "Tre' Harris. First pick and the last one. Bookends. Amen."
-   },
-   {
-    "who": "tash",
-    "text": "Clean draft. Two trades, one proper argument, nobody crossed a line. Earl, Danny: that's how you disagree. Brett: the 28-3 jokes are banned from the league chat till Week 15."
+    "text": "Then you'd better learn some capital cities, son."
    }
   ],
   "card": [],
@@ -353,8 +197,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-04T15:50:00Z",
-  "dripMinutes": 2
+  "postedAt": "2026-12-04T18:00:00Z",
+  "dripMinutes": 20
  },
  "lobby": {
   "room": "lobby",
@@ -457,9 +301,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "mlb": {
   "room": "mlb",
-  "session": 1,
-  "title": "Session 1 · Hot stove",
-  "when": "Sat 5 Dec 2026",
+  "session": 2,
+  "title": "Session 2 · Hot stove, 5am (quick run)",
+  "when": "Sat 5 Dec 2026, 5:00am",
   "speakers": [
    {
     "id": "rafi",
@@ -509,36 +353,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "jake",
-    "text": "One arm is about 5 starts in 30. The line knows. Find me what it forgot."
-   },
-   {
-    "who": "rafi",
-    "text": "Mi hermano... my Red Sox traded Duran."
-   },
-   {
     "who": "dale",
-    "text": "Well, now. Short carpet. Ground balls'd die in here."
+    "text": "Ballpark notes: I'm rebuilding the park-factor sheet before spring training. Free data, no hurry."
    },
    {
     "who": "cody",
-    "text": "Is it weird we have an Ohtani shrine?"
-   },
-   {
-    "who": "rafi",
-    "text": "It's a room rule. You salute Sho-Time on the way in."
-   },
-   {
-    "who": "naomi",
-    "text": "Danny's a Yankees fan? Oh, we're going to have problems."
-   },
-   {
-    "who": "cody",
-    "text": "Pretend $100 each! I've got a spreadsheet ready and no games till spring. Painful."
-   },
-   {
-    "who": "jake",
-    "text": "Hot stove only. Patience is a position, kid."
+    "text": "Gus says Monday is staking night. I've got 3 questions written down already."
    }
   ],
   "card": [],
@@ -547,8 +367,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "More hot-stove moves. Spring training in Feb.",
-  "postedAt": "2026-12-04T16:02:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-04T18:00:00Z",
+  "dripMinutes": 30
  },
  "nba": {
   "room": "nba",
@@ -890,9 +710,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nrl": {
   "room": "nrl",
-  "session": 1,
-  "title": "Session 1 · Pre-season",
-  "when": "Sat 5 Dec 2026",
+  "session": 2,
+  "title": "Session 2 · Dawn shift (quick run)",
+  "when": "Sat 5 Dec 2026, 5:00am",
   "speakers": [
    {
     "id": "paddy",
@@ -932,36 +752,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "paddy",
-    "text": "Dogs to Auckland on a Friday in Round 1. That's soft for us."
-   },
-   {
-    "who": "wei",
-    "text": "Storm in Vegas. No sample. Wide intervals."
+    "who": "raine",
+    "text": "Thousand-dollar pretend bankroll now, Jarrah. Ten times the matchsticks. Don't spend it all in March."
    },
    {
     "who": "jarrah",
-    "text": "The Perth Bears are the story. Kids who've never played first grade together. That's my lane."
-   },
-   {
-    "who": "raine",
-    "text": "The market overreacts to Round 1 every year. Let's prove it."
-   },
-   {
-    "who": "raine",
-    "text": "Jarrah, you've got a gift for reading people. Write it down, every week."
-   },
-   {
-    "who": "paddy",
-    "text": "(to Rémy in the corridor) ...Righto. I like you."
-   },
-   {
-    "who": "jarrah",
-    "text": "Pre-season quiet. Watching trial-squad news. Nothing that moves a line yet."
-   },
-   {
-    "who": "raine",
-    "text": "Every one of us gets a pretend hundred dollars now? In my day we used matchsticks."
+    "text": "Ha. I'm building the young-players list for 2027. Round 1 is 12 weeks away, and that's plenty of time to be wrong."
    }
   ],
   "card": [],
@@ -970,14 +766,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
-  "postedAt": "2026-12-04T16:02:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-04T18:00:00Z",
+  "dripMinutes": 30
  },
  "tennis": {
   "room": "tennis",
-  "session": 1,
-  "title": "Session 1 · Off-season camp",
-  "when": "Sat 5 Dec 2026",
+  "session": 2,
+  "title": "Session 2 · Early birds (quick run)",
+  "when": "Sat 5 Dec 2026, 5:00am",
   "speakers": [
    {
     "id": "kwame",
@@ -1023,36 +819,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kwame",
-    "text": "Is the clay in the model?"
+    "who": "lucia",
+    "text": "Rosa, correction from the boardroom: it's a thousand now, not a hundred. Pretend, but a thousand."
+   },
+   {
+    "who": "rosa",
+    "text": "A thousand. Then I want a walkie-talkie for every match day."
    },
    {
     "who": "lucia",
-    "text": "The clay IS the model, Kwame."
-   },
-   {
-    "who": "jasper",
-    "text": "January is my month, bro. Heat policy, wind on the outside courts, roofs."
-   },
-   {
-    "who": "rosa",
-    "text": "Exhibitions are for the cheque, mijo. Not the trophy."
-   },
-   {
-    "who": "kwame",
-    "text": "The model's not excited. Neither am I. First card at the United Cup."
-   },
-   {
-    "who": "rosa",
-    "text": "My birthday's the 12th. Jasper and Kiko share the 19th. Ándale, I'm running a joint party."
-   },
-   {
-    "who": "jasper",
-    "text": "Night shift. Checked Brisbane's long-range forecast for the United Cup. Too early to mean anything, but I'm logging it."
-   },
-   {
-    "who": "rosa",
-    "text": "Heard every analyst gets a pretend $100. I'll want mine ready for 1 January."
+    "text": "United Cup draw comes out next week. I'm starting the surface notes for Perth and Sydney."
    }
   ],
   "card": [],
@@ -1061,7 +837,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until 1 Jan (off-season)",
   "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
-  "postedAt": "2026-12-04T16:02:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-04T18:00:00Z",
+  "dripMinutes": 20
  }
 };
