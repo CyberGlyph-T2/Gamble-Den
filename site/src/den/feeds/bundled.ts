@@ -425,11 +425,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Notebook, 3:30am. Danny and Earl argued about Caleb Williams like two dads at a barbecue, then shook on it. Cute."
+    "text": "Notebook, 3:30am. Danny (29) and Earl (58, a grandad) argued about Caleb Williams like a young buck and his pastor, then shook on it. Cute."
    },
    {
     "who": "earl",
-    "text": "He's a good kid. Wrong, but a good kid."
+    "text": "Danny's a good young man. Wrong, but a good young man."
    },
    {
     "who": "danny",
