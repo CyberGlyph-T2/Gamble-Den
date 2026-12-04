@@ -334,3 +334,6 @@ Cap: "allow them to complain to their directors... allow them to make requests..
 - **Approved perks** become part of the den: mention them in the room from then on (Earl's chair, etc.) and tell the site thread so it can draw them in code. Zero real money, zero credits: these are in-world perks.
 - **Complaints**: an agent complains to their director first. If it's about the director, or isn't fixed, it goes to Grace (HR), logged by severity in hr/complaints.md. Level 4 (possible firing) goes to Cap. Complaints are normal office life, not drama to suppress.
 - **Morale**: every main run, update den.json morale.now for anyone whose day moved it, with a one-line reason from a real logged moment (a bad beat, a perk approved, a fight, a win). life.py's mood board shows it. If someone sits at 4 or below for 2+ days, Grace checks in quietly.
+
+## Health scan (Cap, 5 Dec: "keep checking things, keep scanning")
+Every run ends with `python3 crew/healthcheck.py` before committing. If it fails, fix the problem in the same run. Never push a broken feed or ledger.
