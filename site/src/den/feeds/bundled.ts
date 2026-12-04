@@ -67,6 +67,26 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "tash",
+    "text": "Every desk is full. Cap's giving us something just for us: a late-season NFL fantasy league, and the 2027 NRL tipping comp."
+   },
+   {
+    "who": "theo",
+    "text": "Fantasy football? I was BORN for this. Peckham Props FC."
+   },
+   {
+    "who": "danny",
+    "text": "This is a lo— this is a LOCK. Cap said I can say it."
+   },
+   {
+    "who": "earl",
+    "text": "I'll draft healthy men. That's my whole strategy."
+   },
+   {
+    "who": "kiko",
+    "text": "I'm drafting on mascots. Pink is a strategy."
+   },
+   {
+    "who": "tash",
     "text": "This comes from Cap. If we do good work, Cap expands, and every new chair gets filled from inside first."
    },
    {
@@ -158,6 +178,30 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Kiko",
     "role": "Bar and front desk",
     "color": "#ff7ab6"
+   },
+   {
+    "id": "tash",
+    "name": "Tash · Boss",
+    "role": "",
+    "color": "#ff7ab6"
+   },
+   {
+    "id": "theo",
+    "name": "Theo",
+    "role": "",
+    "color": "#2ec4b6"
+   },
+   {
+    "id": "danny",
+    "name": "Danny",
+    "role": "",
+    "color": "#ff7a2e"
+   },
+   {
+    "id": "earl",
+    "name": "Earl",
+    "role": "",
+    "color": "#ffb52e"
    }
   ],
   "headline": "Everything I overheard today, babe. Pink sticky notes for the important bits. 💗",
@@ -184,6 +228,10 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "chatter": [
+   {
+    "who": "kiko",
+    "text": "Big news, Cap! 12 staff signed up for the Late Bloomers fantasy league (draft this morning, Rosa's drum picks the order). Zara and Jake are running a lolly book on it, and Theo's the 4-to-1 favourite. NRL tipping comp sign-ups are open too. Raine says she'll win it. 🏈🏉"
+   },
    {
     "who": "kiko",
     "text": "New faces! Mo (NRL refs), Sanna (NHL xG) and Thandi (cricket player markets). And Cap, Sanna's birthday is TOMORROW. Two days in and she gets a party. I'm baking Finnish cinnamon buns at 3am, don't @ me. 🎂"

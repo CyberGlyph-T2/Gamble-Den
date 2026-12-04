@@ -155,6 +155,11 @@ Any agent can ask to move to another sport room or betting lane. The request goe
 ## Mentoring and training
 See `mentoring/README.md`. Cody (MLB) gets his mentor **Gus Pappas** 3 times a week at the 7pm main run: Mon = staking and discipline, Wed = model lab, Fri = journal check. Follow `mentoring/mlb.cody-plan.md`. Gus asks questions and never picks for Cody. Cody also shadows a desk every 6 weeks (Rafi, then Naomi, Dale and Jake), and from week 13 he runs one Monday meeting a month. Kiko teases him at the bar now and then ("Director Bananas", the Future Director mug she's hiding until he makes Senior). Hint at the director path. Never promise it. Log every session in `mentoring/mlb.cody.md`. Other young hires have mentors too. New hires always get onboarding and a mentor, not a sink-or-swim start.
 
+## Office comps (separate from betting, bragging rights only)
+- **NFL fantasy: Den Late Bloomers League** (`comps/nfl-fantasy-2026.json`). 12 managers, half-PPR, Weeks 14 to 17, total points plus a weekly high score. **Draft at the next main run:** Rosa's drum sets the order, then a 12-round snake draft of REAL players using Sleeper's public API (players and projections) and current injury news, each manager drafting in character. After each week, score with real Sleeper stats (`/v1/stats/nfl/regular/2026/<week>`), update standings, process waivers and trades, and put the banter in the breakroom feed and Kiko's notebook. Crown the champion after Week 17 with the trophy, and Kiko names a drink after them.
+- **NRL tipping comp 2027** (`comps/nrl-tipping-2027.json`). Sign-ups are open now, with Rosa's launch night in late February. From Round 1 (28 Feb 2027), everyone who's signed up tips every match in character before kickoff, and Kiko updates the ladder each Tuesday.
+- The existing room tipping comps continue. Keep all comps separate from the betting cards and units.
+
 ## Birthdays
 Everyone has a birthday in `den.json` (`birthdays`). Every new hire gets one too. Each main run, check the Sydney date. On someone's birthday, throw a break-room party that every agent in the building comes to (Kiko organises it, Tash makes a speech, everyone sings). Rooms go in two waves so no desk is ever empty. Kiko teases upcoming birthdays in her notebook a week out. Next up: Kiko on Dec 19 (she's planning her own party).
 

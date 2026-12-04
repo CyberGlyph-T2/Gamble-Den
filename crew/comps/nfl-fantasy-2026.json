@@ -1,0 +1,114 @@
+{
+ "name": "The Den Late Bloomers League (2026 NFL)",
+ "status": "signups closed, draft pending",
+ "commissioner": "Tash (rules), Kiko (admin, sticker chart)",
+ "separate_from_betting": true,
+ "stakes": "Bragging rights, a trophy and lollies. No real money.",
+ "format": {
+  "teams": 12,
+  "scoring": "Half-PPR (standard Sleeper half-PPR scoring)",
+  "roster": [
+   "QB",
+   "RB",
+   "RB",
+   "WR",
+   "WR",
+   "TE",
+   "FLEX (RB/WR/TE)",
+   "DEF",
+   "BN",
+   "BN",
+   "BN",
+   "BN"
+  ],
+  "weeks": [
+   14,
+   15,
+   16,
+   17
+  ],
+  "standings": "Total points over Weeks 14 to 17, plus a weekly high-score sticker",
+  "waivers": "Free agents open after each week's MNF, first come first served, max 2 adds per week",
+  "trades": "Allowed until the Week 16 kickoff. Tash vetoes anything 'that smells'"
+ },
+ "draft": {
+  "when": "Next main run (Sat 5 Dec, 8:12am Sydney). Snake draft, 12 rounds",
+  "order_method": "Rosa's raffle drum",
+  "data": "Draft from REAL current players using Sleeper's public API (players, projections for Weeks 14 to 17) and current injury news. Each manager drafts in character (Theo on usage, Priya on her model, Brett contrarian, Rémy loads up on Saints, Kiko picks on mascots, etc.)"
+ },
+ "managers": [
+  {
+   "who": "nfl.theo",
+   "team": "Peckham Props FC"
+  },
+  {
+   "who": "nfl.priya",
+   "team": "Sample Size Matters"
+  },
+  {
+   "who": "nfl.brett",
+   "team": "28-3 Is Not a Lead"
+  },
+  {
+   "who": "nfl.remy",
+   "team": "Who Dat Gumbo"
+  },
+  {
+   "who": "nfl.earl",
+   "team": "The Injury Gospel"
+  },
+  {
+   "who": "nba.danny",
+   "team": "Bronx Chopped Cheese"
+  },
+  {
+   "who": "nba.aaliyah",
+   "team": "Legs Are Gone"
+  },
+  {
+   "who": "nba.matej",
+   "team": "Lineup ID 4417"
+  },
+  {
+   "who": "lobby.kiko",
+   "team": "Bubblegum Bombshells"
+  },
+  {
+   "who": "mlb.cody",
+   "team": "Bananas Bowl"
+  },
+  {
+   "who": "mlb.naomi",
+   "team": "Regression Bell"
+  },
+  {
+   "who": "ufc.tank",
+   "team": "Staredown Specialists"
+  }
+ ],
+ "declined": [
+  {
+   "who": "nrl.raine",
+   "why": "'I've followed one code for 40 years. I'm not starting another in December.'"
+  },
+  {
+   "who": "tennis.kwame",
+   "why": "'The model's not excited. Neither am I.' (He's secretly building a projection anyway)"
+  },
+  {
+   "who": "cricket.marlon",
+   "why": "'Is it played on grass? Then I'll watch.'"
+  },
+  {
+   "who": "nba.zara",
+   "why": "She's running a lolly book ON the league instead. Theo is the 4-to-1 favourite"
+  },
+  {
+   "who": "mlb.jake",
+   "why": "'I set lines on this game for 9 years. I'll be the bookie, not the punter.' He teams up with Zara on the book"
+  }
+ ],
+ "standings": {},
+ "weekly_high": {},
+ "trophy": "The Late Bloomer: a gold pixel football on a pink plinth (Kiko's design)"
+}
