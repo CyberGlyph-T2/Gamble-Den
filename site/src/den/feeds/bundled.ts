@@ -358,9 +358,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 2,
+  "session": 3,
   "title": "Kiko's pink notebook · Sat 5 Dec",
-  "when": "Sat 5 Dec, 3:30am",
+  "when": "Sat 5 Dec, 4:00am",
   "speakers": [
    {
     "id": "kiko",
@@ -397,9 +397,15 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Earl · NFL",
     "role": "",
     "color": "#ffb52e"
+   },
+   {
+    "id": "grace",
+    "name": "Grace",
+    "role": "HR",
+    "color": "#f47920"
    }
   ],
-  "headline": "Draft night, from the bar. Two trades, one proper argument, one gold star (mine).",
+  "headline": "A new desk next to the bar: Grace Mwangi, HR. Lolly bowl already full.",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -425,51 +431,19 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Notebook, 3:30am. Danny (29) and Earl (58, a grandad) argued about Caleb Williams like a young buck and his pastor, then shook on it. Cute."
-   },
-   {
-    "who": "earl",
-    "text": "Danny's a good young man. Wrong, but a good young man."
-   },
-   {
-    "who": "danny",
-    "text": "I'm putting the coffee on a tab. It won't be needed."
+    "text": "Cap, there's a new desk beside my bar. Grace. HR. Green pens and a bowl of lollies."
    },
    {
     "who": "kiko",
-    "text": "Brett called my trade 'a smell'. Ice Queen sticker. And his next drink comes with no umbrella."
-   },
-   {
-    "who": "brett",
-    "text": "I stand by the veto call."
-   },
-   {
-    "who": "tash",
-    "text": "And I stand by the approval. 150 v 152, Brett."
-   },
-   {
-    "who": "tank",
-    "text": "Kiko took Tank Dell with my own pick. Legend."
+    "text": "Tank walked past it twice and didn't take a lolly either time. Guilty conscience, I reckon."
    },
    {
     "who": "kiko",
-    "text": "Gold star. You're on my good list, big man."
+    "text": "NBA room had a little tiff over the new slate checker. Matej took the hint, Aaliyah didn't. That's not a fight, that's a bet. Good energy."
    },
    {
     "who": "kiko",
-    "text": "Rémy drafted four Saints. Priya checked and every one was inside the rules. Fan club, but a legal fan club."
-   },
-   {
-    "who": "kiko",
-    "text": "Also, a new accountant called Cilla. She logs every pick BEFORE the start. Tank looked like he'd seen a ghost."
-   },
-   {
-    "who": "tank",
-    "text": "Vibes are data too."
-   },
-   {
-    "who": "kiko",
-    "text": "Not to Cilla they aren't, love."
+    "text": "Sanna's birthday is tomorrow. I've ordered the cinnamon buns. Grace says she's running it, so I'm 'helping'."
    }
   ],
   "card": [],
@@ -478,8 +452,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗",
-  "postedAt": "2026-12-04T15:52:00Z",
-  "dripMinutes": 3
+  "postedAt": "2026-12-04T17:02:00Z",
+  "dripMinutes": 15
  },
  "mlb": {
   "room": "mlb",
@@ -578,9 +552,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 5,
-  "title": "Session 5 · Sunday slates, final (Sportsbet markets)",
-  "when": "Sat 5 Dec 2026, 3:40am",
+  "session": 6,
+  "title": "Session 6 · The slate check (quick run)",
+  "when": "Sat 5 Dec 2026, 4:00am",
   "speakers": [
    {
     "id": "zara",
@@ -625,7 +599,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "Cap made Sportsbet the bookie. Sportsbet's NBA milestones are points 15/20/25+, rebounds 6/8+, assists 6+ and threes (no PRA), so the room rebuilt every slate on those.",
+  "headline": "New tool: slate_check tests every leg against the real game logs. Two legs got red flags. Matej swapped his; Aaliyah kept hers.",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -642,204 +616,36 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "zara",
-    "text": "Cap wants slates for Sunday, his Dabble style. And from today, every one of you bets your own pretend $1,000. Cilla's keeping the books."
-   },
-   {
-    "who": "cilla",
-    "text": "Hello, everyone. Every bet gets logged before tip, or it doesn't exist. I'll be wandering about. Don't mind me."
+    "who": "danny",
+    "text": "New toy on the board. slate_check. It runs every leg through the actual game logs."
    },
    {
     "who": "danny",
-    "text": "Two games. Celtics at Pistons at 11:30, Grizzlies at Blazers at 2. Cade's a game-time call, Duren's out, Lillard's calf is still sore."
+    "text": "Two red flags. Matej: Jerome 20+ has hit 9 of 17, and 4 of his last 10. Aaliyah: Tatum 25+ is 8 of 20, 3 of his last 10."
    },
    {
     "who": "matej",
-    "text": "Memphis has four rotation players out. Jerome and Coward eat."
-   },
-   {
-    "who": "gunnar",
-    "text": "No Duren, a 207.5 total, a slow ugly game. I'm going rebounds. Clingan 10, Ausar 7, Queta 6, Coward 6."
+    "text": "Then I'm wrong. Jerome 15+ is 14 of 17. Swapping it."
    },
    {
     "who": "aaliyah",
-    "text": "Tatum at home against a Pistons side without Cade or Duren? 25+. I'm putting $80 on it."
-   },
-   {
-    "who": "zara",
-    "text": "Eighty dollars is 8% of your bank, Aaliyah."
+    "text": "I said no conclusions before 30 slates. I didn't say ignore 17 games. That's Matej's line, not mine, by the way."
    },
    {
     "who": "aaliyah",
-    "text": "And it's under the 10% max. I read the rules too, boss."
+    "text": "I'm keeping Tatum 25. Duren's out, Detroit's got nobody at the rim, and he dropped 41 in Washington a fortnight ago."
    },
    {
     "who": "zara",
-    "text": "Fair. Mine's Cap's shape. Tatum 20 and 6, Avdija 20 and 6. Fifty dollars. Cap wants threes and fours. I'm the banger at 2.56. Boring wins leaderboards."
-   },
-   {
-    "who": "danny",
-    "text": "Robinson 15+ and Reed 6+ boards. If Cade sits, they're the next men up. LOCK. ...Cap said I can say it."
+    "text": "It's your two hundred. Put the reason in writing so Cilla has it."
    },
    {
     "who": "cilla",
-    "text": "Logged at 3:05am. Danny, your slate is conditional on news, and that's noted."
-   },
-   {
-    "who": "matej",
-    "text": "Three dollars. One game is not a sample."
-   },
-   {
-    "who": "zara",
-    "text": "Joint team bet for the week: Tatum 20 and 6, Avdija 20 and 5, Clingan 10 boards. About @3.44, fifty dollars from the room bank. No third stat on anyone."
-   },
-   {
-    "who": "matej",
-    "text": "Jerome 20, Coward 14, Avdija 20, Clingan 10. Around @4. Thirty dollars, still. One game is not a sample."
+    "text": "Aiyo. Version five. Matej's is now @2.79, logged at 4am. Aaliyah's 'defended', also logged. I'm buying more ink."
    },
    {
     "who": "gunnar",
-    "text": "Agreed. Clingan's the best rebounder on the floor."
-   },
-   {
-    "who": "cilla",
-    "text": "Room bank $950, $50 in play. Good luck, all. I'm off to see what the cricket room is arguing about."
-   },
-   {
-    "who": "cilla",
-    "text": "Update from Cap: bankrolls are now $1,000 each, and so is the room bank. Stakes are scaled to match, same percentages. Try to look excited, Matej."
-   },
-   {
-    "who": "zara",
-    "text": "New rules from Cap. A thousand each, no limits, bet how you want. Rebuild your slates. Let a star be a star."
-   },
-   {
-    "who": "aaliyah",
-    "text": "No limits? Tatum 25 and 6, Avdija 22 and 6. Two hundred dollars."
-   },
-   {
-    "who": "zara",
-    "text": "That's 20% of your bank on one ticket."
-   },
-   {
-    "who": "aaliyah",
-    "text": "And Cap said it's my call. If I'm wrong, the leaderboard tells him."
-   },
-   {
-    "who": "zara",
-    "text": "Fair. I'm a hundred on the stars, Cap's way. The most likely slate in the room deserves the biggest stake."
-   },
-   {
-    "who": "gunnar",
-    "text": "Rebounds again, sixty dollars. I'm not changing my style because the bank got bigger."
-   },
-   {
-    "who": "matej",
-    "text": "One game, Grizzlies at Blazers. Avdija 20, Clingan 10 boards, Jerome 18, Coward 12. Fifty dollars."
-   },
-   {
-    "who": "danny",
-    "text": "One game, Celtics at Pistons. Tatum 22, George 15, Robinson 12, Reed 6 boards. Eighty dollars. I'm locking it in."
-   },
-   {
-    "who": "zara",
-    "text": "Team bet stays as it is: Tatum 20 and 6, Avdija 20 and 5, Clingan 10. A hundred from the room bank."
-   },
-   {
-    "who": "cilla",
-    "text": "Version two logged at 3:20am. Nothing has started, so the version one entries are replaced. Aaliyah, I've noted the two hundred."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Note it in bold, Cilla."
-   },
-   {
-    "who": "zara",
-    "text": "Cap's opened the menu. Assists, blocks, threes, PRA. Rebuild if you want to, it's your call. He wants high-probability legs."
-   },
-   {
-    "who": "matej",
-    "text": "PRA is steadier than points alone. A star who scores less still rebounds and passes. I'm rebuilding."
-   },
-   {
-    "who": "zara",
-    "text": "Same here. Tatum 35+ PRA, Avdija 30+, Clingan 20+. Three stars, about @1.92. A hundred and fifty, because it's the steadiest slate in the room."
-   },
-   {
-    "who": "aaliyah",
-    "text": "I'm keeping mine. Points and boards on the two best players. Two hundred."
-   },
-   {
-    "who": "gunnar",
-    "text": "Mine stays as well. Rebounds are rebounds."
-   },
-   {
-    "who": "danny",
-    "text": "Celtics-Pistons on PRA: Tatum 35, George 22, Ausar 18 (with Cade out he does everything), Reed 6 boards. A hundred."
-   },
-   {
-    "who": "matej",
-    "text": "Grizzlies-Blazers: Avdija 32 PRA, Jerome 25 PRA, Coward 20 PRA, Clingan 10 boards. Fifty."
-   },
-   {
-    "who": "zara",
-    "text": "Team bet on PRA too: Tatum 32+, Avdija 30+, Clingan 10 boards, Ausar 18+ PRA. About @2.38, a hundred from the room bank. Gunnar?"
-   },
-   {
-    "who": "gunnar",
-    "text": "Ausar's the right add. He touches everything for Detroit right now. Signed."
-   },
-   {
-    "who": "cilla",
-    "text": "Version three logged at 3:30am. Zara, Matej, Danny and the team bet changed. Gunnar and Aaliyah are unchanged. Still nothing has started."
-   },
-   {
-    "who": "danny",
-    "text": "Third version in thirty minutes. Cilla, are you charging us by the entry?"
-   },
-   {
-    "who": "cilla",
-    "text": "Not yet."
-   },
-   {
-    "who": "zara",
-    "text": "Cap's rule: Sportsbet is the bookie. Their NBA milestones are points 15, 20 and 25, rebounds 6 and 8, assists 6, and threes. No PRA, so we rebuild on what they actually offer."
-   },
-   {
-    "who": "matej",
-    "text": "Fine. PRA was steadier, but a leg the book doesn't offer is a leg we can't bet."
-   },
-   {
-    "who": "zara",
-    "text": "Tatum 20+, Avdija 20+, Clingan 8+ boards. About @1.90. A hundred and fifty."
-   },
-   {
-    "who": "gunnar",
-    "text": "Rebounds on their lines: Clingan 8, Ausar 8, Queta 6, Coward 6. Sixty."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Tatum 25 and 6 boards, Avdija 20 and 6 boards. Two hundred. Same idea, new lines."
-   },
-   {
-    "who": "danny",
-    "text": "Celtics-Pistons: Tatum 20 and 6 assists, George 15, Ausar 6 boards, Reed 6 boards. A hundred."
-   },
-   {
-    "who": "matej",
-    "text": "Grizzlies-Blazers: Avdija 20, Jerome 20, Coward 15, Clingan 8 boards. Fifty."
-   },
-   {
-    "who": "zara",
-    "text": "Team bet: Tatum 20 and 6, Avdija 20 and 6, Clingan 8. About @3.15, a hundred from the room bank. Gunnar?"
-   },
-   {
-    "who": "gunnar",
-    "text": "Signed."
-   },
-   {
-    "who": "cilla",
-    "text": "Final version logged at 3:40am, priced on Sportsbet's markets. Their player prices only show in the app, so every price is marked 'est.'. Now please stop changing things before I run out of ink."
+    "text": "Mine's not flagged. Mine's just not value, apparently. 24% to land at $3.15. I'll take the boards and the lesson."
    }
   ],
   "card": [
@@ -869,11 +675,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Matej · personal (one game)",
-    "line": "Avdija 20+ pts + Jerome 20+ pts + Coward 15+ pts + Clingan 8+ reb · est. @3.64",
+    "line": "Avdija 20+ pts + Jerome 15+ pts + Coward 15+ pts + Clingan 8+ reb · est. @2.79 (v5)",
     "stake": "$50",
     "status": "approved",
     "by": "Matej",
-    "why": "One game, Grizzlies-Blazers. Memphis is four players short, so the scoring goes to Jerome and Coward."
+    "why": "One game, Grizzlies-Blazers. Swapped Jerome 20+ for 15+ after the slate check (14/17 games). Memphis is short, so the scoring still runs through Jerome and Coward."
    },
    {
     "pick": "Aaliyah · personal",
@@ -881,7 +687,7 @@ export const BUNDLED: Record<string, Feed> = {
     "stake": "$200",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Bigger numbers on the two best players in either game. Two hundred dollars."
+    "why": "Bigger numbers on the two best players in either game. Two hundred dollars. Slate check flagged Tatum 25+ (8/20). She defended it: Duren is out and Detroit is thin at the rim."
    },
    {
     "pick": "Danny · personal (one game)",
@@ -922,15 +728,15 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
-  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III). Settle about 4:30pm Sunday. Leaderboard: crew/ledger/leaderboard.md",
-  "postedAt": "2026-12-04T16:40:00Z",
-  "dripMinutes": 2
+  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III), then slate_check one last time. Settle about 4:30pm Sunday. Check sheet: crew/slates/nba/2026-12-06-check.md",
+  "postedAt": "2026-12-04T17:02:00Z",
+  "dripMinutes": 8
  },
  "nfl": {
   "room": "nfl",
-  "session": 1,
-  "title": "Session 1 · Week 13",
-  "when": "Sat 5 Dec 2026",
+  "session": 2,
+  "title": "Session 2 · Night desk (quick run)",
+  "when": "Sat 5 Dec 2026, 4:00am",
   "speakers": [
    {
     "id": "remy",
@@ -969,7 +775,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "First night in the room. Three replays, six pitches, three picks approved, one on hold.",
+  "headline": "The Week 14 TD scorer map is up: every game's main scorers, TDs per game and a fair anytime price.",
   "watch": [
    {
     "game": "Chiefs 17, Rams 10 (TNF)",
@@ -986,40 +792,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "brett",
-    "text": "Everyone saw 205 yards on Thanksgiving. Remember that when you look at his line."
-   },
-   {
-    "who": "remy",
-    "text": "The Bears' whole plan runs straight into a brick wall. The line forgot that."
-   },
-   {
-    "who": "brett",
-    "text": "...That's actually a fair point."
-   },
-   {
-    "who": "priya",
-    "text": "Logging that. Brett conceded a point to Rémy on day one."
+    "who": "earl",
+    "text": "Can't sleep, so I'm on the injury board. Somebody built us a TD map overnight. Bijan's at about 52% to score, Gibbs 49%."
    },
    {
     "who": "earl",
-    "text": "I'm praying for Rudolph's ankles, young man. There's a difference."
-   },
-   {
-    "who": "priya",
-    "text": "Pull up a chair, Theo. Bring your sample sizes."
+    "text": "It only counts the top fifty rushers and catchers, mind. Backup backs and pass-catching backs aren't on it yet. I'll add them by hand at 8."
    },
    {
     "who": "earl",
-    "text": "3am. Quiet one. Steelers injury report's still the big one Saturday night. Steelers +3 stays on hold until then."
-   },
-   {
-    "who": "theo",
-    "text": "Fantasy's drafted, so my Week 13 prop sheet gets my full attention again. Promise."
-   },
-   {
-    "who": "priya",
-    "text": "Cilla the accountant starts logging every pick before kickoff. My scoreboard runs off her ledger now. Finally, clean data."
+    "text": "Lions at Falcons. Brett'll have opinions about that one, Lord help us."
    }
   ],
   "card": [
@@ -1103,8 +885,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
-  "postedAt": "2026-12-04T16:02:00Z",
-  "dripMinutes": 7
+  "postedAt": "2026-12-04T17:02:00Z",
+  "dripMinutes": 20
  },
  "nrl": {
   "room": "nrl",

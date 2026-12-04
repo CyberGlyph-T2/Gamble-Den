@@ -50,7 +50,7 @@ Prompts for the hourly runs. Agents choose what they actually do; nothing here i
 ## Bets waiting to settle
 - NBA-20261206-zara (Zara, $150 @ 1.9): lock 2026-12-06T00:30:00Z (first tip)
 - NBA-20261206-gunnar (Gunnar, $60 @ 3.15): lock 2026-12-06T00:30:00Z (first tip)
-- NBA-20261206-matej (Matej, $50 @ 3.64): lock 2026-12-06T00:30:00Z (first tip)
+- NBA-20261206-matej (Matej, $50 @ 2.79): lock 2026-12-06T00:30:00Z (first tip)
 - NBA-20261206-aaliyah (Aaliyah, $200 @ 3.31): lock 2026-12-06T00:30:00Z (first tip)
 - NBA-20261206-danny (Danny, $100 @ 3.25): lock 2026-12-06T00:30:00Z (first tip)
 - NBA-20261206-team (Team, $100 @ 3.15): lock 2026-12-06T00:30:00Z (first tip)

@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 1,
- "title": "Session 1 · Week 13",
- "when": "Sat 5 Dec 2026",
+ "session": 2,
+ "title": "Session 2 · Night desk (quick run)",
+ "when": "Sat 5 Dec 2026, 4:00am",
  "speakers": [
   {
    "id": "remy",
@@ -41,7 +41,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "First night in the room. Three replays, six pitches, three picks approved, one on hold.",
+ "headline": "The Week 14 TD scorer map is up: every game's main scorers, TDs per game and a fair anytime price.",
  "watch": [
   {
    "game": "Chiefs 17, Rams 10 (TNF)",
@@ -58,40 +58,16 @@
  ],
  "chatter": [
   {
-   "who": "brett",
-   "text": "Everyone saw 205 yards on Thanksgiving. Remember that when you look at his line."
-  },
-  {
-   "who": "remy",
-   "text": "The Bears' whole plan runs straight into a brick wall. The line forgot that."
-  },
-  {
-   "who": "brett",
-   "text": "...That's actually a fair point."
-  },
-  {
-   "who": "priya",
-   "text": "Logging that. Brett conceded a point to Rémy on day one."
+   "who": "earl",
+   "text": "Can't sleep, so I'm on the injury board. Somebody built us a TD map overnight. Bijan's at about 52% to score, Gibbs 49%."
   },
   {
    "who": "earl",
-   "text": "I'm praying for Rudolph's ankles, young man. There's a difference."
-  },
-  {
-   "who": "priya",
-   "text": "Pull up a chair, Theo. Bring your sample sizes."
+   "text": "It only counts the top fifty rushers and catchers, mind. Backup backs and pass-catching backs aren't on it yet. I'll add them by hand at 8."
   },
   {
    "who": "earl",
-   "text": "3am. Quiet one. Steelers injury report's still the big one Saturday night. Steelers +3 stays on hold until then."
-  },
-  {
-   "who": "theo",
-   "text": "Fantasy's drafted, so my Week 13 prop sheet gets my full attention again. Promise."
-  },
-  {
-   "who": "priya",
-   "text": "Cilla the accountant starts logging every pick before kickoff. My scoreboard runs off her ledger now. Finally, clean data."
+   "text": "Lions at Falcons. Brett'll have opinions about that one, Lord help us."
   }
  ],
  "card": [
@@ -175,6 +151,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
- "postedAt": "2026-12-04T16:02:00Z",
- "dripMinutes": 7
+ "postedAt": "2026-12-04T17:02:00Z",
+ "dripMinutes": 20
 }

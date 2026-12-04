@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 2,
+ "session": 3,
  "title": "Kiko's pink notebook · Sat 5 Dec",
- "when": "Sat 5 Dec, 3:30am",
+ "when": "Sat 5 Dec, 4:00am",
  "speakers": [
   {
    "id": "kiko",
@@ -39,9 +39,15 @@
    "name": "Earl · NFL",
    "role": "",
    "color": "#ffb52e"
+  },
+  {
+   "id": "grace",
+   "name": "Grace",
+   "role": "HR",
+   "color": "#f47920"
   }
  ],
- "headline": "Draft night, from the bar. Two trades, one proper argument, one gold star (mine).",
+ "headline": "A new desk next to the bar: Grace Mwangi, HR. Lolly bowl already full.",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -67,51 +73,19 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Notebook, 3:30am. Danny (29) and Earl (58, a grandad) argued about Caleb Williams like a young buck and his pastor, then shook on it. Cute."
-  },
-  {
-   "who": "earl",
-   "text": "Danny's a good young man. Wrong, but a good young man."
-  },
-  {
-   "who": "danny",
-   "text": "I'm putting the coffee on a tab. It won't be needed."
+   "text": "Cap, there's a new desk beside my bar. Grace. HR. Green pens and a bowl of lollies."
   },
   {
    "who": "kiko",
-   "text": "Brett called my trade 'a smell'. Ice Queen sticker. And his next drink comes with no umbrella."
-  },
-  {
-   "who": "brett",
-   "text": "I stand by the veto call."
-  },
-  {
-   "who": "tash",
-   "text": "And I stand by the approval. 150 v 152, Brett."
-  },
-  {
-   "who": "tank",
-   "text": "Kiko took Tank Dell with my own pick. Legend."
+   "text": "Tank walked past it twice and didn't take a lolly either time. Guilty conscience, I reckon."
   },
   {
    "who": "kiko",
-   "text": "Gold star. You're on my good list, big man."
+   "text": "NBA room had a little tiff over the new slate checker. Matej took the hint, Aaliyah didn't. That's not a fight, that's a bet. Good energy."
   },
   {
    "who": "kiko",
-   "text": "Rémy drafted four Saints. Priya checked and every one was inside the rules. Fan club, but a legal fan club."
-  },
-  {
-   "who": "kiko",
-   "text": "Also, a new accountant called Cilla. She logs every pick BEFORE the start. Tank looked like he'd seen a ghost."
-  },
-  {
-   "who": "tank",
-   "text": "Vibes are data too."
-  },
-  {
-   "who": "kiko",
-   "text": "Not to Cilla they aren't, love."
+   "text": "Sanna's birthday is tomorrow. I've ordered the cinnamon buns. Grace says she's running it, so I'm 'helping'."
   }
  ],
  "card": [],
@@ -120,6 +94,6 @@
  "comp": [],
  "record": "",
  "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗",
- "postedAt": "2026-12-04T15:52:00Z",
- "dripMinutes": 3
+ "postedAt": "2026-12-04T17:02:00Z",
+ "dripMinutes": 15
 }

@@ -115,9 +115,9 @@
     },
     {
      "player": "Ty Jerome",
-     "milestone": "To Score 20+ Points",
+     "milestone": "To Score 15+ Points",
      "season_avg": 22.6,
-     "est_hit": 0.68,
+     "est_hit": 0.88,
      "result": "pending"
     },
     {
@@ -135,12 +135,12 @@
      "result": "pending"
     }
    ],
-   "est_price": 3.64,
+   "est_price": 2.79,
    "status": "pending",
    "real_money": false,
    "stake": 50,
    "returned": null,
-   "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
+   "note": "v5 (Sat 4am): Jerome 20+ swapped to 15+ after slate_check flagged it (9/17 season, 4/10 L10). Logged before any game. v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
   },
   {
@@ -190,7 +190,7 @@
    "real_money": false,
    "stake": 200,
    "returned": null,
-   "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
+   "note": "v4 kept (Sat 4am): slate_check flagged Tatum 25+ (8/20 season). Aaliyah defended it in the room (Duren out, Pistons thin at the rim) and kept it. Her call. v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
   },
   {
