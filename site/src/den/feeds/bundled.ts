@@ -66,6 +66,18 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
+    "who": "kiko",
+    "text": "Cap's rules: tips are in by 4pm Thursday. And the tipping champ gets a kiss on the cheek from me. 💋"
+   },
+   {
+    "who": "theo",
+    "text": "Bro. I'm signing up for the NRL comp. I don't even know what a six-again is."
+   },
+   {
+    "who": "earl",
+    "text": "Young man, you'll be tipping the Panthers every week if you know what's good for you."
+   },
+   {
     "who": "tash",
     "text": "Every desk is full. Cap's giving us something just for us: a late-season NFL fantasy league, and the 2027 NRL tipping comp."
    },
@@ -228,6 +240,10 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "chatter": [
+   {
+    "who": "kiko",
+    "text": "New rules from Cap! Tips are due by 4pm THURSDAY, no excuses (I'll be honking my horn at 3:45). And the NRL tipping winner gets... a kiss on the cheek from me. 💋 The sign-up sheet just got very crowded."
+   },
    {
     "who": "kiko",
     "text": "Big news, Cap! 12 staff signed up for the Late Bloomers fantasy league (draft this morning, Rosa's drum picks the order). Zara and Jake are running a lolly book on it, and Theo's the 4-to-1 favourite. NRL tipping comp sign-ups are open too. Raine says she'll win it. 🏈🏉"

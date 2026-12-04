@@ -6,9 +6,10 @@
  "rules": [
   "Tip the winner of every match. 1 point each",
   "Margin tip on the first game of each round (tiebreaker)",
-  "Tips lock at each match's kickoff. Miss a tip and you get the away team",
+  "CAP'S RULE: all tips for the round are due by 4pm THURSDAY (Sydney time). Round 1 opens in Las Vegas on Sun 28 Feb, so Round 1 tips are due by 4pm Thu 25 Feb. Miss the deadline and you get the away team for every game",
   "Everyone in the building is welcome. Opt-in",
-  "Separate from betting cards. Bragging rights, a trophy and a Kiko drink"
+  "Separate from betting cards. Bragging rights, a trophy and a Kiko drink",
+  "PRIZE (Cap's rule): the season winner gets a kiss on the cheek from Kiko at the bar, plus the trophy and a named drink. Round winners get a heart sticker"
  ],
  "starts": "Round 1: Sun 28 Feb 2027 (Las Vegas: Eels v Titans, Storm v Tigers), then 4 to 7 March",
  "signed_up": [
@@ -25,7 +26,10 @@
   "soccer.samira",
   "nba.zara",
   "cricket.marlon",
-  "racing.wazza"
+  "racing.wazza",
+  "nfl.theo (signed up the second he heard about the prize)",
+  "nba.danny",
+  "mlb.cody"
  ],
  "storylines": [
   "The NRL room vs the rest of the building",

@@ -157,7 +157,9 @@ See `mentoring/README.md`. Cody (MLB) gets his mentor **Gus Pappas** 3 times a w
 
 ## Office comps (separate from betting, bragging rights only)
 - **NFL fantasy: Den Late Bloomers League** (`comps/nfl-fantasy-2026.json`). 12 managers, half-PPR, Weeks 14 to 17, total points plus a weekly high score. **Draft at the next main run:** Rosa's drum sets the order, then a 12-round snake draft of REAL players using Sleeper's public API (players and projections) and current injury news, each manager drafting in character. After each week, score with real Sleeper stats (`/v1/stats/nfl/regular/2026/<week>`), update standings, process waivers and trades, and put the banter in the breakroom feed and Kiko's notebook. Crown the champion after Week 17 with the trophy, and Kiko names a drink after them.
-- **NRL tipping comp 2027** (`comps/nrl-tipping-2027.json`). Sign-ups are open now, with Rosa's launch night in late February. From Round 1 (28 Feb 2027), everyone who's signed up tips every match in character before kickoff, and Kiko updates the ladder each Tuesday.
+- **Weekly NFL room tipping comp:** tips also lock at 4pm Thursday Sydney (Cap's rule), before the Friday-lunchtime TNF game.
+- **NRL tipping winner gets a kiss on the cheek from Kiko** (Cap's rule). Keep it sweet and playful at the bar.
+- **NRL tipping comp 2027** (`comps/nrl-tipping-2027.json`). Sign-ups are open now, with Rosa's launch night in late February. From Round 1 (28 Feb 2027), everyone who's signed up submits tips for the whole round **by 4pm Thursday Sydney time (Cap's rule)**. Write each person's tips in the Wednesday or Thursday main run, and the Kiko-voiced 4pm reminder counts, and Kiko updates the ladder each Tuesday.
 - The existing room tipping comps continue. Keep all comps separate from the betting cards and units.
 
 ## Seasons and decorations
