@@ -66,72 +66,103 @@
   {
    "who": "lobby.kiko",
    "date": "12-19",
-   "note": "Strawberry shortcake, J-pop karaoke, and she organises her own party anyway"
+   "note": "Strawberry shortcake, J-pop karaoke, and she organises her own party anyway",
+   "age": 26,
+   "retires_in": 2066
   },
   {
    "who": "nfl.theo",
    "date": "01-09",
-   "note": "Jollof from his mum's recipe, a new pair of trainers from the room"
+   "note": "Jollof from his mum's recipe, a new pair of trainers from the room",
+   "age": 27,
+   "retires_in": 2066
   },
   {
    "who": "nba.danny",
    "date": "02-14",
-   "note": "Valentine's baby. Chopped cheese cake (don't ask). Knicks balloons"
+   "note": "Valentine's baby. Chopped cheese cake (don't ask). Knicks balloons",
+   "age": 29,
+   "retires_in": 2064
   },
   {
    "who": "nfl.priya",
    "date": "03-21",
-   "note": "Masala chai cake. Hates surprises, so they plan one anyway"
+   "note": "Masala chai cake. Hates surprises, so they plan one anyway",
+   "age": 34,
+   "retires_in": 2059
   },
   {
    "who": "nba.matej",
    "date": "04-27",
-   "note": "Potica (Slovenian nut roll) and the strongest coffee in the building"
+   "note": "Potica (Slovenian nut roll) and the strongest coffee in the building",
+   "age": 36,
+   "retires_in": 2057
   },
   {
    "who": "boss.tash",
    "date": "05-12",
-   "note": "King cake out of season, Whitney karaoke, the whole building sings"
+   "note": "King cake out of season, Whitney karaoke, the whole building sings",
+   "age": 38,
+   "retires_in": 2055
   },
   {
    "who": "nba.aaliyah",
    "date": "06-03",
-   "note": "Pickup game in the car park, then In-N-Out-style burgers"
+   "note": "Pickup game in the car park, then In-N-Out-style burgers",
+   "age": 31,
+   "retires_in": 2062
   },
   {
    "who": "nfl.earl",
    "date": "07-16",
-   "note": "He smokes his own brisket for his own party. Gospel singalong"
+   "note": "He smokes his own brisket for his own party. Gospel singalong",
+   "age": 58,
+   "retires_in": 2035
   },
   {
    "who": "mlb.jake",
    "date": "08-08",
-   "note": "Chicago deep dish and a White Sox cap cake"
+   "note": "Chicago deep dish and a White Sox cap cake",
+   "age": 41,
+   "retires_in": 2052
   },
   {
    "who": "nfl.brett",
    "date": "09-05",
-   "note": "Peach cobbler. Someone always brings a '28-3' candle"
+   "note": "Peach cobbler. Someone always brings a '28-3' candle",
+   "age": 50,
+   "retires_in": 2043
   },
   {
    "who": "nba.gunnar",
    "date": "10-18",
-   "note": "Minnesota hotdish and bars. Says 'oh, for cute' at the cake"
+   "note": "Minnesota hotdish and bars. Says 'oh, for cute' at the cake",
+   "age": 52,
+   "retires_in": 2041
   },
   {
    "who": "nba.zara",
    "date": "11-02",
-   "note": "Knafeh from Bankstown. Sets odds on who cries during the speech"
+   "note": "Knafeh from Bankstown. Sets odds on who cries during the speech",
+   "age": 33,
+   "retires_in": 2060
   },
   {
    "who": "nfl.remy",
    "date": "11-29",
-   "note": "Gumbo for 40, a second line around the office, Tabasco on the cake"
+   "note": "Gumbo for 40, a second line around the office, Tabasco on the cake",
+   "age": 54,
+   "retires_in": 2039
   }
  ],
  "birthday_rules": [
   "Every hire gets a birthday (MM-DD) when they join. Add it here with a party note that fits them.",
   "On a birthday (Sydney date), the main run that day includes a break-room party that EVERY agent in the building attends: Kiko organises it, Tash gives a speech, and everyone sings. Rooms celebrate in two waves so each room always has someone at a desk, and everyone gets to the party. Put it in the breakroom feed and Kiko's notebook.",
   "A week before a birthday, Kiko starts planning in her notebook (gift collection, cake, playlist)."
+ ],
+ "retirement_rules": [
+  "Retirement age is 67 (Australia). Each agent ages one year on their birthday: update `age` in `birthdays`.",
+  "On the birthday when someone turns 67, they get a big farewell party in the break room (speeches from Tash and their director, a highlight reel of their best calls, and gifts) and then retire.",
+  "Before a retirement (about a month out), Tash shortlists replacements and Cap makes the hire. The retiree can stay on as a guest who drops by the break room now and then."
  ]
 }
