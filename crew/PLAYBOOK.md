@@ -45,6 +45,13 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - Crew: Rafi (director, pitcher mechanics and matchups, Red Sox), Naomi (deputy, Statcast and regression, Mets), Dale (ballparks, weather, totals, Royals), Cody (hitter props, platoons, culture, Braves and Bananas), Jake (market desk, White Sox). Profiles: project files `mlb-interviews/`.
 - Off-season: talk about hot-stove moves (signings and trades) until spring training in February. No bets until the regular season. Sources: MLB.com news and transactions, Baseball Savant (Statcast), FanGraphs, Baseball Reference, and free free-agency trackers.
 
+## NHL room (in season)
+- Crew: Matty Ortega (22, director, goalie and expected-goals models, lineup-adjusted ratings, Utah Mammoth), Marc-André Gagnon (54, deputy, ex-NHL video coach, systems and coaching changes, runs the people side, Canadiens), Darnell Jefferson (ex-goalie, goaltending: confirmed starters, backups on back-to-backs, Maple Leafs), Kayla Morningstar (ex-PWHL defender, shots-on-goal props, Oilers). One desk is open. Profiles: project files `nhl-interviews/`. The room is themed Vegas Golden Knights, and nobody on the crew is a Knights fan.
+- **First session has not run yet:** the next main run should hold it (intros, a watch party of a recent real game, and the first card from that night's real slate).
+- Rules: Matty's model price first. Darnell confirms both starting goalies before any pick is final (morning skate and team news). Kayla needs a TOI and shot-share reason for every SOG prop. Marc checks systems and coaching changes. Pre-game only.
+- Story hook: a 22-year-old running a room with a 54-year-old deputy. Marc handles the people side and quietly coaches Matty on leading.
+- Sources: NHL.com (scores, game logs, injuries), Daily Faceoff (starting goalies, lines), Natural Stat Trick and MoneyPuck (xG, free), and free odds pages.
+
 ## NFL weekly beats (Sydney time)
 | When | Session | What happens |
 |---|---|---|

@@ -305,6 +305,34 @@
    "age": 27,
    "retires_in": 2066,
    "note": "Banana-bread tower, and the whole building wears yellow"
+  },
+  {
+   "who": "nhl.matty",
+   "date": "08-14",
+   "age": 22,
+   "retires_in": 2071,
+   "note": "Youngest director in the building. Gets a 'kid in charge' cake with a tiny whistle"
+  },
+  {
+   "who": "nhl.marc",
+   "date": "01-15",
+   "age": 54,
+   "retires_in": 2039,
+   "note": "Poutine bar, and the Habs anthem sung badly by everyone"
+  },
+  {
+   "who": "nhl.darnell",
+   "date": "03-20",
+   "age": 34,
+   "retires_in": 2059,
+   "note": "Goalie-mask cake, and he blocks the first slice"
+  },
+  {
+   "who": "nhl.kayla",
+   "date": "06-22",
+   "age": 31,
+   "retires_in": 2062,
+   "note": "Bannock and a shots-on-goal guessing game"
   }
  ],
  "birthday_rules": [
@@ -363,7 +391,11 @@
    "mlb.naomi": "Deputy Director",
    "mlb.dale": "Analyst",
    "mlb.cody": "Analyst",
-   "mlb.jake": "Analyst (market desk)"
+   "mlb.jake": "Analyst (market desk)",
+   "nhl.matty": "Director",
+   "nhl.marc": "Deputy Director",
+   "nhl.darnell": "Analyst",
+   "nhl.kayla": "Analyst"
   },
   "ambitions": {
    "nfl.theo": "Senior Analyst by March",
@@ -410,7 +442,11 @@
    "mlb.naomi": 10,
    "mlb.dale": 8,
    "mlb.cody": 10,
-   "mlb.jake": 7
+   "mlb.jake": 7,
+   "nhl.matty": 8,
+   "nhl.marc": 8,
+   "nhl.darnell": 8,
+   "nhl.kayla": 9
   }
  },
  "transfers": {
