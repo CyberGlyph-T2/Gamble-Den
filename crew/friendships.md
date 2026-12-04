@@ -7,6 +7,7 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 ## Top friendships in the den
 
 - `█████████░` **Rémy & Earl**: Close friends (+4). Instant friends. Same game from opposite sides of the ball.
+- `████████░░` **Tash & Kiko**: Good mates (+3). A team (Cap's call). Tash trusts Kiko's read on people. Kiko feels the room, and Tash acts on it. Still Kylie vs Whitney at Friday karaoke.
 - `███████░░░` **Rafi & Cody**: Mates (+2). Rafi lets the boy live.
 - `███████░░░` **Zara & Matej**: Mates (+2). Data family. Agreed on Spurs -8.5 being no edge.
 - `███████░░░` **Priya & Brett**: Mates (+2). Mutual respect for numbers. 'Being early isn't being right.' She logged his concession.
@@ -20,7 +21,6 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `███████░░░` **Paddy & Rémy**: Mates (+2). Two trench coaches. 'Ruck speed is your line of scrimmage.'
 - `███████░░░` **Kiko & Tank**: Mates (+2). The T2 trade, then she took Tank Dell with Tank's own pick. He laughed. Gold star.
 - `██████░░░░` **Jake & Naomi**: Friendly (+1). He grounded her Skubal hype with the market.
-- `██████░░░░` **Zara & Gunnar**: Friendly (+1). She calls him a homer. He calls himself loyal, not stupid. Mutual respect is forming.
 
 ## Rivalries and frosty pairs
 
@@ -93,7 +93,11 @@ Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 F
 - `█████░░░░░` Colleagues with Priya
 - `█████░░░░░` Colleagues with Tank
 
+**Tash** (boss, morale ?/10)
+- `████████░░` Good mates with Kiko
+
 **Kiko** (lobby, morale 9/10)
+- `████████░░` Good mates with Tash
 - `███████░░░` Mates with Yuki
 - `███████░░░` Mates with Tank
 - `██████░░░░` Friendly with Theo

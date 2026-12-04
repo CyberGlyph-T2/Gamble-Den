@@ -212,6 +212,19 @@
    "b": "ufc.tank",
    "score": 0,
    "note": "Not met yet. Ledger vs vibes. Destined to clash."
+  },
+  {
+   "a": "boss.tash",
+   "b": "lobby.kiko",
+   "score": 3,
+   "note": "A team (Cap's call). Tash trusts Kiko's read on people. Kiko feels the room, and Tash acts on it. Still Kylie vs Whitney at Friday karaoke.",
+   "history": [
+    {
+     "when": "2026-12-05",
+     "delta": 0,
+     "why": "Cap made them a team"
+    }
+   ]
   }
  ],
  "corkboard": [
