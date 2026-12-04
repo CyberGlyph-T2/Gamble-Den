@@ -57,3 +57,9 @@ Now get back to work. Theo, phone down.
 - **Aaliyah:** Pressure's a privilege. I've played for coaches who cut people on a Tuesday.
 - **Matej:** Fair system. Finally, someone measures the right thing.
 - **Rémy:** Nobody in my room gets fired, bébés, because nobody in my room is lazy. Right? RIGHT?
+
+**Tash (last thing, I promise):** Cap says it's officially **Analyst of the Month**. There's a little gold trophy that sits on the winner's desk for the month. It moves on, but your name gets engraved on the base forever. First one gets handed out on January 1.
+- **Aaliyah:** That trophy's mine. Deadass. Clear a spot.
+- **Theo:** I'm filming the engraving.
+- **Matej:** It should be decided on a sample-size-adjusted score.
+- **Priya:** It will be. I'm building it.

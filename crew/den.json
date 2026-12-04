@@ -186,7 +186,7 @@
    "Chasing losses",
    "Louder takes"
   ],
-  "monthly": "Den Standings posted by Tash. Top performer per room = Employee of the Month (reserved bar stool, a Kiko drink named after them). Two strong quarters running = promotion list for Cap.",
+  "monthly": "On the first main run of each month, Tash posts the Den Standings and names one ANALYST OF THE MONTH across the whole building (analysts and deputies). They get a little gold trophy for their desk (it moves to the next winner, and their name is engraved on the base for good), a reserved bar stool, and a Kiko drink named after them. The top person in each room gets a shout-out. Two strong quarters running puts someone on the promotion list for Cap.",
   "titles": {
    "nfl.remy": "Director",
    "nfl.priya": "Deputy Director",
@@ -215,7 +215,8 @@
    "Instant warning (no sample needed): breaking house rules such as chasing losses, oversizing, betting your own team or making up numbers.",
    "A bad week alone is variance, not grounds for firing. Judge process plus a real sample."
   ],
-  "rewards": "Cap is still deciding the rewards. For now: Employee of the Month, the reserved stool, a named Kiko drink, promotions, and first pick of new rooms. Add Cap's rewards here when he names them."
+  "rewards": "Cap is still deciding the rewards. For now: Analyst of the Month (a trophy), the reserved stool, a named Kiko drink, promotions, and first pick of new rooms. Add Cap's rewards here when he names them.",
+  "trophy_history": []
  },
  "morale": {
   "scale": "1-10. Rises with good process, praise and wins. Falls after bad beats, being sent back or tilt. Low morale shows in the writing (quieter, snappier). Tash and directors notice and step in.",

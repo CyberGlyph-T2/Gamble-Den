@@ -78,6 +78,14 @@ export const BUNDLED: Record<string, Feed> = {
     "text": "Senior Analyst is real. But nobody's chair is permanent. Do the work or you'll be let go. A bad week isn't a firing. Lazy work is."
    },
    {
+    "who": "tash",
+    "text": "Officially Analyst of the Month. A little gold trophy on your desk, and your name engraved on the base forever. The first one goes out January 1."
+   },
+   {
+    "who": "aaliyah",
+    "text": "That trophy's mine. Deadass. Clear a spot."
+   },
+   {
     "who": "theo",
     "text": "Kiko. Rate my trainers."
    },
@@ -152,6 +160,10 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "chatter": [
+   {
+    "who": "kiko",
+    "text": "Analyst of the Month trophy confirmed! 🏆 Aaliyah's already clearing a spot on her desk, and Theo wants to film the engraving. I'm designing the drink."
+   },
    {
     "who": "kiko",
     "text": "Overheard at the NFL desk: Rémy and Priya agreed on something (the Saints' fourth downs). I've put a heart sticker on the calendar."
