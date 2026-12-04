@@ -337,3 +337,6 @@ Cap: "allow them to complain to their directors... allow them to make requests..
 
 ## Health scan (Cap, 5 Dec: "keep checking things, keep scanning")
 Every run ends with `python3 crew/healthcheck.py` before committing. If it fails, fix the problem in the same run. Never push a broken feed or ledger.
+
+## Claude the maintenance bot (Cap, 5 Dec)
+Cap offered Claude an avatar. It is a small code-drawn maintenance bot (`den.claude`, "Den maintenance") that wanders the server rack and the rooms. It speaks at most one line per run, and only when it fixed something (e.g. a healthcheck repair). It never makes picks, never joins debates or friendships, and never takes centre stage. The office belongs to the crew.
