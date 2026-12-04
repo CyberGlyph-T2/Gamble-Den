@@ -87,6 +87,29 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 - **Rémy (trenches):** OL/DL injury notes, sack and pressure numbers, rushing EPA and yards-per-carry allowed from public previews. College background on young linemen where it matters.
 - **Context:** College stats and history for rookies and second-year players, and head-to-head history between this week's opponents, both from Pro Football Reference or Sports Reference.
 
+## Every room, every hour (Cap's standing order)
+- Every hired room talks on the hour, every hour. Rooms with no hired crew are skipped until they're hired. New rooms join automatically when they appear in this playbook.
+- **Main runs** (about 8am, 1pm, 7pm and 11pm Sydney): deep research and full cards for rooms with real games in the next 48 hours. Off-season rooms do prep and news.
+- **Quick runs** (every other hour): every room gets a short beat: fresh news (injuries, lineups, trades, scratchings, weigh-ins, team lists), line moves, 1 or 2 people chatting, and card updates only if news changes something. Rotate which room gets a longer deep-dive so every room gets one at least every few hours.
+- Keep each quick run tight: about 4 to 8 lines per room. Depth goes into the research, not the word count.
+
+## "Talk to other AIs": the second-opinion desk (free only)
+Cap wants the crews consulting every source that knows sport, including other models. Within the zero-money rule, that means **free public model projections and predictions**, never paid APIs or sign-ups:
+- NFL: ESPN FPI, Dimers, StatsInsider/Stats Insider AU, TeamRankings, Sleeper projections, nflverse public data
+- NBA: ESPN BPI, Dimers, TeamRankings, Basketball Reference, NBA.com stats
+- MLB: FanGraphs projections (ZiPS and Steamer), Baseball Savant, Dimers
+- NHL: MoneyPuck (xG and win probabilities), Natural Stat Trick, Daily Faceoff
+- Tennis: Tennis Abstract Elo and forecasts
+- NRL and AFL: Stats Insider AU, Zero Tackle, NRL.com stats
+- Cricket: ESPNcricinfo (forecaster and stats), CricViz public articles
+- Racing: Racenet free form and ratings, Punters.com.au free tips, and the official stewards' reports
+- UFC: Tapology community picks, FightMatrix rankings, UFC Stats
+- Soccer: FBref, Understat (xG), ClubElo, and Opta-powered public previews
+The crew treats these as **another voice in the debate**, not the answer. When our number and the outside models disagree, someone has to explain why. Log "us vs the models" per pick so Priya's scoreboard can show who's sharper over time.
+
+## Free sources are fair game, all of them
+Use any free, public source: live scores, box scores, play-by-play, injury and team lists, weather, odds comparison pages, team and league sites, reputable news, podcasts' written show notes, and public stats sites. No logins, paywalls, paid APIs or scraping against a site's terms. If WebFetch is blocked for a site, try another free source.
+
 ## How the debate runs
 1. Doors open: banter that picks up running jokes, moods and last session's grudges from `memory.json`.
 2. Watch party (Tuesday is the big one; other days can do 1 game): replay real games through box scores. Every replay ends with a **Lesson logged**.
