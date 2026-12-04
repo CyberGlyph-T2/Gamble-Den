@@ -383,6 +383,24 @@ MLB_TEAM = [
          skin=(237, 195, 160), hair=(59, 42, 32), hair_hi=(94, 70, 54), style="slick", stubble=(154, 122, 100),
          top=(255, 255, 255), jacket=(29, 42, 74), tie=(224, 102, 42), pants=(18, 27, 51), shoes=(20, 20, 22)),
 ]
+NHL_TEAM = [
+    dict(id="matty", name="MATTY", full="Matias 'Matty' Ortega", role="DIRECTOR",
+         lines=["22-year-old analytics prodigy", "from Phoenix. Youngest director", "in the building. Mammoth blue,", "expected goals in his sleep."],
+         skin=(200, 148, 106), hair=(20, 16, 16), fade_lo=(46, 36, 32), style="fade",
+         top=(17, 17, 17), hood=(0, 0, 0), trim=(108, 172, 228), pants=(30, 30, 36), shoes=(108, 172, 228), clipboard=True),
+    dict(id="marc-andre", name="MARC-ANDRE", full="Marc-Andre Gagnon", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Quebecois video coach from", "Trois-Rivieres who reads systems.", "Habs red quarter-zip.", "Runs the room when Matty's out."],
+         skin=(240, 200, 168), hair=(74, 58, 46), hair_hi=(106, 84, 68), style="short", stubble=(106, 90, 78),
+         top=(175, 30, 45), qzip=(25, 33, 104), pants=(50, 50, 60), shoes=(60, 40, 30), coffee=True),
+    dict(id="darnell", name="DARNELL", full="Darnell Jefferson", role="ANALYST . GOALTENDING",
+         lines=["Ex-goalie from Scarborough", "who owns the goaltending edge.", "Knows who starts before the", "beat writers do. Leafs, sadly."],
+         skin=(94, 58, 34), hair=(20, 16, 16), fade_lo=(46, 36, 32), style="fade", goatee=(20, 16, 16),
+         top=(0, 32, 91), hood=(0, 22, 64), pants=(30, 30, 36), shoes=(240, 240, 240)),
+    dict(id="kayla", name="KAYLA", full="Kayla Morningstar", role="ANALYST . SHOTS AND PROPS",
+         lines=["Cree ex-PWHL defender from", "Prince Albert. Prices shots on", "goal like nobody else.", "Oilers through and through."],
+         skin=(184, 128, 88), hair=(20, 16, 18), hair_hi=(48, 42, 42), style="long", studs=(255, 255, 255),
+         top=(4, 30, 66), hood=(2, 20, 48), trim=(255, 76, 0), pants=(30, 30, 36), shoes=(255, 76, 0)),
+]
 CRICKET_TEAM = [
     dict(id="immy", name="IMMY", full="Immy Blackwood", role="ANALYST . FIRST HIRE",
          lines=["Hackney cricket analyst who", "switched to baseball and came back.", "Phillies hoodie, cricket brain.", "The pavilion's first hire."],
@@ -456,6 +474,7 @@ if __name__ == "__main__":
     for folder, team, title, sub, acc, fn in [
         ("nrl", NRL_HIRED, "NRL ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (232, 60, 66), "team-nrl.png"),
         ("mlb", MLB_TEAM, "MLB ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . BANANA BALL WELCOME", (94, 200, 255), "team-mlb.png"),
+        ("nhl", NHL_TEAM, "NHL ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (185, 151, 91), "team-nhl.png"),
         ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "FIRST HIRE . SQUAD COMING", (232, 222, 196), "team-cricket.png")]:
         os.makedirs(os.path.join(out, "sprites", folder), exist_ok=True)
         for c in team:

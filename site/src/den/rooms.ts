@@ -233,6 +233,13 @@ const MLB_STAFF: Staff[] = [
   { id: "jake", name: "Jake", role: "analyst", title: "Analyst · Lines and steam", bio: "Jake “Steam” Kowalski. Ex Vegas line maker from Chicago's South Side who went broke and came back. Smells steam before it moves.", sprite: "/assets/sprites/mlb/jake.png", seat: "analyst-d", pose: "sit" },
 ];
 
+const NHL_STAFF: Staff[] = [
+  { id: "matty", name: "Matty", role: "director", title: "Director", bio: "Matías “Matty” Ortega. The 22-year-old analytics prodigy from Phoenix, and the youngest director in the building.", sprite: "/assets/sprites/nhl/matty.png", seat: "huddle", pose: "front" },
+  { id: "marc-andre", name: "Marc-André", role: "analyst", title: "Analyst · Deputy director", bio: "Marc-André Gagnon. Québécois video coach from Trois-Rivières who reads systems. Habs red. Runs the room when Matty is out.", sprite: "/assets/sprites/nhl/marc-andre.png", seat: "analyst-a", pose: "sit" },
+  { id: "darnell", name: "Darnell", role: "analyst", title: "Analyst · Goaltending", bio: "Darnell Jefferson. Ex-goalie from Scarborough who owns the goaltending edge. Leafs fan.", sprite: "/assets/sprites/nhl/darnell.png", seat: "analyst-b", pose: "sit" },
+  { id: "kayla", name: "Kayla", role: "analyst", title: "Analyst · Shots and props", bio: "Kayla Morningstar. Cree ex-PWHL defender from Prince Albert who prices shots on goal. Oilers through and through.", sprite: "/assets/sprites/nhl/kayla.png", seat: "analyst-c", pose: "sit" },
+];
+
 const CRICKET_STAFF: Staff[] = [
   { id: "immy", name: "Immy", role: "analyst", title: "Analyst · First hire", bio: "Immy Blackwood. Hackney cricket analyst who switched to baseball and came back. The pavilion's first hire; the rest of the squad is being interviewed.", sprite: "/assets/sprites/cricket/immy.png", seat: "analyst-a", pose: "sit" },
 ];
@@ -303,6 +310,10 @@ for (const r of ROOMS) {
   if (r.id === "mlb") {
     r.staff = MLB_STAFF;
     r.sheet = "/assets/team-mlb.png";
+  }
+  if (r.id === "nhl") {
+    r.staff = NHL_STAFF;
+    r.sheet = "/assets/team-nhl.png";
   }
   if (r.id === "cricket") {
     r.staff = CRICKET_STAFF;
