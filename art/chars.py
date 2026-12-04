@@ -406,6 +406,18 @@ NHL_TEAM = [
          top=(4, 30, 66), hood=(2, 20, 48), trim=(255, 76, 0), pants=(30, 30, 36), shoes=(255, 76, 0)),
 ]
 CRICKET_TEAM = [
+    dict(id="marlon", name="MARLON", full="Marlon Clarke", role="DIRECTOR",
+         lines=["Bajan ex-curator from Bridgetown", "who reads the pitch before the", "toss. Big laugh, bigger beard.", "Tea is at the interval, no exceptions."],
+         skin=(90, 54, 32), hair=(20, 16, 16), style="bald", shine=(126, 84, 56), beard=(42, 36, 32), wide=1,
+         top=(122, 30, 58), plaid=(86, 20, 40), pants=(50, 44, 40), shoes=(30, 24, 20), clipboard=True),
+    dict(id="rahul", name="RAHUL", full="Rahul Menon", role="ANALYST . DEPUTY DIRECTOR",
+         lines=["Ex Ranji player from Kochi who", "ran an IPL analysis team.", "Royals pink, always.", "Runs the room when Marlon's out."],
+         skin=(168, 114, 74), hair=(20, 16, 16), hair_hi=(58, 48, 48), style="short", stache=(20, 16, 16), glasses=True,
+         top=(234, 26, 133), collar=(176, 18, 106), pants=(40, 40, 50), shoes=(60, 40, 30), coffee=True),
+    dict(id="fatima", name="FATIMA", full="Dr Fatima Qureshi", role="ANALYST . BALL-BY-BALL MODEL",
+         lines=["Statistician from Lahore with a", "ball-by-ball model for every", "format. Quiet, exact and", "very hard to argue with."],
+         skin=(216, 168, 128), hair=(10, 90, 42), hair_hi=(14, 122, 58), style="hijab", glasses=True, glasses_col=(201, 162, 74),
+         top=(240, 236, 226), jacket=(26, 26, 42), pants=(14, 14, 26), shoes=(14, 14, 26)),
     dict(id="immy", name="IMMY", full="Immy Blackwood", role="ANALYST . FIRST HIRE",
          lines=["Hackney cricket analyst who", "switched to baseball and came back.", "Phillies hoodie, cricket brain.", "The pavilion's first hire."],
          skin=(242, 208, 184), hair=(168, 48, 42), hair_hi=(200, 74, 58), style="short", studs=(255, 255, 255),
@@ -479,7 +491,7 @@ if __name__ == "__main__":
         ("nrl", NRL_HIRED, "NRL ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (232, 60, 66), "team-nrl.png"),
         ("mlb", MLB_TEAM, "MLB ROOM . THE TEAM", "1 DIRECTOR + 4 ANALYSTS . BANANA BALL WELCOME", (94, 200, 255), "team-mlb.png"),
         ("nhl", NHL_TEAM, "NHL ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (185, 151, 91), "team-nhl.png"),
-        ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "FIRST HIRE . SQUAD COMING", (232, 222, 196), "team-cricket.png")]:
+        ("cricket", CRICKET_TEAM, "CRICKET ROOM . THE TEAM", "DIRECTOR + 3 ANALYSTS . 1 DESK OPEN", (232, 222, 196), "team-cricket.png")]:
         os.makedirs(os.path.join(out, "sprites", folder), exist_ok=True)
         for c in team:
             strip(c).save(os.path.join(out, "sprites", folder, c["id"] + ".png"))

@@ -242,7 +242,10 @@ const NHL_STAFF: Staff[] = [
 ];
 
 const CRICKET_STAFF: Staff[] = [
-  { id: "immy", name: "Immy", role: "analyst", title: "Analyst · First hire", bio: "Immy Blackwood. Hackney cricket analyst who switched to baseball and came back. The pavilion's first hire; the rest of the squad is being interviewed.", sprite: "/assets/sprites/cricket/immy.png", seat: "analyst-a", pose: "sit" },
+  { id: "marlon", name: "Marlon", role: "director", title: "Director", bio: "Marlon Clarke. Bajan ex-curator from Bridgetown who reads the pitch before the toss.", sprite: "/assets/sprites/cricket/marlon.png", seat: "huddle", pose: "front" },
+  { id: "rahul", name: "Rahul", role: "analyst", title: "Analyst · Deputy director", bio: "Rahul Menon. Ex Ranji player from Kochi who ran an IPL analysis team. Royals pink. Runs the room when Marlon is out.", sprite: "/assets/sprites/cricket/rahul.png", seat: "analyst-a", pose: "sit" },
+  { id: "fatima", name: "Fatima", role: "analyst", title: "Analyst · Ball-by-ball model", bio: "Dr Fatima Qureshi. Statistician from Lahore with a ball-by-ball model for every format.", sprite: "/assets/sprites/cricket/fatima.png", seat: "analyst-b", pose: "sit" },
+  { id: "immy", name: "Immy", role: "analyst", title: "Analyst · First hire", bio: "Immy Blackwood. Hackney cricket analyst who switched to baseball and came back. The pavilion's first hire.", sprite: "/assets/sprites/cricket/immy.png", seat: "analyst-c", pose: "sit" },
 ];
 
 const TENNIS_STAFF: Staff[] = [
