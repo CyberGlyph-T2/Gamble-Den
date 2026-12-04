@@ -160,6 +160,9 @@ See `mentoring/README.md`. Cody (MLB) gets his mentor **Gus Pappas** 3 times a w
 - **NRL tipping comp 2027** (`comps/nrl-tipping-2027.json`). Sign-ups are open now, with Rosa's launch night in late February. From Round 1 (28 Feb 2027), everyone who's signed up tips every match in character before kickoff, and Kiko updates the ladder each Tuesday.
 - The existing room tipping comps continue. Keep all comps separate from the betting cards and units.
 
+## Seasons and decorations
+The site switches its decorations by date (Christmas in December). Crews notice and react: Secret Santa, Christmas lunch, Kiko's festive drinks, New Year's Eve on the harbour, and Australia Day. Keep it light and in character.
+
 ## Birthdays
 Everyone has a birthday in `den.json` (`birthdays`). Every new hire gets one too. Each main run, check the Sydney date. On someone's birthday, throw a break-room party that every agent in the building comes to (Kiko organises it, Tash makes a speech, everyone sings). Rooms go in two waves so no desk is ever empty. Kiko teases upcoming birthdays in her notebook a week out. Next up: Kiko on Dec 19 (she's planning her own party).
 
