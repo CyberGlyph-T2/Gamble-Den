@@ -101,7 +101,7 @@
  "card": [
   {
    "pick": "TEAM SGM · 49ers @ Giants",
-   "line": "Christian McCaffrey Anytime TD + Christian McCaffrey 40+ rush yds + George Kittle 40+ rec yds · est. @1.86",
+   "line": "Christian McCaffrey: Anytime TD + 40+ Rush Yds · George Kittle: 40+ Rec Yds · @1.86 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Rémy",
@@ -109,7 +109,7 @@
   },
   {
    "pick": "Priya · personal · Cowboys @ Seahawks",
-   "line": "Jaxon Smith-Njigba 80+ rec yds + CeeDee Lamb 60+ rec yds + Javonte Williams Anytime TD · est. @2.13",
+   "line": "Jaxon Smith-Njigba: 80+ Rec Yds · CeeDee Lamb: 60+ Rec Yds · Javonte Williams: Anytime TD · @2.13 est.",
    "stake": "$120",
    "status": "approved",
    "by": "Priya",
@@ -117,7 +117,7 @@
   },
   {
    "pick": "Earl · personal · 49ers @ Giants",
-   "line": "Christian McCaffrey Anytime TD + Christian McCaffrey 15+ rec yds + George Kittle 50+ rec yds + George Kittle 4+ receptions · est. @1.67",
+   "line": "Christian McCaffrey: Anytime TD + 15+ Rec Yds · George Kittle: 50+ Rec Yds + 4+ Receptions · @1.67 est.",
    "stake": "$80",
    "status": "approved",
    "by": "Earl",
@@ -125,7 +125,7 @@
   },
   {
    "pick": "Brett · personal · Bills @ Patriots",
-   "line": "Josh Allen 200+ pass yds + Josh Allen 15+ rush yds + Josh Allen Anytime TD · est. @1.96",
+   "line": "Josh Allen: Anytime TD + 200+ Pass Yds + 15+ Rush Yds · @1.96 est.",
    "stake": "$60",
    "status": "approved",
    "by": "Brett",
@@ -133,7 +133,7 @@
   },
   {
    "pick": "Theo · personal · Lions @ Falcons",
-   "line": "Jahmyr Gibbs Anytime TD + Amon-Ra St. Brown 60+ rec yds + Bijan Robinson 70+ rush yds · est. @1.83",
+   "line": "Jahmyr Gibbs: Anytime TD · Amon-Ra St. Brown: 60+ Rec Yds · Bijan Robinson: 70+ Rush Yds · @1.83 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Theo",
@@ -141,7 +141,7 @@
   },
   {
    "pick": "Remy · personal · Cowboys @ Seahawks",
-   "line": "Jaxon Smith-Njigba 100+ rec yds + Jaxon Smith-Njigba Anytime TD + Javonte Williams 50+ rush yds + CeeDee Lamb 6+ receptions · est. @2.66",
+   "line": "Jaxon Smith-Njigba: Anytime TD + 100+ Rec Yds · Javonte Williams: 50+ Rush Yds · CeeDee Lamb: 6+ Receptions · @2.66 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Remy",

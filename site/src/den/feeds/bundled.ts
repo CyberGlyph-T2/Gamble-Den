@@ -562,7 +562,7 @@ export const BUNDLED: Record<string, Feed> = {
   "card": [
    {
     "pick": "TEAM SGM stack · both games",
-    "line": "Tatum 20+ pts & 6+ reb + Avdija 20+ pts & 6+ reb + Clingan 8+ reb · est. @3.15",
+    "line": "Jayson Tatum: 20+ Pts + 6+ Reb · Deni Avdija: 20+ Pts + 6+ Reb · Donovan Clingan: 8+ Reb · @3.15 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
@@ -570,7 +570,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Zara · personal",
-    "line": "Tatum 20+ pts + Avdija 20+ pts + Clingan 8+ reb · est. @1.90",
+    "line": "Jayson Tatum: 20+ Pts · Deni Avdija: 20+ Pts · Donovan Clingan: 8+ Reb · @1.90 est.",
     "stake": "$150",
     "status": "approved",
     "by": "Zara",
@@ -578,7 +578,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Gunnar · personal",
-    "line": "Clingan 8+ reb + Ausar 8+ reb + Queta 6+ reb + Coward 6+ reb · est. @3.15",
+    "line": "Donovan Clingan: 8+ Reb · Ausar Thompson: 8+ Reb · Neemias Queta: 6+ Reb · Cedric Coward: 6+ Reb · @3.15 est.",
     "stake": "$60",
     "status": "approved",
     "by": "Gunnar",
@@ -586,7 +586,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Matej · personal (one game)",
-    "line": "Avdija 20+ pts + Jerome 15+ pts + Coward 15+ pts + Clingan 8+ reb · est. @2.79 (v5)",
+    "line": "Deni Avdija: 20+ Pts · Ty Jerome: 15+ Pts · Cedric Coward: 15+ Pts · Donovan Clingan: 8+ Reb · @2.79 est.",
     "stake": "$50",
     "status": "approved",
     "by": "Matej",
@@ -594,7 +594,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Aaliyah · personal",
-    "line": "Tatum 25+ pts & 6+ reb + Avdija 20+ pts & 6+ reb · est. @3.31",
+    "line": "Jayson Tatum: 25+ Pts + 6+ Reb · Deni Avdija: 20+ Pts + 6+ Reb · @3.31 est.",
     "stake": "$200",
     "status": "approved",
     "by": "Aaliyah",
@@ -602,7 +602,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Danny · personal (one game)",
-    "line": "Tatum 20+ pts & 6+ ast + George 15+ pts + Ausar 6+ reb + Reed 6+ reb · est. @3.25",
+    "line": "Jayson Tatum: 20+ Pts + 6+ Ast · Paul George: 15+ Pts · Ausar Thompson: 6+ Reb · Paul Reed: 6+ Reb · @3.25 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Danny",
@@ -746,7 +746,7 @@ export const BUNDLED: Record<string, Feed> = {
   "card": [
    {
     "pick": "TEAM SGM · 49ers @ Giants",
-    "line": "Christian McCaffrey Anytime TD + Christian McCaffrey 40+ rush yds + George Kittle 40+ rec yds · est. @1.86",
+    "line": "Christian McCaffrey: Anytime TD + 40+ Rush Yds · George Kittle: 40+ Rec Yds · @1.86 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Rémy",
@@ -754,7 +754,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Priya · personal · Cowboys @ Seahawks",
-    "line": "Jaxon Smith-Njigba 80+ rec yds + CeeDee Lamb 60+ rec yds + Javonte Williams Anytime TD · est. @2.13",
+    "line": "Jaxon Smith-Njigba: 80+ Rec Yds · CeeDee Lamb: 60+ Rec Yds · Javonte Williams: Anytime TD · @2.13 est.",
     "stake": "$120",
     "status": "approved",
     "by": "Priya",
@@ -762,7 +762,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Earl · personal · 49ers @ Giants",
-    "line": "Christian McCaffrey Anytime TD + Christian McCaffrey 15+ rec yds + George Kittle 50+ rec yds + George Kittle 4+ receptions · est. @1.67",
+    "line": "Christian McCaffrey: Anytime TD + 15+ Rec Yds · George Kittle: 50+ Rec Yds + 4+ Receptions · @1.67 est.",
     "stake": "$80",
     "status": "approved",
     "by": "Earl",
@@ -770,7 +770,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Brett · personal · Bills @ Patriots",
-    "line": "Josh Allen 200+ pass yds + Josh Allen 15+ rush yds + Josh Allen Anytime TD · est. @1.96",
+    "line": "Josh Allen: Anytime TD + 200+ Pass Yds + 15+ Rush Yds · @1.96 est.",
     "stake": "$60",
     "status": "approved",
     "by": "Brett",
@@ -778,7 +778,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Theo · personal · Lions @ Falcons",
-    "line": "Jahmyr Gibbs Anytime TD + Amon-Ra St. Brown 60+ rec yds + Bijan Robinson 70+ rush yds · est. @1.83",
+    "line": "Jahmyr Gibbs: Anytime TD · Amon-Ra St. Brown: 60+ Rec Yds · Bijan Robinson: 70+ Rush Yds · @1.83 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Theo",
@@ -786,7 +786,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Remy · personal · Cowboys @ Seahawks",
-    "line": "Jaxon Smith-Njigba 100+ rec yds + Jaxon Smith-Njigba Anytime TD + Javonte Williams 50+ rush yds + CeeDee Lamb 6+ receptions · est. @2.66",
+    "line": "Jaxon Smith-Njigba: Anytime TD + 100+ Rec Yds · Javonte Williams: 50+ Rush Yds · CeeDee Lamb: 6+ Receptions · @2.66 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Remy",

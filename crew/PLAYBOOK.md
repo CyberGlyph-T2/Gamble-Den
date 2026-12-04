@@ -283,3 +283,11 @@ Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her
 - Get the day's games from ESPN's NBA schedule. Pull fresh game logs for every player on a slate (`stats_import.py`), then run `nba/stars.py` and `slate_check.py`.
 - Stakes are each analyst's call (full autonomy), from their own $1,000 bankroll. Bust stays bust. If a bankroll gets thin, that's a lesson, not a top-up.
 - Files: `slates/nba/<date>.md`, bets `NBA-<YYYYMMDD>-<who>`. Pre-game only. Research, not guarantees. Gambling Help Online 1800 858 858.
+
+## Slip format (Cap, 5 Dec: "make them look like Sportsbet")
+- Every slate is shown as **Sportsbet-style slips first**: legs grouped by player in short form, then the price, stake and return. Reasoning and log stats go **below**, under "The workings".
+  - `Christian McCaffrey  Anytime TD + 40+ Rush Yds`
+  - `George Kittle        40+ Rec Yds`
+  - `SGM @1.86 (est.) · $100 → returns $186.00`
+- Short forms: Anytime TD, 70+ Rec Yds, 50+ Rush Yds, 225+ Pass Yds, 5+ Receptions, 20+ Pts, 8+ Reb, 6+ Ast, 2+ Threes, 1+ Blk, 30+ PRA, Anytime Goal, 1+ Point, 3+ SOG. Scorer legs go first.
+- After logging (and after every new version or settle), run `python3 crew/slates/slips.py <room> <date>`. It writes `slates/<room>/<date>-slips.md`, puts the slips at the top of the slate file and rewrites the feed's card lines in slip form ("Player: leg + leg · Player: leg · @price").
