@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 3,
- "title": "Session 3 · Coffee and depth charts (quick run)",
- "when": "Sat 5 Dec 2026, 6:00am",
+ "session": 4,
+ "title": "Session 4 · The Gibbs correction (quick run)",
+ "when": "Sat 5 Dec 2026, 7:00am",
  "speakers": [
   {
    "id": "remy",
@@ -41,7 +41,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "The Week 14 TD scorer map is up: every game's main scorers, TDs per game and a fair anytime price.",
+ "headline": "Correction: the TD map now uses real game logs. Gibbs has scored in 10 of 11 games (~75%), not the 49% the leader page suggested.",
  "watch": [
   {
    "game": "Chiefs 17, Rams 10 (TNF)",
@@ -59,11 +59,23 @@
  "chatter": [
   {
    "who": "priya",
-   "text": "In early. Earl left me the TD map. I'm adding the backup backs he flagged, by hand, from the team depth charts."
+   "text": "Problem. I pulled Gibbs's actual game log. Sixteen rushing touchdowns, not nine. The leader page had its rows crossed."
   },
   {
    "who": "priya",
-   "text": "Main run is at 8. Rémy wants one single-game SGM per room member for the early games."
+   "text": "He's scored in 10 of 11 games. The map had him at 49%. On the logs he's nearer 75%."
+  },
+  {
+   "who": "earl",
+   "text": "Well, I'll be. So the map's only as good as the page it's built on."
+  },
+  {
+   "who": "priya",
+   "text": "New rule from now on: game logs first, and leader pages only to find the names. Every main scorer gets his log pulled before 8."
+  },
+  {
+   "who": "earl",
+   "text": "Bijan's come down too. 8 TDs, scored in 6 of 11. Still the Falcons' guy."
   }
  ],
  "card": [
@@ -147,6 +159,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
- "postedAt": "2026-12-04T19:00:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-04T20:00:00Z",
+ "dripMinutes": 12
 }
