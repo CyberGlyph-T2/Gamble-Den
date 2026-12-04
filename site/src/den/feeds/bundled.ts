@@ -112,6 +112,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "earl",
     "text": "Cart, not a walk-off. Knee, not ankle. Sit down, young man. Two of us is better than one at 4am."
+   },
+   {
+    "who": "kiko",
+    "text": "Two pink sticky notes from Cap! Danny, you first: 'Danny can say lock if he wants.' Signed, Cap. 💗"
+   },
+   {
+    "who": "danny",
+    "text": "YO. IT'S A LOCK. Cap said it. That's a LOCK, Tash!"
+   },
+   {
+    "who": "tash",
+    "text": "Lord. Fine. The jar's retired. Don't make me regret it, baby."
+   },
+   {
+    "who": "kiko",
+    "text": "Theo, yours: 'You're chill, my bro. Just check the injury reports and get amongst it. You'll do a good job.'"
+   },
+   {
+    "who": "theo",
+    "text": "...Bro. That's cold. Taping it to my monitor. Earl, injury report, me and you, Saturday."
+   },
+   {
+    "who": "earl",
+    "text": "Told you, young man. Bring a pen."
    }
   ],
   "card": [],
@@ -160,6 +184,10 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "chatter": [
+   {
+    "who": "kiko",
+    "text": "Delivered your sticky notes, Cap! Danny screamed 'LOCK' so loud the NFL room heard it. Theo taped yours to his monitor and booked an injury-report session with Earl. Both are glowing. 💗"
+   },
    {
     "who": "kiko",
     "text": "Analyst of the Month trophy confirmed! 🏆 Aaliyah's already clearing a spot on her desk, and Theo wants to film the engraving. I'm designing the drink."

@@ -1,62 +1,269 @@
 {
-  "room": "nfl",
-  "updated": "2026-12-05",
-  "sessions": 1,
-  "crew": {
-    "remy": {"name": "Rémy \"Boudin\" Thibodeaux", "job": "Director", "lane": "Trenches: OL/DL matchups, totals, rushing", "team": "Saints (recused on Saints sides)", "mood": "Fired up. Hurting about the Saints at 3-8.", "arc": "Learning to trust Priya's numbers. Conceded one point to her on day one."},
-    "priya": {"name": "Priya Venkataraman", "job": "Deputy director + analyst", "lane": "Model and efficiency stats. Takes every Saints game.", "team": "Ravens", "mood": "Sharp. Rebuilding her power ratings from Week 13.", "arc": "Building a weekly power-rating model (target: ready by Week 15). Started mentoring Theo on usage data."},
-    "earl": {"name": "Earl \"Big Smoke\" Washington", "job": "Analyst", "lane": "Injuries and weather. The injury report is 'the gospel'.", "team": "Steelers (recused on Steelers sides)", "mood": "Steady. Praying for Rudolph's ankles.", "arc": "Brings the final injury board every Saturday night Sydney."},
-    "brett": {"name": "Brett Calloway", "job": "Analyst", "lane": "Market and contrarian value (pre-game only). Runs the pre-mortem.", "team": "Falcons (recused on Falcons games)", "mood": "Smug. His Jaguars pitch made the card.", "arc": "Conceded a point to Rémy (Lions missing Campbell). Priya logged it."},
-    "theo": {"name": "Theo Okonkwo", "job": "Analyst", "lane": "Player props, usage, snap shares", "team": "Jaguars (recused on Jaguars sides)", "mood": "Hyped. One prop approved with a threshold, one sent back.", "arc": "Learning correlation and price discipline. Priya invited him to learn her usage work."}
+ "room": "nfl",
+ "updated": "2026-12-05",
+ "sessions": 1,
+ "crew": {
+  "remy": {
+   "name": "Rémy \"Boudin\" Thibodeaux",
+   "job": "Director",
+   "lane": "Trenches: OL/DL matchups, totals, rushing",
+   "team": "Saints (recused on Saints sides)",
+   "mood": "Fired up. Hurting about the Saints at 3-8.",
+   "arc": "Learning to trust Priya's numbers. Conceded one point to her on day one."
   },
-  "relationships": [
-    {"a": "remy", "b": "priya", "score": 0, "note": "Eye test vs data. Agreed on the Saints' fourth downs. Argued the Lions' 4th-and-4."},
-    {"a": "remy", "b": "earl", "score": 4, "note": "Instant friends. Same game from opposite sides of the ball."},
-    {"a": "remy", "b": "brett", "score": -2, "note": "The 28-3 mug on Rémy's desk. Saints vs Falcons forever. Rémy took his beer money anyway."},
-    {"a": "remy", "b": "theo", "score": 1, "note": "Fond of the kid. Makes him log the real line."},
-    {"a": "priya", "b": "earl", "score": 0, "note": "Polite. Earl's injury read backed her under."},
-    {"a": "priya", "b": "brett", "score": 2, "note": "Mutual respect for numbers. 'Being early isn't being right.' She logged his concession."},
-    {"a": "priya", "b": "theo", "score": 2, "note": "She invited him to learn her usage work after hours. First time she's let anyone in."},
-    {"a": "earl", "b": "brett", "score": 0, "note": "Neutral. Earl's wind check is a condition on Brett's pick."},
-    {"a": "earl", "b": "theo", "score": -1, "note": "'Phone away, young man.' Theo said one smart thing (short-week QB yards) and Earl noticed."},
-    {"a": "brett", "b": "theo", "score": 1, "note": "Brett roasts Theo's props pricing. Both like the Jaguars this week."}
-  ],
-  "running_jokes": [
-    "Brett's 28-3 mug keeps ending up on Rémy's desk",
-    "Rémy brings two jars of Tabasco, a main and a backup",
-    "Priya's 'bad takes' Google Doc: first entry is Brett conceding to Rémy",
-    "Earl: 'It's Friday where it counts.' (He ignores Sydney time.)",
-    "Theo films everything. Tash: 'Theo, baby, phone down.'",
-    "Theo says 'I'm not saying anything' and then says something"
-  ],
-  "house_rules": [
-    "Nobody bets a side involving their own team: Priya takes Saints games, Earl sits out Steelers sides, Theo sits out Jaguars sides, Brett sits out Falcons games",
-    "Every approved pick needs a line-of-scrimmage reason (Rémy)",
-    "No pick goes final before the final injury report (Earl)",
-    "Brett runs a pre-mortem on every pitch",
-    "No two picks on the card can work against each other (correlation check)",
-    "Weekly cap: 5 units. Units are paper units, 1u = 1% of money you can afford to lose. No chasing"
-  ],
-  "lessons": [
-    {"week": 13, "from": "KC 17-10 LAR (TNF)", "lesson": "Short-week prime time: lean unders, fade QB passing-yard overs when the run game works (Stafford 126 yds)."},
-    {"week": 12, "from": "CHI 39-35 DET (Thanksgiving)", "lesson": "Gibbs' price will be inflated after 205 yds on national TV. Watch Loveland (knee) and Caleb (midsection)."},
-    {"week": 12, "from": "CIN 19-9 NO", "lesson": "Saints D: 5 straight games at 22 or fewer points allowed. Saints O: 0/4 on 4th down, 1/4 red zone. Lean unders, not Saints sides."}
-  ],
-  "record": {"wins": 0, "losses": 0, "pushes": 0, "units": 0.0, "pending": [
-    {"id": "w13-1", "pick": "GB@NO UNDER 44.5", "stake": 1.0, "by": "priya"},
-    {"id": "w13-2", "pick": "JAX +3.5 @ CHI", "stake": 1.0, "by": "brett"},
-    {"id": "w13-3", "pick": "Gibbs over rush yds (only at 89.5 or lower)", "stake": 0.5, "by": "theo"},
-    {"id": "w13-4", "pick": "PIT +3 vs HOU (HOLD)", "stake": 0, "by": "earl/brett/remy"}
-  ]},
-  "comp": {
-    "standings": {"remy": 0, "priya": 0, "earl": 0, "brett": 0, "theo": 0},
-    "week13": {
-      "remy":  {"CIN@CLE":"CIN","DET@ATL":"DET","GB@NO":"NO","JAX@CHI":"JAX","LAC@TB":"TB","SF@NYG":"SF","WAS@TEN":"WAS","MIA@DEN":"DEN","PHI@ARI":"PHI","BUF@NE":"BUF","CAR@MIN":"MIN","HOU@PIT":"PIT","DAL@SEA":"SEA"},
-      "priya": {"CIN@CLE":"CIN","DET@ATL":"DET","GB@NO":"GB","JAX@CHI":"CHI","LAC@TB":"TB","SF@NYG":"SF","WAS@TEN":"WAS","MIA@DEN":"DEN","PHI@ARI":"PHI","BUF@NE":"BUF","CAR@MIN":"MIN","HOU@PIT":"HOU","DAL@SEA":"SEA"},
-      "earl":  {"CIN@CLE":"CIN","DET@ATL":"DET","GB@NO":"GB","JAX@CHI":"CHI","LAC@TB":"TB","SF@NYG":"SF","WAS@TEN":"WAS","MIA@DEN":"DEN","PHI@ARI":"PHI","BUF@NE":"BUF","CAR@MIN":"MIN","HOU@PIT":"PIT","DAL@SEA":"SEA"},
-      "brett": {"CIN@CLE":"CLE","DET@ATL":"ATL","GB@NO":"GB","JAX@CHI":"JAX","LAC@TB":"TB","SF@NYG":"NYG","WAS@TEN":"WAS","MIA@DEN":"DEN","PHI@ARI":"PHI","BUF@NE":"NE","CAR@MIN":"MIN","HOU@PIT":"PIT","DAL@SEA":"SEA"},
-      "theo":  {"CIN@CLE":"CIN","DET@ATL":"DET","GB@NO":"GB","JAX@CHI":"JAX","LAC@TB":"TB","SF@NYG":"SF","WAS@TEN":"WAS","MIA@DEN":"DEN","PHI@ARI":"PHI","BUF@NE":"BUF","CAR@MIN":"MIN","HOU@PIT":"HOU","DAL@SEA":"SEA"}
-    }
+  "priya": {
+   "name": "Priya Venkataraman",
+   "job": "Deputy director + analyst",
+   "lane": "Model and efficiency stats. Takes every Saints game.",
+   "team": "Ravens",
+   "mood": "Sharp. Rebuilding her power ratings from Week 13.",
+   "arc": "Building a weekly power-rating model (target: ready by Week 15). Started mentoring Theo on usage data."
   },
-  "watchlist": ["Shough (NO QB) status", "Jacobs and Watson (GB)", "Caleb Williams and Loveland (CHI)", "Chicago Sunday wind", "Anderson Jr., Hunter, Al-Shaair (HOU)", "Gibbs' actual rushing line", "Priya's power ratings v1 by Week 15"]
+  "earl": {
+   "name": "Earl \"Big Smoke\" Washington",
+   "job": "Analyst",
+   "lane": "Injuries and weather. The injury report is 'the gospel'.",
+   "team": "Steelers (recused on Steelers sides)",
+   "mood": "Steady. Praying for Rudolph's ankles.",
+   "arc": "Brings the final injury board every Saturday night Sydney."
+  },
+  "brett": {
+   "name": "Brett Calloway",
+   "job": "Analyst",
+   "lane": "Market and contrarian value (pre-game only). Runs the pre-mortem.",
+   "team": "Falcons (recused on Falcons games)",
+   "mood": "Smug. His Jaguars pitch made the card.",
+   "arc": "Conceded a point to Rémy (Lions missing Campbell). Priya logged it."
+  },
+  "theo": {
+   "name": "Theo Okonkwo",
+   "job": "Analyst",
+   "lane": "Player props, usage, snap shares",
+   "team": "Jaguars (recused on Jaguars sides)",
+   "mood": "Relieved and fired up. Cap told him he's chill and to check the injury reports and get amongst it.",
+   "arc": "Learning correlation and price discipline. Priya invited him to learn her usage work. Cap's sticky note is taped to his monitor."
+  }
+ },
+ "relationships": [
+  {
+   "a": "remy",
+   "b": "priya",
+   "score": 0,
+   "note": "Eye test vs data. Agreed on the Saints' fourth downs. Argued the Lions' 4th-and-4."
+  },
+  {
+   "a": "remy",
+   "b": "earl",
+   "score": 4,
+   "note": "Instant friends. Same game from opposite sides of the ball."
+  },
+  {
+   "a": "remy",
+   "b": "brett",
+   "score": -2,
+   "note": "The 28-3 mug on Rémy's desk. Saints vs Falcons forever. Rémy took his beer money anyway."
+  },
+  {
+   "a": "remy",
+   "b": "theo",
+   "score": 1,
+   "note": "Fond of the kid. Makes him log the real line."
+  },
+  {
+   "a": "priya",
+   "b": "earl",
+   "score": 0,
+   "note": "Polite. Earl's injury read backed her under."
+  },
+  {
+   "a": "priya",
+   "b": "brett",
+   "score": 2,
+   "note": "Mutual respect for numbers. 'Being early isn't being right.' She logged his concession."
+  },
+  {
+   "a": "priya",
+   "b": "theo",
+   "score": 2,
+   "note": "She invited him to learn her usage work after hours. First time she's let anyone in."
+  },
+  {
+   "a": "earl",
+   "b": "brett",
+   "score": 0,
+   "note": "Neutral. Earl's wind check is a condition on Brett's pick."
+  },
+  {
+   "a": "earl",
+   "b": "theo",
+   "score": -1,
+   "note": "'Phone away, young man.' Theo said one smart thing (short-week QB yards) and Earl noticed."
+  },
+  {
+   "a": "brett",
+   "b": "theo",
+   "score": 1,
+   "note": "Brett roasts Theo's props pricing. Both like the Jaguars this week."
+  }
+ ],
+ "running_jokes": [
+  "Brett's 28-3 mug keeps ending up on Rémy's desk",
+  "Rémy brings two jars of Tabasco, a main and a backup",
+  "Priya's 'bad takes' Google Doc: first entry is Brett conceding to Rémy",
+  "Earl: 'It's Friday where it counts.' (He ignores Sydney time.)",
+  "Theo films everything. Tash: 'Theo, baby, phone down.'",
+  "Theo says 'I'm not saying anything' and then says something"
+ ],
+ "house_rules": [
+  "Nobody bets a side involving their own team: Priya takes Saints games, Earl sits out Steelers sides, Theo sits out Jaguars sides, Brett sits out Falcons games",
+  "Every approved pick needs a line-of-scrimmage reason (Rémy)",
+  "No pick goes final before the final injury report (Earl)",
+  "Brett runs a pre-mortem on every pitch",
+  "No two picks on the card can work against each other (correlation check)",
+  "Weekly cap: 5 units. Units are paper units, 1u = 1% of money you can afford to lose. No chasing"
+ ],
+ "lessons": [
+  {
+   "week": 13,
+   "from": "KC 17-10 LAR (TNF)",
+   "lesson": "Short-week prime time: lean unders, fade QB passing-yard overs when the run game works (Stafford 126 yds)."
+  },
+  {
+   "week": 12,
+   "from": "CHI 39-35 DET (Thanksgiving)",
+   "lesson": "Gibbs' price will be inflated after 205 yds on national TV. Watch Loveland (knee) and Caleb (midsection)."
+  },
+  {
+   "week": 12,
+   "from": "CIN 19-9 NO",
+   "lesson": "Saints D: 5 straight games at 22 or fewer points allowed. Saints O: 0/4 on 4th down, 1/4 red zone. Lean unders, not Saints sides."
+  }
+ ],
+ "record": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "units": 0.0,
+  "pending": [
+   {
+    "id": "w13-1",
+    "pick": "GB@NO UNDER 44.5",
+    "stake": 1.0,
+    "by": "priya"
+   },
+   {
+    "id": "w13-2",
+    "pick": "JAX +3.5 @ CHI",
+    "stake": 1.0,
+    "by": "brett"
+   },
+   {
+    "id": "w13-3",
+    "pick": "Gibbs over rush yds (only at 89.5 or lower)",
+    "stake": 0.5,
+    "by": "theo"
+   },
+   {
+    "id": "w13-4",
+    "pick": "PIT +3 vs HOU (HOLD)",
+    "stake": 0,
+    "by": "earl/brett/remy"
+   }
+  ]
+ },
+ "comp": {
+  "standings": {
+   "remy": 0,
+   "priya": 0,
+   "earl": 0,
+   "brett": 0,
+   "theo": 0
+  },
+  "week13": {
+   "remy": {
+    "CIN@CLE": "CIN",
+    "DET@ATL": "DET",
+    "GB@NO": "NO",
+    "JAX@CHI": "JAX",
+    "LAC@TB": "TB",
+    "SF@NYG": "SF",
+    "WAS@TEN": "WAS",
+    "MIA@DEN": "DEN",
+    "PHI@ARI": "PHI",
+    "BUF@NE": "BUF",
+    "CAR@MIN": "MIN",
+    "HOU@PIT": "PIT",
+    "DAL@SEA": "SEA"
+   },
+   "priya": {
+    "CIN@CLE": "CIN",
+    "DET@ATL": "DET",
+    "GB@NO": "GB",
+    "JAX@CHI": "CHI",
+    "LAC@TB": "TB",
+    "SF@NYG": "SF",
+    "WAS@TEN": "WAS",
+    "MIA@DEN": "DEN",
+    "PHI@ARI": "PHI",
+    "BUF@NE": "BUF",
+    "CAR@MIN": "MIN",
+    "HOU@PIT": "HOU",
+    "DAL@SEA": "SEA"
+   },
+   "earl": {
+    "CIN@CLE": "CIN",
+    "DET@ATL": "DET",
+    "GB@NO": "GB",
+    "JAX@CHI": "CHI",
+    "LAC@TB": "TB",
+    "SF@NYG": "SF",
+    "WAS@TEN": "WAS",
+    "MIA@DEN": "DEN",
+    "PHI@ARI": "PHI",
+    "BUF@NE": "BUF",
+    "CAR@MIN": "MIN",
+    "HOU@PIT": "PIT",
+    "DAL@SEA": "SEA"
+   },
+   "brett": {
+    "CIN@CLE": "CLE",
+    "DET@ATL": "ATL",
+    "GB@NO": "GB",
+    "JAX@CHI": "JAX",
+    "LAC@TB": "TB",
+    "SF@NYG": "NYG",
+    "WAS@TEN": "WAS",
+    "MIA@DEN": "DEN",
+    "PHI@ARI": "PHI",
+    "BUF@NE": "NE",
+    "CAR@MIN": "MIN",
+    "HOU@PIT": "PIT",
+    "DAL@SEA": "SEA"
+   },
+   "theo": {
+    "CIN@CLE": "CIN",
+    "DET@ATL": "DET",
+    "GB@NO": "GB",
+    "JAX@CHI": "JAX",
+    "LAC@TB": "TB",
+    "SF@NYG": "SF",
+    "WAS@TEN": "WAS",
+    "MIA@DEN": "DEN",
+    "PHI@ARI": "PHI",
+    "BUF@NE": "BUF",
+    "CAR@MIN": "MIN",
+    "HOU@PIT": "HOU",
+    "DAL@SEA": "SEA"
+   }
+  }
+ },
+ "watchlist": [
+  "Shough (NO QB) status",
+  "Jacobs and Watson (GB)",
+  "Caleb Williams and Loveland (CHI)",
+  "Chicago Sunday wind",
+  "Anderson Jr., Hunter, Al-Shaair (HOU)",
+  "Gibbs' actual rushing line",
+  "Priya's power ratings v1 by Week 15"
+ ]
 }
