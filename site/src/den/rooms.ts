@@ -267,14 +267,6 @@ const SOCCER_STAFF: Staff[] = [
   { id: "samira", name: "Samira", role: "analyst", title: "Analyst · Referees", bio: "Samira Benali. The Gooner from Saint-Denis who knows every referee's card rate by heart. The one Arsenal fan in the room.", sprite: "/assets/sprites/soccer/samira.png", seat: "analyst-d", pose: "sit" },
 ];
 
-const SOCCER_STAFF: Staff[] = [
-  { id: "luis", name: "Luis", role: "director", title: "Director", bio: "Luis Etxeberria. Basque scout from Bilbao who reads tactics like a chess game. Grey beard, red scarf, dry wit.", sprite: "/assets/sprites/soccer/luis.png", seat: "huddle", pose: "front" },
-  { id: "jiwoo", name: "Ji-woo", role: "analyst", title: "Analyst · Deputy director", bio: "Dr Park Ji-woo. Bundesliga data scientist from Suwon: pressing maps and xG. Runs the room when Luis is out.", sprite: "/assets/sprites/soccer/jiwoo.png", seat: "analyst-a", pose: "sit" },
-  { id: "kenny", name: "Kenny", role: "analyst", title: "Analyst · Asian handicaps", bio: "Kenny Wong. Hong Kong Asian handicap trader from Kowloon. Quarter-goal lines are his native language.", sprite: "/assets/sprites/soccer/kenny.png", seat: "analyst-b", pose: "sit" },
-  { id: "callum", name: "Callum", role: "analyst", title: "Analyst · Set pieces", bio: "Callum Reid. Glasgow set-piece analyst from Govan: corners, free kicks and long throws. Celtic green.", sprite: "/assets/sprites/soccer/callum.png", seat: "analyst-c", pose: "sit" },
-  { id: "samira", name: "Samira", role: "analyst", title: "Analyst · Referees", bio: "Samira Benali. The Gooner from Saint-Denis who knows every referee's card rate by heart. The one Arsenal fan in the room.", sprite: "/assets/sprites/soccer/samira.png", seat: "analyst-d", pose: "sit" },
-];
-
 const CRICKET_STAFF: Staff[] = [
   { id: "marlon", name: "Marlon", role: "director", title: "Director", bio: "Marlon Clarke. Bajan ex-curator from Bridgetown who reads the pitch before the toss.", sprite: "/assets/sprites/cricket/marlon.png", seat: "huddle", pose: "front" },
   { id: "rahul", name: "Rahul", role: "analyst", title: "Analyst · Deputy director", bio: "Rahul Menon. Ex Ranji player from Kochi who ran an IPL analysis team. Royals pink. Runs the room when Marlon is out.", sprite: "/assets/sprites/cricket/rahul.png", seat: "analyst-a", pose: "sit" },
@@ -361,10 +353,6 @@ for (const r of ROOMS) {
   if (r.id === "ufc") {
     r.staff = UFC_STAFF;
     r.sheet = "/assets/team-ufc.png";
-  }
-  if (r.id === "soccer") {
-    r.staff = SOCCER_STAFF;
-    r.sheet = "/assets/team-soccer.png";
   }
   if (r.id === "soccer") {
     r.staff = SOCCER_STAFF;
