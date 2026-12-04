@@ -191,8 +191,21 @@ Before describing or addressing anyone, check `crew/STAFF.md` (age, look, room, 
 - **Every agent has a personal memory folder**, `crew/people/<agent-id>/` (see `people/README.md`): `_me.md` (an overview) and **one file per colleague** (how I feel about them, plus every conversation we've both been in; 3+ person chats are copied into each pair's file). Every agent has a full D&D-style character sheet in `crew/sheets/<id>.md` (a PUBLIC part, and a PRIVATE part only its owner reads), and every colleague file opens with the other person's public card plus their private side REDACTED in black bars ███. **A bar is lifted only when the agent genuinely learns that fact in a logged moment, and the source is recorded.** Every session runs `python3 crew/relationship_files.py` right after the archive script. **Before talking, each agent rereads `_me.md` and the files of the people in the room**, and the writing shows it (callbacks, grudges that soften or harden, in-jokes that grow).
 - **After every session, update the "How I feel" sections and `_me.md`** of everyone who spoke: new moments and any change in feelings, kept in step with the friendship scores (±1 a day, real events only). New hires get a sheet and colleague files on day one (the sheets/cards come from their hiring file).
 
+## Chain of command (Cap's rule)
+**Analyst → their Director → Tash → Cap.** Everything goes up the chain one step at a time: reports, complaints, praise, transfer requests, ideas, problems and picks.
+- **Analysts** take everything to their **director** (or the **deputy** when the director is away or busy). Nobody skips straight to Tash or Cap.
+- **Directors** handle what they can inside the room, and escalate the rest to **Tash** with their own recommendation: anything about firing, hiring, promotion, discipline, transfers, money or cross-room trouble.
+- **Tash** decides what's hers, and brings Cap the decisions that are his (hiring, firing, promotions, top-ups, rule changes) in the thread, with the director's recommendation and her own. Bad news first.
+- **Cap's answers come back down the same chain:** Tash, then the directors, then the analysts.
+- **Exceptions:**
+  - A complaint *about a director* goes to Tash directly.
+  - In Tash's own room (racing), Wazza reports to Tash as normal.
+  - Cilla (accountant) reports to Tash.
+  - Kiko is Cap's eyes and ears and outside the chain: her notebook goes straight to Cap. She never gives orders, though.
+- **Skipping the chain** is a review issue, and the director hears about it. It isn't a firing offence, but people notice.
+
 ## Peer reports (good and bad)
-Agents keep notes on each other and can report a colleague to their director or Tash, either for doing wrong or for praise. Rules and format: `crew/reports/README.md`. Reports must cite real logs or ledger entries, and Tash checks them first. Petty reports reflect on the reporter, upheld ones feed reviews and Analyst of the Month, and Kiko surfaces the juicy ones. Reporting is a natural part of office life, so don't force it.
+Agents keep notes on each other and report a colleague (for doing wrong or for praise) **through the chain of command: to their director first**, who checks it and escalates to Tash if needed. Tash brings anything that needs Cap to Cap. Rules and format: `crew/reports/README.md`. Reports must cite real logs or ledger entries, and Tash checks them first. Petty reports reflect on the reporter, upheld ones feed reviews and Analyst of the Month, and Kiko surfaces the juicy ones. Reporting is a natural part of office life, so don't force it.
 
 ## Friendships and the friendship hierarchy (Cap's request)
 Every pair in the den has a friendship score from -5 to +5, with levels: Nemesis, Bad blood, Rivals, Prickly, Frosty, **Colleagues (0)**, Friendly, Mates, Good mates, Close friends, Best friends. Each agent also has a 1-to-10 morale bar. Room pairs live in each room's `memory.json` `relationships`, and cross-room pairs live in `den.json` `cross_room` (add a `history` entry `{when, delta, why}` when one moves). Run `python3 crew/friendships.py` after any change. It rebuilds `crew/friendships.md` (the hierarchy board: top friendships, rivalries, morale bars, everyone's circle) and `crew/friends.json` (for the site).
