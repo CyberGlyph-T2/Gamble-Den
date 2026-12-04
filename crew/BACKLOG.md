@@ -14,7 +14,8 @@ Every MAIN run (8am, 1pm, 7pm, 11pm) picks the top unticked item it can finish i
 - [ ] Calibration on SETTLED legs: after 20, compare est_hit vs actual in ledger.py's Brier table
 - [x] slate_check: teammate check on shared dates (move together / compete / independent). First finding: Jerome+Coward compete (7/16 vs 51%) (5 Dec)
 - [x] NHL: nhl/leaders.py + players.json (top 50) + prop-map.md (anytime goal, 1+/2+ pts, 3+ SOG) (5 Dec)
-- [ ] Cricket / soccer / UFC / racing: seed players.json (or runners/fighters) on first sessions
+- [x] Soccer: soccer/leaders.py + EPL scorer map (5 Dec)
+- [ ] Cricket / UFC / racing: seed players.json (or runners/fighters) on first sessions
 
 ## People and culture
 - [x] Grace onboarded (sheet, people files, complaint log) (5 Dec)
