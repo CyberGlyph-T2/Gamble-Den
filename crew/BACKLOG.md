@@ -17,9 +17,8 @@ Every MAIN run (8am, 1pm, 7pm, 11pm) picks the top unticked item it can finish i
 ## People and culture
 - [x] Grace onboarded (sheet, people files, complaint log) (5 Dec)
 - [x] life.py: 14-day calendar, rituals, mood board, friendship watch (5 Dec)
-- [ ] Quiz Night results table (crew/comps/quiz.json) + pink trophy holder on the corkboard
-- [ ] FIFA/2K ladder table (crew/comps/ladder.json)
-- [ ] Analyst of the Month scoring script from the ledger + peer reports (Dec 31 first award)
+- [x] comps/community.py: Quiz Night (fair mixed-room draw, results, pink trophy) + FIFA/2K Elo ladder (5 Dec)
+- [x] ledger/aotm.py Analyst of the Month scorer (accuracy/discipline/research/teamwork) (5 Dec)
 - [ ] _me.md files for every agent (only NBA + Cilla have them)
 
 ## Site (coordinate with the site thread before touching it)
