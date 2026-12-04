@@ -13,13 +13,20 @@
    "a": "nfl.earl",
    "b": "nba.aaliyah",
    "score": 2,
-   "note": "Knee rehab and injury reads at 3am. Instant respect."
+   "note": "Knee rehab and injury reads at 3am. Instant respect. 'Y'all are both right' at the draft."
   },
   {
    "a": "nfl.earl",
    "b": "nba.danny",
    "score": 1,
-   "note": "Night-shift partners. Danny set up Earl's news alerts."
+   "note": "Night-shift partners. Argued properly over Caleb Williams' questionable tag at the draft, then shook on it. Danny owes a coffee if Caleb sits.",
+   "history": [
+    {
+     "when": "2026-12-05",
+     "delta": 0,
+     "why": "Draft argument, settled with a handshake: tested, held"
+    }
+   ]
   },
   {
    "a": "nfl.theo",
@@ -128,6 +135,83 @@
    "b": "nfl.theo",
    "score": 0,
    "note": "Not met yet. The only two Arsenal fans in the building. Theo wants a transfer to her room."
+  },
+  {
+   "a": "nfl.theo",
+   "b": "nba.danny",
+   "score": 1,
+   "note": "Draft-night trade partners (T1). Theo: 'thank you for your service'.",
+   "history": [
+    {
+     "when": "2026-12-05",
+     "delta": 1,
+     "why": "Clean pick trade"
+    }
+   ]
+  },
+  {
+   "a": "lobby.kiko",
+   "b": "ufc.tank",
+   "score": 2,
+   "note": "The T2 trade, then she took Tank Dell with Tank's own pick. He laughed. Gold star.",
+   "history": [
+    {
+     "when": "2026-12-05",
+     "delta": 2,
+     "why": "Trade plus a shared joke"
+    }
+   ]
+  },
+  {
+   "a": "lobby.kiko",
+   "b": "nfl.brett",
+   "score": -1,
+   "note": "Brett called her trade with Tank a 'smell' and asked for a veto. Ice Queen sticker issued. She'll remember at the bar.",
+   "history": [
+    {
+     "when": "2026-12-05",
+     "delta": -1,
+     "why": "Veto call on her trade"
+    }
+   ]
+  },
+  {
+   "a": "ufc.tank",
+   "b": "nfl.brett",
+   "score": -1,
+   "note": "'Worst pick since the 2017 Super Bowl.' 'Which you'd know about.' Brett muted himself for two picks.",
+   "history": [
+    {
+     "when": "2026-12-05",
+     "delta": -1,
+     "why": "Draft-chat jab and comeback"
+    }
+   ]
+  },
+  {
+   "a": "mlb.cody",
+   "b": "nfl.theo",
+   "score": 0,
+   "note": "Theo sniped rookie QB Mendoza that Cody had circled. 'Should've traded up, Bananas.' Salty, not sour.",
+   "history": [
+    {
+     "when": "2026-12-05",
+     "delta": 0,
+     "why": "Draft snipe"
+    }
+   ]
+  },
+  {
+   "a": "boardroom.cilla",
+   "b": "nfl.priya",
+   "score": 0,
+   "note": "Not met yet. Her ledger feeds Priya's scoreboard. Two people who love a clean number."
+  },
+  {
+   "a": "boardroom.cilla",
+   "b": "ufc.tank",
+   "score": 0,
+   "note": "Not met yet. Ledger vs vibes. Destined to clash."
   }
  ],
  "corkboard": [
@@ -506,6 +590,13 @@
    "age": 29,
    "retires_in": 2064,
    "note": "Moroccan msemen and mint tea, and an Arsenal cake (Theo crashes it)"
+  },
+  {
+   "who": "boardroom.cilla",
+   "date": "02-16",
+   "note": "Den accountant. A spreadsheet-shaped cake, and she'll check the bill",
+   "age": 47,
+   "retires_in": 2046
   }
  ],
  "birthday_rules": [
@@ -619,8 +710,8 @@
   "now": {
    "nfl.remy": 8,
    "nfl.priya": 8,
-   "nfl.earl": 7,
-   "nfl.brett": 8,
+   "nfl.earl": 8,
+   "nfl.brett": 7,
    "nfl.theo": 9,
    "nba.zara": 8,
    "nba.gunnar": 7,
@@ -658,7 +749,7 @@
    "racing.lenny": 8,
    "racing.aiko": 8,
    "ufc.ray": 9,
-   "ufc.tank": 9,
+   "ufc.tank": 10,
    "ufc.tav": 9,
    "ufc.carla": 9,
    "ufc.hannah": 9,
@@ -666,7 +757,9 @@
    "soccer.jiwoo": 8,
    "soccer.kenny": 8,
    "soccer.callum": 8,
-   "soccer.samira": 8
+   "soccer.samira": 8,
+   "lobby.kiko": 9,
+   "boardroom.cilla": 8
   }
  },
  "transfers": {
@@ -691,5 +784,40 @@
   "mlb.dale 2033",
   "nfl.earl 2035",
   "ufc.tank retires 22 Aug 2035"
- ]
+ ],
+ "friendship": {
+  "scale": "Every pair has a score from -5 to +5. 0 = colleagues who haven't clicked yet. It only moves when something real happens in a session log.",
+  "levels": {
+   "5": "Best friends",
+   "4": "Close friends",
+   "3": "Good mates",
+   "2": "Mates",
+   "1": "Friendly",
+   "0": "Colleagues",
+   "-1": "Frosty",
+   "-2": "Prickly",
+   "-3": "Rivals",
+   "-4": "Bad blood",
+   "-5": "Nemesis"
+  },
+  "bar": "10 blocks. Filled = score + 5 (so 0 is half full)",
+  "moves_up": [
+   "shared wins and good calls together",
+   "backing someone in a debate and being right",
+   "helping on a night shift, covering a break",
+   "mentoring sessions",
+   "parties, birthdays, comps, a clean trade",
+   "settling an argument well (apologies, handshakes)"
+  ],
+  "moves_down": [
+   "an argument that stays unsettled",
+   "being proven wrong after mocking someone",
+   "calling someone out publicly",
+   "a sour trade or veto call",
+   "fan rivalry jabs that land too hard"
+  ],
+  "pace": "At most +/-1 per pair per day, unless something big happens (a birthday speech, a huge win, a real falling-out): then up to +/-2. Never more than 1 level from a single joke.",
+  "natural": "Never force friendships or feuds (Cap's rule). A good argument can leave a pair where they were, or even closer.",
+  "board": "crew/friendships.md (built by crew/friendships.py). Site data: crew/friends.json"
+ }
 }

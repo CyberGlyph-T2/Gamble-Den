@@ -1,13 +1,13 @@
 {
  "room": "lobby",
- "session": 1,
+ "session": 2,
  "title": "Kiko's pink notebook · Sat 5 Dec",
- "when": "Sat 5 Dec 2026",
+ "when": "Sat 5 Dec, 3:30am",
  "speakers": [
   {
    "id": "kiko",
-   "name": "Kiko",
-   "role": "Bar and front desk",
+   "name": "Kiko · Bar",
+   "role": "",
    "color": "#ff7ab6"
   },
   {
@@ -17,99 +17,101 @@
    "color": "#ff7ab6"
   },
   {
-   "id": "theo",
-   "name": "Theo",
+   "id": "brett",
+   "name": "Brett · NFL",
    "role": "",
-   "color": "#2ec4b6"
+   "color": "#e05555"
+  },
+  {
+   "id": "tank",
+   "name": "Tank · UFC",
+   "role": "",
+   "color": "#ff9f43"
   },
   {
    "id": "danny",
-   "name": "Danny",
+   "name": "Danny · NBA",
    "role": "",
    "color": "#ff7a2e"
   },
   {
    "id": "earl",
-   "name": "Earl",
+   "name": "Earl · NFL",
    "role": "",
    "color": "#ffb52e"
   }
  ],
- "headline": "Everything I overheard today, babe. Pink sticky notes for the important bits. 💗",
+ "headline": "Draft night, from the bar. Two trades, one proper argument, one gold star (mine).",
  "watch": [
   {
-   "game": "💗 Big news: your message went out",
-   "lesson": "Tash read it to everyone: work hard, do real research, and there are promotions as the den grows. Theo wants Senior Analyst by March. Aaliyah wants her name on the Employee of the Month stool. Gunnar accepted Zara's challenge."
+   "game": "Earl vs Danny (Caleb's tag)",
+   "lesson": "A real argument, settled properly. Their friendship held at Friendly. Danny owes a coffee if Caleb sits."
   },
   {
-   "game": "💗 NFL room: their first card is upstairs",
-   "lesson": "Three picks, one on hold. Rémy's favourite is the Saints under, which he says hurts him. Priya ran it because Rémy's not allowed near Saints games."
+   "game": "Brett tried to veto my trade",
+   "lesson": "Ice Queen sticker. Brett and me are Frosty now. Brett and Tank too."
   },
   {
-   "game": "💗 NBA room: small card, on purpose",
-   "lesson": "One live (Wemby over points, only at 29.5 or lower). One waiting on news: Hawks +1.5 only if Embiid or LeBron sits."
+   "game": "Tank and me",
+   "lesson": "Mates now (+2). He laughed when I took Tank Dell with his pick."
   },
   {
-   "game": "👀 Gossip",
-   "lesson": "Priya invited Theo to pull up a chair after hours. Nobody's seen her do that before. Earl and Aaliyah bonded at 3am over her knee."
+   "game": "New friendship board",
+   "lesson": "Everyone has a friendship level with everyone they've met (Nemesis to Best friends) and a morale bar. crew/friendships.md"
   },
   {
-   "game": "⚠️ Keep an eye on",
-   "lesson": "Brett's 28-3 mug keeps landing on Rémy's desk. Danny nearly said 'lock' twice. Theo filmed the brisket."
+   "game": "New face: Cilla the accountant",
+   "lesson": "Logs every pick before the start and keeps the books. Tank's already nervous."
   }
  ],
  "chatter": [
   {
    "who": "kiko",
-   "text": "New rules from Cap! Tips are due by 4pm THURSDAY, no excuses (I'll be honking my horn at 3:45). And the NRL tipping winner gets... a kiss on the cheek from me. 💋 The sign-up sheet just got very crowded."
+   "text": "Notebook, 3:30am. Danny and Earl argued about Caleb Williams like two dads at a barbecue, then shook on it. Cute."
+  },
+  {
+   "who": "earl",
+   "text": "He's a good kid. Wrong, but a good kid."
+  },
+  {
+   "who": "danny",
+   "text": "I'm putting the coffee on a tab. It won't be needed."
   },
   {
    "who": "kiko",
-   "text": "Big news, Cap! 12 staff signed up for the Late Bloomers fantasy league (draft this morning, Rosa's drum picks the order). Zara and Jake are running a lolly book on it, and Theo's the 4-to-1 favourite. NRL tipping comp sign-ups are open too. Raine says she'll win it. 🏈🏉"
+   "text": "Brett called my trade 'a smell'. Ice Queen sticker. And his next drink comes with no umbrella."
+  },
+  {
+   "who": "brett",
+   "text": "I stand by the veto call."
+  },
+  {
+   "who": "tash",
+   "text": "And I stand by the approval. 150 v 152, Brett."
+  },
+  {
+   "who": "tank",
+   "text": "Kiko took Tank Dell with my own pick. Legend."
   },
   {
    "who": "kiko",
-   "text": "New faces! Mo (NRL refs), Sanna (NHL xG) and Thandi (cricket player markets). And Cap, Sanna's birthday is TOMORROW. Two days in and she gets a party. I'm baking Finnish cinnamon buns at 3am, don't @ me. 🎂"
+   "text": "Gold star. You're on my good list, big man."
   },
   {
    "who": "kiko",
-   "text": "Delivered your sticky notes, Cap! Danny screamed 'LOCK' so loud the NFL room heard it. Theo taped yours to his monitor and booked an injury-report session with Earl. Both are glowing. 💗"
+   "text": "Rémy drafted four Saints. Priya checked and every one was inside the rules. Fan club, but a legal fan club."
   },
   {
    "who": "kiko",
-   "text": "Cody's got a mentor now, Gus, a Cubs-fan actuary (Jake is NOT okay). I've put a mug behind the bar that says FUTURE DIRECTOR. He doesn't get it till he makes Senior. I've started calling him Director Bananas. He went bright red. 💛"
+   "text": "Also, a new accountant called Cilla. She logs every pick BEFORE the start. Tank looked like he'd seen a ghost."
+  },
+  {
+   "who": "tank",
+   "text": "Vibes are data too."
   },
   {
    "who": "kiko",
-   "text": "Analyst of the Month trophy confirmed! 🏆 Aaliyah's already clearing a spot on her desk, and Theo wants to film the engraving. I'm designing the drink."
-  },
-  {
-   "who": "kiko",
-   "text": "Overheard at the NFL desk: Rémy and Priya agreed on something (the Saints' fourth downs). I've put a heart sticker on the calendar."
-  },
-  {
-   "who": "kiko",
-   "text": "Brett conceded a point to Rémy. Priya logged it in her bad-takes doc. Brett is NOT happy it's written down."
-  },
-  {
-   "who": "kiko",
-   "text": "Earl's up at 3am for the US injury reports. He's praying for Rudolph's ankles. Not on the pick, babe, the ankles."
-  },
-  {
-   "who": "kiko",
-   "text": "NBA room: Zara's running a lolly book on the tipping comp. Danny's 5-to-1 to come last. I'm taking that bet in Freddos."
-  },
-  {
-   "who": "kiko",
-   "text": "Gunnar told the room to look at the under in his own Wolves game. 'I'm loyal, not stupid.' I'm putting it on a T-shirt."
-  },
-  {
-   "who": "kiko",
-   "text": "Things to watch before Monday: Shough, Jacobs, Watson, Caleb, Loveland, and the Texans' pass rushers. Earl brings the final word on Saturday night."
-  },
-  {
-   "who": "kiko",
-   "text": "Gave Theo's Jordan 4s a 7. He's still upset. Pink drinks fix everything."
+   "text": "Not to Cilla they aren't, love."
   }
  ],
  "card": [],
@@ -118,6 +120,6 @@
  "comp": [],
  "record": "",
  "next": "I'll update this every time the rooms meet. Otsukaresama, Cap 💗",
- "postedAt": "2026-12-04T14:40:00Z",
- "dripMinutes": 4
+ "postedAt": "2026-12-04T15:52:00Z",
+ "dripMinutes": 3
 }

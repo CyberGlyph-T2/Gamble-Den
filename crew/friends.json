@@ -1,0 +1,1137 @@
+{
+ "levels": {
+  "5": "Best friends",
+  "4": "Close friends",
+  "3": "Good mates",
+  "2": "Mates",
+  "1": "Friendly",
+  "0": "Colleagues",
+  "-1": "Frosty",
+  "-2": "Prickly",
+  "-3": "Rivals",
+  "-4": "Bad blood",
+  "-5": "Nemesis"
+ },
+ "people": {
+  "boardroom.cilla": {
+   "name": "Cilla",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nfl.priya",
+     "name": "Priya",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Her ledger feeds Priya's scoreboard. Two people who love a clean number."
+    },
+    {
+     "with": "ufc.tank",
+     "name": "Tank",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Ledger vs vibes. Destined to clash."
+    }
+   ]
+  },
+  "cricket.fatima": {
+   "name": "Fatima",
+   "morale": 8,
+   "friends": []
+  },
+  "cricket.immy": {
+   "name": "Immy",
+   "morale": 9,
+   "friends": []
+  },
+  "cricket.marlon": {
+   "name": "Marlon",
+   "morale": 8,
+   "friends": []
+  },
+  "cricket.rahul": {
+   "name": "Rahul",
+   "morale": 8,
+   "friends": []
+  },
+  "cricket.thandi": {
+   "name": "Thandi",
+   "morale": 8,
+   "friends": []
+  },
+  "lobby.kiko": {
+   "name": "Kiko",
+   "morale": 9,
+   "friends": [
+    {
+     "with": "tennis.yuki",
+     "name": "Yuki",
+     "score": 2,
+     "level": "Mates",
+     "note": "Japan talk at the bar. Alcohol-free Koshien Highball at 2am."
+    },
+    {
+     "with": "ufc.tank",
+     "name": "Tank",
+     "score": 2,
+     "level": "Mates",
+     "note": "The T2 trade, then she took Tank Dell with Tank's own pick. He laughed. Gold star."
+    },
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Trainer-ratings rivalry. Theo got a 7."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Brett called her trade with Tank a 'smell' and asked for a veto. Ice Queen sticker issued. She'll remember at the bar."
+    }
+   ]
+  },
+  "mlb.cody": {
+   "name": "Cody",
+   "morale": 10,
+   "friends": [
+    {
+     "with": "mlb.rafi",
+     "name": "Rafi",
+     "score": 2,
+     "level": "Mates",
+     "note": "Rafi lets the boy live."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": 1,
+     "level": "Friendly",
+     "note": "The only two Atlanta fans. One fist bump allowed."
+    },
+    {
+     "with": "mlb.jake",
+     "name": "Jake",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "'Kid, it's 9am.'"
+    },
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Theo sniped rookie QB Mendoza that Cody had circled. 'Should've traded up, Bananas.' Salty, not sour."
+    }
+   ]
+  },
+  "mlb.dale": {
+   "name": "Dale",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Barbecue rivalry pending (KC vs Pittsburgh)."
+    }
+   ]
+  },
+  "mlb.gus": {
+   "name": "Gus",
+   "morale": null,
+   "friends": [
+    {
+     "with": "mlb.jake",
+     "name": "Jake",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Cubs vs White Sox. Chicago civil war."
+    }
+   ]
+  },
+  "mlb.jake": {
+   "name": "Jake",
+   "morale": 7,
+   "friends": [
+    {
+     "with": "mlb.naomi",
+     "name": "Naomi",
+     "score": 1,
+     "level": "Friendly",
+     "note": "He grounded her Skubal hype with the market."
+    },
+    {
+     "with": "mlb.cody",
+     "name": "Cody",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "'Kid, it's 9am.'"
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. New York vs Chicago."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "First Chicago vs New York argument, 14 minutes."
+    },
+    {
+     "with": "mlb.gus",
+     "name": "Gus",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Cubs vs White Sox. Chicago civil war."
+    }
+   ]
+  },
+  "mlb.naomi": {
+   "name": "Naomi",
+   "morale": 10,
+   "friends": [
+    {
+     "with": "mlb.jake",
+     "name": "Jake",
+     "score": 1,
+     "level": "Friendly",
+     "note": "He grounded her Skubal hype with the market."
+    },
+    {
+     "with": "mlb.rafi",
+     "name": "Rafi",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Eye test vs Statcast."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Mets vs Yankees. 'We're going to have problems.'"
+    }
+   ]
+  },
+  "mlb.rafi": {
+   "name": "Rafi",
+   "morale": 7,
+   "friends": [
+    {
+     "with": "mlb.cody",
+     "name": "Cody",
+     "score": 2,
+     "level": "Mates",
+     "note": "Rafi lets the boy live."
+    },
+    {
+     "with": "mlb.naomi",
+     "name": "Naomi",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Eye test vs Statcast."
+    }
+   ]
+  },
+  "nba.aaliyah": {
+   "name": "Aaliyah",
+   "morale": 9,
+   "friends": [
+    {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 2,
+     "level": "Mates",
+     "note": "Knee rehab and injury reads at 3am. Instant respect. 'Y'all are both right' at the draft."
+    },
+    {
+     "with": "nba.zara",
+     "name": "Zara",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Zara sent her on the first break."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Both loud. Both competitive."
+    },
+    {
+     "with": "nba.gunnar",
+     "name": "Gunnar",
+     "score": 1,
+     "level": "Friendly",
+     "note": "He ran her Wemby pitch and approved it."
+    },
+    {
+     "with": "nba.matej",
+     "name": "Matej",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Data vs feel. She's rating his jump shot by Monday."
+    },
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. The props desk crew."
+    }
+   ]
+  },
+  "nba.danny": {
+   "name": "Danny",
+   "morale": 9,
+   "friends": [
+    {
+     "with": "nba.gunnar",
+     "name": "Gunnar",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Danny loved the Minnesota bars."
+    },
+    {
+     "with": "nba.aaliyah",
+     "name": "Aaliyah",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Both loud. Both competitive."
+    },
+    {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Night-shift partners. Argued properly over Caleb Williams' questionable tag at the draft, then shook on it. Danny owes a coffee if Caleb sits."
+    },
+    {
+     "with": "tennis.jasper",
+     "name": "Jasper",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Western Sydney bros. 'Cabramatta and the Bronx are basically the same.'"
+    },
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Draft-night trade partners (T1). Theo: 'thank you for your service'."
+    },
+    {
+     "with": "nba.zara",
+     "name": "Zara",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "'You were gonna say lock.' He's 5-to-1 to finish last in her book."
+    },
+    {
+     "with": "mlb.jake",
+     "name": "Jake",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. New York vs Chicago."
+    },
+    {
+     "with": "mlb.jake",
+     "name": "Jake",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "First Chicago vs New York argument, 14 minutes."
+    },
+    {
+     "with": "nba.matej",
+     "name": "Matej",
+     "score": -1,
+     "level": "Frosty",
+     "note": "East Coast loud vs Slovenian silence."
+    },
+    {
+     "with": "mlb.naomi",
+     "name": "Naomi",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Mets vs Yankees. 'We're going to have problems.'"
+    }
+   ]
+  },
+  "nba.gunnar": {
+   "name": "Gunnar",
+   "morale": 7,
+   "friends": [
+    {
+     "with": "nba.zara",
+     "name": "Zara",
+     "score": 1,
+     "level": "Friendly",
+     "note": "She calls him a homer. He calls himself loyal, not stupid. Mutual respect is forming."
+    },
+    {
+     "with": "nba.matej",
+     "name": "Matej",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Both lineup people. Gunnar's graph paper vs Matej's IDs."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Danny loved the Minnesota bars."
+    },
+    {
+     "with": "nba.aaliyah",
+     "name": "Aaliyah",
+     "score": 1,
+     "level": "Friendly",
+     "note": "He ran her Wemby pitch and approved it."
+    },
+    {
+     "with": "nfl.remy",
+     "name": "Rémy",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Destined: two coaches."
+    }
+   ]
+  },
+  "nba.matej": {
+   "name": "Matej",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nba.zara",
+     "name": "Zara",
+     "score": 2,
+     "level": "Mates",
+     "note": "Data family. Agreed on Spurs -8.5 being no edge."
+    },
+    {
+     "with": "nba.gunnar",
+     "name": "Gunnar",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Both lineup people. Gunnar's graph paper vs Matej's IDs."
+    },
+    {
+     "with": "nba.aaliyah",
+     "name": "Aaliyah",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Data vs feel. She's rating his jump shot by Monday."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": -1,
+     "level": "Frosty",
+     "note": "East Coast loud vs Slovenian silence."
+    }
+   ]
+  },
+  "nba.zara": {
+   "name": "Zara",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nba.matej",
+     "name": "Matej",
+     "score": 2,
+     "level": "Mates",
+     "note": "Data family. Agreed on Spurs -8.5 being no edge."
+    },
+    {
+     "with": "nba.gunnar",
+     "name": "Gunnar",
+     "score": 1,
+     "level": "Friendly",
+     "note": "She calls him a homer. He calls himself loyal, not stupid. Mutual respect is forming."
+    },
+    {
+     "with": "nba.aaliyah",
+     "name": "Aaliyah",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Zara sent her on the first break."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "'You were gonna say lock.' He's 5-to-1 to finish last in her book."
+    },
+    {
+     "with": "nfl.priya",
+     "name": "Priya",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Two ex-pricing people."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Zara thinks Brett 'thinks he invented betting against the public'."
+    }
+   ]
+  },
+  "nfl.brett": {
+   "name": "Brett",
+   "morale": 7,
+   "friends": [
+    {
+     "with": "nfl.priya",
+     "name": "Priya",
+     "score": 2,
+     "level": "Mates",
+     "note": "Mutual respect for numbers. 'Being early isn't being right.' She logged his concession."
+    },
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Brett roasts Theo's props pricing. Both like the Jaguars this week."
+    },
+    {
+     "with": "mlb.cody",
+     "name": "Cody",
+     "score": 1,
+     "level": "Friendly",
+     "note": "The only two Atlanta fans. One fist bump allowed."
+    },
+    {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Neutral. Earl's wind check is a condition on Brett's pick."
+    },
+    {
+     "with": "nba.zara",
+     "name": "Zara",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Zara thinks Brett 'thinks he invented betting against the public'."
+    },
+    {
+     "with": "lobby.kiko",
+     "name": "Kiko",
+     "score": -1,
+     "level": "Frosty",
+     "note": "Brett called her trade with Tank a 'smell' and asked for a veto. Ice Queen sticker issued. She'll remember at the bar."
+    },
+    {
+     "with": "ufc.tank",
+     "name": "Tank",
+     "score": -1,
+     "level": "Frosty",
+     "note": "'Worst pick since the 2017 Super Bowl.' 'Which you'd know about.' Brett muted himself for two picks."
+    },
+    {
+     "with": "nfl.remy",
+     "name": "Rémy",
+     "score": -2,
+     "level": "Prickly",
+     "note": "The 28-3 mug on Rémy's desk. Saints vs Falcons forever. Rémy took his beer money anyway."
+    }
+   ]
+  },
+  "nfl.earl": {
+   "name": "Earl",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nfl.remy",
+     "name": "Rémy",
+     "score": 4,
+     "level": "Close friends",
+     "note": "Instant friends. Same game from opposite sides of the ball."
+    },
+    {
+     "with": "nba.aaliyah",
+     "name": "Aaliyah",
+     "score": 2,
+     "level": "Mates",
+     "note": "Knee rehab and injury reads at 3am. Instant respect. 'Y'all are both right' at the draft."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Night-shift partners. Argued properly over Caleb Williams' questionable tag at the draft, then shook on it. Danny owes a coffee if Caleb sits."
+    },
+    {
+     "with": "nfl.priya",
+     "name": "Priya",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Polite. Earl's injury read backed her under."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Neutral. Earl's wind check is a condition on Brett's pick."
+    },
+    {
+     "with": "tennis.jasper",
+     "name": "Jasper",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Weather nerds."
+    },
+    {
+     "with": "mlb.dale",
+     "name": "Dale",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Barbecue rivalry pending (KC vs Pittsburgh)."
+    },
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": -1,
+     "level": "Frosty",
+     "note": "'Phone away, young man.' Theo said one smart thing (short-week QB yards) and Earl noticed."
+    }
+   ]
+  },
+  "nfl.priya": {
+   "name": "Priya",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": 2,
+     "level": "Mates",
+     "note": "Mutual respect for numbers. 'Being early isn't being right.' She logged his concession."
+    },
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": 2,
+     "level": "Mates",
+     "note": "She invited him to learn her usage work after hours. First time she's let anyone in."
+    },
+    {
+     "with": "nfl.remy",
+     "name": "Rémy",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Eye test vs data. Agreed on the Saints' fourth downs. Argued the Lions' 4th-and-4."
+    },
+    {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Polite. Earl's injury read backed her under."
+    },
+    {
+     "with": "nba.zara",
+     "name": "Zara",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Two ex-pricing people."
+    },
+    {
+     "with": "tennis.kwame",
+     "name": "Kwame",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Data family."
+    },
+    {
+     "with": "boardroom.cilla",
+     "name": "Cilla",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Her ledger feeds Priya's scoreboard. Two people who love a clean number."
+    }
+   ]
+  },
+  "nfl.remy": {
+   "name": "Rémy",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 4,
+     "level": "Close friends",
+     "note": "Instant friends. Same game from opposite sides of the ball."
+    },
+    {
+     "with": "nrl.paddy",
+     "name": "Paddy",
+     "score": 2,
+     "level": "Mates",
+     "note": "Two trench coaches. 'Ruck speed is your line of scrimmage.'"
+    },
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Fond of the kid. Makes him log the real line."
+    },
+    {
+     "with": "nfl.priya",
+     "name": "Priya",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Eye test vs data. Agreed on the Saints' fourth downs. Argued the Lions' 4th-and-4."
+    },
+    {
+     "with": "nba.gunnar",
+     "name": "Gunnar",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Destined: two coaches."
+    },
+    {
+     "with": "tennis.lucia",
+     "name": "Lucía",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Two coaches who cook."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": -2,
+     "level": "Prickly",
+     "note": "The 28-3 mug on Rémy's desk. Saints vs Falcons forever. Rémy took his beer money anyway."
+    }
+   ]
+  },
+  "nfl.theo": {
+   "name": "Theo",
+   "morale": 9,
+   "friends": [
+    {
+     "with": "nfl.priya",
+     "name": "Priya",
+     "score": 2,
+     "level": "Mates",
+     "note": "She invited him to learn her usage work after hours. First time she's let anyone in."
+    },
+    {
+     "with": "nfl.remy",
+     "name": "Rémy",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Fond of the kid. Makes him log the real line."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Brett roasts Theo's props pricing. Both like the Jaguars this week."
+    },
+    {
+     "with": "lobby.kiko",
+     "name": "Kiko",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Trainer-ratings rivalry. Theo got a 7."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Draft-night trade partners (T1). Theo: 'thank you for your service'."
+    },
+    {
+     "with": "nba.aaliyah",
+     "name": "Aaliyah",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. The props desk crew."
+    },
+    {
+     "with": "soccer.samira",
+     "name": "Samira",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. The only two Arsenal fans in the building. Theo wants a transfer to her room."
+    },
+    {
+     "with": "mlb.cody",
+     "name": "Cody",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Theo sniped rookie QB Mendoza that Cody had circled. 'Should've traded up, Bananas.' Salty, not sour."
+    },
+    {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": -1,
+     "level": "Frosty",
+     "note": "'Phone away, young man.' Theo said one smart thing (short-week QB yards) and Earl noticed."
+    }
+   ]
+  },
+  "nhl.darnell": {
+   "name": "Darnell",
+   "morale": 8,
+   "friends": []
+  },
+  "nhl.kayla": {
+   "name": "Kayla",
+   "morale": 9,
+   "friends": []
+  },
+  "nhl.marc": {
+   "name": "Marc",
+   "morale": 8,
+   "friends": []
+  },
+  "nhl.matty": {
+   "name": "Matty",
+   "morale": 8,
+   "friends": []
+  },
+  "nhl.sanna": {
+   "name": "Sanna",
+   "morale": 8,
+   "friends": []
+  },
+  "nrl.jarrah": {
+   "name": "Jarrah",
+   "morale": 9,
+   "friends": [
+    {
+     "with": "nrl.raine",
+     "name": "Raine",
+     "score": 2,
+     "level": "Mates",
+     "note": "Mentor and mentee. 1994 form binder gifted."
+    },
+    {
+     "with": "nrl.paddy",
+     "name": "Paddy",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Dogs vs Souths, both against the rooster paint."
+    }
+   ]
+  },
+  "nrl.mo": {
+   "name": "Mo",
+   "morale": 8,
+   "friends": []
+  },
+  "nrl.paddy": {
+   "name": "Paddy",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nfl.remy",
+     "name": "Rémy",
+     "score": 2,
+     "level": "Mates",
+     "note": "Two trench coaches. 'Ruck speed is your line of scrimmage.'"
+    },
+    {
+     "with": "nrl.jarrah",
+     "name": "Jarrah",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Dogs vs Souths, both against the rooster paint."
+    },
+    {
+     "with": "nrl.wei",
+     "name": "Wei",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Footy brain vs data. Respect later."
+    }
+   ]
+  },
+  "nrl.raine": {
+   "name": "Raine",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nrl.jarrah",
+     "name": "Jarrah",
+     "score": 2,
+     "level": "Mates",
+     "note": "Mentor and mentee. 1994 form binder gifted."
+    }
+   ]
+  },
+  "nrl.wei": {
+   "name": "Wei",
+   "morale": 7,
+   "friends": [
+    {
+     "with": "nrl.paddy",
+     "name": "Paddy",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Footy brain vs data. Respect later."
+    }
+   ]
+  },
+  "racing.ahmed": {
+   "name": "Ahmed",
+   "morale": 8,
+   "friends": []
+  },
+  "racing.aiko": {
+   "name": "Aiko",
+   "morale": 8,
+   "friends": []
+  },
+  "racing.anjali": {
+   "name": "Anjali",
+   "morale": 8,
+   "friends": []
+  },
+  "racing.lenny": {
+   "name": "Lenny",
+   "morale": 8,
+   "friends": []
+  },
+  "racing.wazza": {
+   "name": "Wazza",
+   "morale": 8,
+   "friends": []
+  },
+  "soccer.callum": {
+   "name": "Callum",
+   "morale": 8,
+   "friends": []
+  },
+  "soccer.jiwoo": {
+   "name": "Ji-woo",
+   "morale": 8,
+   "friends": []
+  },
+  "soccer.kenny": {
+   "name": "Kenny",
+   "morale": 8,
+   "friends": []
+  },
+  "soccer.luis": {
+   "name": "Luis",
+   "morale": 8,
+   "friends": []
+  },
+  "soccer.samira": {
+   "name": "Samira",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "nfl.theo",
+     "name": "Theo",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. The only two Arsenal fans in the building. Theo wants a transfer to her room."
+    }
+   ]
+  },
+  "tennis.jasper": {
+   "name": "Jasper",
+   "morale": 9,
+   "friends": [
+    {
+     "with": "tennis.yuki",
+     "name": "Yuki",
+     "score": 2,
+     "level": "Mates",
+     "note": "Split the 3am shift."
+    },
+    {
+     "with": "tennis.kwame",
+     "name": "Kwame",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Jasper heckles the dad jokes."
+    },
+    {
+     "with": "nba.danny",
+     "name": "Danny",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Western Sydney bros. 'Cabramatta and the Bronx are basically the same.'"
+    },
+    {
+     "with": "nfl.earl",
+     "name": "Earl",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Weather nerds."
+    }
+   ]
+  },
+  "tennis.kwame": {
+   "name": "Kwame",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "tennis.lucia",
+     "name": "Lucía",
+     "score": 2,
+     "level": "Mates",
+     "note": "Lab vs training camp. 'The clay IS the model.'"
+    },
+    {
+     "with": "tennis.jasper",
+     "name": "Jasper",
+     "score": 1,
+     "level": "Friendly",
+     "note": "Jasper heckles the dad jokes."
+    },
+    {
+     "with": "tennis.rosa",
+     "name": "Rosa",
+     "score": 1,
+     "level": "Friendly",
+     "note": "She brings tamales. He logs them."
+    },
+    {
+     "with": "nfl.priya",
+     "name": "Priya",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Data family."
+    }
+   ]
+  },
+  "tennis.lucia": {
+   "name": "Lucía",
+   "morale": 9,
+   "friends": [
+    {
+     "with": "tennis.kwame",
+     "name": "Kwame",
+     "score": 2,
+     "level": "Mates",
+     "note": "Lab vs training camp. 'The clay IS the model.'"
+    },
+    {
+     "with": "tennis.rosa",
+     "name": "Rosa",
+     "score": 2,
+     "level": "Mates",
+     "note": "Natural allies."
+    },
+    {
+     "with": "nfl.remy",
+     "name": "Rémy",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Two coaches who cook."
+    }
+   ]
+  },
+  "tennis.rosa": {
+   "name": "Rosa",
+   "morale": 9,
+   "friends": [
+    {
+     "with": "tennis.lucia",
+     "name": "Lucía",
+     "score": 2,
+     "level": "Mates",
+     "note": "Natural allies."
+    },
+    {
+     "with": "tennis.kwame",
+     "name": "Kwame",
+     "score": 1,
+     "level": "Friendly",
+     "note": "She brings tamales. He logs them."
+    }
+   ]
+  },
+  "tennis.yuki": {
+   "name": "Yuki",
+   "morale": 8,
+   "friends": [
+    {
+     "with": "tennis.jasper",
+     "name": "Jasper",
+     "score": 2,
+     "level": "Mates",
+     "note": "Split the 3am shift."
+    },
+    {
+     "with": "lobby.kiko",
+     "name": "Kiko",
+     "score": 2,
+     "level": "Mates",
+     "note": "Japan talk at the bar. Alcohol-free Koshien Highball at 2am."
+    }
+   ]
+  },
+  "ufc.carla": {
+   "name": "Carla",
+   "morale": 9,
+   "friends": []
+  },
+  "ufc.hannah": {
+   "name": "Hannah",
+   "morale": 9,
+   "friends": []
+  },
+  "ufc.ray": {
+   "name": "Ray",
+   "morale": 9,
+   "friends": []
+  },
+  "ufc.tank": {
+   "name": "Tank",
+   "morale": 10,
+   "friends": [
+    {
+     "with": "lobby.kiko",
+     "name": "Kiko",
+     "score": 2,
+     "level": "Mates",
+     "note": "The T2 trade, then she took Tank Dell with Tank's own pick. He laughed. Gold star."
+    },
+    {
+     "with": "boardroom.cilla",
+     "name": "Cilla",
+     "score": 0,
+     "level": "Colleagues",
+     "note": "Not met yet. Ledger vs vibes. Destined to clash."
+    },
+    {
+     "with": "nfl.brett",
+     "name": "Brett",
+     "score": -1,
+     "level": "Frosty",
+     "note": "'Worst pick since the 2017 Super Bowl.' 'Which you'd know about.' Brett muted himself for two picks."
+    }
+   ]
+  },
+  "ufc.tav": {
+   "name": "Tav",
+   "morale": 9,
+   "friends": []
+  }
+ }
+}
