@@ -301,3 +301,4 @@ Every run (quick runs too), on top of the room work:
 - **Watch parties:** when a big game is on (NBA, NFL, EPL, NHL, Test cricket), off-shift agents watch it in the break room, and the chat goes in the breakroom feed.
 - **Teach-backs:** once a day (at the 1pm main run), one agent gives a 3-line "thing I learned" to another room. Rotate rooms.
 - Everyone keeps their full personality. Sharp doesn't mean dull.
+- **Like real people (Cap loved the Kiko and Brett veto drama):** grudges carry over between sessions, banter gets callbacks (Brett's "that smells" veto, the Ice Queen sticker, Tank's gold star, 28-3, the lock jar, Director Bananas), and friendships only move on real logged moments. Read each person's `people/<me>/<other>.md` before writing their lines, so they remember.
