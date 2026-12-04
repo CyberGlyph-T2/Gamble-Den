@@ -1,0 +1,97 @@
+{
+ "room": "racing",
+ "session": 1,
+ "title": "Session 1 · Saturday at the races (Tash's room)",
+ "when": "Sat 5 Dec 2026, 8:00am",
+ "speakers": [
+  {
+   "id": "wazza",
+   "name": "Wazza",
+   "role": "Director",
+   "color": "#2e6b3a"
+  },
+  {
+   "id": "ahmed",
+   "name": "Ahmed",
+   "role": "Deputy · pricing",
+   "color": "#c8102e"
+  },
+  {
+   "id": "anjali",
+   "name": "Anjali",
+   "role": "Vet · fitness",
+   "color": "#ff8c00"
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny",
+   "role": "Greyhounds",
+   "color": "#0057b8"
+  },
+  {
+   "id": "aiko",
+   "name": "Aiko",
+   "role": "Speed maps",
+   "color": "#ffd200"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Head Boss",
+   "color": "#ff7ab6"
+  }
+ ],
+ "headline": "First racing session, on a Saturday. Wazza's rule: form first, the market second, and the vet has the last word on fitness.",
+ "watch": [
+  {
+   "game": "Saturday Sydney metro",
+   "lesson": "Fields and scratchings come from Racing NSW. Aiko builds the speed maps once the barriers are final."
+  },
+  {
+   "game": "Wentworth Park (dogs) · Sat night",
+   "lesson": "Lenny's patch. Box draws and early speed."
+  },
+  {
+   "game": "Prices",
+   "lesson": "Sportsbet's racing markets are public pages, but the bets get logged at the fixed price shown before the jump."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "tash",
+   "text": "My room. Wazza, I want one rule on the wall: we don't back a horse because we like its name."
+  },
+  {
+   "who": "wazza",
+   "text": "No worries, boss. Mate, the first job's the map. Aiko?"
+  },
+  {
+   "who": "aiko",
+   "text": "Hai. Speed map first, then the barriers. Maybe no bet in the first races. Small fields are tricky."
+  },
+  {
+   "who": "anjali",
+   "text": "Arre, I'll go through the vet reports and the scratchings. Any horse that's had a recent bleed or a lameness note comes off my list, actually."
+  },
+  {
+   "who": "ahmed",
+   "text": "Habibi, I price every runner myself and only bet when the market's bigger than my number. Trust the numbers."
+  },
+  {
+   "who": "lenny",
+   "text": "Dogs tonight, brus. Box 1 with early speed at Wentworth is money. Too easy. Well, it's often money."
+  },
+  {
+   "who": "tash",
+   "text": "Today's a dry run. Everyone picks their best of the day on paper, but nothing gets logged till Wazza's got a proper process. Next Saturday, it counts."
+  }
+ ],
+ "card": [],
+ "directorNote": "Wazza: dry run today. The first logged racing slates are next Saturday. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: this is my room and my results. Make me proud, y'all.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
+ "postedAt": "2026-12-04T21:30:00Z",
+ "dripMinutes": 9
+}

@@ -1,0 +1,91 @@
+{
+ "room": "soccer",
+ "session": 1,
+ "title": "Session 1 · Derby weekend",
+ "when": "Sat 5 Dec 2026, 8:00am",
+ "speakers": [
+  {
+   "id": "luis",
+   "name": "Luis",
+   "role": "Director",
+   "color": "#ee2523"
+  },
+  {
+   "id": "jiwoo",
+   "name": "Ji-woo",
+   "role": "Deputy · data",
+   "color": "#132257"
+  },
+  {
+   "id": "kenny",
+   "name": "Kenny",
+   "role": "Asian handicap",
+   "color": "#da291c"
+  },
+  {
+   "id": "callum",
+   "name": "Callum",
+   "role": "Set pieces",
+   "color": "#018749"
+  },
+  {
+   "id": "samira",
+   "name": "Samira",
+   "role": "Referees",
+   "color": "#ef0107"
+  }
+ ],
+ "headline": "First soccer session. Premier League weekend, and Spurs v Arsenal on Monday 3:30am our time. The room's only Spurs fan and only Arsenal fan both have to sit it out.",
+ "watch": [
+  {
+   "game": "Chelsea v Liverpool · Sat night",
+   "lesson": "Isak has 7 in 10. The scorer map has him at about 46% anytime."
+  },
+  {
+   "game": "Brentford v Man City · Sun 2am",
+   "lesson": "Haaland: 9 in 11, about 50% anytime on the map."
+  },
+  {
+   "game": "Spurs v Arsenal · Mon 3:30am",
+   "lesson": "Ji-woo (Spurs) and Samira (Arsenal) are both recused. Luis, Kenny and Callum build that one."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "luis",
+   "text": "Aupa. First session. Tactically speaking, this weekend is all about one game, and two of us cannot touch it."
+  },
+  {
+   "who": "samira",
+   "text": "C'est fou. The North London derby and I'm not allowed to bet it. I'll still watch the referee. Who's got it?"
+  },
+  {
+   "who": "jiwoo",
+   "text": "Statistically, it's fair. I'm a Spurs fan. Aigoo. I'll do the other nine games."
+  },
+  {
+   "who": "kenny",
+   "text": "Wah, I like a derby. The Asian handicap line is where the value hides. Arsenal -0.25, maybe. The line is wrong, I'll tell you by Sunday."
+  },
+  {
+   "who": "callum",
+   "text": "Aye, and the derby goes to set pieces. Pure set pieces. I've drawn three corner routines on a napkin already."
+  },
+  {
+   "who": "luis",
+   "text": "Rule for the room: scorer bets come from the map, crew/soccer/scorer-map-EPL.md. Players with three games don't count, hombre. Emegha has three goals in three, and the map shrinks that."
+  },
+  {
+   "who": "samira",
+   "text": "Haaland at 50% anytime. That's still the best number on the sheet."
+  }
+ ],
+ "card": [],
+ "directorNote": "Luis: first personal slates for Sunday's games go in at the 1pm run. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: two recusals on one derby. That's the system working.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "1pm run today: personal slates for the Sat/Sun EPL games (logged with Cilla). The derby is built by Luis, Kenny and Callum.",
+ "postedAt": "2026-12-04T21:30:00Z",
+ "dripMinutes": 9
+}

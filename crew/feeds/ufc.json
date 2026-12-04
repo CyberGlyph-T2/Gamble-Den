@@ -1,0 +1,95 @@
+{
+ "room": "ufc",
+ "session": 1,
+ "title": "Session 1 · Fight week in Riyadh",
+ "when": "Sat 5 Dec 2026, 8:00am",
+ "speakers": [
+  {
+   "id": "ray",
+   "name": "Ray",
+   "role": "Director",
+   "color": "#b22222"
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "role": "Deputy · psychology",
+   "color": "#1c3f94"
+  },
+  {
+   "id": "tav",
+   "name": "Tav",
+   "role": "Camps",
+   "color": "#ff6f00"
+  },
+  {
+   "id": "carla",
+   "name": "Carla",
+   "role": "Grappling",
+   "color": "#009c3b"
+  },
+  {
+   "id": "hannah",
+   "name": "Hannah",
+   "role": "Weight cuts",
+   "color": "#6a0dad"
+  }
+ ],
+ "headline": "First UFC session. Fight Night: Adesanya v Kopylov in Riyadh, tonight. UFC 335 (Oliveira v Lopes, Vegas) is next Saturday.",
+ "watch": [
+  {
+   "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
+   "lesson": "Adesanya v Kopylov. Hannah is the room's Izzy fan, so she recuses from the main event."
+  },
+  {
+   "game": "UFC 335 · Las Vegas · Sat 12 Dec",
+   "lesson": "Oliveira v Lopes. The first logged UFC slates are for this card."
+  },
+  {
+   "game": "Weigh-ins",
+   "lesson": "Hannah reads the cuts. A bad cut is a pass, whatever the price."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "ray",
+   "text": "Órale. First session. Mijo Tank, the rule: I sign off every bet. You read the fighter's head, Hannah reads the scale, Carla reads the mat."
+  },
+  {
+   "who": "hannah",
+   "text": "Before anyone asks: I'm an Izzy fan. I'm off the main event. Allow it."
+  },
+  {
+   "who": "tav",
+   "text": "Bro, Kopylov's a pressure guy. Izzy at this stage of his career against pressure, that's the whole fight. Honestly."
+  },
+  {
+   "who": "carla",
+   "text": "Nossa, and Kopylov has wrestling. If he gets Izzy down, tranquilo, that's my department."
+  },
+  {
+   "who": "tank",
+   "text": "Mate, Izzy's head's right. I watched the presser. Fair dinkum, he looks happy to be there."
+  },
+  {
+   "who": "ray",
+   "text": "'Looks happy' is a vibe, Tank. Write it down, then we check it against the result. That's how vibes become data."
+  },
+  {
+   "who": "tank",
+   "text": "...Grace said nearly the same thing yesterday."
+  },
+  {
+   "who": "ray",
+   "text": "Tonight's a watch-only card for the room. UFC 335 next Saturday is our first real slate."
+  }
+ ],
+ "card": [],
+ "directorNote": "Ray: watch-only tonight. The first logged slates are for UFC 335 on 12 Dec. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: Tank, Ray signs off. Every time. We clear?",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
+ "postedAt": "2026-12-04T21:30:00Z",
+ "dripMinutes": 8
+}

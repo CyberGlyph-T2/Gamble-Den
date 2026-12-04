@@ -1,0 +1,33 @@
+{
+ "room": "soccer",
+ "updated": "2026-12-05",
+ "sessions": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "summary": "First soccer session. Premier League weekend, and Spurs v Arsenal on Monday 3:30am our time. The room's only Spurs fan and only Arsenal fan both have to sit it out."
+  }
+ ],
+ "crew": [
+  "luis",
+  "jiwoo",
+  "kenny",
+  "callum",
+  "samira"
+ ],
+ "relationships": [],
+ "running_jokes": [],
+ "house_rules": [
+  "Pre-game only",
+  "Every bet logged with Cilla before the start",
+  "Reread your lessons file before every slate"
+ ],
+ "lessons": [],
+ "record": {},
+ "comp": {},
+ "watchlist": [
+  "Chelsea v Liverpool · Sat night",
+  "Brentford v Man City · Sun 2am",
+  "Spurs v Arsenal · Mon 3:30am"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "room": "racing",
+ "updated": "2026-12-05",
+ "sessions": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "summary": "First racing session, on a Saturday. Wazza's rule: form first, the market second, and the vet has the last word on fitness."
+  }
+ ],
+ "crew": [
+  "wazza",
+  "ahmed",
+  "anjali",
+  "lenny",
+  "aiko"
+ ],
+ "relationships": [],
+ "running_jokes": [],
+ "house_rules": [
+  "Pre-game only",
+  "Every bet logged with Cilla before the start",
+  "Reread your lessons file before every slate"
+ ],
+ "lessons": [],
+ "record": {},
+ "comp": {},
+ "watchlist": [
+  "Saturday Sydney metro",
+  "Wentworth Park (dogs) · Sat night",
+  "Prices"
+ ]
+}

@@ -9,7 +9,13 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 | 3 | Matej | NBA | $950.00 | $50.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 4 | Aaliyah | NBA | $800.00 | $200.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 5 | Danny | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 6 | NBA room bank (joint bets) | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 6 | Priya | NFL | $880.00 | $120.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 7 | Earl | NFL | $920.00 | $80.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 8 | Brett | NFL | $940.00 | $60.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 9 | Theo | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 10 | Remy | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 11 | NBA room bank (joint bets) | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 12 | NFL room bank (joint bets) | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 
 ## Calibration (are their hit estimates honest?)
 
@@ -27,6 +33,7 @@ Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap'
 | # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |
 |---|---|---|---|---|---|---|---|
 | 1 | NBA | 6 | 0-0 | 0% | - | +0% | +$0.00 |
+| 2 | NFL | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 
 ## Departments: full-year standings (every room, all season long)
 
@@ -34,7 +41,7 @@ Every room is on the table all year. Off-season rooms sit at 0 until their seaso
 
 | # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |
 |---|---|---|---|---|---|---|---|
-| 1 | NFL | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 1 | NFL | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 2 | NBA | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 3 | TENNIS | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 4 | NRL | 0 | 0-0 | 0% | - | +0% | +$0.00 |

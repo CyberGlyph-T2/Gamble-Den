@@ -1,0 +1,87 @@
+{
+ "room": "cricket",
+ "session": 1,
+ "title": "Session 1 · Perth prep",
+ "when": "Sat 5 Dec 2026, 8:00am",
+ "speakers": [
+  {
+   "id": "marlon",
+   "name": "Marlon",
+   "role": "Director",
+   "color": "#7b1c2e"
+  },
+  {
+   "id": "rahul",
+   "name": "Rahul",
+   "role": "Deputy",
+   "color": "#254aa5"
+  },
+  {
+   "id": "fatima",
+   "name": "Fatima",
+   "role": "Model",
+   "color": "#01411c"
+  },
+  {
+   "id": "immy",
+   "name": "Immy",
+   "role": "Performance",
+   "color": "#e4002b"
+  },
+  {
+   "id": "thandi",
+   "name": "Thandi",
+   "role": "Player markets",
+   "color": "#007749"
+  }
+ ],
+ "headline": "First cricket session. Australia v New Zealand, 1st Test in Perth, starts Wed 9 Dec. The Big Bash starts Sat 12 Dec (Renegades v Scorchers, in Chennai).",
+ "watch": [
+  {
+   "game": "1st Test · Perth · 9–13 Dec",
+   "lesson": "Perth Stadium. Pace, bounce and cracks by day four. Marlon wants to see the pitch before anyone backs a toss call."
+  },
+  {
+   "game": "2nd Test · Adelaide · 17–21 Dec",
+   "lesson": "The day-night pink ball, maybe. Twilight sessions change everything."
+  },
+  {
+   "game": "BBL|16 · from Sat 12 Dec",
+   "lesson": "The opener is in Chennai. A neutral venue, so no home-ground edge for anyone."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "marlon",
+   "text": "Look, look. Perth is a curator's wicket. Grass on it Monday, cracks by Friday. Wuh happenin' with the forecast, Immy?"
+  },
+  {
+   "who": "immy",
+   "text": "Mid-thirties all week. Cracks come early in that heat. Shocking for batting on day four, lovely for us."
+  },
+  {
+   "who": "fatima",
+   "text": "Yaar, the player markets will be top-batter and top-bowler. I'm building a ball-by-ball model, so give me till Tuesday."
+  },
+  {
+   "who": "thandi",
+   "text": "Eish, the Kiwis have a quick or two who love Perth. Sharp sharp, I'll have the bowler shortlist tomorrow."
+  },
+  {
+   "who": "rahul",
+   "text": "No problem. Test series, so slow and steady. Nobody bets day one until we see the XIs at the toss."
+  },
+  {
+   "who": "marlon",
+   "text": "And the Big Bash starts in India, man. Chennai! I need to read a pitch I've never stood on."
+  }
+ ],
+ "card": [],
+ "directorNote": "Marlon: no bets until the XIs are named. First slates for the Perth Test go in on Tuesday night. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: y'all are the newest room. Slow is fine. Sloppy isn't.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
+ "postedAt": "2026-12-04T21:30:00Z",
+ "dripMinutes": 10
+}

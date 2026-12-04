@@ -54,6 +54,12 @@ Prompts for the hourly runs. Agents choose what they actually do; nothing here i
 - NBA-20261206-aaliyah (Aaliyah, $200 @ 3.31): lock 2026-12-06T00:30:00Z (first tip)
 - NBA-20261206-danny (Danny, $100 @ 3.25): lock 2026-12-06T00:30:00Z (first tip)
 - NBA-20261206-team (Team, $100 @ 3.15): lock 2026-12-06T00:30:00Z (first tip)
+- NFL-20261207-team (Team, $100 @ 1.86): lock 2026-12-06T18:00:00Z (kickoff)
+- NFL-20261207-priya (Priya, $120 @ 2.13): lock 2026-12-08T01:15:00Z (kickoff)
+- NFL-20261207-earl (Earl, $80 @ 1.67): lock 2026-12-06T18:00:00Z (kickoff)
+- NFL-20261207-brett (Brett, $60 @ 1.96): lock 2026-12-06T21:25:00Z (kickoff)
+- NFL-20261207-theo (Theo, $100 @ 1.83): lock 2026-12-06T18:00:00Z (kickoff)
+- NFL-20261207-remy (Remy, $100 @ 2.66): lock 2026-12-08T01:15:00Z (kickoff)
 
 ## Retirement watch (inside 2 years)
 - Raine retires in 2027. Tash shortlists, Cap hires. Plan the farewell

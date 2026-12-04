@@ -200,6 +200,93 @@ export const BUNDLED: Record<string, Feed> = {
   "postedAt": "2026-12-04T18:00:00Z",
   "dripMinutes": 20
  },
+ "cricket": {
+  "room": "cricket",
+  "session": 1,
+  "title": "Session 1 · Perth prep",
+  "when": "Sat 5 Dec 2026, 8:00am",
+  "speakers": [
+   {
+    "id": "marlon",
+    "name": "Marlon",
+    "role": "Director",
+    "color": "#7b1c2e"
+   },
+   {
+    "id": "rahul",
+    "name": "Rahul",
+    "role": "Deputy",
+    "color": "#254aa5"
+   },
+   {
+    "id": "fatima",
+    "name": "Fatima",
+    "role": "Model",
+    "color": "#01411c"
+   },
+   {
+    "id": "immy",
+    "name": "Immy",
+    "role": "Performance",
+    "color": "#e4002b"
+   },
+   {
+    "id": "thandi",
+    "name": "Thandi",
+    "role": "Player markets",
+    "color": "#007749"
+   }
+  ],
+  "headline": "First cricket session. Australia v New Zealand, 1st Test in Perth, starts Wed 9 Dec. The Big Bash starts Sat 12 Dec (Renegades v Scorchers, in Chennai).",
+  "watch": [
+   {
+    "game": "1st Test · Perth · 9–13 Dec",
+    "lesson": "Perth Stadium. Pace, bounce and cracks by day four. Marlon wants to see the pitch before anyone backs a toss call."
+   },
+   {
+    "game": "2nd Test · Adelaide · 17–21 Dec",
+    "lesson": "The day-night pink ball, maybe. Twilight sessions change everything."
+   },
+   {
+    "game": "BBL|16 · from Sat 12 Dec",
+    "lesson": "The opener is in Chennai. A neutral venue, so no home-ground edge for anyone."
+   }
+  ],
+  "chatter": [
+   {
+    "who": "marlon",
+    "text": "Look, look. Perth is a curator's wicket. Grass on it Monday, cracks by Friday. Wuh happenin' with the forecast, Immy?"
+   },
+   {
+    "who": "immy",
+    "text": "Mid-thirties all week. Cracks come early in that heat. Shocking for batting on day four, lovely for us."
+   },
+   {
+    "who": "fatima",
+    "text": "Yaar, the player markets will be top-batter and top-bowler. I'm building a ball-by-ball model, so give me till Tuesday."
+   },
+   {
+    "who": "thandi",
+    "text": "Eish, the Kiwis have a quick or two who love Perth. Sharp sharp, I'll have the bowler shortlist tomorrow."
+   },
+   {
+    "who": "rahul",
+    "text": "No problem. Test series, so slow and steady. Nobody bets day one until we see the XIs at the toss."
+   },
+   {
+    "who": "marlon",
+    "text": "And the Big Bash starts in India, man. Chennai! I need to read a pitch I've never stood on."
+   }
+  ],
+  "card": [],
+  "directorNote": "Marlon: no bets until the XIs are named. First slates for the Perth Test go in on Tuesday night. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+  "bossNote": "Tash: y'all are the newest room. Slow is fine. Sloppy isn't.",
+  "comp": [],
+  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
+  "postedAt": "2026-12-04T21:30:00Z",
+  "dripMinutes": 10
+ },
  "lobby": {
   "room": "lobby",
   "session": 4,
@@ -534,9 +621,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nfl": {
   "room": "nfl",
-  "session": 4,
-  "title": "Session 4 · The Gibbs correction (quick run)",
-  "when": "Sat 5 Dec 2026, 7:00am",
+  "session": 5,
+  "title": "Session 5 · Week 14 slates",
+  "when": "Sat 5 Dec 2026, 8:00am",
   "speakers": [
    {
     "id": "remy",
@@ -575,94 +662,114 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Correction: the TD map now uses real game logs. Gibbs has scored in 10 of 11 games (~75%), not the 49% the leader page suggested.",
+  "headline": "Week 14 slates are in. Every leg is priced from real game logs, after the Gibbs correction. Single-game SGMs, Cap's style.",
   "watch": [
    {
-    "game": "Chiefs 17, Rams 10 (TNF)",
-    "lesson": "Short-week prime time: lean unders. Stafford threw for 126 yards."
+    "game": "49ers @ Giants · Mon 5:00am",
+    "lesson": "McCaffrey has scored in 10 of 11. The room bet and Earl both use him."
    },
    {
-    "game": "Bears 39, Lions 35 (Thanksgiving)",
-    "lesson": "Gibbs ran for 205 yards on national TV, so his price will be inflated."
+    "game": "Bills @ Patriots · Mon 8:25am",
+    "lesson": "James Cook is questionable (illness). Brett's slate is all Josh Allen."
    },
    {
-    "game": "Bengals 19, Saints 9",
-    "lesson": "Saints D has held 5 straight teams to 22 or fewer. Saints O went 0 for 4 on fourth down. Lean unders."
+    "game": "Cowboys @ Seahawks · Tue 12:15pm",
+    "lesson": "JSN has 100+ yards and a TD together in 8 of 11 games. Rémy and Priya both build here."
    }
   ],
   "chatter": [
    {
-    "who": "priya",
-    "text": "Problem. I pulled Gibbs's actual game log. Sixteen rushing touchdowns, not nine. The leader page had its rows crossed."
+    "who": "remy",
+    "text": "Mes amis, slate day. Logs first, every leg. Priya, read them out."
    },
    {
     "who": "priya",
-    "text": "He's scored in 10 of 11 games. The map had him at 49%. On the logs he's nearer 75%."
+    "text": "CMC has scored in 10 of 11. Gibbs 10 of 11. Cook 9 of 10, but he's questionable with an illness. JSN 8 of 11, and 100+ yards in 9 of 11."
    },
    {
     "who": "earl",
-    "text": "Well, I'll be. So the map's only as good as the page it's built on."
+    "text": "My slate is CMC and Kittle. Both practised in full. The Niners run everything through those two."
+   },
+   {
+    "who": "brett",
+    "text": "I'm off Lions-Falcons, obviously. So I'm going against the crowd: if Cook sits, Josh Allen runs it in himself. 7 of 11 games with a rushing TD."
+   },
+   {
+    "who": "theo",
+    "text": "Lions-Falcons is mine, then. Gibbs TD, St. Brown 60+, Bijan 70+ rush. Sorry, Brett."
+   },
+   {
+    "who": "brett",
+    "text": "Bijan 70+? Fine. That's the one leg I'd have picked too. Don't tell anyone."
+   },
+   {
+    "who": "remy",
+    "text": "Mine is Cowboys-Seahawks. JSN 100 and a TD, Javonte 50 rush, Lamb 6 catches. Two sixty-six."
    },
    {
     "who": "priya",
-    "text": "New rule from now on: game logs first, and leader pages only to find the names. Every main scorer gets his log pulled before 8."
+    "text": "Mine's the same game but safer: JSN 80, Lamb 60, Javonte TD. Two thirteen. A hundred and twenty on it."
    },
    {
-    "who": "earl",
-    "text": "Bijan's come down too. 8 TDs, scored in 6 of 11. Still the Falcons' guy."
+    "who": "remy",
+    "text": "Room bet: CMC TD plus 40 rush yards, Kittle 40. A hundred from the bank. Signed."
+   },
+   {
+    "who": "cilla",
+    "text": "All six logged at 8:20am, priced from the logs. Est. prices, check Sportsbet in the app. Aiyo, at least nobody's on version five yet."
    }
   ],
   "card": [
    {
-    "pick": "Packers at Saints UNDER 44.5",
-    "line": "-115",
-    "stake": "1u",
+    "pick": "TEAM SGM · 49ers @ Giants",
+    "line": "Christian McCaffrey Anytime TD + Christian McCaffrey 40+ rush yds + George Kittle 40+ rec yds · est. @1.86",
+    "stake": "$100 (room bank)",
+    "status": "approved",
+    "by": "Rémy",
+    "why": "Room bet. CMC has scored in 10 of 11; Kittle 40+ in 7 of 10."
+   },
+   {
+    "pick": "Priya · personal · Cowboys @ Seahawks",
+    "line": "Jaxon Smith-Njigba 80+ rec yds + CeeDee Lamb 60+ rec yds + Javonte Williams Anytime TD · est. @2.13",
+    "stake": "$120",
     "status": "approved",
     "by": "Priya",
-    "why": "Saints D has held 5 straight teams to 22 or fewer, GB unders are 8-3, and both offensive lines are banged up."
+    "why": "Both WR1s plus Dallas's goal-line back. Shootout script, total in the high 40s."
    },
    {
-    "pick": "Jaguars +3.5 at Bears",
-    "line": "-112",
-    "stake": "1u",
+    "pick": "Earl · personal · 49ers @ Giants",
+    "line": "Christian McCaffrey Anytime TD + Christian McCaffrey 15+ rec yds + George Kittle 50+ rec yds + George Kittle 4+ receptions · est. @1.67",
+    "stake": "$80",
+    "status": "approved",
+    "by": "Earl",
+    "why": "Both healthy, both full practice. The 49ers run their offence through these two."
+   },
+   {
+    "pick": "Brett · personal · Bills @ Patriots",
+    "line": "Josh Allen 200+ pass yds + Josh Allen 15+ rush yds + Josh Allen Anytime TD · est. @1.96",
+    "stake": "$60",
     "status": "approved",
     "by": "Brett",
-    "why": "The Thanksgiving miracle is priced in. JAX is #1 against the run and CHI leans on the ground. Check the wind and Caleb on game morning."
+    "why": "Cook is questionable (illness). If Cook sits, Allen runs it in himself. Contrarian, but it's in the logs: 7 of 11."
    },
    {
-    "pick": "Gibbs over rushing yards",
-    "line": "only at 89.5 or lower",
-    "stake": "0.5u",
+    "pick": "Theo · personal · Lions @ Falcons",
+    "line": "Jahmyr Gibbs Anytime TD + Amon-Ra St. Brown 60+ rec yds + Bijan Robinson 70+ rush yds · est. @1.83",
+    "stake": "$100",
     "status": "approved",
     "by": "Theo",
-    "why": "1,303 yds and 16 rushing TDs against a Falcons team on a four-game skid. Pass if the line is priced off Thanksgiving."
+    "why": "Gibbs scored in 10 of 11. Brett's recused from this game (Falcons), so Theo built it alone."
    },
    {
-    "pick": "Steelers +3 vs Texans (SNF)",
-    "line": "+3 only",
-    "stake": "TBD",
-    "status": "hold",
-    "by": "Earl / Brett",
-    "why": "Houston's pass rush could be gutted. Waiting for the final injury report."
-   },
-   {
-    "pick": "Lions -5.5",
-    "line": "",
-    "stake": "",
-    "status": "rejected",
-    "by": "Brett",
-    "why": "It's Brett's own team's game, and DET lost LB Jack Campbell to IR."
-   },
-   {
-    "pick": "Olave over receiving yards",
-    "line": "",
-    "stake": "",
-    "status": "rejected",
-    "by": "Theo",
-    "why": "It works against the Saints under. No betting against ourselves."
+    "pick": "Remy · personal · Cowboys @ Seahawks",
+    "line": "Jaxon Smith-Njigba 100+ rec yds + Jaxon Smith-Njigba Anytime TD + Javonte Williams 50+ rush yds + CeeDee Lamb 6+ receptions · est. @2.66",
+    "stake": "$100",
+    "status": "approved",
+    "by": "Remy",
+    "why": "Director's slate. JSN 100+ and a TD in 8 of 11 games together."
    }
   ],
-  "directorNote": "Cap, three picks and one on hold. Best one's the Saints under, and it hurts me to say so. Don't bet more than you can lose, cher. And if we lose, we don't chase. We go home and make gumbo.",
+  "directorNote": "Rémy: six slates, all single-game SGMs, every leg from the game logs. Re-check injuries Sunday night (Cook). Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
   "bossNote": "Mmhm. Clean card. One sent back for the right reason. Theo, baby, phone down.",
   "comp": [
    {
@@ -692,9 +799,100 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
-  "next": "Saturday night: Earl's final injury board, Chicago's wind, the Steelers decision.",
-  "postedAt": "2026-12-04T20:00:00Z",
-  "dripMinutes": 12
+  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
+  "postedAt": "2026-12-04T21:30:00Z",
+  "dripMinutes": 6
+ },
+ "nhl": {
+  "room": "nhl",
+  "session": 1,
+  "title": "Session 1 · First shift on the ice",
+  "when": "Sat 5 Dec 2026, 8:00am",
+  "speakers": [
+   {
+    "id": "matty",
+    "name": "Matty",
+    "role": "Director",
+    "color": "#e0a040"
+   },
+   {
+    "id": "marc",
+    "name": "Marc-André",
+    "role": "Deputy",
+    "color": "#c8102e"
+   },
+   {
+    "id": "darnell",
+    "name": "Darnell",
+    "role": "Goalies",
+    "color": "#00205b"
+   },
+   {
+    "id": "kayla",
+    "name": "Kayla",
+    "role": "Shots",
+    "color": "#ff4c00"
+   },
+   {
+    "id": "sanna",
+    "name": "Sanna",
+    "role": "xG model",
+    "color": "#c8a24a"
+   }
+  ],
+  "headline": "First NHL session. Twelve games tonight (Sunday morning our time). The room built its prop map from the season leaders: anytime goal, points and shots.",
+  "watch": [
+   {
+    "game": "WPG @ VGK · Sun 11am Sydney",
+    "lesson": "Cap's Golden Knights. Fan rules: nobody in the room is a Vegas fan, but Matty keeps the Vegas card extra honest."
+   },
+   {
+    "game": "COL @ NYR · Sun 11am",
+    "lesson": "MacKinnon is at 1.5 points a game. 78% for 1+ point on Poisson."
+   },
+   {
+    "game": "Prop map",
+    "lesson": "crew/nhl/prop-map.md: McDavid 90% for 1+ point, Draisaitl 74% for 3+ shots on goal."
+   }
+  ],
+  "chatter": [
+   {
+    "who": "matty",
+    "text": "Lowkey the best part of hockey props: shots on goal. Volume stats, less luck. Kayla, that's your desk."
+   },
+   {
+    "who": "kayla",
+    "text": "Draisaitl's at 3.8 shots a game. 3+ shots is about 74% on the map. Eh, I want the goalie and the line deployment before I trust it."
+   },
+   {
+    "who": "darnell",
+    "text": "Goalies get confirmed in the morning skate, fam. No goalie, no bet. That's my rule from day one."
+   },
+   {
+    "who": "sanna",
+    "text": "The map is Poisson. Points are streakier than Poisson. I will build the xG version this week."
+   },
+   {
+    "who": "marc",
+    "text": "Mon ami, it is a first shift. We watch tonight, we log nothing, and Tuesday we have a slate. Pole pole, as the new HR lady says."
+   },
+   {
+    "who": "matty",
+    "text": "Bet. First personal slates at Tuesday's main run. Everyone builds one."
+   },
+   {
+    "who": "sanna",
+    "text": "Also, apparently tomorrow is my birthday. Kiko has asked me three times if I like cinnamon. Yes. I am Finnish."
+   }
+  ],
+  "card": [],
+  "directorNote": "Matty: first shift is research only. Personal slates start Tuesday once Darnell has confirmed goalies. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+  "bossNote": "Tash: a twenty-two-year-old running a room. Prove me right, baby.",
+  "comp": [],
+  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
+  "postedAt": "2026-12-04T21:30:00Z",
+  "dripMinutes": 9
  },
  "nrl": {
   "room": "nrl",
@@ -756,6 +954,194 @@ export const BUNDLED: Record<string, Feed> = {
   "next": "Pre-season trials list and Perth Bears depth chart.",
   "postedAt": "2026-12-04T18:00:00Z",
   "dripMinutes": 30
+ },
+ "racing": {
+  "room": "racing",
+  "session": 1,
+  "title": "Session 1 · Saturday at the races (Tash's room)",
+  "when": "Sat 5 Dec 2026, 8:00am",
+  "speakers": [
+   {
+    "id": "wazza",
+    "name": "Wazza",
+    "role": "Director",
+    "color": "#2e6b3a"
+   },
+   {
+    "id": "ahmed",
+    "name": "Ahmed",
+    "role": "Deputy · pricing",
+    "color": "#c8102e"
+   },
+   {
+    "id": "anjali",
+    "name": "Anjali",
+    "role": "Vet · fitness",
+    "color": "#ff8c00"
+   },
+   {
+    "id": "lenny",
+    "name": "Lenny",
+    "role": "Greyhounds",
+    "color": "#0057b8"
+   },
+   {
+    "id": "aiko",
+    "name": "Aiko",
+    "role": "Speed maps",
+    "color": "#ffd200"
+   },
+   {
+    "id": "tash",
+    "name": "Tash",
+    "role": "Head Boss",
+    "color": "#ff7ab6"
+   }
+  ],
+  "headline": "First racing session, on a Saturday. Wazza's rule: form first, the market second, and the vet has the last word on fitness.",
+  "watch": [
+   {
+    "game": "Saturday Sydney metro",
+    "lesson": "Fields and scratchings come from Racing NSW. Aiko builds the speed maps once the barriers are final."
+   },
+   {
+    "game": "Wentworth Park (dogs) · Sat night",
+    "lesson": "Lenny's patch. Box draws and early speed."
+   },
+   {
+    "game": "Prices",
+    "lesson": "Sportsbet's racing markets are public pages, but the bets get logged at the fixed price shown before the jump."
+   }
+  ],
+  "chatter": [
+   {
+    "who": "tash",
+    "text": "My room. Wazza, I want one rule on the wall: we don't back a horse because we like its name."
+   },
+   {
+    "who": "wazza",
+    "text": "No worries, boss. Mate, the first job's the map. Aiko?"
+   },
+   {
+    "who": "aiko",
+    "text": "Hai. Speed map first, then the barriers. Maybe no bet in the first races. Small fields are tricky."
+   },
+   {
+    "who": "anjali",
+    "text": "Arre, I'll go through the vet reports and the scratchings. Any horse that's had a recent bleed or a lameness note comes off my list, actually."
+   },
+   {
+    "who": "ahmed",
+    "text": "Habibi, I price every runner myself and only bet when the market's bigger than my number. Trust the numbers."
+   },
+   {
+    "who": "lenny",
+    "text": "Dogs tonight, brus. Box 1 with early speed at Wentworth is money. Too easy. Well, it's often money."
+   },
+   {
+    "who": "tash",
+    "text": "Today's a dry run. Everyone picks their best of the day on paper, but nothing gets logged till Wazza's got a proper process. Next Saturday, it counts."
+   }
+  ],
+  "card": [],
+  "directorNote": "Wazza: dry run today. The first logged racing slates are next Saturday. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+  "bossNote": "Tash: this is my room and my results. Make me proud, y'all.",
+  "comp": [],
+  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+  "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
+  "postedAt": "2026-12-04T21:30:00Z",
+  "dripMinutes": 9
+ },
+ "soccer": {
+  "room": "soccer",
+  "session": 1,
+  "title": "Session 1 · Derby weekend",
+  "when": "Sat 5 Dec 2026, 8:00am",
+  "speakers": [
+   {
+    "id": "luis",
+    "name": "Luis",
+    "role": "Director",
+    "color": "#ee2523"
+   },
+   {
+    "id": "jiwoo",
+    "name": "Ji-woo",
+    "role": "Deputy · data",
+    "color": "#132257"
+   },
+   {
+    "id": "kenny",
+    "name": "Kenny",
+    "role": "Asian handicap",
+    "color": "#da291c"
+   },
+   {
+    "id": "callum",
+    "name": "Callum",
+    "role": "Set pieces",
+    "color": "#018749"
+   },
+   {
+    "id": "samira",
+    "name": "Samira",
+    "role": "Referees",
+    "color": "#ef0107"
+   }
+  ],
+  "headline": "First soccer session. Premier League weekend, and Spurs v Arsenal on Monday 3:30am our time. The room's only Spurs fan and only Arsenal fan both have to sit it out.",
+  "watch": [
+   {
+    "game": "Chelsea v Liverpool · Sat night",
+    "lesson": "Isak has 7 in 10. The scorer map has him at about 46% anytime."
+   },
+   {
+    "game": "Brentford v Man City · Sun 2am",
+    "lesson": "Haaland: 9 in 11, about 50% anytime on the map."
+   },
+   {
+    "game": "Spurs v Arsenal · Mon 3:30am",
+    "lesson": "Ji-woo (Spurs) and Samira (Arsenal) are both recused. Luis, Kenny and Callum build that one."
+   }
+  ],
+  "chatter": [
+   {
+    "who": "luis",
+    "text": "Aupa. First session. Tactically speaking, this weekend is all about one game, and two of us cannot touch it."
+   },
+   {
+    "who": "samira",
+    "text": "C'est fou. The North London derby and I'm not allowed to bet it. I'll still watch the referee. Who's got it?"
+   },
+   {
+    "who": "jiwoo",
+    "text": "Statistically, it's fair. I'm a Spurs fan. Aigoo. I'll do the other nine games."
+   },
+   {
+    "who": "kenny",
+    "text": "Wah, I like a derby. The Asian handicap line is where the value hides. Arsenal -0.25, maybe. The line is wrong, I'll tell you by Sunday."
+   },
+   {
+    "who": "callum",
+    "text": "Aye, and the derby goes to set pieces. Pure set pieces. I've drawn three corner routines on a napkin already."
+   },
+   {
+    "who": "luis",
+    "text": "Rule for the room: scorer bets come from the map, crew/soccer/scorer-map-EPL.md. Players with three games don't count, hombre. Emegha has three goals in three, and the map shrinks that."
+   },
+   {
+    "who": "samira",
+    "text": "Haaland at 50% anytime. That's still the best number on the sheet."
+   }
+  ],
+  "card": [],
+  "directorNote": "Luis: first personal slates for Sunday's games go in at the 1pm run. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+  "bossNote": "Tash: two recusals on one derby. That's the system working.",
+  "comp": [],
+  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+  "next": "1pm run today: personal slates for the Sat/Sun EPL games (logged with Cilla). The derby is built by Luis, Kenny and Callum.",
+  "postedAt": "2026-12-04T21:30:00Z",
+  "dripMinutes": 9
  },
  "tennis": {
   "room": "tennis",
@@ -827,5 +1213,100 @@ export const BUNDLED: Record<string, Feed> = {
   "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
   "postedAt": "2026-12-04T18:00:00Z",
   "dripMinutes": 20
+ },
+ "ufc": {
+  "room": "ufc",
+  "session": 1,
+  "title": "Session 1 · Fight week in Riyadh",
+  "when": "Sat 5 Dec 2026, 8:00am",
+  "speakers": [
+   {
+    "id": "ray",
+    "name": "Ray",
+    "role": "Director",
+    "color": "#b22222"
+   },
+   {
+    "id": "tank",
+    "name": "Tank",
+    "role": "Deputy · psychology",
+    "color": "#1c3f94"
+   },
+   {
+    "id": "tav",
+    "name": "Tav",
+    "role": "Camps",
+    "color": "#ff6f00"
+   },
+   {
+    "id": "carla",
+    "name": "Carla",
+    "role": "Grappling",
+    "color": "#009c3b"
+   },
+   {
+    "id": "hannah",
+    "name": "Hannah",
+    "role": "Weight cuts",
+    "color": "#6a0dad"
+   }
+  ],
+  "headline": "First UFC session. Fight Night: Adesanya v Kopylov in Riyadh, tonight. UFC 335 (Oliveira v Lopes, Vegas) is next Saturday.",
+  "watch": [
+   {
+    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
+    "lesson": "Adesanya v Kopylov. Hannah is the room's Izzy fan, so she recuses from the main event."
+   },
+   {
+    "game": "UFC 335 · Las Vegas · Sat 12 Dec",
+    "lesson": "Oliveira v Lopes. The first logged UFC slates are for this card."
+   },
+   {
+    "game": "Weigh-ins",
+    "lesson": "Hannah reads the cuts. A bad cut is a pass, whatever the price."
+   }
+  ],
+  "chatter": [
+   {
+    "who": "ray",
+    "text": "Órale. First session. Mijo Tank, the rule: I sign off every bet. You read the fighter's head, Hannah reads the scale, Carla reads the mat."
+   },
+   {
+    "who": "hannah",
+    "text": "Before anyone asks: I'm an Izzy fan. I'm off the main event. Allow it."
+   },
+   {
+    "who": "tav",
+    "text": "Bro, Kopylov's a pressure guy. Izzy at this stage of his career against pressure, that's the whole fight. Honestly."
+   },
+   {
+    "who": "carla",
+    "text": "Nossa, and Kopylov has wrestling. If he gets Izzy down, tranquilo, that's my department."
+   },
+   {
+    "who": "tank",
+    "text": "Mate, Izzy's head's right. I watched the presser. Fair dinkum, he looks happy to be there."
+   },
+   {
+    "who": "ray",
+    "text": "'Looks happy' is a vibe, Tank. Write it down, then we check it against the result. That's how vibes become data."
+   },
+   {
+    "who": "tank",
+    "text": "...Grace said nearly the same thing yesterday."
+   },
+   {
+    "who": "ray",
+    "text": "Tonight's a watch-only card for the room. UFC 335 next Saturday is our first real slate."
+   }
+  ],
+  "card": [],
+  "directorNote": "Ray: watch-only tonight. The first logged slates are for UFC 335 on 12 Dec. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+  "bossNote": "Tash: Tank, Ray signs off. Every time. We clear?",
+  "comp": [],
+  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
+  "postedAt": "2026-12-04T21:30:00Z",
+  "dripMinutes": 8
  }
 };

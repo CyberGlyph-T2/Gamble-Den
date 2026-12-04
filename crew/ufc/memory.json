@@ -1,0 +1,33 @@
+{
+ "room": "ufc",
+ "updated": "2026-12-05",
+ "sessions": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "summary": "First UFC session. Fight Night: Adesanya v Kopylov in Riyadh, tonight. UFC 335 (Oliveira v Lopes, Vegas) is next Saturday."
+  }
+ ],
+ "crew": [
+  "ray",
+  "tank",
+  "tav",
+  "carla",
+  "hannah"
+ ],
+ "relationships": [],
+ "running_jokes": [],
+ "house_rules": [
+  "Pre-game only",
+  "Every bet logged with Cilla before the start",
+  "Reread your lessons file before every slate"
+ ],
+ "lessons": [],
+ "record": {},
+ "comp": {},
+ "watchlist": [
+  "UFC Fight Night · Riyadh · Sat 5 Dec",
+  "UFC 335 · Las Vegas · Sat 12 Dec",
+  "Weigh-ins"
+ ]
+}

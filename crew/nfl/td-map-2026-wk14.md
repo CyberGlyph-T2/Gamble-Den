@@ -62,9 +62,9 @@ Source: ESPN season stat leaders (top 50 rushers, top 50 receivers), so depth pl
 
 | Team | Player | Pos | TD (rush/rec) | TD/g | Touches/g | Rec yds/g | Rush yds/g | Anytime est | Fair $ |
 |---|---|---|---|---|---|---|---|---|---|
-| SF | George Kittle | TE | 8 (0/8) | 0.73 | 4.5 | 58.7 | 0.0 | 46% | $2.17 |
+| SF | Christian McCaffrey ✓ | RB | 15 (11/4) | 1.36 | 17.0 | 42.7 | 56.6 | 75% | $1.33 |
+| SF | George Kittle ✓ | TE | 7 (0/7) | 0.7 | 4.7 | 59.1 | 0.0 | 44% | $2.27 |
 | SF | Mike Evans | WR | 4 (0/4) | 0.5 | 4.4 | 71.0 | 0.0 | 37% | $2.70 |
-| SF | Christian McCaffrey | RB | 4 (0/4) | 0.36 | 17.0 | 42.7 | 56.6 | 30% | $3.33 |
 | SF | Kaelon Black | RB | 2 (2/0) | 0.18 | 8.0 | 0.0 | 33.6 | 20% | $5.00 |
 | NYG | Isaiah Likely | TE | 7 (0/7) | 0.64 | 5.2 | 58.2 | 0.0 | 43% | $2.33 |
 | NYG | Malik Nabers | WR | 3 (0/3) | 0.27 | 6.3 | 74.9 | 0.0 | 25% | $4.00 |
@@ -111,9 +111,9 @@ Source: ESPN season stat leaders (top 50 rushers, top 50 receivers), so depth pl
 
 | Team | Player | Pos | TD (rush/rec) | TD/g | Touches/g | Rec yds/g | Rush yds/g | Anytime est | Fair $ |
 |---|---|---|---|---|---|---|---|---|---|
-| BUF | James Cook III | RB | 6 (6/0) | 0.55 | 21.9 | 0.0 | 107.0 | 39% | $2.56 |
+| BUF | James Cook III ✓ | RB | 10 (10/0) | 1.0 | 22.3 | 11.3 | 106.0 | 73% | $1.37 |
+| BUF | Josh Allen ✓ | QB | 11 (11/0) | 1.0 | 6.6 | 0.0 | 30.3 | 55% | $1.82 |
 | BUF | DJ Moore | WR | 4 (0/4) | 0.44 | 3.7 | 53.4 | 0.0 | 34% | $2.94 |
-| BUF | Josh Allen | QB | 3 (3/0) | 0.27 | 6.6 | 0.0 | 30.3 | 25% | $4.00 |
 | BUF | Dalton Kincaid | TE | 2 (0/2) | 0.2 | 3.4 | 50.0 | 0.0 | 21% | $4.76 |
 | NE | Rhamondre Stevenson | RB | 3 (3/0) | 0.27 | 11.5 | 0.0 | 46.5 | 25% | $4.00 |
 | NE | Corey Kiner | RB | 3 (3/0) | 0.27 | 6.1 | 0.0 | 27.0 | 25% | $4.00 |
@@ -130,9 +130,9 @@ Source: ESPN season stat leaders (top 50 rushers, top 50 receivers), so depth pl
 
 | Team | Player | Pos | TD (rush/rec) | TD/g | Touches/g | Rec yds/g | Rush yds/g | Anytime est | Fair $ |
 |---|---|---|---|---|---|---|---|---|---|
-| DAL | CeeDee Lamb | WR | 9 (0/9) | 0.75 | 7.9 | 103.5 | 0.0 | 47% | $2.13 |
-| DAL | George Pickens | WR | 6 (0/6) | 0.55 | 5.6 | 77.0 | 0.0 | 39% | $2.56 |
-| DAL | Javonte Williams | RB | 3 (3/0) | 0.25 | 18.1 | 0.0 | 71.7 | 24% | $4.17 |
+| DAL | Javonte Williams ✓ | RB | 15 (12/3) | 1.25 | 20.7 | 14.8 | 71.7 | 64% | $1.56 |
+| DAL | CeeDee Lamb ✓ | WR | 9 (0/9) | 0.75 | 8.1 | 103.5 | -0.5 | 51% | $1.96 |
+| DAL | George Pickens ✓ | WR | 6 (0/6) | 0.6 | 5.8 | 78.0 | 0.6 | 37% | $2.70 |
 | DAL | Ryan Flournoy | WR | 3 (0/3) | 0.25 | 3.2 | 39.8 | 0.0 | 24% | $4.17 |
-| SEA | Jaxon Smith-Njigba | WR | 11 (0/11) | 1.0 | 7.8 | 122.3 | 0.0 | 55% | $1.82 |
+| SEA | Jaxon Smith-Njigba ✓ | WR | 11 (0/11) | 1.0 | 8.1 | 122.3 | 2.6 | 61% | $1.64 |
 | SEA | Emanuel Wilson | RB | 1 (1/0) | 0.12 | 13.9 | 0.0 | 50.4 | 16% | $6.25 |

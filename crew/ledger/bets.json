@@ -305,6 +305,312 @@
    "returned": null,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec"
+  },
+  {
+   "id": "NFL-20261207-team",
+   "room": "nfl",
+   "who": "nfl.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T21:20:00Z",
+   "lock": "2026-12-06T18:00:00Z (kickoff)",
+   "games": [
+    "49ers @ Giants (Mon 7 Dec, 5:00am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Christian McCaffrey",
+     "milestone": "Anytime TD",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "10/11",
+     "est_hit": 0.88,
+     "result": "pending"
+    },
+    {
+     "player": "Christian McCaffrey",
+     "milestone": "40+ rush yds",
+     "stat": "rush_yds",
+     "threshold": 40,
+     "log_hits": "9/11",
+     "est_hit": 0.79,
+     "result": "pending"
+    },
+    {
+     "player": "George Kittle",
+     "milestone": "40+ rec yds",
+     "stat": "rec_yds",
+     "threshold": 40,
+     "log_hits": "7/10",
+     "est_hit": 0.68,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.86,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Room bet. CMC has scored in 10 of 11; Kittle 40+ in 7 of 10.",
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+  },
+  {
+   "id": "NFL-20261207-priya",
+   "room": "nfl",
+   "who": "nfl.priya",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T21:20:00Z",
+   "lock": "2026-12-08T01:15:00Z (kickoff)",
+   "games": [
+    "Cowboys @ Seahawks (Tue 8 Dec, 12:15pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "milestone": "80+ rec yds",
+     "stat": "rec_yds",
+     "threshold": 80,
+     "log_hits": "9/11",
+     "est_hit": 0.79,
+     "result": "pending"
+    },
+    {
+     "player": "CeeDee Lamb",
+     "milestone": "60+ rec yds",
+     "stat": "rec_yds",
+     "threshold": 60,
+     "log_hits": "9/12",
+     "est_hit": 0.73,
+     "result": "pending"
+    },
+    {
+     "player": "Javonte Williams",
+     "milestone": "Anytime TD",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "9/12",
+     "est_hit": 0.73,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.13,
+   "status": "pending",
+   "real_money": false,
+   "stake": 120,
+   "returned": null,
+   "note": "Both WR1s plus Dallas's goal-line back. Shootout script, total in the high 40s.",
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+  },
+  {
+   "id": "NFL-20261207-earl",
+   "room": "nfl",
+   "who": "nfl.earl",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T21:20:00Z",
+   "lock": "2026-12-06T18:00:00Z (kickoff)",
+   "games": [
+    "49ers @ Giants (Mon 7 Dec, 5:00am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Christian McCaffrey",
+     "milestone": "Anytime TD",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "10/11",
+     "est_hit": 0.88,
+     "result": "pending"
+    },
+    {
+     "player": "Christian McCaffrey",
+     "milestone": "15+ rec yds",
+     "stat": "rec_yds",
+     "threshold": 15,
+     "log_hits": "10/11",
+     "est_hit": 0.88,
+     "result": "pending"
+    },
+    {
+     "player": "George Kittle",
+     "milestone": "50+ rec yds",
+     "stat": "rec_yds",
+     "threshold": 50,
+     "log_hits": "7/10",
+     "est_hit": 0.68,
+     "result": "pending"
+    },
+    {
+     "player": "George Kittle",
+     "milestone": "4+ receptions",
+     "stat": "rec",
+     "threshold": 4,
+     "log_hits": "8/10",
+     "est_hit": 0.77,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.67,
+   "status": "pending",
+   "real_money": false,
+   "stake": 80,
+   "returned": null,
+   "note": "Both healthy, both full practice. The 49ers run their offence through these two.",
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+  },
+  {
+   "id": "NFL-20261207-brett",
+   "room": "nfl",
+   "who": "nfl.brett",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T21:20:00Z",
+   "lock": "2026-12-06T21:25:00Z (kickoff)",
+   "games": [
+    "Bills @ Patriots (Mon 7 Dec, 8:25am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Josh Allen",
+     "milestone": "200+ pass yds",
+     "stat": "pass_yds",
+     "threshold": 200,
+     "log_hits": "9/11",
+     "est_hit": 0.79,
+     "result": "pending"
+    },
+    {
+     "player": "Josh Allen",
+     "milestone": "15+ rush yds",
+     "stat": "rush_yds",
+     "threshold": 15,
+     "log_hits": "7/11",
+     "est_hit": 0.62,
+     "result": "pending"
+    },
+    {
+     "player": "Josh Allen",
+     "milestone": "Anytime TD",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "7/11",
+     "est_hit": 0.62,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.96,
+   "status": "pending",
+   "real_money": false,
+   "stake": 60,
+   "returned": null,
+   "note": "Cook is questionable (illness). If Cook sits, Allen runs it in himself. Contrarian, but it's in the logs: 7 of 11.",
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+  },
+  {
+   "id": "NFL-20261207-theo",
+   "room": "nfl",
+   "who": "nfl.theo",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T21:20:00Z",
+   "lock": "2026-12-06T18:00:00Z (kickoff)",
+   "games": [
+    "Lions @ Falcons (Mon 7 Dec, 5:00am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jahmyr Gibbs",
+     "milestone": "Anytime TD",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "10/11",
+     "est_hit": 0.88,
+     "result": "pending"
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "milestone": "60+ rec yds",
+     "stat": "rec_yds",
+     "threshold": 60,
+     "log_hits": "8/11",
+     "est_hit": 0.71,
+     "result": "pending"
+    },
+    {
+     "player": "Bijan Robinson",
+     "milestone": "70+ rush yds",
+     "stat": "rush_yds",
+     "threshold": 70,
+     "log_hits": "9/11",
+     "est_hit": 0.79,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.83,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Gibbs scored in 10 of 11. Brett's recused from this game (Falcons), so Theo built it alone.",
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
+  },
+  {
+   "id": "NFL-20261207-remy",
+   "room": "nfl",
+   "who": "nfl.remy",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-04T21:20:00Z",
+   "lock": "2026-12-08T01:15:00Z (kickoff)",
+   "games": [
+    "Cowboys @ Seahawks (Tue 8 Dec, 12:15pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "milestone": "100+ rec yds",
+     "stat": "rec_yds",
+     "threshold": 100,
+     "log_hits": "9/11",
+     "est_hit": 0.79,
+     "result": "pending"
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "milestone": "Anytime TD",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "8/11",
+     "est_hit": 0.71,
+     "result": "pending"
+    },
+    {
+     "player": "Javonte Williams",
+     "milestone": "50+ rush yds",
+     "stat": "rush_yds",
+     "threshold": 50,
+     "log_hits": "8/12",
+     "est_hit": 0.65,
+     "result": "pending"
+    },
+    {
+     "player": "CeeDee Lamb",
+     "milestone": "6+ receptions",
+     "stat": "rec",
+     "threshold": 6,
+     "log_hits": "9/12",
+     "est_hit": 0.73,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.66,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Director's slate. JSN 100+ and a TD in 8 of 11 games together.",
+   "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)"
   }
  ],
  "bankroll_rules": {

@@ -1,0 +1,33 @@
+{
+ "room": "cricket",
+ "updated": "2026-12-05",
+ "sessions": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "summary": "First cricket session. Australia v New Zealand, 1st Test in Perth, starts Wed 9 Dec. The Big Bash starts Sat 12 Dec (Renegades v Scorchers, in Chennai)."
+  }
+ ],
+ "crew": [
+  "marlon",
+  "rahul",
+  "fatima",
+  "immy",
+  "thandi"
+ ],
+ "relationships": [],
+ "running_jokes": [],
+ "house_rules": [
+  "Pre-game only",
+  "Every bet logged with Cilla before the start",
+  "Reread your lessons file before every slate"
+ ],
+ "lessons": [],
+ "record": {},
+ "comp": {},
+ "watchlist": [
+  "1st Test · Perth · 9–13 Dec",
+  "2nd Test · Adelaide · 17–21 Dec",
+  "BBL|16 · from Sat 12 Dec"
+ ]
+}
