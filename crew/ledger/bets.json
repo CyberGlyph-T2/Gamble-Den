@@ -864,6 +864,297 @@
    "note": "Samira sits out her own derby, so she takes the Tyne-Wear one. Derby referees book early, and Newcastle are stronger at home.",
    "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
    "blurb": "Samira's skipped her Arsenal derby for the other one. She expects a card-heavy Tyne-Wear derby and a Newcastle home win."
+  },
+  {
+   "id": "NBA-20261207-team",
+   "room": "nba",
+   "who": "nba.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T08:05:00Z",
+   "lock": "first tip of the slate (Mon 7 Dec, 10am Sydney)",
+   "games": [
+    "Thunder v Lakers (Mon 7 Dec, 11am Sydney)",
+    "Nuggets v Kings (Mon 7 Dec, 1pm Sydney)",
+    "Knicks v Wizards (Mon 7 Dec, 10am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "18/20",
+     "est_hit": 0.86,
+     "result": "pending"
+    },
+    {
+     "player": "Luka Doncic",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "18/19",
+     "est_hit": 0.9,
+     "result": "pending"
+    },
+    {
+     "player": "Nikola Jokic",
+     "milestone": "To Record 8+ Rebounds",
+     "stat": "reb",
+     "threshold": 8,
+     "log_hits": "13/14",
+     "est_hit": 0.88,
+     "result": "pending"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "milestone": "To Record 10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "20/20",
+     "est_hit": 0.95,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.38,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Zara's room bet, Cap's way: four stars, four core lines from the star board, stacked across games.",
+   "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
+   "blurb": "Let the stars be stars. SGA and Luka trade buckets in OKC, while Jokic and KAT do the dirty work on the glass."
+  },
+  {
+   "id": "NBA-20261207-zara",
+   "room": "nba",
+   "who": "nba.zara",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T08:05:00Z",
+   "lock": "first tip of the slate (Mon 7 Dec, 10am Sydney)",
+   "games": [
+    "Nuggets v Kings (Mon 7 Dec, 1pm Sydney)",
+    "Thunder v Lakers (Mon 7 Dec, 11am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Nikola Jokic",
+     "milestone": "To Record 10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "8/14",
+     "est_hit": 0.56,
+     "result": "pending"
+    },
+    {
+     "player": "Nikola Jokic",
+     "milestone": "To Record 6+ Assists",
+     "stat": "ast",
+     "threshold": 6,
+     "log_hits": "11/14",
+     "est_hit": 0.75,
+     "result": "pending"
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "milestone": "To Score 30+ Points",
+     "stat": "pts",
+     "threshold": 30,
+     "log_hits": "14/20",
+     "est_hit": 0.68,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.02,
+   "status": "pending",
+   "real_money": false,
+   "stake": 120,
+   "returned": null,
+   "note": "Zara steps up a rung on both: Jokic 10/6 together in 7 of 14, SGA 30+ in 14 of 20.",
+   "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
+   "blurb": "Zara wants Jokic's near triple-double and an SGA thirty-piece. Both stars have done it plenty this season."
+  },
+  {
+   "id": "NBA-20261207-gunnar",
+   "room": "nba",
+   "who": "nba.gunnar",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T08:05:00Z",
+   "lock": "first tip of the slate (Mon 7 Dec, 10am Sydney)",
+   "games": [
+    "Thunder v Lakers (Mon 7 Dec, 11am Sydney)",
+    "Knicks v Wizards (Mon 7 Dec, 10am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Luka Doncic",
+     "milestone": "To Score 30+ Points",
+     "stat": "pts",
+     "threshold": 30,
+     "log_hits": "13/19",
+     "est_hit": 0.67,
+     "result": "pending"
+    },
+    {
+     "player": "Luka Doncic",
+     "milestone": "To Record 6+ Assists",
+     "stat": "ast",
+     "threshold": 6,
+     "log_hits": "16/19",
+     "est_hit": 0.81,
+     "result": "pending"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "milestone": "To Record 12+ Rebounds",
+     "stat": "reb",
+     "threshold": 12,
+     "log_hits": "15/20",
+     "est_hit": 0.73,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.36,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Gunnar: Luka's big-game numbers against OKC, plus KAT's 12+ boards (15 of 20).",
+   "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
+   "blurb": "Gunnar expects Luka to carry the Lakers in a marquee game, and KAT to bully the Wizards on the boards."
+  },
+  {
+   "id": "NBA-20261207-matej",
+   "room": "nba",
+   "who": "nba.matej",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T08:05:00Z",
+   "lock": "first tip of the slate (Mon 7 Dec, 10am Sydney)",
+   "games": [
+    "Knicks v Wizards (Mon 7 Dec, 10am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jalen Brunson",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "11/21",
+     "est_hit": 0.52,
+     "result": "pending"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "milestone": "To Record 12+ Rebounds",
+     "stat": "reb",
+     "threshold": 12,
+     "log_hits": "15/20",
+     "est_hit": 0.73,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.37,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Matej sits out the Lakers game (his team). Knicks one-game SGM against a weak Wizards side.",
+   "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
+   "blurb": "Matej likes the Knicks feasting on Washington: Brunson's 25 and another KAT rebounding clinic."
+  },
+  {
+   "id": "NBA-20261207-aaliyah",
+   "room": "nba",
+   "who": "nba.aaliyah",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T08:05:00Z",
+   "lock": "first tip of the slate (Mon 7 Dec, 10am Sydney)",
+   "games": [
+    "Thunder v Lakers (Mon 7 Dec, 11am Sydney)",
+    "Nuggets v Kings (Mon 7 Dec, 1pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "18/20",
+     "est_hit": 0.86,
+     "result": "pending"
+    },
+    {
+     "player": "Luka Doncic",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "18/19",
+     "est_hit": 0.9,
+     "result": "pending"
+    },
+    {
+     "player": "Nikola Jokic",
+     "milestone": "To Record 8+ Assists",
+     "stat": "ast",
+     "threshold": 8,
+     "log_hits": "10/14",
+     "est_hit": 0.69,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.68,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Aaliyah: the two scorers' core lines plus Jokic's playmaking (8+ ast in 10 of 14).",
+   "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
+   "blurb": "Aaliyah's backing the shootout in OKC to deliver for both stars, and Jokic to find his teammates in Sacramento."
+  },
+  {
+   "id": "NBA-20261207-danny",
+   "room": "nba",
+   "who": "nba.danny",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T08:05:00Z",
+   "lock": "first tip of the slate (Mon 7 Dec, 10am Sydney)",
+   "games": [
+    "Thunder v Lakers (Mon 7 Dec, 11am Sydney)",
+    "Nuggets v Kings (Mon 7 Dec, 1pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Luka Doncic",
+     "milestone": "45+ Points + Rebounds + Assists",
+     "stat": "pra",
+     "threshold": 45,
+     "log_hits": "12/19",
+     "est_hit": 0.62,
+     "result": "pending"
+    },
+    {
+     "player": "Nikola Jokic",
+     "milestone": "45+ Points + Rebounds + Assists",
+     "stat": "pra",
+     "threshold": 45,
+     "log_hits": "6/14",
+     "est_hit": 0.44,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.32,
+   "status": "pending",
+   "real_money": false,
+   "stake": 80,
+   "returned": null,
+   "note": "Danny sits out the Knicks game (his team). Minutes play: two of the heaviest workloads in the league.",
+   "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
+   "blurb": "Danny's betting on volume. Luka and Jokic play huge minutes and fill every column, and that's what 45 PRA needs."
   }
  ],
  "bankroll_rules": {

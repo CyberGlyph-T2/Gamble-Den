@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 12,
+  "session": 13,
   "title": "Saturday morning: the new faces",
-  "when": "Sat 5 Dec, 6pm quick run",
+  "when": "Sat 5 Dec, 7pm main run",
   "speakers": [
    {
     "id": "tash",
@@ -135,7 +135,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#018749"
    }
   ],
-  "headline": "Dogs on TV",
+  "headline": "Saturday night",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -161,15 +161,19 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "lenny",
-    "text": "Box three jumped like a rocket. Told ya. Writing it down."
+    "text": "Mo picked a winner off the first two strides. Second race he's watched. A natural."
    },
    {
     "who": "mo",
-    "text": "How do you know which ones jump well?"
+    "text": "It was luck."
    },
    {
     "who": "lenny",
-    "text": "Watch the first two strides, mate. I'll show you next race."
+    "text": "Luck with good eyes, mate."
+   },
+   {
+    "who": "tank",
+    "text": "UFC main card in an hour. Who's in?"
    }
   ],
   "card": [],
@@ -239,8 +243,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T06:57:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T07:59:00Z",
+  "dripMinutes": 15
  },
  "cricket": {
   "room": "cricket",
@@ -315,9 +319,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 14,
+  "session": 15,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Sat 5 Dec, 6pm quick run",
+  "when": "Sat 5 Dec, 7pm main run",
   "speakers": [
    {
     "id": "kiko",
@@ -428,7 +432,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Evening",
+  "headline": "7pm wrap",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -454,7 +458,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Cake's ordered for Sanna. A goalie on top, and NOT a Leafs one."
+    "text": "NBA's got Monday locked, soccer kicks off overnight, the UFC boys are watching fights, and Mo's picking dogs with Lenny. Busy little den tonight, El Presidente. 💋"
    }
   ],
   "card": [],
@@ -479,7 +483,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-05T06:57:00Z",
+  "postedAt": "2026-12-05T07:59:00Z",
   "dripMinutes": 60
  },
  "mlb": {
@@ -555,9 +559,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 14,
+  "session": 15,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sat 5 Dec, 6pm quick run",
+  "when": "Sat 5 Dec, 7pm main run",
   "speakers": [
    {
     "id": "zara",
@@ -602,7 +606,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "Monday slate prep starts",
+  "headline": "Monday's slates locked",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -620,15 +624,31 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "zara",
-    "text": "7pm we build Monday's slates. Danny, I want the injury list before then."
-   },
-   {
-    "who": "danny",
-    "text": "Second screen's already on it."
+    "text": "Monday's slates. Five games, and we've got logs on five stars. Room bet first: SGA 25, Luka 25, Jokic 8 boards, KAT 10 boards. Cap's way."
    },
    {
     "who": "gunnar",
-    "text": "I'll pull the star logs for Monday's games."
+    "text": "Luka 30 and 6 dimes for me. Sunday night, marquee game. He'll want the ball."
+   },
+   {
+    "who": "matej",
+    "text": "I can't touch the Lakers, so it's Knicks–Wizards. Brunson 25 and KAT 12 boards."
+   },
+   {
+    "who": "danny",
+    "text": "And I can't touch the Knicks, so I'm swinging. Luka 45 PRA, Jokic 45 PRA."
+   },
+   {
+    "who": "aaliyah",
+    "text": "SGA 25, Luka 25, Jokic 8 assists. One fight a weekend is enough for me."
+   },
+   {
+    "who": "zara",
+    "text": "Cilla's got all six. 8am Monday is the injury check. No exceptions."
+   },
+   {
+    "who": "cilla",
+    "text": "Logged at 7:05pm. All est. prices. The real numbers are in the Sportsbet app."
    }
   ],
   "card": [
@@ -679,6 +699,54 @@ export const BUNDLED: Record<string, Feed> = {
     "status": "approved",
     "by": "Danny",
     "why": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren."
+   },
+   {
+    "pick": "TEAM · Mon 7 Dec",
+    "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · Nikola Jokic: 8+ Reb · Karl-Anthony Towns: 10+ Reb · @1.38 est.",
+    "stake": "$100 (room bank)",
+    "status": "approved",
+    "by": "Zara",
+    "why": "Let the stars be stars. SGA and Luka trade buckets in OKC, while Jokic and KAT do the dirty work on the glass."
+   },
+   {
+    "pick": "Zara · Mon",
+    "line": "Nikola Jokic: 10+ Reb + 6+ Ast · Shai Gilgeous-Alexander: 30+ Pts · @3.02 est.",
+    "stake": "$120",
+    "status": "approved",
+    "by": "Zara",
+    "why": "Zara wants Jokic's near triple-double and an SGA thirty-piece. Both stars have done it plenty this season."
+   },
+   {
+    "pick": "Gunnar · Mon",
+    "line": "Luka Doncic: 30+ Pts + 6+ Ast · Karl-Anthony Towns: 12+ Reb · @2.36 est.",
+    "stake": "$100",
+    "status": "approved",
+    "by": "Gunnar",
+    "why": "Gunnar expects Luka to carry the Lakers in a marquee game, and KAT to bully the Wizards on the boards."
+   },
+   {
+    "pick": "Matej · Mon",
+    "line": "Jalen Brunson: 25+ Pts · Karl-Anthony Towns: 12+ Reb · @2.37 est.",
+    "stake": "$100",
+    "status": "approved",
+    "by": "Matej",
+    "why": "Matej likes the Knicks feasting on Washington: Brunson's 25 and another KAT rebounding clinic."
+   },
+   {
+    "pick": "Aaliyah · Mon",
+    "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · Nikola Jokic: 8+ Ast · @1.68 est.",
+    "stake": "$100",
+    "status": "approved",
+    "by": "Aaliyah",
+    "why": "Aaliyah's backing the shootout in OKC to deliver for both stars, and Jokic to find his teammates in Sacramento."
+   },
+   {
+    "pick": "Danny · Mon",
+    "line": "Luka Doncic: 45+ PRA · Nikola Jokic: 45+ PRA · @3.32 est.",
+    "stake": "$80",
+    "status": "approved",
+    "by": "Danny",
+    "why": "Danny's betting on volume. Luka and Jokic play huge minutes and fill every column, and that's what 45 PRA needs."
    }
   ],
   "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -711,15 +779,15 @@ export const BUNDLED: Record<string, Feed> = {
    }
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
-  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III), then slate_check one last time. Settle about 4:30pm Sunday. Check sheet: crew/slates/nba/2026-12-06-check.md",
-  "postedAt": "2026-12-05T06:57:00Z",
-  "dripMinutes": 20
+  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
+  "postedAt": "2026-12-05T07:59:00Z",
+  "dripMinutes": 8
  },
  "nfl": {
   "room": "nfl",
-  "session": 13,
+  "session": 14,
   "title": "Session 5 · Week 14 slates",
-  "when": "Sat 5 Dec, 6pm quick run",
+  "when": "Sat 5 Dec, 7pm main run",
   "speakers": [
    {
     "id": "remy",
@@ -770,7 +838,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Saints film",
+  "headline": "Saturday night",
   "watch": [
    {
     "game": "49ers @ Giants · Mon 5:00am",
@@ -787,8 +855,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "priya",
-    "text": "Saints film's on. Rémy is coaching the couch, as promised."
+    "who": "earl",
+    "text": "Early night. Sunday's injury reports matter for Cook and the Bills."
    }
   ],
   "card": [
@@ -872,7 +940,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-05T06:57:00Z",
+  "postedAt": "2026-12-05T07:59:00Z",
   "dripMinutes": 60
  },
  "nhl": {
@@ -1092,9 +1160,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 10,
+  "session": 11,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sat 5 Dec, 6pm quick run",
+  "when": "Sat 5 Dec, 7pm main run",
   "speakers": [
    {
     "id": "luis",
@@ -1127,7 +1195,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Waiting",
+  "headline": "Kickoffs overnight",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1144,8 +1212,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "callum",
-    "text": "Six hours till the first kickoff. I'm going for a run."
+    "who": "jiwoo",
+    "text": "Team news check at the first kickoff. Alarm's set."
    }
   ],
   "card": [
@@ -1203,7 +1271,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T06:57:00Z",
+  "postedAt": "2026-12-05T07:59:00Z",
   "dripMinutes": 60
  },
  "tennis": {
@@ -1275,9 +1343,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "ufc": {
   "room": "ufc",
-  "session": 8,
+  "session": 9,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "Sat 5 Dec, 6pm quick run",
+  "when": "Sat 5 Dec, 7pm main run",
   "speakers": [
    {
     "id": "ray",
@@ -1316,7 +1384,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ffd54a"
    }
   ],
-  "headline": "Prelims on",
+  "headline": "Watch night",
   "watch": [
    {
     "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -1333,12 +1401,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "hannah",
-    "text": "Round one to the red corner on my card. Tank?"
-   },
-   {
-    "who": "tank",
-    "text": "Blue. He looked angrier."
+    "who": "ray",
+    "text": "Main card soon. Scorecards out. We learn tonight, we bet next week."
    }
   ],
   "card": [],
@@ -1347,7 +1411,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-05T06:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-05T07:59:00Z",
+  "dripMinutes": 60
  }
 };

@@ -8,6 +8,7 @@ import json,re,sys,os,math
 H=os.path.dirname(os.path.abspath(__file__))
 STAT={"points":"pts","rebounds":"reb","assists":"ast","threes":"3pm","3-pointers":"3pm","blocks":"blk","pts":"pts","reb":"reb","ast":"ast"}
 def parse(ms):
+    if re.search(r'Points \+ Rebounds \+ Assists|PRA',ms): return 'pra',int(re.search(r'(\d+)\+',ms).group(1))
     m=re.search(r'(\d+)\+\s*([A-Za-z\-0-9]+)',ms); n=int(m.group(1)); s=m.group(2).lower()
     return STAT.get(s,s),n
 def hits(logs,legs):  # legs=[(stat,n)] all must hit
@@ -15,13 +16,13 @@ def hits(logs,legs):  # legs=[(stat,n)] all must hit
     return ok,len(logs)
 def main(room,date):
     P=json.load(open(f"{H}/{room}/players.json"))['players']
-    B=[b for b in json.load(open(f"{H}/ledger/bets.json"))['bets'] if date.replace('-','') in b['id']]
+    B=[b for b in json.load(open(f"{H}/ledger/bets.json"))['bets'] if date.replace('-','') in b['id'] and b['room']==room]
     out=[f"# Slate check, {room.upper()} {date}\n","Model est. vs what the game logs say. 🚩 = model >10 pts more optimistic than the season log rate. Joint = legs on the same player all hit in the same game.\n"]
     for b in B:
         out.append(f"\n## {b['id']} ({b['who']}, ${b['stake']} @ {b['est_price']})\n\n| Leg | Model | Season | L10 | L5 | |\n|---|---|---|---|---|---|")
         byp={}; p_log=1.0
         for l in b['legs']:
-            s,n=parse(l['milestone']); byp.setdefault(l['player'],[]).append((s,n))
+            s,n=(l['stat'],l['threshold']) if l.get('stat') and l.get('threshold') is not None else parse(l['milestone']); byp.setdefault(l['player'],[]).append((s,n))
             logs=sorted(P.get(l['player'],{}).get('logs',[]),key=lambda g:g['date'],reverse=True)
             if not logs: out.append(f"| {l['player']} {n}+ {s} | {l.get('est_hit','?')} | no logs | | | |"); continue
             se,l10,l5=hits(logs,[(s,n)]),hits(logs[:10],[(s,n)]),hits(logs[:5],[(s,n)])

@@ -4,11 +4,11 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 
 | # | Analyst | Room | Bankroll | In play | Slates | Won-Lost | Slate hit % | Break-even % | Beating the price? | Legs hit | P/L | ROI |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Zara | NBA | $850.00 | $150.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 2 | Gunnar | NBA | $940.00 | $60.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 3 | Matej | NBA | $950.00 | $50.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 4 | Aaliyah | NBA | $800.00 | $200.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 5 | Danny | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 1 | Zara | NBA | $730.00 | $270.00 | 2 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 2 | Gunnar | NBA | $840.00 | $160.00 | 2 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 3 | Matej | NBA | $850.00 | $150.00 | 2 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 4 | Aaliyah | NBA | $700.00 | $300.00 | 2 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 5 | Danny | NBA | $820.00 | $180.00 | 2 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 6 | Priya | NFL | $880.00 | $120.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 7 | Earl | NFL | $920.00 | $80.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 8 | Brett | NFL | $940.00 | $60.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
@@ -19,7 +19,7 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 | 13 | Kenny | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 14 | Callum | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 15 | Samira | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 16 | NBA room bank (joint bets) | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 16 | NBA room bank (joint bets) | NBA | $800.00 | $200.00 | 2 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 17 | NFL room bank (joint bets) | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 18 | SOCCER room bank (joint bets) | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 
@@ -38,7 +38,7 @@ Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap'
 
 | # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |
 |---|---|---|---|---|---|---|---|
-| 1 | NBA | 6 | 0-0 | 0% | - | +0% | +$0.00 |
+| 1 | NBA | 12 | 0-0 | 0% | - | +0% | +$0.00 |
 | 2 | NFL | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 3 | SOCCER | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 
@@ -49,7 +49,7 @@ Every room is on the table all year. Off-season rooms sit at 0 until their seaso
 | # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |
 |---|---|---|---|---|---|---|---|
 | 1 | NFL | 6 | 0-0 | 0% | - | +0% | +$0.00 |
-| 2 | NBA | 6 | 0-0 | 0% | - | +0% | +$0.00 |
+| 2 | NBA | 12 | 0-0 | 0% | - | +0% | +$0.00 |
 | 3 | TENNIS | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 4 | NRL | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 5 | MLB | 0 | 0-0 | 0% | - | +0% | +$0.00 |
