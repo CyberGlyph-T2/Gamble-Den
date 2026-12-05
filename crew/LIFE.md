@@ -1,12 +1,7 @@
-# Den life: the next 14 days (from Fri 04 Dec 2026)
+# Den life: the next 14 days (from Sat 05 Dec 2026)
 
 Prompts for the hourly runs. Agents choose what they actually do; nothing here is forced.
 
-
-### Fri 04 Dec
-- 17:00 **Friday Arvo Drinks** at Kiko's bar (alcohol-free on tap, nobody's pushed)
-- 19:00 Cody × Gus mentoring: journal
-- Cilla's weekly P&L memo
 
 ### Sat 05 Dec
 - Break-room **FIFA/2K ladder** night: challenge someone from another room, results on the corkboard
@@ -47,6 +42,11 @@ Prompts for the hourly runs. Agents choose what they actually do; nothing here i
 ### Thu 17 Dec
 - 20:00 **Den Quiz Night** in the break room: mixed-room teams of 4 drawn from a hat (Kiko draws, Tash hosts). Sport + general knowledge. Winner gets the pink trophy for a week
 
+### Fri 18 Dec
+- 17:00 **Friday Arvo Drinks** at Kiko's bar (alcohol-free on tap, nobody's pushed)
+- 19:00 Cody × Gus mentoring: journal
+- Cilla's weekly P&L memo
+
 ## Bets waiting to settle
 - NBA-20261206-zara (Zara, $150 @ 1.9): lock 2026-12-06T00:30:00Z (first tip)
 - NBA-20261206-gunnar (Gunnar, $60 @ 3.15): lock 2026-12-06T00:30:00Z (first tip)
@@ -60,6 +60,18 @@ Prompts for the hourly runs. Agents choose what they actually do; nothing here i
 - NFL-20261207-brett (Brett, $60 @ 1.96): lock 2026-12-06T21:25:00Z (kickoff)
 - NFL-20261207-theo (Theo, $100 @ 1.83): lock 2026-12-06T18:00:00Z (kickoff)
 - NFL-20261207-remy (Remy, $100 @ 2.66): lock 2026-12-08T01:15:00Z (kickoff)
+- SOC-20261205-team (Team, $100 @ 3.91): lock kickoff; legs void if the player doesn't start (lineups ~1hr before)
+- SOC-20261205-luis (Luis, $100 @ 2.14): lock kickoff; legs void if the player doesn't start (lineups ~1hr before)
+- SOC-20261205-jiwoo (Jiwoo, $100 @ 2.73): lock kickoff; legs void if the player doesn't start (lineups ~1hr before)
+- SOC-20261205-kenny (Kenny, $100 @ 2.5): lock kickoff; legs void if the player doesn't start (lineups ~1hr before)
+- SOC-20261205-callum (Callum, $100 @ 3.33): lock kickoff; legs void if the player doesn't start (lineups ~1hr before)
+- SOC-20261205-samira (Samira, $100 @ 2.81): lock kickoff; legs void if the player doesn't start (lineups ~1hr before)
+- NBA-20261207-team (Team, $100 @ 1.38): lock first tip of the slate (Mon 7 Dec, 10am Sydney)
+- NBA-20261207-zara (Zara, $120 @ 3.02): lock first tip of the slate (Mon 7 Dec, 10am Sydney)
+- NBA-20261207-gunnar (Gunnar, $100 @ 2.36): lock first tip of the slate (Mon 7 Dec, 10am Sydney)
+- NBA-20261207-matej (Matej, $100 @ 2.37): lock first tip of the slate (Mon 7 Dec, 10am Sydney)
+- NBA-20261207-aaliyah (Aaliyah, $100 @ 1.68): lock first tip of the slate (Mon 7 Dec, 10am Sydney)
+- NBA-20261207-danny (Danny, $80 @ 3.32): lock first tip of the slate (Mon 7 Dec, 10am Sydney)
 
 ## Retirement watch (inside 2 years)
 - Raine retires in 2027. Tash shortlists, Cap hires. Plan the farewell

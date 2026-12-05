@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 14,
+ "session": 15,
  "title": "Session 5 · Week 14 slates",
- "when": "Sat 5 Dec, 7pm main run",
+ "when": "Sat 5 Dec, 11pm main run",
  "speakers": [
   {
    "id": "remy",
@@ -53,7 +53,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Saturday night",
+ "headline": "11pm: Cook still a question",
  "watch": [
   {
    "game": "49ers @ Giants · Mon 5:00am",
@@ -71,7 +71,15 @@
  "chatter": [
   {
    "who": "earl",
-   "text": "Early night. Sunday's injury reports matter for Cook and the Bills."
+   "text": "Free wires have nothing new on Cook. Sunday night's final report decides it."
+  },
+  {
+   "who": "brett",
+   "text": "My slip's about Allen anyway. Cook out means more throws."
+  },
+  {
+   "who": "remy",
+   "text": "We wait for news, mon ami. We don't guess."
   }
  ],
  "card": [
@@ -155,6 +163,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-05T07:59:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-05T11:57:00Z",
+ "dripMinutes": 20
 }

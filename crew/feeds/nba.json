@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 16,
+ "session": 17,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sat 5 Dec, 10pm quick run",
+ "when": "Sat 5 Dec, 11pm main run",
  "speakers": [
   {
    "id": "zara",
@@ -47,7 +47,7 @@
    "color": "#c0c0c0"
   }
  ],
- "headline": "Late check",
+ "headline": "Lights out",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -64,12 +64,8 @@
  ],
  "chatter": [
   {
-   "who": "danny",
-   "text": "Late injury wire: nothing new on Cade. Morning report decides it."
-  },
-  {
-   "who": "gunnar",
-   "text": "Then we sleep."
+   "who": "zara",
+   "text": "Sunday's check is at 10am, Monday's at 8am. Everyone sleeps."
   }
  ],
  "card": [
@@ -201,6 +197,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-05T10:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T11:57:00Z",
+ "dripMinutes": 60
 }

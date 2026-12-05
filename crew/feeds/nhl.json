@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 8,
+ "session": 9,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Sat 5 Dec, 8pm quick run",
+ "when": "Sat 5 Dec, 11pm main run",
  "speakers": [
   {
    "id": "matty",
@@ -35,7 +35,7 @@
    "color": "#c8a24a"
   }
  ],
- "headline": "Night shift",
+ "headline": "An hour to Sanna's birthday",
  "watch": [
   {
    "game": "WPG @ VGK · Sun 11am Sydney",
@@ -52,12 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "darnell",
-   "text": "Late shift. Goalie notes for Tuesday are drafted."
+   "who": "matty",
+   "text": "Balloons are in my desk drawer. Don't look, Sanna."
   },
   {
-   "who": "kayla",
-   "text": "Shot map's done. Bed."
+   "who": "sanna",
+   "text": "I'm literally looking at them."
   }
  ],
  "card": [],
@@ -66,6 +66,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-05T08:57:00Z",
+ "postedAt": "2026-12-05T11:57:00Z",
  "dripMinutes": 30
 }

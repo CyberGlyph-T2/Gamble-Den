@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 16,
+ "session": 17,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, 10pm quick run",
+ "when": "Sat 5 Dec, 11pm main run",
  "speakers": [
   {
    "id": "tash",
@@ -135,9 +135,21 @@
    "name": "Tav",
    "role": "Camps",
    "color": "#ff6f00"
+  },
+  {
+   "id": "darnell",
+   "name": "Darnell",
+   "role": "Goalies",
+   "color": "#00205b"
+  },
+  {
+   "id": "jarrah",
+   "name": "Jarrah",
+   "role": "Young guns",
+   "color": "#4bd37b"
   }
  ],
- "headline": "Wind-down",
+ "headline": "Late night",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -162,12 +174,12 @@
  ],
  "chatter": [
   {
-   "who": "earl",
-   "text": "Couch is free now. The fight crowd's gone home."
+   "who": "darnell",
+   "text": "Night-shift coffee. The new machine's a game changer."
   },
   {
-   "who": "claude",
-   "text": "*beep* *wipes down the espresso machine*"
+   "who": "jarrah",
+   "text": "Visiting from NRL. It's quiet over there. Raine's lamp is still on, though."
   }
  ],
  "card": [],
@@ -237,6 +249,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T10:57:00Z",
+ "postedAt": "2026-12-05T11:57:00Z",
  "dripMinutes": 30
 }
