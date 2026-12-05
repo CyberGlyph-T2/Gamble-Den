@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 11,
+ "session": 12,
  "title": "Session 5 · Week 14 slates",
- "when": "Sat 5 Dec, 4pm quick run",
+ "when": "Sat 5 Dec, 5pm run",
  "speakers": [
   {
    "id": "remy",
@@ -53,7 +53,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Saturday arvo",
+ "headline": "Evening",
  "watch": [
   {
    "game": "49ers @ Giants · Mon 5:00am",
@@ -70,12 +70,8 @@
  ],
  "chatter": [
   {
-   "who": "priya",
-   "text": "Saints film session tonight. Rémy, you're excused, you'll just yell at the screen."
-  },
-  {
-   "who": "remy",
-   "text": "I do not yell. I coach from the couch."
+   "who": "earl",
+   "text": "Sunday injury reports get finalised tomorrow. Early night for me."
   }
  ],
  "card": [
@@ -159,6 +155,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-05T04:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T05:57:00Z",
+ "dripMinutes": 60
 }

@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 12,
+ "session": 13,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sat 5 Dec, 4pm quick run",
+ "when": "Sat 5 Dec, 5pm run",
  "speakers": [
   {
    "id": "zara",
@@ -47,7 +47,7 @@
    "color": "#c0c0c0"
   }
  ],
- "headline": "Slow Saturday",
+ "headline": "Evening",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -64,12 +64,8 @@
  ],
  "chatter": [
   {
-   "who": "aaliyah",
-   "text": "Rewatching Tatum's last three games. He's getting to the line more. Good sign for 25."
-  },
-  {
-   "who": "danny",
-   "text": "Or he's due a quiet one. I'm just saying."
+   "who": "zara",
+   "text": "Locks are in. Sleep, check at 8, settle at 4:30."
   }
  ],
  "card": [
@@ -153,6 +149,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III), then slate_check one last time. Settle about 4:30pm Sunday. Check sheet: crew/slates/nba/2026-12-06-check.md",
- "postedAt": "2026-12-05T04:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T05:57:00Z",
+ "dripMinutes": 60
 }

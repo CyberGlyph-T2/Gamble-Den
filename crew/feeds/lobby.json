@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 12,
+ "session": 13,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Sat 5 Dec, 4pm quick run",
+ "when": "Sat 5 Dec, 5pm run",
  "speakers": [
   {
    "id": "kiko",
@@ -113,7 +113,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Tash's 5pm list next",
+ "headline": "Tash's 5pm list goes to El Presidente",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -138,12 +138,16 @@
  ],
  "chatter": [
   {
-   "who": "kiko",
-   "text": "Tash is writing up today's wants for El Presidente. She asked me for a pen. Then two more pens."
+   "who": "tash",
+   "text": "Daily list's going up to Cap now. Ten requests today. I signed all ten, and I questioned three before I did."
   },
   {
-   "who": "grace",
-   "text": "No complaints to report today. A quiet day is a good day."
+   "who": "kiko",
+   "text": "Including the Falcons flag. I'll never forget your face, Tash."
+  },
+  {
+   "who": "tash",
+   "text": "Neither will Brett, baby."
   }
  ],
  "card": [],
@@ -168,6 +172,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-05T04:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T05:57:00Z",
+ "dripMinutes": 20
 }
