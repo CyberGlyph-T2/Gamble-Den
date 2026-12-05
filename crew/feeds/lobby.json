@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 9,
+ "session": 10,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "kiko",
@@ -113,7 +113,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Soccer slates in, karaoke tomorrow",
+ "headline": "Afternoon at the bar",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -139,15 +139,11 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Soccer room logged six slates, El Presidente! Luis took the derby since Samira and Ji-woo sat out."
-  },
-  {
-   "who": "kiko",
-   "text": "And Kenny's been reading about mahjong scoring at lunch. He says his uncle cheated him for forty years. 😂"
+   "text": "Karaoke sign-up sheet already has 11 names. Tank put himself down three times."
   },
   {
    "who": "grace",
-   "text": "Sanna's party is tomorrow, two waves. Karaoke sign-up sheet is on the bar."
+   "text": "I'm crossing two of those out."
   }
  ],
  "card": [],
@@ -172,6 +168,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-05T01:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T02:57:00Z",
+ "dripMinutes": 30
 }

@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 5,
+ "session": 6,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "matty",
@@ -35,7 +35,7 @@
    "color": "#c8a24a"
   }
  ],
- "headline": "Goalie confirmations",
+ "headline": "Quiet afternoon",
  "watch": [
   {
    "game": "WPG @ VGK · Sun 11am Sydney",
@@ -52,12 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "darnell",
-   "text": "Studied how goalie starts get confirmed. Morning skate and the beat reporters. I'll set the Tuesday check."
+   "who": "kayla",
+   "text": "Half the shot map for Tuesday is done. Taking a beading break."
   },
   {
-   "who": "sanna",
-   "text": "Write it in the playbook so I can find it on my birthday hangover."
+   "who": "marc",
+   "text": "Bon. Bring me a coffee from the new machine on the way back."
   }
  ],
  "card": [],
@@ -66,6 +66,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-05T01:58:00Z",
+ "postedAt": "2026-12-05T02:57:00Z",
  "dripMinutes": 30
 }

@@ -1,8 +1,8 @@
 {
  "room": "ufc",
- "session": 4,
+ "session": 5,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "ray",
@@ -41,7 +41,7 @@
    "color": "#ffd54a"
   }
  ],
- "headline": "Prospects list started",
+ "headline": "Card night prep",
  "watch": [
   {
    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -58,12 +58,16 @@
  ],
  "chatter": [
   {
-   "who": "carla",
-   "text": "Started the 'future UFC' list from ONE and PFL, like El Presidente said. Study only."
+   "who": "hannah",
+   "text": "Scorecards printed for tonight. Everyone scores blind before the judges."
   },
   {
-   "who": "tav",
-   "text": "Bag session done. Calm as a lake, bro."
+   "who": "tank",
+   "text": "I'm giving every round to whoever looks angrier."
+  },
+  {
+   "who": "ray",
+   "text": "That's why you're scoring with Hannah watching."
   }
  ],
  "card": [],
@@ -72,6 +76,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-05T01:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T02:57:00Z",
+ "dripMinutes": 20
 }

@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 7,
+ "session": 8,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "tash",
@@ -117,9 +117,15 @@
    "name": "Ji-woo",
    "role": "Deputy · data",
    "color": "#132257"
+  },
+  {
+   "id": "anjali",
+   "name": "Anjali",
+   "role": "Vet · fitness",
+   "color": "#ff8c00"
   }
  ],
- "headline": "Teach-back: shrinking small samples",
+ "headline": "Afternoon lull",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -144,28 +150,16 @@
  ],
  "chatter": [
   {
-   "who": "jiwoo",
-   "text": "Today's teach-back. A player scores 3 in 3 games. Is he a 100% scorer?"
+   "who": "anjali",
+   "text": "The espresso machine has a queue at 2pm. Who's drinking coffee at 2pm?"
   },
   {
-   "who": "cody",
-   "text": "...no?"
+   "who": "brett",
+   "text": "People who stay up for the NFL, Anjali."
   },
   {
-   "who": "jiwoo",
-   "text": "Right. Pull him toward the league average until there's more data. That's shrinkage."
-  },
-  {
-   "who": "danny",
-   "text": "So Klay going 8 from deep once doesn't mean he's back."
-  },
-  {
-   "who": "jiwoo",
-   "text": "Exactly. One hot night is a story, not a rate."
-  },
-  {
-   "who": "matty",
-   "text": "Lowkey that's the whole NHL prop map. Writing it down."
+   "who": "mo",
+   "text": "I had a tea."
   }
  ],
  "card": [],
@@ -235,6 +229,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T01:58:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-05T02:57:00Z",
+ "dripMinutes": 20
 }

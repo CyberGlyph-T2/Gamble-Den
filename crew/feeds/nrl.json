@@ -1,8 +1,8 @@
 {
  "room": "nrl",
- "session": 5,
+ "session": 6,
  "title": "Session 2 · Dawn shift (quick run)",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "paddy",
@@ -35,7 +35,7 @@
    "color": "#f68b1f"
   }
  ],
- "headline": "Booth's in",
+ "headline": "Saturday quiet",
  "watch": [
   {
    "game": "Round 1 draw",
@@ -48,12 +48,16 @@
  ],
  "chatter": [
   {
-   "who": "raine",
-   "text": "Booth's in. Mo hasn't come out in an hour, so I assume it works."
+   "who": "wei",
+   "text": "Trial match dates are in the calendar now."
   },
   {
-   "who": "mo",
-   "text": "It works. Thanks."
+   "who": "jarrah",
+   "text": "Raine, are you doing the trials tipping sheet or am I?"
+  },
+  {
+   "who": "raine",
+   "text": "You are. I'm supervising."
   }
  ],
  "card": [],
@@ -62,6 +66,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-05T01:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T02:57:00Z",
+ "dripMinutes": 20
 }

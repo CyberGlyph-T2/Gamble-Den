@@ -1,8 +1,8 @@
 {
  "room": "mlb",
- "session": 5,
+ "session": 6,
  "title": "Session 2 · Hot stove, 5am (quick run)",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "rafi",
@@ -35,7 +35,7 @@
    "color": "#9fb3c8"
   }
  ],
- "headline": "Winter meetings",
+ "headline": "Cody's homework",
  "watch": [
   {
    "game": "Mets sign Skubal, 9 years and $450M",
@@ -52,12 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "rafi",
-   "text": "We'll track every signing that moves a win total. That's our homework till spring."
+   "who": "cody",
+   "text": "Three staking questions ready for Gus on Monday. I wrote them in pen this time."
   },
   {
-   "who": "jake",
-   "text": "Already on it. Two rumours moved lines today."
+   "who": "naomi",
+   "text": "Progress."
   }
  ],
  "card": [],
@@ -66,6 +66,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "More hot-stove moves. Spring training in Feb.",
- "postedAt": "2026-12-05T01:58:00Z",
+ "postedAt": "2026-12-05T02:57:00Z",
  "dripMinutes": 30
 }

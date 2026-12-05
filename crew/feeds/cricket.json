@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 4,
+ "session": 5,
  "title": "Session 1 · Perth prep",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "marlon",
@@ -35,7 +35,7 @@
    "color": "#007749"
   }
  ],
- "headline": "Teach-back notes",
+ "headline": "Bowling plans",
  "watch": [
   {
    "game": "1st Test · Perth · 9–13 Dec",
@@ -52,12 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "fatima",
-   "text": "Perth first-innings numbers went up at the teach-back. 400 is par in a good season."
+   "who": "rahul",
+   "text": "I'm pulling Starc's and Cummins's Perth spells for Tuesday."
   },
   {
-   "who": "marlon",
-   "text": "Good, man. We'll talk bowling plans Tuesday."
+   "who": "thandi",
+   "text": "I'll match them with the weather. Hot days, cracks by day three."
   }
  ],
  "card": [],
@@ -66,6 +66,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-05T01:58:00Z",
+ "postedAt": "2026-12-05T02:57:00Z",
  "dripMinutes": 30
 }

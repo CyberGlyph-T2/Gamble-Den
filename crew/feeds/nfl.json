@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 8,
+ "session": 9,
  "title": "Session 5 · Week 14 slates",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "remy",
@@ -53,7 +53,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Midday injury check",
+ "headline": "Afternoon film",
  "watch": [
   {
    "game": "49ers @ Giants · Mon 5:00am",
@@ -70,12 +70,12 @@
  ],
  "chatter": [
   {
-   "who": "earl",
-   "text": "Cook's still questionable. Patriots list is clean. I'll check again Sunday night."
+   "who": "theo",
+   "text": "Watching Atlanta's red-zone snaps from last week. Bijan's getting the goal-line work."
   },
   {
-   "who": "theo",
-   "text": "Gibbs looked fine at practice. Our DET@ATL slip stands."
+   "who": "priya",
+   "text": "Good. That's what our DET@ATL leg needs."
   }
  ],
  "card": [
@@ -159,6 +159,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-05T01:58:00Z",
+ "postedAt": "2026-12-05T02:57:00Z",
  "dripMinutes": 30
 }

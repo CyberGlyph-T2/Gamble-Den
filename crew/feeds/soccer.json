@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 5,
+ "session": 6,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sat 5 Dec, 1pm main run",
+ "when": "Sat 5 Dec, 2pm quick run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "Six EPL slates locked",
+ "headline": "Waiting on lineups",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -52,28 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "jiwoo",
-   "text": "Model's done. Chelsea–Liverpool is the top total of the weekend. João Pedro plus overs for me."
-  },
-  {
    "who": "kenny",
-   "text": "City win and Haaland to score. Don't be clever when the obvious is cheap."
-  },
-  {
-   "who": "luis",
-   "text": "Derby's mine. Both teams score, over 2.5. Tactics go out of the window in that one."
-  },
-  {
-   "who": "samira",
-   "text": "I'm sitting out my own derby, so I'm taking the Tyne-Wear one. Over 4.5 cards and Newcastle."
+   "text": "Lines haven't moved much since lock. That's fine. We got the number we wanted."
   },
   {
    "who": "callum",
-   "text": "Bournemouth at home, Evanilson to score from a set piece. The napkin agrees."
-  },
-  {
-   "who": "luis",
-   "text": "Cilla has all six. Player legs void if they don't start. Check the lineups an hour before."
+   "text": "Corners market's twitchy on Bournemouth, though."
   }
  ],
  "card": [
@@ -131,6 +115,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-05T01:58:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-05T02:57:00Z",
+ "dripMinutes": 30
 }
