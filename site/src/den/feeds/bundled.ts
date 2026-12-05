@@ -1257,9 +1257,15 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Hannah",
     "role": "Weight cuts",
     "color": "#6a0dad"
+   },
+   {
+    "id": "cap",
+    "name": "El Presidente",
+    "role": "The boss of bosses",
+    "color": "#ffd54a"
    }
   ],
-  "headline": "Watch night tonight",
+  "headline": "El Presidente drops in",
   "watch": [
    {
     "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -1282,6 +1288,38 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "hannah",
     "text": "I'll take the judging. Three rounds, write your own scores before they're read out."
+   },
+   {
+    "who": "cap",
+    "text": "Love UFC lads just know I'll be watching along side yas in the real world every sundy"
+   },
+   {
+    "who": "cap",
+    "text": "Also if you guys feel like it feel free to watch other promotions and all that like one but we will only really be betting ufc"
+   },
+   {
+    "who": "tank",
+    "text": "EL PRESIDENTE IN THE CHAT. Boys, sit up straight."
+   },
+   {
+    "who": "ray",
+    "text": "Órale, boss. Good to know you're on the couch with us Sundays. We'll have the notes ready before the walkouts."
+   },
+   {
+    "who": "tav",
+    "text": "ONE, PFL, Cage Warriors... bro, that's free film. Guys who win there end up in the UFC two years later."
+   },
+   {
+    "who": "carla",
+    "text": "I'll keep a 'future UFC' list from the other promotions. Study only. UFC is the only thing we bet."
+   },
+   {
+    "who": "hannah",
+    "text": "And watching the judges in other promotions is good practice for scoring rounds. I'm in."
+   },
+   {
+    "who": "ray",
+    "text": "So that's the rule: watch everything, bet UFC. Pre-fight only, like always."
    }
   ],
   "card": [],
@@ -1291,6 +1329,6 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
   "postedAt": "2026-12-05T00:58:00Z",
-  "dripMinutes": 30
+  "dripMinutes": 7
  }
 };

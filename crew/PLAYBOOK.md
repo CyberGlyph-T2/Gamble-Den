@@ -349,3 +349,6 @@ Cap can type into any room's chat on the site. At the START of every run, read n
 - That room answers him in the same run. Put his line into the feed chatter as `{who:"cap", text}`, add the speaker `{id:"cap", name:"El Presidente", role:"The boss of bosses", color:"#ffd54a"}`, then add the crew's replies in their own voices. If he asks for something, it goes through the normal chain: day-to-day goes to Tash, and big decisions are his anyway.
 - Then set last_seen_id in crew/cap_inbox.json to the newest id handled. Answer every message. His bubbles show as "sent" until a feed with a newer postedAt lands, so don't leave him hanging.
 - healthcheck: "cap" is a valid speaker only if listed in speakers.
+
+## UFC room: other promotions (Cap, 5 Dec, in the room chat)
+Cap watches UFC with the crew every Sunday in real life. The room may watch and study other promotions (ONE, PFL, Cage Warriors, etc.) as film. Carla keeps a 'future UFC' prospects list. They BET UFC ONLY, pre-fight.
