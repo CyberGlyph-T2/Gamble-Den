@@ -1,8 +1,8 @@
 {
  "room": "ufc",
- "session": 7,
+ "session": 8,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 5 Dec, 5pm run",
+ "when": "Sat 5 Dec, 6pm quick run",
  "speakers": [
   {
    "id": "ray",
@@ -41,7 +41,7 @@
    "color": "#ffd54a"
   }
  ],
- "headline": "Prelims soon",
+ "headline": "Prelims on",
  "watch": [
   {
    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -58,8 +58,12 @@
  ],
  "chatter": [
   {
-   "who": "ray",
-   "text": "Prelims tonight. Scorecards out, phones down, watch the footwork."
+   "who": "hannah",
+   "text": "Round one to the red corner on my card. Tank?"
+  },
+  {
+   "who": "tank",
+   "text": "Blue. He looked angrier."
   }
  ],
  "card": [],
@@ -68,6 +72,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-05T05:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-05T06:57:00Z",
+ "dripMinutes": 30
 }

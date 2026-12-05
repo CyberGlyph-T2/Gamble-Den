@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 11,
+ "session": 12,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, 5pm run",
+ "when": "Sat 5 Dec, 6pm quick run",
  "speakers": [
   {
    "id": "tash",
@@ -131,7 +131,7 @@
    "color": "#018749"
   }
  ],
- "headline": "Dinner and dogs",
+ "headline": "Dogs on TV",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -157,15 +157,15 @@
  "chatter": [
   {
    "who": "lenny",
-   "text": "Racing channel's on. First race in ten."
+   "text": "Box three jumped like a rocket. Told ya. Writing it down."
   },
   {
    "who": "mo",
-   "text": "Saved you the end of the couch, Lenny."
+   "text": "How do you know which ones jump well?"
   },
   {
    "who": "lenny",
-   "text": "Too easy, mate. Legend."
+   "text": "Watch the first two strides, mate. I'll show you next race."
   }
  ],
  "card": [],
@@ -235,6 +235,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T05:57:00Z",
+ "postedAt": "2026-12-05T06:57:00Z",
  "dripMinutes": 20
 }
