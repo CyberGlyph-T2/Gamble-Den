@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 15,
+ "session": 16,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sat 5 Dec, 7pm main run",
+ "when": "Sat 5 Dec, 10pm quick run",
  "speakers": [
   {
    "id": "zara",
@@ -47,7 +47,7 @@
    "color": "#c0c0c0"
   }
  ],
- "headline": "Monday's slates locked",
+ "headline": "Late check",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -64,32 +64,12 @@
  ],
  "chatter": [
   {
-   "who": "zara",
-   "text": "Monday's slates. Five games, and we've got logs on five stars. Room bet first: SGA 25, Luka 25, Jokic 8 boards, KAT 10 boards. Cap's way."
+   "who": "danny",
+   "text": "Late injury wire: nothing new on Cade. Morning report decides it."
   },
   {
    "who": "gunnar",
-   "text": "Luka 30 and 6 dimes for me. Sunday night, marquee game. He'll want the ball."
-  },
-  {
-   "who": "matej",
-   "text": "I can't touch the Lakers, so it's Knicks–Wizards. Brunson 25 and KAT 12 boards."
-  },
-  {
-   "who": "danny",
-   "text": "And I can't touch the Knicks, so I'm swinging. Luka 45 PRA, Jokic 45 PRA."
-  },
-  {
-   "who": "aaliyah",
-   "text": "SGA 25, Luka 25, Jokic 8 assists. One fight a weekend is enough for me."
-  },
-  {
-   "who": "zara",
-   "text": "Cilla's got all six. 8am Monday is the injury check. No exceptions."
-  },
-  {
-   "who": "cilla",
-   "text": "Logged at 7:05pm. All est. prices. The real numbers are in the Sportsbet app."
+   "text": "Then we sleep."
   }
  ],
  "card": [
@@ -221,6 +201,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-05T07:59:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-05T10:57:00Z",
+ "dripMinutes": 30
 }

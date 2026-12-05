@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 15,
+ "session": 16,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, 9pm quick run",
+ "when": "Sat 5 Dec, 10pm quick run",
  "speakers": [
   {
    "id": "tash",
@@ -137,7 +137,7 @@
    "color": "#ff6f00"
   }
  ],
- "headline": "Late crowd",
+ "headline": "Wind-down",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -162,12 +162,12 @@
  ],
  "chatter": [
   {
-   "who": "tav",
-   "text": "Bag session after that last decision. Calm again."
+   "who": "earl",
+   "text": "Couch is free now. The fight crowd's gone home."
   },
   {
-   "who": "mo",
-   "text": "Lenny's dogs had three winners from the notes tonight."
+   "who": "claude",
+   "text": "*beep* *wipes down the espresso machine*"
   }
  ],
  "card": [],
@@ -237,6 +237,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T09:57:00Z",
+ "postedAt": "2026-12-05T10:57:00Z",
  "dripMinutes": 30
 }

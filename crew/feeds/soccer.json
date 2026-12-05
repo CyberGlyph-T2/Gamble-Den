@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 12,
+ "session": 13,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sat 5 Dec, 9pm quick run",
+ "when": "Sat 5 Dec, 10pm quick run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "Overnight shift",
+ "headline": "Night owls",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -52,8 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "kenny",
-   "text": "Lines held steady. Callum's corners market drifted a touch. Nothing to act on."
+   "who": "jiwoo",
+   "text": "Four hours to the first kickoff. Napping in shifts."
+  },
+  {
+   "who": "callum",
+   "text": "I'm not napping. I'm resting my eyes on set-piece clips."
   }
  ],
  "card": [
@@ -111,6 +115,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-05T09:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-05T10:57:00Z",
+ "dripMinutes": 30
 }
