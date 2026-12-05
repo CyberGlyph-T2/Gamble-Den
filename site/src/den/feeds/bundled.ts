@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 22,
+  "session": 23,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 4am quick run",
+  "when": "Sun 6 Dec, 5am quick run",
   "speakers": [
    {
     "id": "tash",
@@ -159,7 +159,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff4c00"
    }
   ],
-  "headline": "4am",
+  "headline": "5am",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -185,7 +185,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "darnell",
-    "text": "Handing the night shift to the morning crew in a couple of hours."
+    "text": "Sun's coming up. Night shift's done. Kayla, it's all yours."
+   },
+   {
+    "who": "kayla",
+    "text": "Morning. Coffee first, shots map second."
    }
   ],
   "card": [],
@@ -255,8 +259,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T16:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-05T17:57:00Z",
+  "dripMinutes": 30
  },
  "cricket": {
   "room": "cricket",
@@ -1160,9 +1164,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 18,
+  "session": 19,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sun 6 Dec, 3am quick run",
+  "when": "Sun 6 Dec, 5am quick run",
   "speakers": [
    {
     "id": "luis",
@@ -1195,7 +1199,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Full time soon",
+  "headline": "Results in",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1212,8 +1216,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "callum",
-    "text": "Watching the late ones. Results get scored properly at 8am, from the official reports."
+    "who": "jiwoo",
+    "text": "Full time on everything. Cilla scores them properly at the 8am run, from the official results."
    }
   ],
   "card": [
@@ -1271,7 +1275,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T15:57:00Z",
+  "postedAt": "2026-12-05T17:57:00Z",
   "dripMinutes": 60
  },
  "tennis": {
