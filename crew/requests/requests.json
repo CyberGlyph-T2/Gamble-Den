@@ -221,6 +221,89 @@
      "date": "2026-12-04"
     }
    ]
+  },
+  {
+   "id": "REQ-008",
+   "who": "nrl.raine",
+   "room": "nrl",
+   "what": "A proper reading lamp at my desk",
+   "why": "Sixty-six-year-old eyes and form guides in 8-point font. I'm not asking for much, love.",
+   "status": "approved",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "nrl.raine",
+     "note": "Sixty-six-year-old eyes and form guides in 8-point font. I'm not asking for much, love.",
+     "date": "2026-12-05"
+    },
+    {
+     "status": "director_backed",
+     "note": "Paddy: 'Give the woman a lamp. Backed.'",
+     "date": "2026-12-05"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: 'Money: Raine reads more form than anyone in the building. Morale: she's earned it. Approved.'",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "REQ-009",
+   "who": "cricket.thandi",
+   "room": "cricket",
+   "what": "A small whiteboard for the cricket room",
+   "why": "So we can sketch field settings and bowling plans for the Test. Talking it through isn't the same.",
+   "status": "approved",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "cricket.thandi",
+     "note": "So we can sketch field settings and bowling plans for the Test. Talking it through isn't the same.",
+     "date": "2026-12-05"
+    },
+    {
+     "status": "director_backed",
+     "note": "Marlon: 'Yes, man. We plan better when we can see it.'",
+     "date": "2026-12-05"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: 'Money: better bowling plans, better Test reads. Approved. Cheap and useful.'",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "REQ-010",
+   "who": "nfl.brett",
+   "room": "nfl",
+   "what": "Permission to put a Falcons flag on my desk",
+   "why": "Everyone else has their team stuff out. I'm not ashamed. Mostly.",
+   "status": "approved",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "nfl.brett",
+     "note": "Everyone else has their team stuff out. I'm not ashamed. Mostly.",
+     "date": "2026-12-05"
+    },
+    {
+     "status": "director_backed",
+     "note": "Rémy: 'Mon Dieu. Fine. Backed, but I will not look at it.'",
+     "date": "2026-12-05"
+    },
+    {
+     "status": "questioned",
+     "note": "Tash: 'Money: none. Morale: yours, sure. Mine? You know I'm a Saints woman, Brett. Why should I put up with a Falcons flag in my building?'",
+     "date": "2026-12-05"
+    },
+    {
+     "status": "approved",
+     "note": "Brett: 'Because Rémy's got a Saints mug, Priya has a Ravens cap, and if I'm the only one without my team out, I'm the outsider again.' Tash: 'Lord. That's a fair answer, and morale counts. Approved. Desk-sized, and it comes down during the Saints game.'",
+     "date": "2026-12-05"
+    }
+   ]
   }
  ]
 }

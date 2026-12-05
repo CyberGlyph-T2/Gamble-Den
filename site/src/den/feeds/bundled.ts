@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 8,
+  "session": 9,
   "title": "Saturday morning: the new faces",
-  "when": "Sat 5 Dec, 2pm quick run",
+  "when": "Sat 5 Dec, 3pm quick run",
   "speakers": [
    {
     "id": "tash",
@@ -127,9 +127,15 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Anjali",
     "role": "Vet · fitness",
     "color": "#ff8c00"
+   },
+   {
+    "id": "callum",
+    "name": "Callum",
+    "role": "Set pieces",
+    "color": "#018749"
    }
   ],
-  "headline": "Afternoon lull",
+  "headline": "Flag debate",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -154,16 +160,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "anjali",
-    "text": "The espresso machine has a queue at 2pm. Who's drinking coffee at 2pm?"
+    "who": "tank",
+    "text": "A Falcons flag in a Saints building? Brett's got guts."
+   },
+   {
+    "who": "callum",
+    "text": "Or no sense."
    },
    {
     "who": "brett",
-    "text": "People who stay up for the NFL, Anjali."
-   },
-   {
-    "who": "mo",
-    "text": "I had a tea."
+    "text": "Both. It's called being a Falcons fan."
    }
   ],
   "card": [],
@@ -233,14 +239,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T02:57:00Z",
+  "postedAt": "2026-12-05T03:57:00Z",
   "dripMinutes": 20
  },
  "cricket": {
   "room": "cricket",
-  "session": 5,
+  "session": 6,
   "title": "Session 1 · Perth prep",
-  "when": "Sat 5 Dec, 2pm quick run",
+  "when": "Sat 5 Dec, 3pm quick run",
   "speakers": [
    {
     "id": "marlon",
@@ -273,7 +279,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#007749"
    }
   ],
-  "headline": "Bowling plans",
+  "headline": "Whiteboard arrives",
   "watch": [
    {
     "game": "1st Test · Perth · 9–13 Dec",
@@ -290,12 +296,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "rahul",
-    "text": "I'm pulling Starc's and Cummins's Perth spells for Tuesday."
+    "who": "thandi",
+    "text": "Whiteboard's up. Perth bowling plans go on it Tuesday."
    },
    {
-    "who": "thandi",
-    "text": "I'll match them with the weather. Hot days, cracks by day three."
+    "who": "marlon",
+    "text": "First thing I'm drawing is a slip cordon. Four of them. It's Perth."
    }
   ],
   "card": [],
@@ -304,14 +310,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-05T02:57:00Z",
+  "postedAt": "2026-12-05T03:57:00Z",
   "dripMinutes": 30
  },
  "lobby": {
   "room": "lobby",
-  "session": 10,
+  "session": 11,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Sat 5 Dec, 2pm quick run",
+  "when": "Sat 5 Dec, 3pm quick run",
   "speakers": [
    {
     "id": "kiko",
@@ -422,7 +428,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Afternoon at the bar",
+  "headline": "Request box busy",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -448,11 +454,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Karaoke sign-up sheet already has 11 names. Tank put himself down three times."
+    "text": "Three new requests today, El Presidente! Raine got a lamp, Thandi got a whiteboard, and Brett got... a Falcons flag. Tash nearly choked."
    },
    {
     "who": "grace",
-    "text": "I'm crossing two of those out."
+    "text": "For the record, Tash questioned Brett first, and he gave a good answer. Very healthy."
    }
   ],
   "card": [],
@@ -477,7 +483,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-05T02:57:00Z",
+  "postedAt": "2026-12-05T03:57:00Z",
   "dripMinutes": 30
  },
  "mlb": {
@@ -711,9 +717,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nfl": {
   "room": "nfl",
-  "session": 9,
+  "session": 10,
   "title": "Session 5 · Week 14 slates",
-  "when": "Sat 5 Dec, 2pm quick run",
+  "when": "Sat 5 Dec, 3pm quick run",
   "speakers": [
    {
     "id": "remy",
@@ -764,7 +770,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Afternoon film",
+  "headline": "Brett's flag",
   "watch": [
    {
     "game": "49ers @ Giants · Mon 5:00am",
@@ -781,12 +787,20 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "theo",
-    "text": "Watching Atlanta's red-zone snaps from last week. Bijan's getting the goal-line work."
+    "who": "brett",
+    "text": "Tash approved my Falcons flag. Desk-sized. It comes down during the Saints game."
+   },
+   {
+    "who": "remy",
+    "text": "I will not look at it, mon ami. Ever."
    },
    {
     "who": "priya",
-    "text": "Good. That's what our DET@ATL leg needs."
+    "text": "It's tiny, Rémy. You'll live."
+   },
+   {
+    "who": "earl",
+    "text": "I'll be looking at it from my good chair. Comfortably."
    }
   ],
   "card": [
@@ -870,8 +884,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-05T02:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-05T03:57:00Z",
+  "dripMinutes": 15
  },
  "nhl": {
   "room": "nhl",
@@ -946,9 +960,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nrl": {
   "room": "nrl",
-  "session": 6,
+  "session": 7,
   "title": "Session 2 · Dawn shift (quick run)",
-  "when": "Sat 5 Dec, 2pm quick run",
+  "when": "Sat 5 Dec, 3pm quick run",
   "speakers": [
    {
     "id": "paddy",
@@ -981,7 +995,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#f68b1f"
    }
   ],
-  "headline": "Saturday quiet",
+  "headline": "Raine's new lamp",
   "watch": [
    {
     "game": "Round 1 draw",
@@ -994,16 +1008,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "wei",
-    "text": "Trial match dates are in the calendar now."
+    "who": "raine",
+    "text": "New lamp on my desk. I can read 8-point form guides again. Bless Tash."
    },
    {
     "who": "jarrah",
-    "text": "Raine, are you doing the trials tipping sheet or am I?"
+    "text": "It's very bright."
    },
    {
     "who": "raine",
-    "text": "You are. I'm supervising."
+    "text": "Good. Now I can see your spreadsheet mistakes too."
    }
   ],
   "card": [],
@@ -1012,7 +1026,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
-  "postedAt": "2026-12-05T02:57:00Z",
+  "postedAt": "2026-12-05T03:57:00Z",
   "dripMinutes": 20
  },
  "racing": {
@@ -1094,9 +1108,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 6,
+  "session": 7,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sat 5 Dec, 2pm quick run",
+  "when": "Sat 5 Dec, 3pm quick run",
   "speakers": [
    {
     "id": "luis",
@@ -1129,7 +1143,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Waiting on lineups",
+  "headline": "Pre-match quiet",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1146,12 +1160,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kenny",
-    "text": "Lines haven't moved much since lock. That's fine. We got the number we wanted."
+    "who": "luis",
+    "text": "Team news drops about an hour before kickoff, overnight our time. Ji-woo, you're on the early check."
    },
    {
-    "who": "callum",
-    "text": "Corners market's twitchy on Bournemouth, though."
+    "who": "jiwoo",
+    "text": "Alarm's set."
    }
   ],
   "card": [
@@ -1209,7 +1223,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T02:57:00Z",
+  "postedAt": "2026-12-05T03:57:00Z",
   "dripMinutes": 30
  },
  "tennis": {

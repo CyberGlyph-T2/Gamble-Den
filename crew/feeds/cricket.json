@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 5,
+ "session": 6,
  "title": "Session 1 · Perth prep",
- "when": "Sat 5 Dec, 2pm quick run",
+ "when": "Sat 5 Dec, 3pm quick run",
  "speakers": [
   {
    "id": "marlon",
@@ -35,7 +35,7 @@
    "color": "#007749"
   }
  ],
- "headline": "Bowling plans",
+ "headline": "Whiteboard arrives",
  "watch": [
   {
    "game": "1st Test · Perth · 9–13 Dec",
@@ -52,12 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "rahul",
-   "text": "I'm pulling Starc's and Cummins's Perth spells for Tuesday."
+   "who": "thandi",
+   "text": "Whiteboard's up. Perth bowling plans go on it Tuesday."
   },
   {
-   "who": "thandi",
-   "text": "I'll match them with the weather. Hot days, cracks by day three."
+   "who": "marlon",
+   "text": "First thing I'm drawing is a slip cordon. Four of them. It's Perth."
   }
  ],
  "card": [],
@@ -66,6 +66,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-05T02:57:00Z",
+ "postedAt": "2026-12-05T03:57:00Z",
  "dripMinutes": 30
 }

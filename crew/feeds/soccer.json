@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 6,
+ "session": 7,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sat 5 Dec, 2pm quick run",
+ "when": "Sat 5 Dec, 3pm quick run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "Waiting on lineups",
+ "headline": "Pre-match quiet",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -52,12 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "kenny",
-   "text": "Lines haven't moved much since lock. That's fine. We got the number we wanted."
+   "who": "luis",
+   "text": "Team news drops about an hour before kickoff, overnight our time. Ji-woo, you're on the early check."
   },
   {
-   "who": "callum",
-   "text": "Corners market's twitchy on Bournemouth, though."
+   "who": "jiwoo",
+   "text": "Alarm's set."
   }
  ],
  "card": [
@@ -115,6 +115,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-05T02:57:00Z",
+ "postedAt": "2026-12-05T03:57:00Z",
  "dripMinutes": 30
 }
