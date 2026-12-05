@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 20,
+ "session": 21,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sun 6 Dec, 9am quick run",
+ "when": "Sun 6 Dec, 10am quick run",
  "speakers": [
   {
    "id": "zara",
@@ -47,7 +47,7 @@
    "color": "#c0c0c0"
   }
  ],
- "headline": "Two hours to tip",
+ "headline": "Locked and waiting",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -64,12 +64,8 @@
  ],
  "chatter": [
   {
-   "who": "aaliyah",
-   "text": "Tatum isn't on the injury report. My 25 lives."
-  },
-  {
-   "who": "danny",
-   "text": "Your 25 lives until it doesn't."
+   "who": "zara",
+   "text": "First tip's at 11:30. Nothing more to do. We watch, we don't touch."
   }
  ],
  "card": [
@@ -201,6 +197,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-05T21:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T22:57:00Z",
+ "dripMinutes": 60
 }
