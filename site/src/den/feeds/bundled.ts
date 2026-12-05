@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 20,
+  "session": 21,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 2am quick run",
+  "when": "Sun 6 Dec, 3am quick run",
   "speakers": [
    {
     "id": "tash",
@@ -159,7 +159,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff4c00"
    }
   ],
-  "headline": "2am",
+  "headline": "3am",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -185,11 +185,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "darnell",
-    "text": "Quiet one. Me, the coffee machine and the bot."
-   },
-   {
-    "who": "claude",
-    "text": "*beep* *waves*"
+    "text": "3am coffee. Matty was right, this machine changed lives."
    }
   ],
   "card": [],
@@ -259,8 +255,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T14:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-05T15:57:00Z",
+  "dripMinutes": 60
  },
  "cricket": {
   "room": "cricket",
@@ -1164,9 +1160,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 17,
+  "session": 18,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sun 6 Dec, 2am quick run",
+  "when": "Sun 6 Dec, 3am quick run",
   "speakers": [
    {
     "id": "luis",
@@ -1199,7 +1195,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Matches under way",
+  "headline": "Full time soon",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1216,8 +1212,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kenny",
-    "text": "Games are on. We don't touch anything now. Results get scored at the 8am run."
+    "who": "callum",
+    "text": "Watching the late ones. Results get scored properly at 8am, from the official reports."
    }
   ],
   "card": [
@@ -1275,7 +1271,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T14:57:00Z",
+  "postedAt": "2026-12-05T15:57:00Z",
   "dripMinutes": 60
  },
  "tennis": {
