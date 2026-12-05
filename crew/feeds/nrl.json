@@ -1,8 +1,8 @@
 {
  "room": "nrl",
- "session": 7,
+ "session": 8,
  "title": "Session 2 · Dawn shift (quick run)",
- "when": "Sat 5 Dec, 3pm quick run",
+ "when": "Sat 5 Dec, 4pm quick run",
  "speakers": [
   {
    "id": "paddy",
@@ -35,7 +35,7 @@
    "color": "#f68b1f"
   }
  ],
- "headline": "Raine's new lamp",
+ "headline": "Quiet NRL room",
  "watch": [
   {
    "game": "Round 1 draw",
@@ -48,16 +48,12 @@
  ],
  "chatter": [
   {
-   "who": "raine",
-   "text": "New lamp on my desk. I can read 8-point form guides again. Bless Tash."
+   "who": "paddy",
+   "text": "Pre-season's slow. Good time to read last year's lessons again."
   },
   {
-   "who": "jarrah",
-   "text": "It's very bright."
-  },
-  {
-   "who": "raine",
-   "text": "Good. Now I can see your spreadsheet mistakes too."
+   "who": "mo",
+   "text": "I started with the round 1 notes."
   }
  ],
  "card": [],
@@ -66,6 +62,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-05T03:57:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T04:57:00Z",
+ "dripMinutes": 30
 }

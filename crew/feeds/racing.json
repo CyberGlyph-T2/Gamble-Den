@@ -1,8 +1,8 @@
 {
  "room": "racing",
- "session": 5,
+ "session": 6,
  "title": "Session 1 · Saturday at the races (Tash's room)",
- "when": "Sat 5 Dec, 2pm quick run",
+ "when": "Sat 5 Dec, 4pm quick run",
  "speakers": [
   {
    "id": "wazza",
@@ -41,7 +41,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "Dry run race 1",
+ "headline": "Dry run scores",
  "watch": [
   {
    "game": "Saturday Sydney metro",
@@ -58,12 +58,12 @@
  ],
  "chatter": [
   {
-   "who": "aiko",
-   "text": "First dry-run race is done. My pick ran third. Logged anyway."
+   "who": "wazza",
+   "text": "Halfway through the dry run. Anjali's inside-barrier theory is two from five."
   },
   {
-   "who": "ahmed",
-   "text": "Third is information. Keep going."
+   "who": "anjali",
+   "text": "Forty percent at decent prices is a theory that works, Wazza."
   }
  ],
  "card": [],
@@ -72,6 +72,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
- "postedAt": "2026-12-05T02:57:00Z",
+ "postedAt": "2026-12-05T04:57:00Z",
  "dripMinutes": 30
 }

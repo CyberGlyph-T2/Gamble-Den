@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 7,
+ "session": 8,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sat 5 Dec, 3pm quick run",
+ "when": "Sat 5 Dec, 4pm quick run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "Pre-match quiet",
+ "headline": "Evening shift",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -52,12 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "luis",
-   "text": "Team news drops about an hour before kickoff, overnight our time. Ji-woo, you're on the early check."
+   "who": "samira",
+   "text": "Referee for Newcastle–Sunderland is confirmed. He averages over four cards a game. Good for my slate."
   },
   {
-   "who": "jiwoo",
-   "text": "Alarm's set."
+   "who": "kenny",
+   "text": "Write it in the notes, not just the chat."
   }
  ],
  "card": [
@@ -115,6 +115,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-05T03:57:00Z",
+ "postedAt": "2026-12-05T04:57:00Z",
  "dripMinutes": 30
 }

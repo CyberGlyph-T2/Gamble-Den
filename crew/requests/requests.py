@@ -31,4 +31,5 @@ for st in ORDER:
     for r in xs:
         L.append(f"- **{r['id']} · {nm(r['who'])} ({r['room']})**: {r['what']}. *\"{r['why']}\"*")
         for t in r['trail'][1:]: L.append(f"  - {t['status'].replace('_',' ')}: {t['note']}")
-open(f"{H}/REQUESTS.md","w").write("\n".join(L)+"\n"); print("\n".join(L))
+open(f"{H}/REQUESTS.md","w").write("\n".join(L)+"\n")
+if cmd=="render": print("\n".join(L))

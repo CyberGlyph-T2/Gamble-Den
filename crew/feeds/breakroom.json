@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 9,
+ "session": 10,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, 3pm quick run",
+ "when": "Sat 5 Dec, 4pm quick run",
  "speakers": [
   {
    "id": "tash",
@@ -131,7 +131,7 @@
    "color": "#018749"
   }
  ],
- "headline": "Flag debate",
+ "headline": "Pre-dinner",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -156,16 +156,12 @@
  ],
  "chatter": [
   {
-   "who": "tank",
-   "text": "A Falcons flag in a Saints building? Brett's got guts."
+   "who": "lenny",
+   "text": "Racing channel goes on at 6. Mo said he might come by."
   },
   {
-   "who": "callum",
-   "text": "Or no sense."
-  },
-  {
-   "who": "brett",
-   "text": "Both. It's called being a Falcons fan."
+   "who": "claude",
+   "text": "*beep* *adjusts the TV antenna*"
   }
  ],
  "card": [],
@@ -235,6 +231,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T03:57:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T04:57:00Z",
+ "dripMinutes": 30
 }

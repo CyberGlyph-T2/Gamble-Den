@@ -1,8 +1,8 @@
 {
  "room": "tennis",
- "session": 6,
+ "session": 7,
  "title": "Session 2 · Early birds (quick run)",
- "when": "Sat 5 Dec, 2pm quick run",
+ "when": "Sat 5 Dec, 4pm quick run",
  "speakers": [
   {
    "id": "kwame",
@@ -35,7 +35,7 @@
    "color": "#f2c14e"
   }
  ],
- "headline": "Surface notes",
+ "headline": "Saturday",
  "watch": [
   {
    "game": "United Cup from 1 Jan · AO 17 to 31 Jan",
@@ -48,12 +48,12 @@
  ],
  "chatter": [
   {
-   "who": "lucia",
-   "text": "Perth's hard court plays quicker in the heat. Writing it down."
+   "who": "rosa",
+   "text": "Schedule's printed and pinned."
   },
   {
-   "who": "jasper",
-   "text": "And I'll tell you when the heat comes."
+   "who": "kwame",
+   "text": "Good. We start the player files Monday."
   }
  ],
  "card": [],
@@ -62,6 +62,6 @@
  "comp": [],
  "record": "No picks until 1 Jan (off-season)",
  "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
- "postedAt": "2026-12-05T02:57:00Z",
+ "postedAt": "2026-12-05T04:57:00Z",
  "dripMinutes": 30
 }

@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 10,
+ "session": 11,
  "title": "Session 5 · Week 14 slates",
- "when": "Sat 5 Dec, 3pm quick run",
+ "when": "Sat 5 Dec, 4pm quick run",
  "speakers": [
   {
    "id": "remy",
@@ -53,7 +53,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Brett's flag",
+ "headline": "Saturday arvo",
  "watch": [
   {
    "game": "49ers @ Giants · Mon 5:00am",
@@ -70,20 +70,12 @@
  ],
  "chatter": [
   {
-   "who": "brett",
-   "text": "Tash approved my Falcons flag. Desk-sized. It comes down during the Saints game."
+   "who": "priya",
+   "text": "Saints film session tonight. Rémy, you're excused, you'll just yell at the screen."
   },
   {
    "who": "remy",
-   "text": "I will not look at it, mon ami. Ever."
-  },
-  {
-   "who": "priya",
-   "text": "It's tiny, Rémy. You'll live."
-  },
-  {
-   "who": "earl",
-   "text": "I'll be looking at it from my good chair. Comfortably."
+   "text": "I do not yell. I coach from the couch."
   }
  ],
  "card": [
@@ -167,6 +159,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-05T03:57:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-05T04:57:00Z",
+ "dripMinutes": 30
 }
