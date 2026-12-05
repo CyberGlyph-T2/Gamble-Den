@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 10,
+ "session": 11,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Sun 6 Dec, midnight quick run",
+ "when": "Sun 6 Dec, 6am quick run",
  "speakers": [
   {
    "id": "matty",
@@ -35,7 +35,7 @@
    "color": "#c8a24a"
   }
  ],
- "headline": "Midnight: happy birthday Sanna!",
+ "headline": "Birthday morning",
  "watch": [
   {
    "game": "WPG @ VGK · Sun 11am Sydney",
@@ -52,16 +52,8 @@
  ],
  "chatter": [
   {
-   "who": "matty",
-   "text": "It's midnight. Balloons are up. Happy birthday, Sanna! 🎈"
-  },
-  {
-   "who": "marc",
-   "text": "Bonne fête! Cake tomorrow at the party."
-  },
-  {
-   "who": "sanna",
-   "text": "You lot are ridiculous. Thank you. Kiitos."
+   "who": "kayla",
+   "text": "Happy birthday again, Sanna. Party's at 2pm."
   }
  ],
  "card": [],
@@ -70,6 +62,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-05T12:57:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T18:57:00Z",
+ "dripMinutes": 60
 }

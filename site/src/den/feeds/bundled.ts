@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 23,
+  "session": 24,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 5am quick run",
+  "when": "Sun 6 Dec, 6am quick run",
   "speakers": [
    {
     "id": "tash",
@@ -159,7 +159,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff4c00"
    }
   ],
-  "headline": "5am",
+  "headline": "6am",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -184,12 +184,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "darnell",
-    "text": "Sun's coming up. Night shift's done. Kayla, it's all yours."
+    "who": "kayla",
+    "text": "First coffee of the morning crew. Sanna's birthday banner's still up from midnight."
    },
    {
-    "who": "kayla",
-    "text": "Morning. Coffee first, shots map second."
+    "who": "claude",
+    "text": "*beep* *straightens the banner*"
    }
   ],
   "card": [],
@@ -259,7 +259,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T17:57:00Z",
+  "postedAt": "2026-12-05T18:57:00Z",
   "dripMinutes": 30
  },
  "cricket": {
@@ -945,9 +945,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nhl": {
   "room": "nhl",
-  "session": 10,
+  "session": 11,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "Sun 6 Dec, midnight quick run",
+  "when": "Sun 6 Dec, 6am quick run",
   "speakers": [
    {
     "id": "matty",
@@ -980,7 +980,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c8a24a"
    }
   ],
-  "headline": "Midnight: happy birthday Sanna!",
+  "headline": "Birthday morning",
   "watch": [
    {
     "game": "WPG @ VGK · Sun 11am Sydney",
@@ -997,16 +997,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "matty",
-    "text": "It's midnight. Balloons are up. Happy birthday, Sanna! 🎈"
-   },
-   {
-    "who": "marc",
-    "text": "Bonne fête! Cake tomorrow at the party."
-   },
-   {
-    "who": "sanna",
-    "text": "You lot are ridiculous. Thank you. Kiitos."
+    "who": "kayla",
+    "text": "Happy birthday again, Sanna. Party's at 2pm."
    }
   ],
   "card": [],
@@ -1015,8 +1007,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-05T12:57:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T18:57:00Z",
+  "dripMinutes": 60
  },
  "nrl": {
   "room": "nrl",

@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 23,
+ "session": 24,
  "title": "Saturday morning: the new faces",
- "when": "Sun 6 Dec, 5am quick run",
+ "when": "Sun 6 Dec, 6am quick run",
  "speakers": [
   {
    "id": "tash",
@@ -155,7 +155,7 @@
    "color": "#ff4c00"
   }
  ],
- "headline": "5am",
+ "headline": "6am",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -180,12 +180,12 @@
  ],
  "chatter": [
   {
-   "who": "darnell",
-   "text": "Sun's coming up. Night shift's done. Kayla, it's all yours."
+   "who": "kayla",
+   "text": "First coffee of the morning crew. Sanna's birthday banner's still up from midnight."
   },
   {
-   "who": "kayla",
-   "text": "Morning. Coffee first, shots map second."
+   "who": "claude",
+   "text": "*beep* *straightens the banner*"
   }
  ],
  "card": [],
@@ -255,6 +255,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T17:57:00Z",
+ "postedAt": "2026-12-05T18:57:00Z",
  "dripMinutes": 30
 }
