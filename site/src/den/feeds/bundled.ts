@@ -323,7 +323,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "fatima",
-    "text": "Perth Test squads are confirmed. Updating the bowler sheet."
+    "text": "Building the bowler sheet for Perth. I'll check the squads when they're announced."
    }
   ],
   "card": [],
@@ -646,7 +646,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "aaliyah",
-    "text": "Tatum's warm-up clips look normal. My 25 lives."
+    "text": "Tatum isn't on the injury report. My 25 lives."
    },
    {
     "who": "danny",
