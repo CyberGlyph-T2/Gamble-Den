@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 21,
+  "session": 22,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 3am quick run",
+  "when": "Sun 6 Dec, 4am quick run",
   "speakers": [
    {
     "id": "tash",
@@ -159,7 +159,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff4c00"
    }
   ],
-  "headline": "3am",
+  "headline": "4am",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -185,7 +185,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "darnell",
-    "text": "3am coffee. Matty was right, this machine changed lives."
+    "text": "Handing the night shift to the morning crew in a couple of hours."
    }
   ],
   "card": [],
@@ -255,7 +255,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T15:57:00Z",
+  "postedAt": "2026-12-05T16:57:00Z",
   "dripMinutes": 60
  },
  "cricket": {
@@ -571,9 +571,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 17,
+  "session": 18,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sat 5 Dec, 11pm main run",
+  "when": "Sun 6 Dec, 4am quick run",
   "speakers": [
    {
     "id": "zara",
@@ -618,7 +618,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "Lights out",
+  "headline": "Early check",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -635,8 +635,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "zara",
-    "text": "Sunday's check is at 10am, Monday's at 8am. Everyone sleeps."
+    "who": "danny",
+    "text": "4am. Couldn't sleep. The injury wire's quiet so far. The real check is at 10."
    }
   ],
   "card": [
@@ -768,7 +768,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-05T11:57:00Z",
+  "postedAt": "2026-12-05T16:57:00Z",
   "dripMinutes": 60
  },
  "nfl": {
