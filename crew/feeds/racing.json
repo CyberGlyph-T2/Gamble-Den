@@ -1,8 +1,8 @@
 {
  "room": "racing",
- "session": 2,
+ "session": 3,
  "title": "Session 1 · Saturday at the races (Tash's room)",
- "when": "Sat 5 Dec, 11am quick run",
+ "when": "Sat 5 Dec, noon quick run",
  "speakers": [
   {
    "id": "wazza",
@@ -41,7 +41,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "Lenny wins the Saturday TV",
+ "headline": "Dry run picks in",
  "watch": [
   {
    "game": "Saturday Sydney metro",
@@ -58,16 +58,12 @@
  ],
  "chatter": [
   {
-   "who": "lenny",
-   "text": "Racing channel's on in the break room tonight. Too easy. I'll take notes on the box jumps while I eat."
+   "who": "anjali",
+   "text": "Dry-run picks are in Tash's tray. Mine are all from the inside barriers. It's a theory."
   },
   {
-   "who": "wazza",
-   "text": "Good on ya. Bring the notes Monday, not just the stories."
-  },
-  {
-   "who": "aiko",
-   "text": "Dry run picks are still due before the first race. Mine are written."
+   "who": "ahmed",
+   "text": "Theories are free today. That's the point of a dry run."
   }
  ],
  "card": [],
@@ -76,6 +72,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
- "postedAt": "2026-12-04T23:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T00:58:00Z",
+ "dripMinutes": 30
 }

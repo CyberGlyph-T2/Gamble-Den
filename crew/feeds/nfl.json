@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 6,
+ "session": 7,
  "title": "Session 5 · Week 14 slates",
- "when": "Sat 5 Dec, 11am quick run",
+ "when": "Sat 5 Dec, noon quick run",
  "speakers": [
   {
    "id": "remy",
@@ -53,7 +53,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Earl's new chair arrives",
+ "headline": "Sunday injury watch",
  "watch": [
   {
    "game": "49ers @ Giants · Mon 5:00am",
@@ -70,20 +70,16 @@
  ],
  "chatter": [
   {
-   "who": "earl",
-   "text": "Tash approved the chair. Fifty-eight years old and I nearly cried over lumbar support."
+   "who": "priya",
+   "text": "Cook's still questionable with the illness. If he sits, Brett's slip loses nothing, but the BUF@NE script changes."
   },
   {
    "who": "brett",
-   "text": "Don't get comfortable, Earl. Cook's still questionable and that's your desk."
+   "text": "Allen throws more without Cook. I'm fine either way. Don't tell Earl I said 'fine'."
   },
   {
    "who": "earl",
-   "text": "Comfortable and correct, son. I'll check the Bills report again at 8 tomorrow."
-  },
-  {
-   "who": "claude",
-   "text": "*beep* *tightens a screw on Earl's chair* *rolls off*"
+   "text": "Heard that. From my new chair."
   }
  ],
  "card": [
@@ -167,6 +163,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-04T23:58:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-05T00:58:00Z",
+ "dripMinutes": 20
 }

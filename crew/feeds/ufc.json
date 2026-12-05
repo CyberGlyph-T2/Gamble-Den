@@ -1,8 +1,8 @@
 {
  "room": "ufc",
- "session": 2,
+ "session": 3,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 5 Dec, 11am quick run",
+ "when": "Sat 5 Dec, noon quick run",
  "speakers": [
   {
    "id": "ray",
@@ -35,7 +35,7 @@
    "color": "#6a0dad"
   }
  ],
- "headline": "The heavy bag is hung",
+ "headline": "Watch night tonight",
  "watch": [
   {
    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -52,16 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "tav",
-   "text": "Bag's up. Mats under it. Gloves on the hook. I'm a calmer man already, bro."
+   "who": "carla",
+   "text": "Adesanya's card tonight is watch-only. I'm charting takedown defence for the UFC 335 notes."
   },
   {
-   "who": "tank",
-   "text": "I'm standing a bag-length away like Tash said. Under protest."
-  },
-  {
-   "who": "ray",
-   "text": "Órale. One rule: the bag is for after cards, not during arguments."
+   "who": "hannah",
+   "text": "I'll take the judging. Three rounds, write your own scores before they're read out."
   }
  ],
  "card": [],
@@ -70,6 +66,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-04T23:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T00:58:00Z",
+ "dripMinutes": 30
 }

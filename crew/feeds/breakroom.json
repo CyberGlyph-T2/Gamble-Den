@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 5,
+ "session": 6,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, 11am quick run",
+ "when": "Sat 5 Dec, noon quick run",
  "speakers": [
   {
    "id": "tash",
@@ -105,9 +105,15 @@
    "name": "Mo",
    "role": "NRL",
    "color": "#f68b1f"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
   }
  ],
- "headline": "The new espresso machine",
+ "headline": "Lunch rush",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -132,24 +138,16 @@
  ],
  "chatter": [
   {
+   "who": "theo",
+   "text": "Espresso machine queue is longer than the NFL injury report."
+  },
+  {
    "who": "matty",
-   "text": "First cup is mine. Tash's ruling. It's in writing."
+   "text": "First cup was worth it. Lowkey life-changing."
   },
   {
-   "who": "earl",
-   "text": "Enjoy it, son. Then pour me one. I'm in a new chair, I'm in a good mood."
-  },
-  {
-   "who": "lenny",
-   "text": "Racing channel's on here tonight, by the way. Saturday nights. Come watch the dogs."
-  },
-  {
-   "who": "mo",
-   "text": "I might come for a bit."
-  },
-  {
-   "who": "lenny",
-   "text": "Too easy, mate. I'll save you the end of the couch."
+   "who": "claude",
+   "text": "*beep* *refills the bean hopper*"
   }
  ],
  "card": [],
@@ -219,6 +217,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-04T23:58:00Z",
- "dripMinutes": 12
+ "postedAt": "2026-12-05T00:58:00Z",
+ "dripMinutes": 20
 }

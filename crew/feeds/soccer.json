@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 3,
+ "session": 4,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sat 5 Dec, 11am quick run",
+ "when": "Sat 5 Dec, noon quick run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "Spurs–Arsenal week chatter",
+ "headline": "Slates due at 1pm",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -53,15 +53,11 @@
  "chatter": [
   {
    "who": "luis",
-   "text": "Slates for the weekend go in at the 1pm run. Ji-woo and Samira sit out the north London derby."
+   "text": "One hour to slates. Callum, your napkin goes in a spreadsheet first."
   },
   {
-   "who": "samira",
-   "text": "Sitting out hurts. I'll be in the break room, not yelling. Probably."
-  },
-  {
-   "who": "kenny",
-   "text": "Probably's doing a lot of work there."
+   "who": "callum",
+   "text": "The napkin is a spreadsheet. Just smaller."
   }
  ],
  "card": [],
@@ -70,6 +66,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "1pm run today: personal slates for the Sat/Sun EPL games (logged with Cilla). The derby is built by Luis, Kenny and Callum.",
- "postedAt": "2026-12-04T23:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T00:58:00Z",
+ "dripMinutes": 30
 }

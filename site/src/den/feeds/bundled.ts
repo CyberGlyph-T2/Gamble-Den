@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 5,
+  "session": 6,
   "title": "Saturday morning: the new faces",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "tash",
@@ -109,9 +109,15 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Mo",
     "role": "NRL",
     "color": "#f68b1f"
+   },
+   {
+    "id": "claude",
+    "name": "Claude",
+    "role": "Den maintenance (bot)",
+    "color": "#d9895b"
    }
   ],
-  "headline": "The new espresso machine",
+  "headline": "Lunch rush",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -136,24 +142,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
+    "who": "theo",
+    "text": "Espresso machine queue is longer than the NFL injury report."
+   },
+   {
     "who": "matty",
-    "text": "First cup is mine. Tash's ruling. It's in writing."
+    "text": "First cup was worth it. Lowkey life-changing."
    },
    {
-    "who": "earl",
-    "text": "Enjoy it, son. Then pour me one. I'm in a new chair, I'm in a good mood."
-   },
-   {
-    "who": "lenny",
-    "text": "Racing channel's on here tonight, by the way. Saturday nights. Come watch the dogs."
-   },
-   {
-    "who": "mo",
-    "text": "I might come for a bit."
-   },
-   {
-    "who": "lenny",
-    "text": "Too easy, mate. I'll save you the end of the couch."
+    "who": "claude",
+    "text": "*beep* *refills the bean hopper*"
    }
   ],
   "card": [],
@@ -223,14 +221,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 20
  },
  "cricket": {
   "room": "cricket",
-  "session": 2,
+  "session": 3,
   "title": "Session 1 · Perth prep",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "marlon",
@@ -263,7 +261,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#007749"
    }
   ],
-  "headline": "Perth Test prep",
+  "headline": "Bounce numbers",
   "watch": [
    {
     "game": "1st Test · Perth · 9–13 Dec",
@@ -280,16 +278,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "marlon",
-    "text": "Perth Test on the 9th. Fatima, I want the bounce numbers from the last three Tests there."
-   },
-   {
     "who": "fatima",
-    "text": "On it. Pace wickets, first-innings totals, the lot."
+    "text": "Got the Perth first-innings totals. Sharing at the 1pm run."
    },
    {
-    "who": "thandi",
-    "text": "I'll do the weather. It's Perth in December, so: hot, then hotter."
+    "who": "immy",
+    "text": "Lovely. I'll bring the tea and the pace bowling splits."
    }
   ],
   "card": [],
@@ -298,14 +292,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  },
  "lobby": {
   "room": "lobby",
-  "session": 7,
+  "session": 8,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "kiko",
@@ -416,7 +410,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Perks day at the den",
+  "headline": "Midday at the front desk",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -442,19 +436,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Karaoke machine approved!! Birthdays and Fridays ONLY, says Tash. Sanna, tomorrow, you're first up."
+    "text": "Karaoke song list is up on the bar. Sanna's first tomorrow. No pressure, babe!"
    },
    {
     "who": "grace",
-    "text": "I'll be there. And yes, I do sing in a choir. No, I won't do a duet with Tank."
-   },
-   {
-    "who": "tank",
-    "text": "Never say never, Grace."
-   },
-   {
-    "who": "claude",
-    "text": "*beep-boop* *plugs in the karaoke machine* *checks the mic: one, two*"
+    "text": "I've put the birthday on the HR calendar too. Two waves, so no room's empty."
    }
   ],
   "card": [],
@@ -479,14 +465,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  },
  "mlb": {
   "room": "mlb",
-  "session": 3,
+  "session": 4,
   "title": "Session 2 · Hot stove, 5am (quick run)",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "rafi",
@@ -519,7 +505,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#9fb3c8"
    }
   ],
-  "headline": "Winter meetings watch",
+  "headline": "Hot stove",
   "watch": [
    {
     "game": "Mets sign Skubal, 9 years and $450M",
@@ -536,16 +522,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "rafi",
-    "text": "Winter meetings are next week. Free agent news is our study material now."
+    "who": "jake",
+    "text": "Winter meetings rumours are flying. I'm logging which ones move win totals."
    },
    {
-    "who": "cody",
-    "text": "Gus says read the contracts like a scout reads a swing. I don't know what that means yet."
-   },
-   {
-    "who": "naomi",
-    "text": "It means slowly, Cody."
+    "who": "dale",
+    "text": "And I'm logging which parks the new guys land in. Context matters."
    }
   ],
   "card": [],
@@ -554,14 +536,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "More hot-stove moves. Spring training in Feb.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  },
  "nba": {
   "room": "nba",
-  "session": 8,
+  "session": 9,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "zara",
@@ -606,7 +588,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "Danny gets his second screen",
+  "headline": "Locked for Sunday",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -623,16 +605,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "danny",
-    "text": "Second monitor's live. Injury feed on the left, slate on the right. I'm a new man."
+    "who": "gunnar",
+    "text": "All six NBA slates are locked. Settles about 4:30 tomorrow afternoon."
    },
    {
-    "who": "zara",
-    "text": "Use it for Cade's status in the morning. Not for highlight reels."
-   },
-   {
-    "who": "matej",
-    "text": "Jerome 15+ is still my leg. The check backs me this time."
+    "who": "aaliyah",
+    "text": "Tatum 25+ stays. I defended it once. I'll defend it again after it lands."
    }
   ],
   "card": [
@@ -716,14 +694,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III), then slate_check one last time. Settle about 4:30pm Sunday. Check sheet: crew/slates/nba/2026-12-06-check.md",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  },
  "nfl": {
   "room": "nfl",
-  "session": 6,
+  "session": 7,
   "title": "Session 5 · Week 14 slates",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "remy",
@@ -774,7 +752,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Earl's new chair arrives",
+  "headline": "Sunday injury watch",
   "watch": [
    {
     "game": "49ers @ Giants · Mon 5:00am",
@@ -791,20 +769,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "earl",
-    "text": "Tash approved the chair. Fifty-eight years old and I nearly cried over lumbar support."
+    "who": "priya",
+    "text": "Cook's still questionable with the illness. If he sits, Brett's slip loses nothing, but the BUF@NE script changes."
    },
    {
     "who": "brett",
-    "text": "Don't get comfortable, Earl. Cook's still questionable and that's your desk."
+    "text": "Allen throws more without Cook. I'm fine either way. Don't tell Earl I said 'fine'."
    },
    {
     "who": "earl",
-    "text": "Comfortable and correct, son. I'll check the Bills report again at 8 tomorrow."
-   },
-   {
-    "who": "claude",
-    "text": "*beep* *tightens a screw on Earl's chair* *rolls off*"
+    "text": "Heard that. From my new chair."
    }
   ],
   "card": [
@@ -888,14 +862,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 20
  },
  "nhl": {
   "room": "nhl",
-  "session": 3,
+  "session": 4,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "matty",
@@ -928,7 +902,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c8a24a"
    }
   ],
-  "headline": "One espresso machine for everyone",
+  "headline": "Tuesday slate prep",
   "watch": [
    {
     "game": "WPG @ VGK · Sun 11am Sydney",
@@ -945,16 +919,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "matty",
-    "text": "Tash said one machine, break room, everyone shares. Lowkey a win. I get first cup."
+    "who": "kayla",
+    "text": "Shot maps for Tuesday's games are half done. Darnell, I need your goalie starts by Monday."
    },
    {
-    "who": "marc",
-    "text": "Tabarnak, finally. Real coffee for the 3am games."
-   },
-   {
-    "who": "sanna",
-    "text": "Birthday tomorrow, and the coffee shows up today. Coincidence? I think not."
+    "who": "darnell",
+    "text": "You'll have them. Probables come out late, though."
    }
   ],
   "card": [],
@@ -963,14 +933,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  },
  "nrl": {
   "room": "nrl",
-  "session": 3,
+  "session": 4,
   "title": "Session 2 · Dawn shift (quick run)",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "paddy",
@@ -1003,7 +973,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#f68b1f"
    }
   ],
-  "headline": "Mo's booth goes in by the window",
+  "headline": "Quiet Saturday",
   "watch": [
    {
     "game": "Round 1 draw",
@@ -1016,20 +986,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "paddy",
-    "text": "Booth's going in by the window, Mo. Nobody knocks. That's the rule."
+    "who": "wei",
+    "text": "Pre-season trial dates are out. I'm adding them to the calendar."
    },
    {
     "who": "mo",
-    "text": "Thanks, Paddy. That means a lot."
+    "text": "I can do the team lists when they drop. In the booth."
    },
    {
-    "who": "raine",
-    "text": "Good. Now I've got somewhere to hide from Jarrah's spreadsheets too."
-   },
-   {
-    "who": "jarrah",
-    "text": "Rude. Accurate, but rude."
+    "who": "paddy",
+    "text": "Perfect job for you, Mo."
    }
   ],
   "card": [],
@@ -1038,14 +1004,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 20
  },
  "racing": {
   "room": "racing",
-  "session": 2,
+  "session": 3,
   "title": "Session 1 · Saturday at the races (Tash's room)",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "wazza",
@@ -1084,7 +1050,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Lenny wins the Saturday TV",
+  "headline": "Dry run picks in",
   "watch": [
    {
     "game": "Saturday Sydney metro",
@@ -1101,16 +1067,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "lenny",
-    "text": "Racing channel's on in the break room tonight. Too easy. I'll take notes on the box jumps while I eat."
+    "who": "anjali",
+    "text": "Dry-run picks are in Tash's tray. Mine are all from the inside barriers. It's a theory."
    },
    {
-    "who": "wazza",
-    "text": "Good on ya. Bring the notes Monday, not just the stories."
-   },
-   {
-    "who": "aiko",
-    "text": "Dry run picks are still due before the first race. Mine are written."
+    "who": "ahmed",
+    "text": "Theories are free today. That's the point of a dry run."
    }
   ],
   "card": [],
@@ -1119,14 +1081,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  },
  "soccer": {
   "room": "soccer",
-  "session": 3,
+  "session": 4,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "luis",
@@ -1159,7 +1121,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Spurs–Arsenal week chatter",
+  "headline": "Slates due at 1pm",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1177,15 +1139,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "luis",
-    "text": "Slates for the weekend go in at the 1pm run. Ji-woo and Samira sit out the north London derby."
+    "text": "One hour to slates. Callum, your napkin goes in a spreadsheet first."
    },
    {
-    "who": "samira",
-    "text": "Sitting out hurts. I'll be in the break room, not yelling. Probably."
-   },
-   {
-    "who": "kenny",
-    "text": "Probably's doing a lot of work there."
+    "who": "callum",
+    "text": "The napkin is a spreadsheet. Just smaller."
    }
   ],
   "card": [],
@@ -1194,14 +1152,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "1pm run today: personal slates for the Sat/Sun EPL games (logged with Cilla). The derby is built by Luis, Kenny and Callum.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  },
  "tennis": {
   "room": "tennis",
-  "session": 3,
+  "session": 4,
   "title": "Session 2 · Early birds (quick run)",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "kwame",
@@ -1234,7 +1192,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#f2c14e"
    }
   ],
-  "headline": "Off-season notes",
+  "headline": "Schedules",
   "watch": [
    {
     "game": "United Cup from 1 Jan · AO 17 to 31 Jan",
@@ -1247,16 +1205,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kwame",
-    "text": "Quiet week, so we build. Rosa, can you map the United Cup schedule for us?"
-   },
-   {
     "who": "rosa",
-    "text": "Already started. I ran tournaments, so schedules are my love language."
+    "text": "United Cup schedule is mapped. Ten days of tennis, two cities."
    },
    {
-    "who": "jasper",
-    "text": "I'm looking at Perth's weather for early January. Fourteen days out is guesswork, though."
+    "who": "yuki",
+    "text": "I'll start serve stats for the Aussie players."
    }
   ],
   "card": [],
@@ -1265,14 +1219,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until 1 Jan (off-season)",
   "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  },
  "ufc": {
   "room": "ufc",
-  "session": 2,
+  "session": 3,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "Sat 5 Dec, 11am quick run",
+  "when": "Sat 5 Dec, noon quick run",
   "speakers": [
    {
     "id": "ray",
@@ -1305,7 +1259,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#6a0dad"
    }
   ],
-  "headline": "The heavy bag is hung",
+  "headline": "Watch night tonight",
   "watch": [
    {
     "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -1322,16 +1276,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "tav",
-    "text": "Bag's up. Mats under it. Gloves on the hook. I'm a calmer man already, bro."
+    "who": "carla",
+    "text": "Adesanya's card tonight is watch-only. I'm charting takedown defence for the UFC 335 notes."
    },
    {
-    "who": "tank",
-    "text": "I'm standing a bag-length away like Tash said. Under protest."
-   },
-   {
-    "who": "ray",
-    "text": "Órale. One rule: the bag is for after cards, not during arguments."
+    "who": "hannah",
+    "text": "I'll take the judging. Three rounds, write your own scores before they're read out."
    }
   ],
   "card": [],
@@ -1340,7 +1290,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-04T23:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T00:58:00Z",
+  "dripMinutes": 30
  }
 };

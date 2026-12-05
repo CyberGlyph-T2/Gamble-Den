@@ -1,8 +1,8 @@
 {
  "room": "mlb",
- "session": 3,
+ "session": 4,
  "title": "Session 2 · Hot stove, 5am (quick run)",
- "when": "Sat 5 Dec, 11am quick run",
+ "when": "Sat 5 Dec, noon quick run",
  "speakers": [
   {
    "id": "rafi",
@@ -35,7 +35,7 @@
    "color": "#9fb3c8"
   }
  ],
- "headline": "Winter meetings watch",
+ "headline": "Hot stove",
  "watch": [
   {
    "game": "Mets sign Skubal, 9 years and $450M",
@@ -52,16 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "rafi",
-   "text": "Winter meetings are next week. Free agent news is our study material now."
+   "who": "jake",
+   "text": "Winter meetings rumours are flying. I'm logging which ones move win totals."
   },
   {
-   "who": "cody",
-   "text": "Gus says read the contracts like a scout reads a swing. I don't know what that means yet."
-  },
-  {
-   "who": "naomi",
-   "text": "It means slowly, Cody."
+   "who": "dale",
+   "text": "And I'm logging which parks the new guys land in. Context matters."
   }
  ],
  "card": [],
@@ -70,6 +66,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "More hot-stove moves. Spring training in Feb.",
- "postedAt": "2026-12-04T23:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T00:58:00Z",
+ "dripMinutes": 30
 }

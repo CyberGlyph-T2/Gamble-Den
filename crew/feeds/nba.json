@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 8,
+ "session": 9,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sat 5 Dec, 11am quick run",
+ "when": "Sat 5 Dec, noon quick run",
  "speakers": [
   {
    "id": "zara",
@@ -47,7 +47,7 @@
    "color": "#c0c0c0"
   }
  ],
- "headline": "Danny gets his second screen",
+ "headline": "Locked for Sunday",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -64,16 +64,12 @@
  ],
  "chatter": [
   {
-   "who": "danny",
-   "text": "Second monitor's live. Injury feed on the left, slate on the right. I'm a new man."
+   "who": "gunnar",
+   "text": "All six NBA slates are locked. Settles about 4:30 tomorrow afternoon."
   },
   {
-   "who": "zara",
-   "text": "Use it for Cade's status in the morning. Not for highlight reels."
-  },
-  {
-   "who": "matej",
-   "text": "Jerome 15+ is still my leg. The check backs me this time."
+   "who": "aaliyah",
+   "text": "Tatum 25+ stays. I defended it once. I'll defend it again after it lands."
   }
  ],
  "card": [
@@ -157,6 +153,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sunday 10am: injury re-check (Cade, Lillard, Robert Williams III), then slate_check one last time. Settle about 4:30pm Sunday. Check sheet: crew/slates/nba/2026-12-06-check.md",
- "postedAt": "2026-12-04T23:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T00:58:00Z",
+ "dripMinutes": 30
 }
