@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 18,
+  "session": 19,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, midnight quick run",
+  "when": "Sun 6 Dec, 1am quick run",
   "speakers": [
    {
     "id": "tash",
@@ -151,9 +151,15 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Jarrah",
     "role": "Young guns",
     "color": "#4bd37b"
+   },
+   {
+    "id": "kayla",
+    "name": "Kayla",
+    "role": "Shots",
+    "color": "#ff4c00"
    }
   ],
-  "headline": "Midnight",
+  "headline": "1am",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -178,12 +184,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "darnell",
-    "text": "Night shift's singing happy birthday to Sanna through the wall."
-   },
-   {
-    "who": "claude",
-    "text": "*beep-boop* *ties a balloon to Sanna's chair*"
+    "who": "kayla",
+    "text": "Night shift break. Beading by the TV while the soccer's on."
    }
   ],
   "card": [],
@@ -253,8 +255,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T12:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-05T13:57:00Z",
+  "dripMinutes": 60
  },
  "cricket": {
   "room": "cricket",
@@ -1158,9 +1160,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 15,
+  "session": 16,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sun 6 Dec, midnight quick run",
+  "when": "Sun 6 Dec, 1am quick run",
   "speakers": [
    {
     "id": "luis",
@@ -1193,7 +1195,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "First kickoffs soon",
+  "headline": "Kickoff watch",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1211,7 +1213,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "jiwoo",
-    "text": "Lineups in an hour. Coffee number two."
+    "text": "Lineups out for the early games. Our starters are all in. Nothing voids."
+   },
+   {
+    "who": "kenny",
+    "text": "Good. Then we watch and learn. No touching anything once it's kicked off."
    }
   ],
   "card": [
@@ -1269,8 +1275,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T12:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-05T13:57:00Z",
+  "dripMinutes": 30
  },
  "tennis": {
   "room": "tennis",

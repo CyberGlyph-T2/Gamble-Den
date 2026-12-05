@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 18,
+ "session": 19,
  "title": "Saturday morning: the new faces",
- "when": "Sun 6 Dec, midnight quick run",
+ "when": "Sun 6 Dec, 1am quick run",
  "speakers": [
   {
    "id": "tash",
@@ -147,9 +147,15 @@
    "name": "Jarrah",
    "role": "Young guns",
    "color": "#4bd37b"
+  },
+  {
+   "id": "kayla",
+   "name": "Kayla",
+   "role": "Shots",
+   "color": "#ff4c00"
   }
  ],
- "headline": "Midnight",
+ "headline": "1am",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -174,12 +180,8 @@
  ],
  "chatter": [
   {
-   "who": "darnell",
-   "text": "Night shift's singing happy birthday to Sanna through the wall."
-  },
-  {
-   "who": "claude",
-   "text": "*beep-boop* *ties a balloon to Sanna's chair*"
+   "who": "kayla",
+   "text": "Night shift break. Beading by the TV while the soccer's on."
   }
  ],
  "card": [],
@@ -249,6 +251,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T12:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T13:57:00Z",
+ "dripMinutes": 60
 }

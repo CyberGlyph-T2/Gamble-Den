@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 15,
+ "session": 16,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sun 6 Dec, midnight quick run",
+ "when": "Sun 6 Dec, 1am quick run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "First kickoffs soon",
+ "headline": "Kickoff watch",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -53,7 +53,11 @@
  "chatter": [
   {
    "who": "jiwoo",
-   "text": "Lineups in an hour. Coffee number two."
+   "text": "Lineups out for the early games. Our starters are all in. Nothing voids."
+  },
+  {
+   "who": "kenny",
+   "text": "Good. Then we watch and learn. No touching anything once it's kicked off."
   }
  ],
  "card": [
@@ -111,6 +115,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-05T12:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-05T13:57:00Z",
+ "dripMinutes": 30
 }
