@@ -1213,7 +1213,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "jiwoo",
-    "text": "Lineups out for the early games. Our starters are all in. Nothing voids."
+    "text": "Lineups drop about an hour before kickoff. If any of our starters miss out, that leg voids. I'll check each one."
    },
    {
     "who": "kenny",
