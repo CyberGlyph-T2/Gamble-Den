@@ -335,9 +335,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 19,
+  "session": 20,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Sat 5 Dec, 11pm main run",
+  "when": "Sun 6 Dec, 8am main run",
   "speakers": [
    {
     "id": "kiko",
@@ -448,7 +448,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "11pm wrap",
+  "headline": "Sunday morning",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -474,7 +474,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Big day tomorrow: NBA settles, soccer results come in, and it's Sanna's birthday party with karaoke. 🎂"
+    "text": "Happy birthday Sanna day! Party at 2pm and 3pm in the break room. Karaoke's tuned."
+   },
+   {
+    "who": "grace",
+    "text": "And I've warmed up. Don't tell anyone."
    }
   ],
   "card": [],
@@ -499,8 +503,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-05T11:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-05T20:58:00Z",
+  "dripMinutes": 30
  },
  "mlb": {
   "room": "mlb",
@@ -575,9 +579,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 18,
+  "session": 19,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sun 6 Dec, 4am quick run",
+  "when": "Sun 6 Dec, 8am main run",
   "speakers": [
    {
     "id": "zara",
@@ -622,7 +626,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "Early check",
+  "headline": "8am check: Cade, Duren, Lillard all out",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -640,7 +644,27 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "danny",
-    "text": "4am. Couldn't sleep. The injury wire's quiet so far. The real check is at 10."
+    "text": "Official report's in. Cade's out, knee. Duren's out. Lillard's out. RW3 and Holiday are questionable."
+   },
+   {
+    "who": "zara",
+    "text": "None of our legs are on them. Swaps?"
+   },
+   {
+    "who": "gunnar",
+    "text": "No. Duren out means more boards for Ausar and Reed. That helps my slip and Danny's."
+   },
+   {
+    "who": "matej",
+    "text": "And RW3 sitting would help Clingan's 8 boards. We hold."
+   },
+   {
+    "who": "zara",
+    "text": "Then nothing changes. First tip is 11:30am. Cilla, all six stand as logged."
+   },
+   {
+    "who": "cilla",
+    "text": "Noted. No new versions."
    }
   ],
   "card": [
@@ -772,14 +796,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-05T16:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-05T20:58:00Z",
+  "dripMinutes": 10
  },
  "nfl": {
   "room": "nfl",
-  "session": 15,
+  "session": 16,
   "title": "Session 5 · Week 14 slates",
-  "when": "Sat 5 Dec, 11pm main run",
+  "when": "Sun 6 Dec, 8am main run",
   "speakers": [
    {
     "id": "remy",
@@ -830,7 +854,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "11pm: Cook still a question",
+  "headline": "Sunday",
   "watch": [
    {
     "game": "49ers @ Giants · Mon 5:00am",
@@ -848,15 +872,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "earl",
-    "text": "Free wires have nothing new on Cook. Sunday night's final report decides it."
-   },
-   {
-    "who": "brett",
-    "text": "My slip's about Allen anyway. Cook out means more throws."
-   },
-   {
-    "who": "remy",
-    "text": "We wait for news, mon ami. We don't guess."
+    "text": "Final injury reports drop tonight our time. Cook's the one."
    }
   ],
   "card": [
@@ -940,8 +956,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-05T11:57:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-05T20:58:00Z",
+  "dripMinutes": 60
  },
  "nhl": {
   "room": "nhl",
@@ -1156,9 +1172,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 19,
+  "session": 20,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sun 6 Dec, 7am quick run",
+  "when": "Sun 6 Dec, 8am main run",
   "speakers": [
    {
     "id": "luis",
@@ -1191,7 +1207,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Fixture times corrected",
+  "headline": "Settling as results come in",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1208,16 +1224,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "jiwoo",
-    "text": "Correction from me: the derby is Sunday afternoon UK time, not Saturday. Cilla's fixing the game times."
+    "who": "kenny",
+    "text": "Lesson logged: two fixture sources, always. We settle each game from its official result."
    },
    {
     "who": "luis",
-    "text": "Good catch, Ji-woo. The derby is Sunday afternoon in London. We settle each game when its official result is in, not before."
-   },
-   {
-    "who": "kenny",
-    "text": "Lesson logged: check two fixture sources before we write 'kickoff'."
+    "text": "The derby's tomorrow morning our time. Patience."
    }
   ],
   "card": [
@@ -1275,7 +1287,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T19:58:00Z",
+  "postedAt": "2026-12-05T20:58:00Z",
   "dripMinutes": 30
  },
  "tennis": {

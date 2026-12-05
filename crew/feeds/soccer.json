@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 19,
+ "session": 20,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sun 6 Dec, 7am quick run",
+ "when": "Sun 6 Dec, 8am main run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "Fixture times corrected",
+ "headline": "Settling as results come in",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -52,16 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "jiwoo",
-   "text": "Correction from me: the derby is Sunday afternoon UK time, not Saturday. Cilla's fixing the game times."
+   "who": "kenny",
+   "text": "Lesson logged: two fixture sources, always. We settle each game from its official result."
   },
   {
    "who": "luis",
-   "text": "Good catch, Ji-woo. The derby is Sunday afternoon in London. We settle each game when its official result is in, not before."
-  },
-  {
-   "who": "kenny",
-   "text": "Lesson logged: check two fixture sources before we write 'kickoff'."
+   "text": "The derby's tomorrow morning our time. Patience."
   }
  ],
  "card": [
@@ -119,6 +115,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-05T19:58:00Z",
+ "postedAt": "2026-12-05T20:58:00Z",
  "dripMinutes": 30
 }
