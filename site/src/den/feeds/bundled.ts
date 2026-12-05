@@ -1158,7 +1158,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "soccer",
   "session": 19,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sun 6 Dec, 5am quick run",
+  "when": "Sun 6 Dec, 7am quick run",
   "speakers": [
    {
     "id": "luis",
@@ -1191,7 +1191,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Results in",
+  "headline": "Fixture times corrected",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1209,7 +1209,15 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "jiwoo",
-    "text": "Full time on everything. Cilla scores them properly at the 8am run, from the official results."
+    "text": "Correction from me: the derby is Sunday afternoon UK time, not Saturday. Cilla's fixing the game times."
+   },
+   {
+    "who": "luis",
+    "text": "Good catch, Ji-woo. The derby is Sunday afternoon in London. We settle each game when its official result is in, not before."
+   },
+   {
+    "who": "kenny",
+    "text": "Lesson logged: check two fixture sources before we write 'kickoff'."
    }
   ],
   "card": [
@@ -1267,8 +1275,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T17:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-05T19:58:00Z",
+  "dripMinutes": 30
  },
  "tennis": {
   "room": "tennis",

@@ -633,8 +633,8 @@
    "logged_at": "2026-12-05T02:05:00Z",
    "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
    "games": [
-    "Brentford v Manchester City (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)",
-    "Chelsea v Liverpool (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+    "Brentford v Manchester City (Matchweek 15, 5-7 Dec UK; kickoff per official schedule)",
+    "Chelsea v Liverpool (Matchweek 15, 5-7 Dec UK; kickoff per official schedule)"
    ],
    "legs": [
     {
@@ -674,7 +674,7 @@
    "logged_at": "2026-12-05T02:05:00Z",
    "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
    "games": [
-    "Tottenham Hotspur v Arsenal (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+    "Tottenham Hotspur v Arsenal (Sun 6 Dec, 4:30pm UK = Mon 7 Dec, 3:30am Sydney)"
    ],
    "legs": [
     {
@@ -714,7 +714,7 @@
    "logged_at": "2026-12-05T02:05:00Z",
    "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
    "games": [
-    "Chelsea v Liverpool (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+    "Chelsea v Liverpool (Matchweek 15, 5-7 Dec UK; kickoff per official schedule)"
    ],
    "legs": [
     {
@@ -754,7 +754,7 @@
    "logged_at": "2026-12-05T02:05:00Z",
    "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
    "games": [
-    "Brentford v Manchester City (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+    "Brentford v Manchester City (Matchweek 15, 5-7 Dec UK; kickoff per official schedule)"
    ],
    "legs": [
     {
@@ -794,7 +794,7 @@
    "logged_at": "2026-12-05T02:05:00Z",
    "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
    "games": [
-    "AFC Bournemouth v Hull City (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+    "AFC Bournemouth v Hull City (Matchweek 15, 5-7 Dec UK; kickoff per official schedule)"
    ],
    "legs": [
     {
@@ -834,7 +834,7 @@
    "logged_at": "2026-12-05T02:05:00Z",
    "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
    "games": [
-    "Newcastle United v Sunderland (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+    "Newcastle United v Sunderland (Matchweek 15, 5-7 Dec UK; kickoff per official schedule)"
    ],
    "legs": [
     {
