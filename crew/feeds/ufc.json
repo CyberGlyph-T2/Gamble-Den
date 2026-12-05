@@ -1,0 +1,73 @@
+{
+ "room": "ufc",
+ "session": 9,
+ "title": "Session 1 · Fight week in Riyadh",
+ "when": "Sat 5 Dec, 7pm main run",
+ "speakers": [
+  {
+   "id": "ray",
+   "name": "Ray",
+   "role": "Director",
+   "color": "#b22222"
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "role": "Deputy · psychology",
+   "color": "#1c3f94"
+  },
+  {
+   "id": "tav",
+   "name": "Tav",
+   "role": "Camps",
+   "color": "#ff6f00"
+  },
+  {
+   "id": "carla",
+   "name": "Carla",
+   "role": "Grappling",
+   "color": "#009c3b"
+  },
+  {
+   "id": "hannah",
+   "name": "Hannah",
+   "role": "Weight cuts",
+   "color": "#6a0dad"
+  },
+  {
+   "id": "cap",
+   "name": "El Presidente",
+   "role": "The boss of bosses",
+   "color": "#ffd54a"
+  }
+ ],
+ "headline": "Watch night",
+ "watch": [
+  {
+   "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
+   "lesson": "Adesanya v Kopylov. Hannah is the room's Izzy fan, so she recuses from the main event."
+  },
+  {
+   "game": "UFC 335 · Las Vegas · Sat 12 Dec",
+   "lesson": "Oliveira v Lopes. The first logged UFC slates are for this card."
+  },
+  {
+   "game": "Weigh-ins",
+   "lesson": "Hannah reads the cuts. A bad cut is a pass, whatever the price."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "ray",
+   "text": "Main card soon. Scorecards out. We learn tonight, we bet next week."
+  }
+ ],
+ "card": [],
+ "directorNote": "Ray: watch-only tonight. The first logged slates are for UFC 335 on 12 Dec. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: Tank, Ray signs off. Every time. We clear?",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
+ "postedAt": "2026-12-05T07:59:00Z",
+ "dripMinutes": 60
+}

@@ -2,6 +2,8 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type CSSProperties } from "react";
 import denCss from "../den/den.css?url";
 import { POSES, ROOMS, type Kind, type Room, type Staff } from "../den/rooms";
+import { useFeed } from "../den/feeds/live";
+import type { Feed } from "../den/feeds/types";
 
 type Search = { room?: string };
 
@@ -268,6 +270,15 @@ function RoomView({ room }: { room: Room }) {
           )}
         </div>
 
+        {room.id === "boardroom" ? (
+          <>
+            <LiveFeed room="nfl" cardOnly />
+            <LiveFeed room="nba" cardOnly />
+          </>
+        ) : (
+          <LiveFeed room={room.id} />
+        )}
+
         {room.image && station && (
           <>
             <div className="den-card">
@@ -333,5 +344,148 @@ function Sprite({
         backgroundPosition: `${(frame / (POSES.length - 1)) * 100}% 0`,
       }}
     />
+  );
+}
+
+function LiveFeed({ room, cardOnly }: { room: string; cardOnly?: boolean }) {
+  const feed = useFeed(room);
+  return feed ? <RoomFeed feed={feed} cardOnly={cardOnly} /> : null;
+}
+
+// Live feel: a session's chatter appears line by line over time instead of all at once.
+function useDrip(feed: Feed) {
+  const calc = () => {
+    if (!feed.postedAt || !feed.dripMinutes) return feed.chatter.length;
+    const mins = (Date.now() - Date.parse(feed.postedAt)) / 60000;
+    return Math.min(feed.chatter.length, 3 + Math.max(0, Math.floor(mins / feed.dripMinutes)));
+  };
+  const [shown, setShown] = useState(feed.chatter.length);
+  useEffect(() => {
+    setShown(calc());
+    const id = setInterval(() => setShown(calc()), 15000);
+    return () => clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [feed]);
+  return shown;
+}
+
+const STATUS_LABEL = { approved: "Approved", hold: "On hold", rejected: "Sent back" } as const;
+
+function RoomFeed({ feed, cardOnly }: { feed: Feed; cardOnly?: boolean }) {
+  const who = (id: string) => feed.speakers.find((p) => p.id === id);
+  const [tab, setTab] = useState<"chat" | "card" | "comp">(cardOnly ? "card" : "chat");
+  const tabs: Array<"chat" | "card" | "comp"> = cardOnly
+    ? ["card"]
+    : (["chat", "card", "comp"] as const).filter((t) => t === "chat" || (t === "card" ? feed.card.length : feed.comp.length) > 0);
+  const shown = useDrip(feed);
+  const roomLabel =
+    feed.room === "breakroom" ? "Break room log" : feed.room === "lobby" ? "Kiko's pink notebook" : "Room feed";
+  return (
+    <section className="den-feed" aria-label="Room feed">
+      <div className="den-feed-head">
+        <span className="den-feed-live">
+          <i /> {cardOnly ? `On the big screen · ${feed.room.toUpperCase()} room` : roomLabel}
+        </span>
+        <span className="den-mono">{feed.when}</span>
+      </div>
+      <div className="den-feed-title">{feed.title}</div>
+      <p className="den-feed-copy">{feed.headline}</p>
+      {tabs.length > 1 && (
+        <div className="den-feed-tabs" role="tablist">
+          {tabs.map((t) => (
+            <button
+              key={t}
+              type="button"
+              role="tab"
+              aria-selected={tab === t}
+              className={tab === t ? "is-active" : ""}
+              onClick={() => setTab(t)}
+            >
+              {t === "chat" ? "Chatter" : t === "card" ? "Pick card" : "Tipping comp"}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {tab === "chat" && (
+        <>
+          <div className="den-feed-watch">
+            <div className="den-feed-sub">{feed.room === "breakroom" ? "Who stepped out" : feed.room === "lobby" ? "Sticky notes for Cap" : "Watch party"}</div>
+            {feed.watch.map((w) => (
+              <div key={w.game} className="den-feed-watch-row">
+                <b>{w.game}</b>
+                <span>{w.lesson}</span>
+              </div>
+            ))}
+          </div>
+          <div className="den-feed-chat">
+            {feed.chatter.slice(0, shown).map((l, i) => {
+              const p = who(l.who);
+              return (
+                <div key={i} className="den-feed-line" style={cssVars({ "--who": p?.color ?? "#ccc" })}>
+                  <span className="den-feed-who">{p?.name ?? l.who}</span>
+                  <span>{l.text}</span>
+                </div>
+              );
+            })}
+            {shown < feed.chatter.length && (
+              <div className="den-feed-typing">
+                {who(feed.chatter[shown].who)?.name ?? "Someone"} is typing<span>...</span>
+              </div>
+            )}
+          </div>
+        </>
+      )}
+
+      {tab === "card" && (
+        <>
+          <div className="den-feed-card">
+            {feed.card.map((c) => (
+              <div key={c.pick} className={`den-feed-pick is-${c.status}`}>
+                <div className="den-feed-pick-top">
+                  <b>{c.pick}</b>
+                  <span className="den-feed-badge">{STATUS_LABEL[c.status]}</span>
+                </div>
+                <div className="den-feed-pick-meta">
+                  {[c.line, c.stake, c.by && `by ${c.by}`].filter(Boolean).join(" · ")}
+                </div>
+                <div className="den-feed-pick-why">{c.why}</div>
+              </div>
+            ))}
+          </div>
+          <blockquote className="den-feed-quote" style={cssVars({ "--who": feed.speakers[0]?.color ?? "#d3bc8d" })}>
+            <b>{feed.speakers[0]?.name} to Cap:</b> {feed.directorNote}
+          </blockquote>
+          {feed.bossNote && (
+            <blockquote className="den-feed-quote" style={cssVars({ "--who": who("tash")?.color ?? "#ff7ab6" })}>
+              <b>Tash:</b> {feed.bossNote}
+            </blockquote>
+          )}
+          <div className="den-feed-fine">
+            Record: {feed.record}. Research, not guarantees. Paper units: 1u = 1% of money you can afford to lose. Never chase.
+            Gambling Help Online 1800 858 858.
+          </div>
+        </>
+      )}
+
+      {tab === "comp" && (
+        <div className="den-feed-comp">
+          {[...feed.comp]
+            .sort((a, b) => b.points - a.points)
+            .map((c, i) => {
+              const p = who(c.id);
+              return (
+                <div key={c.id} className="den-feed-comp-row" style={cssVars({ "--who": p?.color ?? "#ccc" })}>
+                  <span className="den-mono">{i + 1}</span>
+                  <b>{p?.name}</b>
+                  <span className="den-feed-comp-note">{c.spicy}</span>
+                  <span className="den-mono">{c.points}</span>
+                </div>
+              );
+            })}
+        </div>
+      )}
+      {feed.next && <div className="den-feed-next">Next: {feed.next}</div>}
+    </section>
   );
 }

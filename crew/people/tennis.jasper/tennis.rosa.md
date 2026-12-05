@@ -1,0 +1,28 @@
+# Jasper about Rosa
+
+## Who they are (their character sheet)
+**Rosa Villanueva**, 41, TENNIS. The ex-tournament director who reads draws and schedules. Looks: Hair: long; Expression: lips; Outfit: suit; Accessories: hoops. Teams: Andre Agassi, Chivas de Guadalajara. Voice: Warm Mexican English, 'mija', 'mijo', 'ándale'. Theatrical, then all business. Quirks: Carries a clipboard and a walkie-talkie out of habit; Knows every tournament director by first name. Full public sheet: `crew/sheets/tennis.rosa.md` (read only the PUBLIC part).
+
+## Their private side (REDACTED until I genuinely learn it)
+- Private flaw: ████████  *(redacted)*
+- Private flaw: █████████  *(redacted)*
+- Private flaw: █████████  *(redacted)*
+- Tash's private hiring verdict: ████████████████████████████  *(redacted)*
+- Fear / secret: ████████  *(redacted)*
+- *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
+
+## How I feel
+- (first impressions pending: write in first person)
+
+## Conversations we've been in together (newest last)
+
+<!-- tennis s1 2026-12-04T16:02:00Z -->
+### Sat 5 Dec 2026: Session 1 · Off-season camp (tennis). Present: Jasper, Kwame, Lucia, Rosa
+- **Kwame:** Is the clay in the model?
+- **Lucía:** The clay IS the model, Kwame.
+- **Jasper:** January is my month, bro. Heat policy, wind on the outside courts, roofs.
+- **Rosa:** Exhibitions are for the cheque, mijo. Not the trophy.
+- **Kwame:** The model's not excited. Neither am I. First card at the United Cup.
+- **Rosa:** My birthday's the 12th. Jasper and Kiko share the 19th. Ándale, I'm running a joint party.
+- **Jasper:** Night shift. Checked Brisbane's long-range forecast for the United Cup. Too early to mean anything, but I'm logging it.
+- **Rosa:** Heard every analyst gets a pretend $100. I'll want mine ready for 1 January.

@@ -1,0 +1,116 @@
+{
+ "room": "soccer",
+ "session": 11,
+ "title": "Session 2 · Team news (quick run)",
+ "when": "Sat 5 Dec, 7pm main run",
+ "speakers": [
+  {
+   "id": "luis",
+   "name": "Luis",
+   "role": "Director",
+   "color": "#ee2523"
+  },
+  {
+   "id": "jiwoo",
+   "name": "Ji-woo",
+   "role": "Deputy · data",
+   "color": "#132257"
+  },
+  {
+   "id": "kenny",
+   "name": "Kenny",
+   "role": "Asian handicap",
+   "color": "#da291c"
+  },
+  {
+   "id": "callum",
+   "name": "Callum",
+   "role": "Set pieces",
+   "color": "#018749"
+  },
+  {
+   "id": "samira",
+   "name": "Samira",
+   "role": "Referees",
+   "color": "#ef0107"
+  }
+ ],
+ "headline": "Kickoffs overnight",
+ "watch": [
+  {
+   "game": "Chelsea v Liverpool · Sat night",
+   "lesson": "Isak has 7 in 10. The scorer map has him at about 46% anytime."
+  },
+  {
+   "game": "Brentford v Man City · Sun 2am",
+   "lesson": "Haaland: 9 in 11, about 50% anytime on the map."
+  },
+  {
+   "game": "Spurs v Arsenal · Mon 3:30am",
+   "lesson": "Ji-woo (Spurs) and Samira (Arsenal) are both recused. Luis, Kenny and Callum build that one."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "jiwoo",
+   "text": "Team news check at the first kickoff. Alarm's set."
+  }
+ ],
+ "card": [
+  {
+   "pick": "Team · EPL",
+   "line": "Erling Haaland: Anytime Goal · João Pedro: Anytime Goal · @3.91 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Luis",
+   "why": "The room's backing the two hottest finishers in the league. Haaland has 9 in 11, and João Pedro has 5 in 6 going into a Chelsea–Liverpool shootout."
+  },
+  {
+   "pick": "luis · EPL",
+   "line": "Tottenham v Arsenal: Over 2.5 Goals + Both Teams To Score · @2.14 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Luis",
+   "why": "Luis expects the north London derby to be as wild as ever. Both sides score and the match goes over 2.5 goals."
+  },
+  {
+   "pick": "jiwoo · EPL",
+   "line": "João Pedro: Anytime Goal · Chelsea v Liverpool: Over 2.5 Goals · @2.73 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Ji-woo",
+   "why": "Ji-woo's model rates Chelsea–Liverpool as the highest-scoring game of the weekend, and João Pedro is the man most likely to cash in."
+  },
+  {
+   "pick": "kenny · EPL",
+   "line": "Erling Haaland: Anytime Goal · Brentford v Manchester City: Manchester City Win · @2.50 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Kenny",
+   "why": "Kenny keeps it simple. City win at Brentford and Haaland scores, which happens more often than not."
+  },
+  {
+   "pick": "callum · EPL",
+   "line": "Evanilson: Anytime Goal · AFC Bournemouth v Hull City: AFC Bournemouth Win · @3.33 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Callum",
+   "why": "Callum's backing Bournemouth at home to a promoted Hull side, with Evanilson to get on the end of a set piece."
+  },
+  {
+   "pick": "samira · EPL",
+   "line": "Newcastle v Sunderland: Over 4.5 Total Cards + Newcastle Win · @2.81 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Samira",
+   "why": "Samira's skipped her Arsenal derby for the other one. She expects a card-heavy Tyne-Wear derby and a Newcastle home win."
+  }
+ ],
+ "directorNote": "Six slates logged with Cilla. Player legs are void if the player doesn't start. Check lineups an hour out. Gambling Help Online 1800 858 858. Research, not guarantees.",
+ "bossNote": "Tash: two recusals on one derby. That's the system working.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
+ "postedAt": "2026-12-05T07:59:00Z",
+ "dripMinutes": 60
+}

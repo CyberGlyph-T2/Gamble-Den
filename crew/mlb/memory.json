@@ -1,0 +1,463 @@
+{
+ "room": "mlb",
+ "updated": "2026-12-05",
+ "sessions": 1,
+ "crew": {
+  "rafi": {
+   "name": "Rafael \"Rafi\" Mejía",
+   "job": "Director",
+   "lane": "Pitcher mechanics, velocity, arm slot, matchups",
+   "team": "Red Sox",
+   "mood": "Mourning the Duran trade.",
+   "arc": "Coaches' club with Rémy and Gunnar."
+  },
+  "naomi": {
+   "name": "Dr Naomi Feldman",
+   "job": "Deputy director",
+   "lane": "Statcast, xERA, regression",
+   "team": "Mets",
+   "mood": "Ecstatic about Skubal.",
+   "arc": "Yankees war with Danny (NBA)."
+  },
+  "dale": {
+   "name": "Dale Rourke",
+   "job": "Analyst",
+   "lane": "Ballparks, weather, totals",
+   "team": "Royals",
+   "mood": "Content. Likes the Royals' pitching trade.",
+   "arc": "Barbecue rivalry with Earl pending."
+  },
+  "cody": {
+   "name": "Cody \"Bananas\" Brinkley",
+   "job": "Analyst",
+   "lane": "Hitter props, platoon splits, culture",
+   "team": "Braves, Savannah Bananas",
+   "mood": "Max hype.",
+   "arc": "Atlanta brothers with Brett."
+  },
+  "jake": {
+   "name": "Jake \"Steam\" Kowalski",
+   "job": "Analyst (market desk)",
+   "lane": "Line-making, market moves, what the line forgot",
+   "team": "White Sox, Bears",
+   "mood": "Dry. Sober from the action since 2016. Builds floors.",
+   "arc": "Chicago vs New York with Danny. Theo wants him as a mentor."
+  }
+ },
+ "relationships": [
+  {
+   "a": "rafi",
+   "b": "naomi",
+   "score": -4,
+   "note": "Bad blood after two years. Rough patch: Rafi bickered with Naomi about New York Mets, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Naomi got sledged by Rafi after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Naomi fell out with Rafi over a fantasy trade"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Naomi bickered with Rafi about Boston Red Sox, and neither backed down"
+    },
+    {
+     "when": "Y2 M10",
+     "change": -1,
+     "why": "Rafi bickered with Naomi about New York Mets, and neither backed down"
+    }
+   ]
+  },
+  {
+   "a": "jake",
+   "b": "cody",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Cody found out they both love boxing at a bondi gym. They lost an hour to it in the break room; Jake shared a 2am pizza with Cody on the night desk. Rough patch: Jake felt Cody took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Jake got sledged by Cody after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Cody found out they both love boxing at a bondi gym. They lost an hour to it in the break room"
+    },
+    {
+     "when": "Y2 M4",
+     "change": -1,
+     "why": "Jake got sledged by Cody after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M9",
+     "change": 1,
+     "why": "Jake shared a 2am pizza with Cody on the night desk"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Jake felt Cody took credit for their research"
+    }
+   ]
+  },
+  {
+   "a": "rafi",
+   "b": "cody",
+   "score": 3,
+   "note": "Good mates after two years. Good times: Rafi sent Cody a meme at exactly the right moment; Rafi teamed up with Cody at quiz night and won the pink trophy. Rough patch: Cody clashed with Rafi over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M6",
+     "change": -1,
+     "why": "Cody clashed with Rafi over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Rafi sent Cody a meme at exactly the right moment"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Rafi teamed up with Cody at quiz night and won the pink trophy"
+    }
+   ]
+  },
+  {
+   "a": "jake",
+   "b": "naomi",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Naomi covered Jake's shift when Jake was crook, no questions asked. Rough patch: Naomi Jake ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y1 M9",
+     "change": 1,
+     "why": "Naomi covered Jake's shift when Jake was crook, no questions asked"
+    },
+    {
+     "when": "Y2 M1",
+     "change": -1,
+     "why": "Naomi Jake ate their clearly labelled lunch from the fridge"
+    }
+   ]
+  },
+  {
+   "a": "gus",
+   "b": "jake",
+   "score": -2,
+   "note": "Prickly after two years. Good times: Jake found out they both love backgammon. They lost an hour to it in the break room; Jake carpooled with Gus for a month while Gus's car was in the shop. Rough patch: Jake bickered with Gus about Chicago Cubs, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": -1,
+     "why": "Jake bickered with Gus about Chicago Cubs, and neither backed down"
+    },
+    {
+     "when": "Y1 M7",
+     "change": 1,
+     "why": "Jake found out they both love backgammon. They lost an hour to it in the break room"
+    },
+    {
+     "when": "Y1 M9",
+     "change": -1,
+     "why": "Gus argued with Jake over a call and it got personal"
+    },
+    {
+     "when": "Y2 M5",
+     "change": 1,
+     "why": "Jake carpooled with Gus for a month while Gus's car was in the shop"
+    },
+    {
+     "when": "Y2 M8",
+     "change": -1,
+     "why": "Jake bickered with Gus about Chicago Cubs, and neither backed down"
+    }
+   ]
+  },
+  {
+   "a": "dale",
+   "b": "naomi",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Naomi covered Dale's shift when Dale was crook, no questions asked; Dale laughed with Naomi about the old fight. Water under the bridge. Rough patch: Dale argued with Naomi over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M7",
+     "change": -1,
+     "why": "Dale Naomi ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Naomi felt Dale talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Naomi covered Dale's shift when Dale was crook, no questions asked"
+    },
+    {
+     "when": "Y2 M9",
+     "change": 1,
+     "why": "Dale laughed with Naomi about the old fight. Water under the bridge"
+    },
+    {
+     "when": "Y2 M10",
+     "change": -1,
+     "why": "Dale argued with Naomi over a call and it got personal"
+    }
+   ]
+  },
+  {
+   "a": "gus",
+   "b": "rafi",
+   "score": 2,
+   "note": "Mates after two years. Good times: Rafi teamed up with Gus at quiz night and won the pink trophy; Gus found out they both love coaching kids at fairfield baseball club. They lost an hour to it in the break room.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": 1,
+     "why": "Rafi teamed up with Gus at quiz night and won the pink trophy"
+    },
+    {
+     "when": "Y1 M9",
+     "change": 1,
+     "why": "Gus found out they both love coaching kids at fairfield baseball club. They lost an hour to it in the break room"
+    }
+   ]
+  },
+  {
+   "a": "cody",
+   "b": "dale",
+   "score": -2,
+   "note": "Prickly after two years. Rough patch: Dale fell out with Cody over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y2 M2",
+     "change": -1,
+     "why": "Cody clashed with Dale over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Dale fell out with Cody over a fantasy trade"
+    }
+   ]
+  },
+  {
+   "a": "cody",
+   "b": "naomi",
+   "score": -2,
+   "note": "Prickly after two years. Good times: Naomi went to a game with Cody on a day off. Rough patch: Naomi fell out with Cody over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": 1,
+     "why": "Naomi went to a game with Cody on a day off"
+    },
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Naomi argued with Cody over a call and it got personal"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Cody got sledged by Naomi after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Naomi fell out with Cody over a fantasy trade"
+    }
+   ]
+  },
+  {
+   "a": "dale",
+   "b": "rafi",
+   "score": 2,
+   "note": "Mates after two years. Good times: Dale shared a 2am pizza with Rafi on the night desk; Rafi stayed late to help Dale hit a deadline. Rough patch: Dale got sledged by Rafi after a bad week and didn't laugh.",
+   "timeskip": [
+    {
+     "when": "Y1 M8",
+     "change": 1,
+     "why": "Dale found out they both love coaching kids at fairfield baseball club. They lost an hour to it in the break room"
+    },
+    {
+     "when": "Y1 M12",
+     "change": 1,
+     "why": "Dale found out they both love coaching kids at fairfield baseball club. They lost an hour to it in the break room"
+    },
+    {
+     "when": "Y2 M2",
+     "change": -1,
+     "why": "Dale got sledged by Rafi after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Dale shared a 2am pizza with Rafi on the night desk"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Rafi stayed late to help Dale hit a deadline"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Dale got sledged by Rafi after a bad week and didn't laugh"
+    }
+   ]
+  },
+  {
+   "a": "dale",
+   "b": "jake",
+   "score": -4,
+   "note": "Bad blood after two years. Rough patch: Jake fell out with Dale over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Jake clashed with Dale over the office aircon. It got petty"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Jake got sledged by Dale after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M4",
+     "change": -1,
+     "why": "Jake felt Dale took credit for their research"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Jake fell out with Dale over a fantasy trade"
+    }
+   ]
+  },
+  {
+   "a": "dale",
+   "b": "gus",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Gus remembered Dale's mum's name and asked after her; Gus finally cleared the air with Dale over a beer (lemon squash for some). Rough patch: Dale bickered with Gus about Chicago Cubs, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Dale felt Gus talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Dale bickered with Gus about Chicago Cubs, and neither backed down"
+    },
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Gus remembered Dale's mum's name and asked after her"
+    },
+    {
+     "when": "Y2 M9",
+     "change": 1,
+     "why": "Gus finally cleared the air with Dale over a beer (lemon squash for some)"
+    }
+   ]
+  },
+  {
+   "a": "cody",
+   "b": "gus",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Cody sent Gus a meme at exactly the right moment; Gus remembered Cody's mum's name and asked after her. Rough patch: Gus Cody ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Cody sent Gus a meme at exactly the right moment"
+    },
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Gus remembered Cody's mum's name and asked after her"
+    },
+    {
+     "when": "Y2 M9",
+     "change": -1,
+     "why": "Gus Cody ate their clearly labelled lunch from the fridge"
+    }
+   ]
+  },
+  {
+   "a": "gus",
+   "b": "naomi",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Gus stayed late to help Naomi hit a deadline.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Gus stayed late to help Naomi hit a deadline"
+    }
+   ]
+  },
+  {
+   "a": "jake",
+   "b": "rafi",
+   "score": -1,
+   "note": "Frosty after two years. Rough patch: Rafi got sledged by Jake after a bad week and didn't laugh.",
+   "timeskip": [
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Rafi got sledged by Jake after a bad week and didn't laugh"
+    }
+   ]
+  }
+ ],
+ "running_jokes": [
+  "Cody's yellow tuxedo",
+  "The Ohtani shrine: you salute Sho-Time on the way in",
+  "Naomi's regression bell",
+  "Dale tests carpets with his thumb"
+ ],
+ "house_rules": [
+  "Mechanics first (Rafi)",
+  "xERA over ERA (Naomi)",
+  "Park and weather on every total (Dale)",
+  "Platoon check on every hitter prop (Cody)",
+  "Market check: what the line forgot (Jake)",
+  "No bets until the regular season (win totals and futures can be studied in Feb)",
+  "Pre-match only",
+  "Weekly cap 5u, paper units, no chasing"
+ ],
+ "lessons": [],
+ "record": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "units": 0.0,
+  "pending": []
+ },
+ "comp": {
+  "standings": {
+   "rafi": 0,
+   "naomi": 0,
+   "dale": 0,
+   "cody": 0,
+   "jake": 0
+  }
+ },
+ "watchlist": [
+  "Spring training Feb 2027",
+  "Win-total openers",
+  "Free agency and trades",
+  "Ohtani news"
+ ]
+}

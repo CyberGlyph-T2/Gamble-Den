@@ -1,0 +1,226 @@
+{
+ "room": "nba",
+ "session": 15,
+ "title": "Session 7 · Sunrise desk (quick run)",
+ "when": "Sat 5 Dec, 7pm main run",
+ "speakers": [
+  {
+   "id": "zara",
+   "name": "Zara",
+   "role": "Director",
+   "color": "#5bbad5"
+  },
+  {
+   "id": "gunnar",
+   "name": "Gunnar",
+   "role": "Deputy",
+   "color": "#78be20"
+  },
+  {
+   "id": "matej",
+   "name": "Matej",
+   "role": "Lineups",
+   "color": "#9b7bff"
+  },
+  {
+   "id": "aaliyah",
+   "name": "Aaliyah",
+   "role": "Props",
+   "color": "#ffb52e"
+  },
+  {
+   "id": "danny",
+   "name": "Danny",
+   "role": "News desk",
+   "color": "#ff7a2e"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Head Boss",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "role": "Accountant",
+   "color": "#c0c0c0"
+  }
+ ],
+ "headline": "Monday's slates locked",
+ "watch": [
+  {
+   "game": "Celtics @ Pistons · Sun 11:40am",
+   "lesson": "Sportsbet: Celtics 1.69, Pistons 2.23, line -2.5, total 207.5. Cade's a game-time decision, Duren is out."
+  },
+  {
+   "game": "Grizzlies @ Blazers · Sun 2:10pm",
+   "lesson": "Sportsbet: Blazers 1.49, Grizzlies 2.71, line -4.5, total 224.5. Lillard (calf) and Robert Williams III (illness) are doubts."
+  },
+  {
+   "game": "Prices",
+   "lesson": "Sportsbet's player prices only load in the app, so leg prices are our estimates. Check them in Sportsbet before you'd ever bet."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "zara",
+   "text": "Monday's slates. Five games, and we've got logs on five stars. Room bet first: SGA 25, Luka 25, Jokic 8 boards, KAT 10 boards. Cap's way."
+  },
+  {
+   "who": "gunnar",
+   "text": "Luka 30 and 6 dimes for me. Sunday night, marquee game. He'll want the ball."
+  },
+  {
+   "who": "matej",
+   "text": "I can't touch the Lakers, so it's Knicks–Wizards. Brunson 25 and KAT 12 boards."
+  },
+  {
+   "who": "danny",
+   "text": "And I can't touch the Knicks, so I'm swinging. Luka 45 PRA, Jokic 45 PRA."
+  },
+  {
+   "who": "aaliyah",
+   "text": "SGA 25, Luka 25, Jokic 8 assists. One fight a weekend is enough for me."
+  },
+  {
+   "who": "zara",
+   "text": "Cilla's got all six. 8am Monday is the injury check. No exceptions."
+  },
+  {
+   "who": "cilla",
+   "text": "Logged at 7:05pm. All est. prices. The real numbers are in the Sportsbet app."
+  }
+ ],
+ "card": [
+  {
+   "pick": "TEAM SGM stack · both games",
+   "line": "Jayson Tatum: 20+ Pts + 6+ Reb · Deni Avdija: 20+ Pts + 6+ Reb · Donovan Clingan: 8+ Reb · @3.15 est.",
+   "stake": "$100 (room bank)",
+   "status": "approved",
+   "by": "Zara",
+   "why": "Tatum and Avdija carry their teams most nights, and Clingan has owned the glass with Detroit's Duren out of the picture. The room's backing its stars to do star things."
+  },
+  {
+   "pick": "Zara · personal",
+   "line": "Jayson Tatum: 20+ Pts · Deni Avdija: 20+ Pts · Donovan Clingan: 8+ Reb · @1.90 est.",
+   "stake": "$150",
+   "status": "approved",
+   "by": "Zara",
+   "why": "The safest ticket in the building. Three players who've cleared these marks in 85–90% of their games, at a short price with a big stake."
+  },
+  {
+   "pick": "Gunnar · personal",
+   "line": "Donovan Clingan: 8+ Reb · Ausar Thompson: 8+ Reb · Neemias Queta: 6+ Reb · Cedric Coward: 6+ Reb · @3.15 est.",
+   "stake": "$60",
+   "status": "approved",
+   "by": "Gunnar",
+   "why": "A rebounding raid. With Duren sidelined and a low Celtics–Pistons total, Gunnar's betting on missed shots and long boards."
+  },
+  {
+   "pick": "Matej · personal (one game)",
+   "line": "Deni Avdija: 20+ Pts · Ty Jerome: 15+ Pts · Cedric Coward: 15+ Pts · Donovan Clingan: 8+ Reb · @2.79 est.",
+   "stake": "$50",
+   "status": "approved",
+   "by": "Matej",
+   "why": "A one-game play on Grizzlies–Blazers. Memphis is short-handed, so Jerome and Coward get the shots, and Matej trimmed Jerome to 15+ after the logs said 20 was a stretch."
+  },
+  {
+   "pick": "Aaliyah · personal",
+   "line": "Jayson Tatum: 25+ Pts + 6+ Reb · Deni Avdija: 20+ Pts + 6+ Reb · @3.31 est.",
+   "stake": "$200",
+   "status": "approved",
+   "by": "Aaliyah",
+   "why": "Aaliyah's swinging for the fences. Tatum dropped 41 a fortnight ago, and she reckons a Detroit side with nobody at the rim lets him do it again."
+  },
+  {
+   "pick": "Danny · personal (one game)",
+   "line": "Jayson Tatum: 20+ Pts + 6+ Ast · Paul George: 15+ Pts · Ausar Thompson: 6+ Reb · Paul Reed: 6+ Reb · @3.25 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Danny",
+   "why": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren."
+  },
+  {
+   "pick": "TEAM · Mon 7 Dec",
+   "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · Nikola Jokic: 8+ Reb · Karl-Anthony Towns: 10+ Reb · @1.38 est.",
+   "stake": "$100 (room bank)",
+   "status": "approved",
+   "by": "Zara",
+   "why": "Let the stars be stars. SGA and Luka trade buckets in OKC, while Jokic and KAT do the dirty work on the glass."
+  },
+  {
+   "pick": "Zara · Mon",
+   "line": "Nikola Jokic: 10+ Reb + 6+ Ast · Shai Gilgeous-Alexander: 30+ Pts · @3.02 est.",
+   "stake": "$120",
+   "status": "approved",
+   "by": "Zara",
+   "why": "Zara wants Jokic's near triple-double and an SGA thirty-piece. Both stars have done it plenty this season."
+  },
+  {
+   "pick": "Gunnar · Mon",
+   "line": "Luka Doncic: 30+ Pts + 6+ Ast · Karl-Anthony Towns: 12+ Reb · @2.36 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Gunnar",
+   "why": "Gunnar expects Luka to carry the Lakers in a marquee game, and KAT to bully the Wizards on the boards."
+  },
+  {
+   "pick": "Matej · Mon",
+   "line": "Jalen Brunson: 25+ Pts · Karl-Anthony Towns: 12+ Reb · @2.37 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Matej",
+   "why": "Matej likes the Knicks feasting on Washington: Brunson's 25 and another KAT rebounding clinic."
+  },
+  {
+   "pick": "Aaliyah · Mon",
+   "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · Nikola Jokic: 8+ Ast · @1.68 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Aaliyah",
+   "why": "Aaliyah's backing the shootout in OKC to deliver for both stars, and Jokic to find his teammates in Sacramento."
+  },
+  {
+   "pick": "Danny · Mon",
+   "line": "Luka Doncic: 45+ PRA · Nikola Jokic: 45+ PRA · @3.32 est.",
+   "stake": "$80",
+   "status": "approved",
+   "by": "Danny",
+   "why": "Danny's betting on volume. Luka and Jokic play huge minutes and fill every column, and that's what 45 PRA needs."
+  }
+ ],
+ "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: every bet tracked, every bankroll visible. Discipline counts in your review as much as the result.",
+ "comp": [
+  {
+   "id": "zara",
+   "points": 0,
+   "spicy": "Running a lolly book. Danny is 5-to-1 to finish last."
+  },
+  {
+   "id": "gunnar",
+   "points": 0,
+   "spicy": "Quiet, methodical tips."
+  },
+  {
+   "id": "matej",
+   "points": 0,
+   "spicy": "Took Boston and Portland. 'The model says so.'"
+  },
+  {
+   "id": "aaliyah",
+   "points": 0,
+   "spicy": "'I win this once and you'll never hear the end of it.'"
+  },
+  {
+   "id": "danny",
+   "points": 0,
+   "spicy": "Took the Mavs. 'Somebody has to believe in something.'"
+  }
+ ],
+ "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
+ "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
+ "postedAt": "2026-12-05T07:59:00Z",
+ "dripMinutes": 8
+}

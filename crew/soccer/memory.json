@@ -1,0 +1,279 @@
+{
+ "room": "soccer",
+ "updated": "2026-12-05",
+ "sessions": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "summary": "First soccer session. Premier League weekend, and Spurs v Arsenal on Monday 3:30am our time. The room's only Spurs fan and only Arsenal fan both have to sit it out."
+  }
+ ],
+ "crew": [
+  "luis",
+  "jiwoo",
+  "kenny",
+  "callum",
+  "samira"
+ ],
+ "relationships": [
+  {
+   "a": "callum",
+   "b": "luis",
+   "score": 2,
+   "note": "Mates after two years. Good times: Luis carpooled with Callum for a month while Callum's car was in the shop; Luis carpooled with Callum for a month while Callum's car was in the shop.",
+   "timeskip": [
+    {
+     "when": "Y1 M8",
+     "change": 1,
+     "why": "Luis carpooled with Callum for a month while Callum's car was in the shop"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Luis carpooled with Callum for a month while Callum's car was in the shop"
+    }
+   ]
+  },
+  {
+   "a": "callum",
+   "b": "kenny",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Kenny teamed up with Callum at quiz night and won the pink trophy. Rough patch: Kenny Callum ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": -1,
+     "why": "Kenny fell out with Callum over a fantasy trade"
+    },
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Kenny Callum ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M5",
+     "change": 1,
+     "why": "Kenny teamed up with Callum at quiz night and won the pink trophy"
+    }
+   ]
+  },
+  {
+   "a": "kenny",
+   "b": "samira",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Kenny helped Samira rebuild a model that broke the night before a big slate. Rough patch: Samira clashed with Kenny over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y2 M10",
+     "change": -1,
+     "why": "Samira clashed with Kenny over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Kenny helped Samira rebuild a model that broke the night before a big slate"
+    }
+   ]
+  },
+  {
+   "a": "callum",
+   "b": "samira",
+   "score": -3,
+   "note": "Rivals after two years. Rough patch: Callum fell out with Samira over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": -1,
+     "why": "Samira argued with Callum over a call and it got personal"
+    },
+    {
+     "when": "Y1 M6",
+     "change": -1,
+     "why": "Samira Callum ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M1",
+     "change": -1,
+     "why": "Callum fell out with Samira over a fantasy trade"
+    }
+   ]
+  },
+  {
+   "a": "jiwoo",
+   "b": "samira",
+   "score": -3,
+   "note": "Rivals after two years. Rough patch: Samira felt Ji-woo talked over them in a meeting, twice.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Ji-woo felt Samira took credit for their research"
+    },
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Ji-woo fell out with Samira over a fantasy trade"
+    },
+    {
+     "when": "Y2 M1",
+     "change": -1,
+     "why": "Samira felt Ji-woo talked over them in a meeting, twice"
+    }
+   ]
+  },
+  {
+   "a": "jiwoo",
+   "b": "kenny",
+   "score": 3,
+   "note": "Good mates after two years. Good times: Kenny carpooled with Ji-woo for a month while Ji-woo's car was in the shop; Kenny went to a game with Ji-woo on a day off.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": 1,
+     "why": "Ji-woo sent Kenny a meme at exactly the right moment"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Kenny carpooled with Ji-woo for a month while Ji-woo's car was in the shop"
+    },
+    {
+     "when": "Y2 M11",
+     "change": 1,
+     "why": "Kenny went to a game with Ji-woo on a day off"
+    }
+   ]
+  },
+  {
+   "a": "luis",
+   "b": "samira",
+   "score": -2,
+   "note": "Prickly after two years. Good times: Samira apologised to Luis, properly. Rough patch: Samira got sledged by Luis after a bad week and didn't laugh.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": -1,
+     "why": "Samira got sledged by Luis after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Samira fell out with Luis over a fantasy trade"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Samira got sledged by Luis after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Samira apologised to Luis, properly"
+    }
+   ]
+  },
+  {
+   "a": "jiwoo",
+   "b": "luis",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Ji-woo covered Luis's shift when Luis was crook, no questions asked; Luis carpooled with Ji-woo for a month while Ji-woo's car was in the shop. Rough patch: Luis got sledged by Ji-woo after a bad week and didn't laugh.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": 1,
+     "why": "Ji-woo covered Luis's shift when Luis was crook, no questions asked"
+    },
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Ji-woo Luis ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Luis carpooled with Ji-woo for a month while Ji-woo's car was in the shop"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Luis got sledged by Ji-woo after a bad week and didn't laugh"
+    }
+   ]
+  },
+  {
+   "a": "kenny",
+   "b": "luis",
+   "score": 3,
+   "note": "Good mates after two years. Good times: Luis carpooled with Kenny for a month while Kenny's car was in the shop; Kenny backed Luis in a room argument, and Luis turned out to be right. Rough patch: Kenny fell out with Luis over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Luis carpooled with Kenny for a month while Kenny's car was in the shop"
+    },
+    {
+     "when": "Y1 M6",
+     "change": 1,
+     "why": "Kenny went to a game with Luis on a day off"
+    },
+    {
+     "when": "Y1 M12",
+     "change": 1,
+     "why": "Luis carpooled with Kenny for a month while Kenny's car was in the shop"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Kenny fell out with Luis over a fantasy trade"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Kenny backed Luis in a room argument, and Luis turned out to be right"
+    }
+   ]
+  },
+  {
+   "a": "callum",
+   "b": "jiwoo",
+   "score": 2,
+   "note": "Mates after two years. Good times: Ji-woo covered Callum's shift when Callum was crook, no questions asked; Callum sent Ji-woo a meme at exactly the right moment. Rough patch: Callum fell out with Ji-woo over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": 1,
+     "why": "Callum shared a 2am pizza with Ji-woo on the night desk"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Ji-woo covered Callum's shift when Callum was crook, no questions asked"
+    },
+    {
+     "when": "Y2 M5",
+     "change": 1,
+     "why": "Callum sent Ji-woo a meme at exactly the right moment"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Callum fell out with Ji-woo over a fantasy trade"
+    }
+   ]
+  }
+ ],
+ "running_jokes": [],
+ "house_rules": [
+  "Pre-game only",
+  "Every bet logged with Cilla before the start",
+  "Reread your lessons file before every slate"
+ ],
+ "lessons": [],
+ "record": {},
+ "comp": {},
+ "watchlist": [
+  "Chelsea v Liverpool · Sat night",
+  "Brentford v Man City · Sun 2am",
+  "Spurs v Arsenal · Mon 3:30am"
+ ]
+}

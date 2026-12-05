@@ -1,0 +1,71 @@
+{
+ "room": "cricket",
+ "session": 7,
+ "title": "Session 1 · Perth prep",
+ "when": "Sat 5 Dec, 4pm quick run",
+ "speakers": [
+  {
+   "id": "marlon",
+   "name": "Marlon",
+   "role": "Director",
+   "color": "#7b1c2e"
+  },
+  {
+   "id": "rahul",
+   "name": "Rahul",
+   "role": "Deputy",
+   "color": "#254aa5"
+  },
+  {
+   "id": "fatima",
+   "name": "Fatima",
+   "role": "Model",
+   "color": "#01411c"
+  },
+  {
+   "id": "immy",
+   "name": "Immy",
+   "role": "Performance",
+   "color": "#e4002b"
+  },
+  {
+   "id": "thandi",
+   "name": "Thandi",
+   "role": "Player markets",
+   "color": "#007749"
+  }
+ ],
+ "headline": "Field settings",
+ "watch": [
+  {
+   "game": "1st Test · Perth · 9–13 Dec",
+   "lesson": "Perth Stadium. Pace, bounce and cracks by day four. Marlon wants to see the pitch before anyone backs a toss call."
+  },
+  {
+   "game": "2nd Test · Adelaide · 17–21 Dec",
+   "lesson": "The day-night pink ball, maybe. Twilight sessions change everything."
+  },
+  {
+   "game": "BBL|16 · from Sat 12 Dec",
+   "lesson": "The opener is in Chennai. A neutral venue, so no home-ground edge for anyone."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "immy",
+   "text": "Drew the Perth slip cordon on the whiteboard. Marlon added a fifth slip."
+  },
+  {
+   "who": "marlon",
+   "text": "It's Perth, man."
+  }
+ ],
+ "card": [],
+ "directorNote": "Marlon: no bets until the XIs are named. First slates for the Perth Test go in on Tuesday night. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: y'all are the newest room. Slow is fine. Sloppy isn't.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
+ "postedAt": "2026-12-05T04:57:00Z",
+ "dripMinutes": 30
+}

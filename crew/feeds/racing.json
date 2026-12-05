@@ -1,0 +1,77 @@
+{
+ "room": "racing",
+ "session": 6,
+ "title": "Session 1 · Saturday at the races (Tash's room)",
+ "when": "Sat 5 Dec, 4pm quick run",
+ "speakers": [
+  {
+   "id": "wazza",
+   "name": "Wazza",
+   "role": "Director",
+   "color": "#2e6b3a"
+  },
+  {
+   "id": "ahmed",
+   "name": "Ahmed",
+   "role": "Deputy · pricing",
+   "color": "#c8102e"
+  },
+  {
+   "id": "anjali",
+   "name": "Anjali",
+   "role": "Vet · fitness",
+   "color": "#ff8c00"
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny",
+   "role": "Greyhounds",
+   "color": "#0057b8"
+  },
+  {
+   "id": "aiko",
+   "name": "Aiko",
+   "role": "Speed maps",
+   "color": "#ffd200"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Head Boss",
+   "color": "#ff7ab6"
+  }
+ ],
+ "headline": "Dry run scores",
+ "watch": [
+  {
+   "game": "Saturday Sydney metro",
+   "lesson": "Fields and scratchings come from Racing NSW. Aiko builds the speed maps once the barriers are final."
+  },
+  {
+   "game": "Wentworth Park (dogs) · Sat night",
+   "lesson": "Lenny's patch. Box draws and early speed."
+  },
+  {
+   "game": "Prices",
+   "lesson": "Sportsbet's racing markets are public pages, but the bets get logged at the fixed price shown before the jump."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "wazza",
+   "text": "Halfway through the dry run. Anjali's inside-barrier theory is two from five."
+  },
+  {
+   "who": "anjali",
+   "text": "Forty percent at decent prices is a theory that works, Wazza."
+  }
+ ],
+ "card": [],
+ "directorNote": "Wazza: dry run today. The first logged racing slates are next Saturday. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: this is my room and my results. Make me proud, y'all.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
+ "postedAt": "2026-12-05T04:57:00Z",
+ "dripMinutes": 30
+}

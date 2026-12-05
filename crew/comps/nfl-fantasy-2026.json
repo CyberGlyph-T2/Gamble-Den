@@ -1,0 +1,1226 @@
+{
+ "name": "The Den Late Bloomers League (2026 NFL)",
+ "status": "Two-year time-skip (Cap, 5 Dec): Weeks 1-13 simulated on the real rosters. Week 14 onward is scored from REAL Sleeper stats.",
+ "commissioner": "Tash (rules), Kiko (admin, sticker chart)",
+ "separate_from_betting": true,
+ "stakes": "Bragging rights, a trophy and lollies. No real money.",
+ "format": {
+  "teams": 12,
+  "scoring": "Half-PPR (standard Sleeper half-PPR scoring)",
+  "roster": [
+   "QB",
+   "RB",
+   "RB",
+   "WR",
+   "WR",
+   "TE",
+   "FLEX (RB/WR/TE)",
+   "DEF",
+   "BN",
+   "BN",
+   "BN",
+   "BN"
+  ],
+  "weeks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "standings": "Head-to-head W-L, then points for. Top 4 make the playoffs (Week 15 semis, Week 16 final, Week 17 for 3rd place and the lolly toilet bowl).",
+  "waivers": "Free agents open after each week's MNF, first come first served, max 2 adds per week",
+  "trades": "Allowed until the Week 16 kickoff. Tash vetoes anything 'that smells'"
+ },
+ "draft": {
+  "when": "Done: Sat 5 Dec 2026, 2:45am Sydney (Cap: 'real draft, real quick, genuinely fair')",
+  "order_method": "Rosa's raffle drum",
+  "data": "Draft from REAL current players using Sleeper's public API (players, projections for Weeks 14 to 17) and current injury news. Each manager drafts in character (Theo on usage, Priya on her model, Brett contrarian, Rémy loads up on Saints, Kiko picks on mascots, etc.)",
+  "seed": 20261205,
+  "order": [
+   "nfl.earl",
+   "nfl.brett",
+   "nba.matej",
+   "nfl.priya",
+   "mlb.naomi",
+   "nfl.remy",
+   "nba.danny",
+   "lobby.kiko",
+   "ufc.tank",
+   "mlb.cody",
+   "nba.aaliyah",
+   "nfl.theo"
+  ],
+  "fairness": "Same value board for everyone (Sleeper Week 14 half-PPR projection minus replacement level). A personal lean can only break a near-tie within 1 point. Trades must pass Tash's chart within ~5%. Code: crew/comps/draft-2026/ (python3 final.py reproduces it).",
+  "log": "crew/comps/nfl-fantasy-2026-draft.md",
+  "trades": [
+   {
+    "id": "T1",
+    "deal": "Theo gets picks 31 and 79, Danny gets 36 and 61",
+    "chart": "415 v 416, approved"
+   },
+   {
+    "id": "T2",
+    "deal": "Kiko gets picks 57 and 136, Tank gets 65 and 89",
+    "chart": "150 v 152, approved over Brett's veto call"
+   }
+  ]
+ },
+ "managers": [
+  {
+   "who": "nfl.theo",
+   "team": "Peckham Props FC",
+   "roster": [
+    "D'Andre Swift (RB, CHI)",
+    "Ja'Marr Chase (WR, CIN)",
+    "Jameson Williams (WR, DET)",
+    "Parker Washington (WR, JAX)",
+    "Garrett Wilson (WR, NYJ)",
+    "Dallas Goedert (TE, PHI)",
+    "Fernando Mendoza (QB, LV)",
+    "Braelon Allen (RB, NYJ)",
+    "Ravens D/ST (DEF, BAL)",
+    "Jordan Addison (WR, MIN)",
+    "Josh Downs (WR, KC)",
+    "AJ Barner (TE, SEA)"
+   ],
+   "week14_projected_starters": 95.52
+  },
+  {
+   "who": "nfl.priya",
+   "team": "Sample Size Matters",
+   "roster": [
+    "Bijan Robinson (RB, ATL)",
+    "Tony Pollard (RB, TEN)",
+    "Tee Higgins (WR, CIN)",
+    "Drake London (WR, ATL)",
+    "Josh Jacobs (RB, GB)",
+    "Brock Purdy (QB, SF)",
+    "Tyler Warren (TE, IND)",
+    "Woody Marks (RB, HOU)",
+    "Panthers D/ST (DEF, CAR)",
+    "Darren Waller (TE, CAR)",
+    "Cam Ward (QB, TEN)",
+    "Chris Godwin (WR, TB)"
+   ],
+   "week14_projected_starters": 103.82
+  },
+  {
+   "who": "nfl.brett",
+   "team": "28-3 Is Not a Lead",
+   "roster": [
+    "Kenneth Walker III (RB, KC)",
+    "Luther Burden III (WR, CHI)",
+    "Jared Goff (QB, DET)",
+    "Zach Charbonnet (RB, SEA)",
+    "Rome Odunze (WR, CHI)",
+    "Tucker Kraft (TE, GB)",
+    "Chimere Dike (WR, TEN)",
+    "Caleb Douglas (WR, MIA)",
+    "Vikings D/ST (DEF, MIN)",
+    "Mike Gesicki (TE, CIN)",
+    "Justin Herbert (QB, LAC)",
+    "Kalif Raymond (WR, CHI)"
+   ],
+   "week14_projected_starters": 104.8
+  },
+  {
+   "who": "nfl.remy",
+   "team": "Who Dat Gumbo",
+   "roster": [
+    "Chuba Hubbard (RB, CAR)",
+    "Derrick Henry (RB, BAL)",
+    "Davante Adams (WR, LAR)",
+    "DeVonta Smith (WR, PHI)",
+    "Chris Olave (WR, NO)",
+    "Trevor Lawrence (QB, JAX)",
+    "Harold Fannin Jr. (TE, CLE)",
+    "Rico Dowdle (RB, PIT)",
+    "Lions D/ST (DEF, DET)",
+    "Juwan Johnson (TE, NO)",
+    "Jordyn Tyson (WR, NO)",
+    "Devaughn Vele (WR, NO)"
+   ],
+   "week14_projected_starters": 102.39
+  },
+  {
+   "who": "nfl.earl",
+   "team": "The Injury Gospel",
+   "roster": [
+    "Jahmyr Gibbs (RB, DET)",
+    "Blake Corum (RB, LAR)",
+    "Nico Collins (WR, HOU)",
+    "Travis Kelce (TE, KC)",
+    "Kyren Williams (RB, LAR)",
+    "Bryce Young (QB, CAR)",
+    "Ladd McConkey (WR, LAC)",
+    "Kyle Monangai (RB, CHI)",
+    "Seahawks D/ST (DEF, SEA)",
+    "Dalton Schultz (TE, HOU)",
+    "Bo Nix (QB, DEN)",
+    "Tre' Harris (WR, LAC)"
+   ],
+   "week14_projected_starters": 112.19
+  },
+  {
+   "who": "nba.danny",
+   "team": "Bronx Chopped Cheese",
+   "roster": [
+    "Christian McCaffrey (RB, SF)",
+    "Justin Jefferson (WR, MIN)",
+    "Caleb Williams (QB, CHI)",
+    "Matthew Golden (WR, GB)",
+    "Isaiah Likely (TE, NYG)",
+    "Malik Nabers (WR, NYG)",
+    "Cam Skattebo (RB, NYG)",
+    "Dylan Sampson (RB, CLE)",
+    "Eagles D/ST (DEF, PHI)",
+    "Geno Smith (QB, NYJ)",
+    "Tyler Higbee (TE, LAR)",
+    "Adonai Mitchell (WR, NYJ)"
+   ],
+   "week14_projected_starters": 101.29
+  },
+  {
+   "who": "nba.aaliyah",
+   "team": "Legs Are Gone",
+   "roster": [
+    "Jonathan Taylor (RB, IND)",
+    "Saquon Barkley (RB, PHI)",
+    "Quinshon Judkins (RB, CLE)",
+    "Jaylen Warren (RB, PIT)",
+    "Josh Allen (QB, BUF)",
+    "Stefon Diggs (WR, WAS)",
+    "Brenton Strange (TE, JAX)",
+    "KC Concepcion (WR, CLE)",
+    "Browns D/ST (DEF, CLE)",
+    "Emmett Johnson (RB, KC)",
+    "Hunter Henry (TE, NE)",
+    "Khalil Shakir (WR, BUF)"
+   ],
+   "week14_projected_starters": 93.59
+  },
+  {
+   "who": "nba.matej",
+   "team": "Lineup ID 4417",
+   "roster": [
+    "Jaxon Smith-Njigba (WR, SEA)",
+    "Zay Flowers (WR, BAL)",
+    "Christian Watson (WR, GB)",
+    "Rashee Rice (WR, KC)",
+    "Breece Hall (RB, NYJ)",
+    "T.J. Hockenson (TE, MIN)",
+    "David Montgomery (RB, HOU)",
+    "Jordan Love (QB, GB)",
+    "Jaguars D/ST (DEF, JAX)",
+    "Pat Freiermuth (TE, PIT)",
+    "DK Metcalf (WR, PIT)",
+    "Joe Milton (QB, PHI)"
+   ],
+   "week14_projected_starters": 101.73
+  },
+  {
+   "who": "lobby.kiko",
+   "team": "Bubblegum Bombshells",
+   "roster": [
+    "Brock Bowers (TE, LV)",
+    "Bhayshul Tuten (RB, JAX)",
+    "Joe Burrow (QB, CIN)",
+    "Tetairoa McMillan (WR, CAR)",
+    "Jalen Coker (WR, CAR)",
+    "Chase Brown (RB, CIN)",
+    "Samaje Perine (RB, CIN)",
+    "Jakobi Meyers (WR, JAX)",
+    "Texans D/ST (DEF, HOU)",
+    "Kyle Pitts (TE, ATL)",
+    "Tank Dell (WR, HOU)",
+    "Treylon Burks (WR, WAS)"
+   ],
+   "week14_projected_starters": 96.16
+  },
+  {
+   "who": "mlb.cody",
+   "team": "Bananas Bowl",
+   "roster": [
+    "Bucky Irving (RB, TB)",
+    "Jonah Coleman (RB, DEN)",
+    "Carnell Tate (WR, TEN)",
+    "George Kittle (TE, SF)",
+    "Jayden Daniels (QB, WAS)",
+    "Aaron Jones Sr. (RB, MIN)",
+    "Denzel Boston (WR, CLE)",
+    "Omar Cooper Jr. (WR, NYJ)",
+    "Raiders D/ST (DEF, LV)",
+    "Sam Roush (TE, CHI)",
+    "Baker Mayfield (QB, TB)",
+    "Deebo Samuel (WR, SF)"
+   ],
+   "week14_projected_starters": 96.87
+  },
+  {
+   "who": "mlb.naomi",
+   "team": "Regression Bell",
+   "roster": [
+    "Amon-Ra St. Brown (WR, DET)",
+    "Ashton Jeanty (RB, LV)",
+    "Sam LaPorta (TE, DET)",
+    "Mike Evans (WR, SF)",
+    "Patrick Mahomes (QB, KC)",
+    "DJ Moore (WR, BUF)",
+    "Jaylen Waddle (WR, DEN)",
+    "Jacory Croskey-Merritt (RB, WAS)",
+    "Broncos D/ST (DEF, DEN)",
+    "Kirk Cousins (QB, MIN)",
+    "Mark Andrews (TE, BAL)",
+    "Pat Bryant (WR, DEN)"
+   ],
+   "week14_projected_starters": 101.52
+  },
+  {
+   "who": "ufc.tank",
+   "team": "Staredown Specialists",
+   "roster": [
+    "James Cook III (RB, BUF)",
+    "Rhamondre Stevenson (RB, NE)",
+    "Ollie Gordon II (RB, MIA)",
+    "Bears D/ST (DEF, CHI)",
+    "C.J. Stroud (QB, HOU)",
+    "Jordan Mason (RB, MIN)",
+    "Dalton Kincaid (TE, BUF)",
+    "Emeka Egbuka (WR, TB)",
+    "Tre Tucker (WR, LV)",
+    "Chig Okonkwo (TE, WAS)",
+    "Sam Darnold (QB, SEA)",
+    "Justice Hill (RB, BAL)"
+   ],
+   "week14_projected_starters": 93.66
+  }
+ ],
+ "declined": [
+  {
+   "who": "nrl.raine",
+   "why": "'I've followed one code for 40 years. I'm not starting another in December.'"
+  },
+  {
+   "who": "tennis.kwame",
+   "why": "'The model's not excited. Neither am I.' (He's secretly building a projection anyway)"
+  },
+  {
+   "who": "cricket.marlon",
+   "why": "'Is it played on grass? Then I'll watch.'"
+  },
+  {
+   "who": "nba.zara",
+   "why": "She's running a lolly book ON the league instead. Theo is the 4-to-1 favourite"
+  },
+  {
+   "who": "mlb.jake",
+   "why": "'I set lines on this game for 9 years. I'll be the bookie, not the punter.' He teams up with Zara on the book"
+  }
+ ],
+ "standings": [
+  {
+   "rank": 1,
+   "who": "nfl.earl",
+   "team": "The Injury Gospel",
+   "w": 11,
+   "l": 2,
+   "pf": 1565.87,
+   "pa": 1203.62,
+   "streak": "W1"
+  },
+  {
+   "rank": 2,
+   "who": "mlb.naomi",
+   "team": "Regression Bell",
+   "w": 10,
+   "l": 3,
+   "pf": 1327.25,
+   "pa": 1113.72,
+   "streak": "W6"
+  },
+  {
+   "rank": 3,
+   "who": "nba.matej",
+   "team": "Lineup ID 4417",
+   "w": 8,
+   "l": 5,
+   "pf": 1400.0,
+   "pa": 1308.44,
+   "streak": "W2"
+  },
+  {
+   "rank": 4,
+   "who": "lobby.kiko",
+   "team": "Bubblegum Bombshells",
+   "w": 7,
+   "l": 6,
+   "pf": 1300.47,
+   "pa": 1288.27,
+   "streak": "W2"
+  },
+  {
+   "rank": 5,
+   "who": "nfl.brett",
+   "team": "28-3 Is Not a Lead",
+   "w": 6,
+   "l": 7,
+   "pf": 1293.77,
+   "pa": 1290.53,
+   "streak": "L1"
+  },
+  {
+   "rank": 6,
+   "who": "nfl.theo",
+   "team": "Peckham Props FC",
+   "w": 6,
+   "l": 7,
+   "pf": 1283.13,
+   "pa": 1307.81,
+   "streak": "L1"
+  },
+  {
+   "rank": 7,
+   "who": "nba.aaliyah",
+   "team": "Legs Are Gone",
+   "w": 6,
+   "l": 7,
+   "pf": 1081.48,
+   "pa": 1231.93,
+   "streak": "W1"
+  },
+  {
+   "rank": 8,
+   "who": "nfl.priya",
+   "team": "Sample Size Matters",
+   "w": 5,
+   "l": 8,
+   "pf": 1365.24,
+   "pa": 1406.08,
+   "streak": "L2"
+  },
+  {
+   "rank": 9,
+   "who": "nba.danny",
+   "team": "Bronx Chopped Cheese",
+   "w": 5,
+   "l": 8,
+   "pf": 1343.75,
+   "pa": 1494.93,
+   "streak": "L1"
+  },
+  {
+   "rank": 10,
+   "who": "mlb.cody",
+   "team": "Bananas Bowl",
+   "w": 5,
+   "l": 8,
+   "pf": 1224.39,
+   "pa": 1289.37,
+   "streak": "L3"
+  },
+  {
+   "rank": 11,
+   "who": "ufc.tank",
+   "team": "Staredown Specialists",
+   "w": 5,
+   "l": 8,
+   "pf": 1215.68,
+   "pa": 1336.6,
+   "streak": "W1"
+  },
+  {
+   "rank": 12,
+   "who": "nfl.remy",
+   "team": "Who Dat Gumbo",
+   "w": 4,
+   "l": 9,
+   "pf": 1261.31,
+   "pa": 1391.04,
+   "streak": "L4"
+  }
+ ],
+ "weekly_high": {
+  "1": {
+   "who": "nba.danny",
+   "pts": 118.63
+  },
+  "2": {
+   "who": "nfl.earl",
+   "pts": 140.01
+  },
+  "3": {
+   "who": "nba.matej",
+   "pts": 146.74
+  },
+  "4": {
+   "who": "nfl.earl",
+   "pts": 129.78
+  },
+  "5": {
+   "who": "nfl.brett",
+   "pts": 121.05
+  },
+  "6": {
+   "who": "nfl.earl",
+   "pts": 143.96
+  },
+  "7": {
+   "who": "mlb.cody",
+   "pts": 134.98
+  },
+  "8": {
+   "who": "nba.matej",
+   "pts": 139.23
+  },
+  "9": {
+   "who": "mlb.naomi",
+   "pts": 141.62
+  },
+  "10": {
+   "who": "mlb.naomi",
+   "pts": 142.56
+  },
+  "11": {
+   "who": "nfl.earl",
+   "pts": 134.46
+  },
+  "12": {
+   "who": "nfl.theo",
+   "pts": 129.7
+  },
+  "13": {
+   "who": "lobby.kiko",
+   "pts": 135.8
+  }
+ },
+ "trophy": "The Late Bloomer: a gold pixel football on a pink plinth (Kiko's design)",
+ "lolly_book": "Zara: Earl 3-1 fav, Brett 5-1, Priya 6-1, Theo 9-1 (drifted from 4-1)",
+ "history_weeks": [
+  {
+   "week": 1,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 108.11,
+     "b": "ufc.tank",
+     "b_pts": 104.04,
+     "winner": "nfl.theo"
+    },
+    {
+     "a": "nfl.priya",
+     "a_pts": 83.14,
+     "b": "mlb.naomi",
+     "b_pts": 98.02,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "nfl.brett",
+     "a_pts": 98.51,
+     "b": "mlb.cody",
+     "b_pts": 91.67,
+     "winner": "nfl.brett"
+    },
+    {
+     "a": "nfl.remy",
+     "a_pts": 111.86,
+     "b": "lobby.kiko",
+     "b_pts": 84.9,
+     "winner": "nfl.remy"
+    },
+    {
+     "a": "nfl.earl",
+     "a_pts": 112.58,
+     "b": "nba.matej",
+     "b_pts": 93.07,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "nba.danny",
+     "a_pts": 118.63,
+     "b": "nba.aaliyah",
+     "b_pts": 62.72,
+     "winner": "nba.danny"
+    }
+   ],
+   "high": {
+    "who": "nba.danny",
+    "pts": 118.63
+   }
+  },
+  {
+   "week": 2,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 76.88,
+     "b": "mlb.naomi",
+     "b_pts": 79.21,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "ufc.tank",
+     "a_pts": 106.09,
+     "b": "mlb.cody",
+     "b_pts": 94.27,
+     "winner": "ufc.tank"
+    },
+    {
+     "a": "nfl.priya",
+     "a_pts": 119.15,
+     "b": "lobby.kiko",
+     "b_pts": 90.91,
+     "winner": "nfl.priya"
+    },
+    {
+     "a": "nfl.brett",
+     "a_pts": 81.59,
+     "b": "nba.matej",
+     "b_pts": 103.29,
+     "winner": "nba.matej"
+    },
+    {
+     "a": "nfl.remy",
+     "a_pts": 94.41,
+     "b": "nba.aaliyah",
+     "b_pts": 108.06,
+     "winner": "nba.aaliyah"
+    },
+    {
+     "a": "nfl.earl",
+     "a_pts": 140.01,
+     "b": "nba.danny",
+     "b_pts": 56.37,
+     "winner": "nfl.earl"
+    }
+   ],
+   "high": {
+    "who": "nfl.earl",
+    "pts": 140.01
+   }
+  },
+  {
+   "week": 3,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 112.21,
+     "b": "mlb.cody",
+     "b_pts": 87.16,
+     "winner": "nfl.theo"
+    },
+    {
+     "a": "mlb.naomi",
+     "a_pts": 86.29,
+     "b": "lobby.kiko",
+     "b_pts": 91.34,
+     "winner": "lobby.kiko"
+    },
+    {
+     "a": "ufc.tank",
+     "a_pts": 98.15,
+     "b": "nba.matej",
+     "b_pts": 146.74,
+     "winner": "nba.matej"
+    },
+    {
+     "a": "nfl.priya",
+     "a_pts": 93.46,
+     "b": "nba.aaliyah",
+     "b_pts": 62.77,
+     "winner": "nfl.priya"
+    },
+    {
+     "a": "nfl.brett",
+     "a_pts": 118.14,
+     "b": "nba.danny",
+     "b_pts": 70.31,
+     "winner": "nfl.brett"
+    },
+    {
+     "a": "nfl.remy",
+     "a_pts": 102.2,
+     "b": "nfl.earl",
+     "b_pts": 141.7,
+     "winner": "nfl.earl"
+    }
+   ],
+   "high": {
+    "who": "nba.matej",
+    "pts": 146.74
+   }
+  },
+  {
+   "week": 4,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 85.78,
+     "b": "lobby.kiko",
+     "b_pts": 99.27,
+     "winner": "lobby.kiko"
+    },
+    {
+     "a": "mlb.cody",
+     "a_pts": 106.43,
+     "b": "nba.matej",
+     "b_pts": 87.73,
+     "winner": "mlb.cody"
+    },
+    {
+     "a": "mlb.naomi",
+     "a_pts": 80.8,
+     "b": "nba.aaliyah",
+     "b_pts": 58.24,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "ufc.tank",
+     "a_pts": 109.17,
+     "b": "nba.danny",
+     "b_pts": 118.7,
+     "winner": "nba.danny"
+    },
+    {
+     "a": "nfl.priya",
+     "a_pts": 124.71,
+     "b": "nfl.earl",
+     "b_pts": 129.78,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "nfl.brett",
+     "a_pts": 112.96,
+     "b": "nfl.remy",
+     "b_pts": 86.96,
+     "winner": "nfl.brett"
+    }
+   ],
+   "high": {
+    "who": "nfl.earl",
+    "pts": 129.78
+   }
+  },
+  {
+   "week": 5,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 80.5,
+     "b": "nba.matej",
+     "b_pts": 78.63,
+     "winner": "nfl.theo"
+    },
+    {
+     "a": "lobby.kiko",
+     "a_pts": 72.02,
+     "b": "nba.aaliyah",
+     "b_pts": 75.39,
+     "winner": "nba.aaliyah"
+    },
+    {
+     "a": "mlb.cody",
+     "a_pts": 103.36,
+     "b": "nba.danny",
+     "b_pts": 94.74,
+     "winner": "mlb.cody"
+    },
+    {
+     "a": "mlb.naomi",
+     "a_pts": 92.11,
+     "b": "nfl.earl",
+     "b_pts": 99.57,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "ufc.tank",
+     "a_pts": 101.27,
+     "b": "nfl.remy",
+     "b_pts": 120.47,
+     "winner": "nfl.remy"
+    },
+    {
+     "a": "nfl.priya",
+     "a_pts": 115.54,
+     "b": "nfl.brett",
+     "b_pts": 121.05,
+     "winner": "nfl.brett"
+    }
+   ],
+   "high": {
+    "who": "nfl.brett",
+    "pts": 121.05
+   }
+  },
+  {
+   "week": 6,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 114.91,
+     "b": "nba.aaliyah",
+     "b_pts": 75.14,
+     "winner": "nfl.theo"
+    },
+    {
+     "a": "nba.matej",
+     "a_pts": 136.03,
+     "b": "nba.danny",
+     "b_pts": 108.88,
+     "winner": "nba.matej"
+    },
+    {
+     "a": "lobby.kiko",
+     "a_pts": 64.01,
+     "b": "nfl.earl",
+     "b_pts": 143.96,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "mlb.cody",
+     "a_pts": 114.28,
+     "b": "nfl.remy",
+     "b_pts": 97.34,
+     "winner": "mlb.cody"
+    },
+    {
+     "a": "mlb.naomi",
+     "a_pts": 117.23,
+     "b": "nfl.brett",
+     "b_pts": 75.93,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "ufc.tank",
+     "a_pts": 129.56,
+     "b": "nfl.priya",
+     "b_pts": 79.79,
+     "winner": "ufc.tank"
+    }
+   ],
+   "high": {
+    "who": "nfl.earl",
+    "pts": 143.96
+   }
+  },
+  {
+   "week": 7,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 101.74,
+     "b": "nba.danny",
+     "b_pts": 134.24,
+     "winner": "nba.danny"
+    },
+    {
+     "a": "nba.aaliyah",
+     "a_pts": 91.97,
+     "b": "nfl.earl",
+     "b_pts": 91.33,
+     "winner": "nba.aaliyah"
+    },
+    {
+     "a": "nba.matej",
+     "a_pts": 106.52,
+     "b": "nfl.remy",
+     "b_pts": 90.95,
+     "winner": "nba.matej"
+    },
+    {
+     "a": "lobby.kiko",
+     "a_pts": 106.07,
+     "b": "nfl.brett",
+     "b_pts": 93.12,
+     "winner": "lobby.kiko"
+    },
+    {
+     "a": "mlb.cody",
+     "a_pts": 134.98,
+     "b": "nfl.priya",
+     "b_pts": 109.85,
+     "winner": "mlb.cody"
+    },
+    {
+     "a": "mlb.naomi",
+     "a_pts": 71.26,
+     "b": "ufc.tank",
+     "b_pts": 78.36,
+     "winner": "ufc.tank"
+    }
+   ],
+   "high": {
+    "who": "mlb.cody",
+    "pts": 134.98
+   }
+  },
+  {
+   "week": 8,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 104.49,
+     "b": "nfl.earl",
+     "b_pts": 129.89,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "nba.danny",
+     "a_pts": 88.18,
+     "b": "nfl.remy",
+     "b_pts": 134.2,
+     "winner": "nfl.remy"
+    },
+    {
+     "a": "nba.aaliyah",
+     "a_pts": 76.91,
+     "b": "nfl.brett",
+     "b_pts": 119.14,
+     "winner": "nfl.brett"
+    },
+    {
+     "a": "nba.matej",
+     "a_pts": 139.23,
+     "b": "nfl.priya",
+     "b_pts": 83.97,
+     "winner": "nba.matej"
+    },
+    {
+     "a": "lobby.kiko",
+     "a_pts": 113.17,
+     "b": "ufc.tank",
+     "b_pts": 74.69,
+     "winner": "lobby.kiko"
+    },
+    {
+     "a": "mlb.cody",
+     "a_pts": 75.87,
+     "b": "mlb.naomi",
+     "b_pts": 93.21,
+     "winner": "mlb.naomi"
+    }
+   ],
+   "high": {
+    "who": "nba.matej",
+    "pts": 139.23
+   }
+  },
+  {
+   "week": 9,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 93.18,
+     "b": "nfl.remy",
+     "b_pts": 115.88,
+     "winner": "nfl.remy"
+    },
+    {
+     "a": "nfl.earl",
+     "a_pts": 127.77,
+     "b": "nfl.brett",
+     "b_pts": 113.63,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "nba.danny",
+     "a_pts": 107.47,
+     "b": "nfl.priya",
+     "b_pts": 109.68,
+     "winner": "nfl.priya"
+    },
+    {
+     "a": "nba.aaliyah",
+     "a_pts": 98.35,
+     "b": "ufc.tank",
+     "b_pts": 67.21,
+     "winner": "nba.aaliyah"
+    },
+    {
+     "a": "nba.matej",
+     "a_pts": 88.17,
+     "b": "mlb.naomi",
+     "b_pts": 141.62,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "lobby.kiko",
+     "a_pts": 102.03,
+     "b": "mlb.cody",
+     "b_pts": 69.84,
+     "winner": "lobby.kiko"
+    }
+   ],
+   "high": {
+    "who": "mlb.naomi",
+    "pts": 141.62
+   }
+  },
+  {
+   "week": 10,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 109.55,
+     "b": "nfl.brett",
+     "b_pts": 101.01,
+     "winner": "nfl.theo"
+    },
+    {
+     "a": "nfl.remy",
+     "a_pts": 60.2,
+     "b": "nfl.priya",
+     "b_pts": 105.5,
+     "winner": "nfl.priya"
+    },
+    {
+     "a": "nfl.earl",
+     "a_pts": 90.94,
+     "b": "ufc.tank",
+     "b_pts": 74.32,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "nba.danny",
+     "a_pts": 113.95,
+     "b": "mlb.naomi",
+     "b_pts": 142.56,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "nba.aaliyah",
+     "a_pts": 67.33,
+     "b": "mlb.cody",
+     "b_pts": 90.83,
+     "winner": "mlb.cody"
+    },
+    {
+     "a": "nba.matej",
+     "a_pts": 116.08,
+     "b": "lobby.kiko",
+     "b_pts": 104.92,
+     "winner": "nba.matej"
+    }
+   ],
+   "high": {
+    "who": "mlb.naomi",
+    "pts": 142.56
+   }
+  },
+  {
+   "week": 11,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 78.3,
+     "b": "nfl.priya",
+     "b_pts": 116.51,
+     "winner": "nfl.priya"
+    },
+    {
+     "a": "nfl.brett",
+     "a_pts": 71.69,
+     "b": "ufc.tank",
+     "b_pts": 87.9,
+     "winner": "ufc.tank"
+    },
+    {
+     "a": "nfl.remy",
+     "a_pts": 71.1,
+     "b": "mlb.naomi",
+     "b_pts": 110.77,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "nfl.earl",
+     "a_pts": 134.46,
+     "b": "mlb.cody",
+     "b_pts": 71.82,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "nba.danny",
+     "a_pts": 121.54,
+     "b": "lobby.kiko",
+     "b_pts": 118.82,
+     "winner": "nba.danny"
+    },
+    {
+     "a": "nba.aaliyah",
+     "a_pts": 106.04,
+     "b": "nba.matej",
+     "b_pts": 79.7,
+     "winner": "nba.aaliyah"
+    }
+   ],
+   "high": {
+    "who": "nfl.earl",
+    "pts": 134.46
+   }
+  },
+  {
+   "week": 12,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 129.7,
+     "b": "ufc.tank",
+     "b_pts": 90.67,
+     "winner": "nfl.theo"
+    },
+    {
+     "a": "nfl.priya",
+     "a_pts": 113.39,
+     "b": "mlb.naomi",
+     "b_pts": 118.01,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "nfl.brett",
+     "a_pts": 91.62,
+     "b": "mlb.cody",
+     "b_pts": 90.47,
+     "winner": "nfl.brett"
+    },
+    {
+     "a": "nfl.remy",
+     "a_pts": 80.02,
+     "b": "lobby.kiko",
+     "b_pts": 117.21,
+     "winner": "lobby.kiko"
+    },
+    {
+     "a": "nfl.earl",
+     "a_pts": 97.43,
+     "b": "nba.matej",
+     "b_pts": 117.95,
+     "winner": "nba.matej"
+    },
+    {
+     "a": "nba.danny",
+     "a_pts": 113.77,
+     "b": "nba.aaliyah",
+     "b_pts": 92.05,
+     "winner": "nba.danny"
+    }
+   ],
+   "high": {
+    "who": "nfl.theo",
+    "pts": 129.7
+   }
+  },
+  {
+   "week": 13,
+   "simulated": true,
+   "games": [
+    {
+     "a": "nfl.theo",
+     "a_pts": 87.78,
+     "b": "mlb.naomi",
+     "b_pts": 96.16,
+     "winner": "mlb.naomi"
+    },
+    {
+     "a": "ufc.tank",
+     "a_pts": 94.25,
+     "b": "mlb.cody",
+     "b_pts": 93.41,
+     "winner": "ufc.tank"
+    },
+    {
+     "a": "nfl.priya",
+     "a_pts": 110.55,
+     "b": "lobby.kiko",
+     "b_pts": 135.8,
+     "winner": "lobby.kiko"
+    },
+    {
+     "a": "nfl.brett",
+     "a_pts": 95.38,
+     "b": "nba.matej",
+     "b_pts": 106.86,
+     "winner": "nba.matej"
+    },
+    {
+     "a": "nfl.remy",
+     "a_pts": 95.72,
+     "b": "nba.aaliyah",
+     "b_pts": 106.51,
+     "winner": "nba.aaliyah"
+    },
+    {
+     "a": "nfl.earl",
+     "a_pts": 126.45,
+     "b": "nba.danny",
+     "b_pts": 96.97,
+     "winner": "nfl.earl"
+    }
+   ],
+   "high": {
+    "who": "lobby.kiko",
+    "pts": 135.8
+   }
+  }
+ ],
+ "week14_matchups": [
+  {
+   "a": "nfl.theo",
+   "b": "mlb.cody"
+  },
+  {
+   "a": "mlb.naomi",
+   "b": "lobby.kiko"
+  },
+  {
+   "a": "ufc.tank",
+   "b": "nba.matej"
+  },
+  {
+   "a": "nfl.priya",
+   "b": "nba.aaliyah"
+  },
+  {
+   "a": "nfl.brett",
+   "b": "nba.danny"
+  },
+  {
+   "a": "nfl.remy",
+   "b": "nfl.earl"
+  }
+ ],
+ "season_story": [
+  "Wk 2: Earl 140, Danny 56 (Caleb sat). Danny bought the coffee, as promised on draft night.",
+  "Wk 3: Earl 142 v Rémy 102. Best mates, and Earl has never let him forget it.",
+  "Wk 6: Cody offered Theo three players for Fernando Mendoza. Rejected. 'Should've traded up, Bananas.'",
+  "Wk 7: Aaliyah beat Earl by 0.64, the closest game of the year. Same week, Kiko beat Brett 106-93.",
+  "Wk 9: TRADE (approved). Danny's 2027 1st-round pick to Matej for Matej's 2027 2nd and 3rd. Rosters unchanged. Tash: 'Chart says fair. Approved.'",
+  "Wk 10: Brett offered Kiko a lowball. Tash vetoed it: 'That smells.' Kiko got her third Ice Queen sticker in for Brett.",
+  "Wk 11: Tank's round-4 Bears D carried him past Brett, 88-72.",
+  "Wk 13: Naomi's six-game win streak locked up 2nd. Matej set the season high (146.7) in Wk 5.",
+  "Wk 14 (REAL stats, this weekend): Kiko (7-6) v Naomi for the last playoff spot, with Brett, Theo and Aaliyah all 6-7 and hunting. Rémy (4-9) v Earl (11-2). Best mates, worst v first."
+ ]
+}

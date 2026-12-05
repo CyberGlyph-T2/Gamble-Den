@@ -1,0 +1,244 @@
+{
+ "room": "breakroom",
+ "session": 13,
+ "title": "Saturday morning: the new faces",
+ "when": "Sat 5 Dec, 7pm main run",
+ "speakers": [
+  {
+   "id": "tash",
+   "name": "Tash · Boss",
+   "role": "",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa · Tennis",
+   "role": "",
+   "color": "#c9a0ff"
+  },
+  {
+   "id": "earl",
+   "name": "Earl · NFL",
+   "role": "",
+   "color": "#ffb52e"
+  },
+  {
+   "id": "brett",
+   "name": "Brett · NFL",
+   "role": "",
+   "color": "#e05555"
+  },
+  {
+   "id": "priya",
+   "name": "Priya · NFL",
+   "role": "",
+   "color": "#7fb2ff"
+  },
+  {
+   "id": "matej",
+   "name": "Matej · NBA",
+   "role": "",
+   "color": "#9ad1ff"
+  },
+  {
+   "id": "remy",
+   "name": "Rémy · NFL",
+   "role": "",
+   "color": "#d4af37"
+  },
+  {
+   "id": "danny",
+   "name": "Danny · NBA",
+   "role": "",
+   "color": "#ff7a2e"
+  },
+  {
+   "id": "kiko",
+   "name": "Kiko · Bar",
+   "role": "",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "tank",
+   "name": "Tank · UFC",
+   "role": "",
+   "color": "#ff9f43"
+  },
+  {
+   "id": "cody",
+   "name": "Cody · MLB",
+   "role": "",
+   "color": "#ffe14d"
+  },
+  {
+   "id": "theo",
+   "name": "Theo · NFL",
+   "role": "",
+   "color": "#2ec4b6"
+  },
+  {
+   "id": "naomi",
+   "name": "Naomi · MLB",
+   "role": "",
+   "color": "#8bd17c"
+  },
+  {
+   "id": "aaliyah",
+   "name": "Aaliyah · NBA",
+   "role": "",
+   "color": "#f2c14e"
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny",
+   "role": "Racing · dogs",
+   "color": "#0057b8"
+  },
+  {
+   "id": "matty",
+   "name": "Matty",
+   "role": "NHL director",
+   "color": "#e0a040"
+  },
+  {
+   "id": "mo",
+   "name": "Mo",
+   "role": "NRL",
+   "color": "#f68b1f"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
+  },
+  {
+   "id": "jiwoo",
+   "name": "Ji-woo",
+   "role": "Deputy · data",
+   "color": "#132257"
+  },
+  {
+   "id": "anjali",
+   "name": "Anjali",
+   "role": "Vet · fitness",
+   "color": "#ff8c00"
+  },
+  {
+   "id": "callum",
+   "name": "Callum",
+   "role": "Set pieces",
+   "color": "#018749"
+  }
+ ],
+ "headline": "Saturday night",
+ "watch": [
+  {
+   "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
+   "lesson": "The drum gave Earl the top pick. Projected Week 14 favourite: The Injury Gospel (112 pts)."
+  },
+  {
+   "game": "Trade T1 · Theo up with Danny",
+   "lesson": "Theo gets 31 and 79, Danny gets 36 and 61. Tash's chart: 415 v 416."
+  },
+  {
+   "game": "Argument · Earl vs Danny on Caleb's questionable tag",
+   "lesson": "Proper disagreement, settled with a handshake. Danny owes Earl a coffee if Caleb sits."
+  },
+  {
+   "game": "Trade T2 · Kiko up with Tank",
+   "lesson": "Brett called for a veto. Tash approved it (150 v 152)."
+  },
+  {
+   "game": "Full log, rosters and every pick",
+   "lesson": "crew/comps/nfl-fantasy-2026-draft.md on GitHub"
+  }
+ ],
+ "chatter": [
+  {
+   "who": "lenny",
+   "text": "Mo picked a winner off the first two strides. Second race he's watched. A natural."
+  },
+  {
+   "who": "mo",
+   "text": "It was luck."
+  },
+  {
+   "who": "lenny",
+   "text": "Luck with good eyes, mate."
+  },
+  {
+   "who": "tank",
+   "text": "UFC main card in an hour. Who's in?"
+  }
+ ],
+ "card": [],
+ "directorNote": "Tash: Fair draft, real data, published seed. Anyone can re-run it and get the same result.",
+ "bossNote": "Week 14 kicks off Friday lunchtime (TNF). Lineups lock at each game. Waivers open after MNF.",
+ "comp": [
+  {
+   "id": "earl",
+   "points": 112.2,
+   "spicy": "Projected W14 starters. Zara's book: 3-1 fav"
+  },
+  {
+   "id": "brett",
+   "points": 104.8,
+   "spicy": "5-1. Muted himself for two picks"
+  },
+  {
+   "id": "priya",
+   "points": 103.8,
+   "spicy": "6-1. Pure model"
+  },
+  {
+   "id": "remy",
+   "points": 102.4,
+   "spicy": "Four Saints"
+  },
+  {
+   "id": "matej",
+   "points": 101.7,
+   "spicy": "Lineup ID 4417"
+  },
+  {
+   "id": "naomi",
+   "points": 101.5,
+   "spicy": "Regression Bell"
+  },
+  {
+   "id": "danny",
+   "points": 101.3,
+   "spicy": "Caleb or coffee"
+  },
+  {
+   "id": "cody",
+   "points": 96.9,
+   "spicy": "Still salty about Mendoza"
+  },
+  {
+   "id": "kiko",
+   "points": 96.2,
+   "spicy": "The zoo"
+  },
+  {
+   "id": "theo",
+   "points": 95.5,
+   "spicy": "Drifted to 9-1"
+  },
+  {
+   "id": "tank",
+   "points": 93.7,
+   "spicy": "Bears D in round 4"
+  },
+  {
+   "id": "aaliyah",
+   "points": 93.6,
+   "spicy": "Legs Are Gone (all RBs)"
+  }
+ ],
+ "record": "",
+ "next": "Week 14 scoring after Monday Night Football, then waivers.",
+ "postedAt": "2026-12-05T07:59:00Z",
+ "dripMinutes": 15
+}

@@ -1,0 +1,67 @@
+{
+ "room": "tennis",
+ "session": 7,
+ "title": "Session 2 · Early birds (quick run)",
+ "when": "Sat 5 Dec, 4pm quick run",
+ "speakers": [
+  {
+   "id": "kwame",
+   "name": "Kwame",
+   "role": "Director",
+   "color": "#9bd17a"
+  },
+  {
+   "id": "lucia",
+   "name": "Lucía",
+   "role": "Deputy",
+   "color": "#e8743b"
+  },
+  {
+   "id": "yuki",
+   "name": "Yuki",
+   "role": "Challengers",
+   "color": "#ff9ecb"
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "role": "Weather",
+   "color": "#5bbad5"
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa",
+   "role": "Draws",
+   "color": "#f2c14e"
+  }
+ ],
+ "headline": "Saturday",
+ "watch": [
+  {
+   "game": "United Cup from 1 Jan · AO 17 to 31 Jan",
+   "lesson": "The first card comes with the United Cup. No betting on exhibitions: 'They're for the cheque, not the trophy.'"
+  },
+  {
+   "game": "Homework",
+   "lesson": "Kwame: Elo model 'Abedi 1.0'. Lucía: coaching changes and injuries. Jasper: January heat and wind. Rosa: entry lists. Yuki: AO qualifying."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "rosa",
+   "text": "Schedule's printed and pinned."
+  },
+  {
+   "who": "kwame",
+   "text": "Good. We start the player files Monday."
+  }
+ ],
+ "card": [],
+ "directorNote": "",
+ "bossNote": "",
+ "comp": [],
+ "record": "No picks until 1 Jan (off-season)",
+ "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
+ "postedAt": "2026-12-05T04:57:00Z",
+ "dripMinutes": 30
+}

@@ -1,0 +1,248 @@
+{
+ "room": "cricket",
+ "updated": "2026-12-05",
+ "sessions": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "summary": "First cricket session. Australia v New Zealand, 1st Test in Perth, starts Wed 9 Dec. The Big Bash starts Sat 12 Dec (Renegades v Scorchers, in Chennai)."
+  }
+ ],
+ "crew": [
+  "marlon",
+  "rahul",
+  "fatima",
+  "immy",
+  "thandi"
+ ],
+ "relationships": [
+  {
+   "a": "fatima",
+   "b": "immy",
+   "score": -1,
+   "note": "Frosty after two years. Rough patch: Immy Fatima ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y2 M2",
+     "change": -1,
+     "why": "Immy Fatima ate their clearly labelled lunch from the fridge"
+    }
+   ]
+  },
+  {
+   "a": "immy",
+   "b": "marlon",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Marlon helped Immy rebuild a model that broke the night before a big slate; Marlon remembered Immy's mum's name and asked after her. Rough patch: Marlon Immy ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Marlon Immy ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Marlon Immy ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y1 M10",
+     "change": 1,
+     "why": "Marlon helped Immy rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y1 M12",
+     "change": 1,
+     "why": "Marlon remembered Immy's mum's name and asked after her"
+    }
+   ]
+  },
+  {
+   "a": "immy",
+   "b": "rahul",
+   "score": 3,
+   "note": "Good mates after two years. Good times: Immy talked Rahul down after a horror losing week; Rahul found out they both love club cricket. They lost an hour to it in the break room.",
+   "timeskip": [
+    {
+     "when": "Y1 M12",
+     "change": 1,
+     "why": "Immy stayed late to help Rahul hit a deadline"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Immy talked Rahul down after a horror losing week"
+    },
+    {
+     "when": "Y2 M10",
+     "change": 1,
+     "why": "Rahul found out they both love club cricket. They lost an hour to it in the break room"
+    }
+   ]
+  },
+  {
+   "a": "marlon",
+   "b": "thandi",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Marlon sent Thandi a meme at exactly the right moment. Rough patch: Thandi argued with Marlon over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M5",
+     "change": 1,
+     "why": "Marlon sent Thandi a meme at exactly the right moment"
+    },
+    {
+     "when": "Y1 M9",
+     "change": -1,
+     "why": "Thandi bickered with Marlon about West Indies, and neither backed down"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Thandi argued with Marlon over a call and it got personal"
+    }
+   ]
+  },
+  {
+   "a": "fatima",
+   "b": "marlon",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Fatima apologised to Marlon, properly; Marlon teamed up with Fatima at quiz night and won the pink trophy. Rough patch: Fatima fell out with Marlon over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": -1,
+     "why": "Fatima fell out with Marlon over a fantasy trade"
+    },
+    {
+     "when": "Y1 M11",
+     "change": 1,
+     "why": "Fatima apologised to Marlon, properly"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Marlon teamed up with Fatima at quiz night and won the pink trophy"
+    }
+   ]
+  },
+  {
+   "a": "marlon",
+   "b": "rahul",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Rahul found out they both love gardening (obviously). They lost an hour to it in the break room; Rahul sent Marlon a meme at exactly the right moment. Rough patch: Marlon argued with Rahul over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M6",
+     "change": -1,
+     "why": "Rahul felt Marlon talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Rahul found out they both love gardening (obviously). They lost an hour to it in the break room"
+    },
+    {
+     "when": "Y2 M2",
+     "change": -1,
+     "why": "Marlon felt Rahul talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Marlon argued with Rahul over a call and it got personal"
+    },
+    {
+     "when": "Y2 M7",
+     "change": 1,
+     "why": "Rahul sent Marlon a meme at exactly the right moment"
+    }
+   ]
+  },
+  {
+   "a": "fatima",
+   "b": "rahul",
+   "score": -2,
+   "note": "Prickly after two years. Good times: Rahul laughed with Fatima about the old fight. Water under the bridge. Rough patch: Rahul felt Fatima took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M6",
+     "change": -1,
+     "why": "Fatima clashed with Rahul over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M7",
+     "change": 1,
+     "why": "Rahul laughed with Fatima about the old fight. Water under the bridge"
+    },
+    {
+     "when": "Y2 M9",
+     "change": -1,
+     "why": "Fatima clashed with Rahul over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M9",
+     "change": -1,
+     "why": "Rahul felt Fatima took credit for their research"
+    }
+   ]
+  },
+  {
+   "a": "rahul",
+   "b": "thandi",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Rahul apologised to Thandi, properly. Rough patch: Rahul felt Thandi talked over them in a meeting, twice.",
+   "timeskip": [
+    {
+     "when": "Y1 M8",
+     "change": -1,
+     "why": "Thandi clashed with Rahul over the office aircon. It got petty"
+    },
+    {
+     "when": "Y1 M10",
+     "change": 1,
+     "why": "Rahul apologised to Thandi, properly"
+    },
+    {
+     "when": "Y2 M9",
+     "change": -1,
+     "why": "Rahul felt Thandi talked over them in a meeting, twice"
+    }
+   ]
+  },
+  {
+   "a": "fatima",
+   "b": "thandi",
+   "score": 0,
+   "note": "",
+   "timeskip": []
+  },
+  {
+   "a": "immy",
+   "b": "thandi",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Immy went to a game with Thandi on a day off.",
+   "timeskip": [
+    {
+     "when": "Y2 M7",
+     "change": 1,
+     "why": "Immy went to a game with Thandi on a day off"
+    }
+   ]
+  }
+ ],
+ "running_jokes": [],
+ "house_rules": [
+  "Pre-game only",
+  "Every bet logged with Cilla before the start",
+  "Reread your lessons file before every slate"
+ ],
+ "lessons": [],
+ "record": {},
+ "comp": {},
+ "watchlist": [
+  "1st Test · Perth · 9–13 Dec",
+  "2nd Test · Adelaide · 17–21 Dec",
+  "BBL|16 · from Sat 12 Dec"
+ ]
+}

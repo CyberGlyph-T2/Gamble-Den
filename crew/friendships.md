@@ -1,0 +1,2942 @@
+# Friendship hierarchy and morale bars
+
+Built by `crew/friendships.py` from den.json and each room's memory. Scores run from -5 (Nemesis) to +5 (Best friends). They only move when something real happens.
+
+Levels: +5 Best friends · +4 Close friends · +3 Good mates · +2 Mates · +1 Friendly · +0 Colleagues · -1 Frosty · -2 Prickly · -3 Rivals · -4 Bad blood · -5 Nemesis
+
+## Top friendships in the den
+
+- `██████████` **Rémy & Earl**: Best friends (+5). Best friends after two years. Good times: Rémy remembered Earl's mum's name and asked after her; Earl sent Rémy a meme at exactly the right moment. Rough patch: Rémy felt Earl took credit for their research.
+- `██████████` **Jarrah & Mo**: Best friends (+5). Best friends after two years. Good times: Jarrah stayed late to help Mo hit a deadline; Jarrah carpooled with Mo for a month while Mo's car was in the shop. Rough patch: Mo bickered with Jarrah about South Sydney Rabbitohs, and neither backed down.
+- `█████████░` **Priya & Brett**: Close friends (+4). Close friends after two years. Good times: Priya helped Brett rebuild a model that broke the night before a big slate; Priya teamed up with Brett at quiz night and won the pink trophy.
+- `█████████░` **Priya & Theo**: Close friends (+4). Close friends after two years. Good times: Theo remembered Priya's mum's name and asked after her; Theo carpooled with Priya for a month while Priya's car was in the shop. Rough patch: Priya felt Theo took credit for their research.
+- `█████████░` **Matej & Lucía**: Close friends (+4). Close friends after two years. Good times: Lucía teamed up with Matej at quiz night and won the pink trophy; Matej talked Lucía down after a horror losing week.
+- `█████████░` **Danny & Kenny**: Close friends (+4). Close friends after two years. Good times: Kenny talked Danny down after a horror losing week; Kenny stayed late to help Danny hit a deadline.
+- `█████████░` **Matej & Mo**: Close friends (+4). Close friends after two years. Good times: Mo stayed late to help Matej hit a deadline; Matej carpooled with Mo for a month while Mo's car was in the shop.
+- `████████░░` **Immy & Rahul**: Good mates (+3). Good mates after two years. Good times: Immy talked Rahul down after a horror losing week; Rahul found out they both love club cricket. They lost an hour to it in the break room.
+- `████████░░` **Rafi & Cody**: Good mates (+3). Good mates after two years. Good times: Rafi sent Cody a meme at exactly the right moment; Rafi teamed up with Cody at quiz night and won the pink trophy. Rough patch: Cody clashed with Rafi over the office aircon. It got petty.
+- `████████░░` **Matty & Sanna**: Good mates (+3). Good mates after two years. Good times: Sanna helped Matty rebuild a model that broke the night before a big slate; Sanna helped Matty rebuild a model that broke the night before a big slate.
+- `████████░░` **Raine & Mo**: Good mates (+3). Good mates after two years. Good times: Raine found out they both love futsal. They lost an hour to it in the break room; Mo carpooled with Raine for a month while Raine's car was in the shop. Rough patch: Mo felt Raine took credit for their research.
+- `████████░░` **Paddy & Raine**: Good mates (+3). Good mates after two years. Good times: Raine carpooled with Paddy for a month while Paddy's car was in the shop; Raine helped Paddy rebuild a model that broke the night before a big slate. Rough patch: Paddy clashed with Raine over the office aircon. It got petty.
+- `████████░░` **Ji-woo & Kenny**: Good mates (+3). Good mates after two years. Good times: Kenny carpooled with Ji-woo for a month while Ji-woo's car was in the shop; Kenny went to a game with Ji-woo on a day off.
+- `████████░░` **Kenny & Luis**: Good mates (+3). Good mates after two years. Good times: Luis carpooled with Kenny for a month while Kenny's car was in the shop; Kenny backed Luis in a room argument, and Luis turned out to be right. Rough patch: Kenny fell out with Luis over a fantasy trade.
+- `████████░░` **Priya & Zara**: Good mates (+3). Good mates after two years. Good times: Zara shared a 2am pizza with Priya on the night desk; Zara sent Priya a meme at exactly the right moment.
+
+## Rivalries and frosty pairs
+
+- `█░░░░░░░░░` **Rafi & Naomi**: Bad blood (-4). Bad blood after two years. Rough patch: Rafi bickered with Naomi about New York Mets, and neither backed down.
+- `█░░░░░░░░░` **Dale & Jake**: Bad blood (-4). Bad blood after two years. Rough patch: Jake fell out with Dale over a fantasy trade.
+- `█░░░░░░░░░` **Darnell & Matty**: Bad blood (-4). Bad blood after two years. Rough patch: Matty argued with Darnell over a call and it got personal.
+- `█░░░░░░░░░` **Aiko & Lenny**: Bad blood (-4). Bad blood after two years. Good times: Lenny laughed with Aiko about the old fight. Water under the bridge. Rough patch: Aiko argued with Lenny over a call and it got personal.
+- `██░░░░░░░░` **Matej & Aaliyah**: Rivals (-3). Rivals after two years. Good times: Matej laughed with Aaliyah about the old fight. Water under the bridge. Rough patch: Matej clashed with Aaliyah over the office aircon. It got petty.
+- `██░░░░░░░░` **Priya & Earl**: Rivals (-3). Rivals after two years. Rough patch: Priya argued with Earl over a call and it got personal.
+- `██░░░░░░░░` **Earl & Theo**: Rivals (-3). Rivals after two years. Rough patch: Earl clashed with Theo over the office aircon. It got petty.
+- `██░░░░░░░░` **Paddy & Wei**: Rivals (-3). Rivals after two years. Rough patch: Wei bickered with Paddy about Canterbury-Bankstown Bulldogs, and neither backed down.
+- `██░░░░░░░░` **Mo & Wei**: Rivals (-3). Rivals after two years. Rough patch: Wei fell out with Mo over a fantasy trade.
+- `██░░░░░░░░` **Callum & Samira**: Rivals (-3). Rivals after two years. Rough patch: Callum fell out with Samira over a fantasy trade.
+- `██░░░░░░░░` **Ji-woo & Samira**: Rivals (-3). Rivals after two years. Rough patch: Samira felt Ji-woo talked over them in a meeting, twice.
+- `██░░░░░░░░` **Jasper & Rosa**: Rivals (-3). Rivals after two years. Rough patch: Jasper Rosa ate their clearly labelled lunch from the fridge.
+- `██░░░░░░░░` **Grace & Tank**: Rivals (-3). Rivals after two years. Rough patch: Grace got sledged by Tank after a bad week and didn't laugh.
+- `██░░░░░░░░` **Kiko & Rafi**: Rivals (-3). Rivals after two years. Rough patch: Kiko fell out with Rafi over a fantasy trade.
+- `██░░░░░░░░` **Matty & Wei**: Rivals (-3). Rivals after two years. Rough patch: Wei clashed with Matty over the office aircon. It got petty.
+- `██░░░░░░░░` **Tash & Brett**: Rivals (-3). Rivals after two years. Rough patch: Brett felt Tash took credit for their research.
+- `██░░░░░░░░` **Immy & Samira**: Rivals (-3). Rivals after two years. Rough patch: Samira felt Immy talked over them in a meeting, twice.
+- `██░░░░░░░░` **Dale & Danny**: Rivals (-3). Rivals after two years. Rough patch: Danny argued with Dale over a call and it got personal.
+- `██░░░░░░░░` **Gunnar & Priya**: Rivals (-3). Rivals after two years. Rough patch: Gunnar clashed with Priya over the office aircon. It got petty.
+- `██░░░░░░░░` **Tash & Hannah**: Rivals (-3). Rivals after two years. Rough patch: Tash got sledged by Hannah after a bad week and didn't laugh.
+- `██░░░░░░░░` **Jake & Rémy**: Rivals (-3). Rivals after two years. Rough patch: Jake bickered with Rémy about New Orleans Saints, and neither backed down.
+- `██░░░░░░░░` **Aaliyah & Mo**: Rivals (-3). Rivals after two years. Rough patch: Aaliyah felt Mo talked over them in a meeting, twice.
+- `██░░░░░░░░` **Wazza & Luis**: Rivals (-3). Rivals after two years. Rough patch: Luis argued with Wazza over a call and it got personal.
+- `██░░░░░░░░` **Fatima & Lenny**: Rivals (-3). Rivals after two years. Rough patch: Lenny argued with Fatima over a call and it got personal.
+- `██░░░░░░░░` **Jake & Yuki**: Rivals (-3). Rivals after two years. Rough patch: Yuki got sledged by Jake after a bad week and didn't laugh.
+- `███░░░░░░░` **Fatima & Rahul**: Prickly (-2). Prickly after two years. Good times: Rahul laughed with Fatima about the old fight. Water under the bridge. Rough patch: Rahul felt Fatima took credit for their research.
+- `███░░░░░░░` **Gus & Jake**: Prickly (-2). Prickly after two years. Good times: Jake found out they both love backgammon. They lost an hour to it in the break room; Jake carpooled with Gus for a month while Gus's car was in the shop. Rough patch: Jake bickered with Gus about Chicago Cubs, and neither backed down.
+- `███░░░░░░░` **Cody & Dale**: Prickly (-2). Prickly after two years. Rough patch: Dale fell out with Cody over a fantasy trade.
+- `███░░░░░░░` **Cody & Naomi**: Prickly (-2). Prickly after two years. Good times: Naomi went to a game with Cody on a day off. Rough patch: Naomi fell out with Cody over a fantasy trade.
+- `███░░░░░░░` **Rémy & Priya**: Prickly (-2). Prickly after two years. Good times: Priya stayed late to help Rémy hit a deadline. Rough patch: Priya bickered with Rémy about New Orleans Saints, and neither backed down.
+- `███░░░░░░░` **Marc & Matty**: Prickly (-2). Prickly after two years. Good times: Marc-André went to a game with Matty on a day off. Rough patch: Marc-André felt Matty took credit for their research.
+- `███░░░░░░░` **Darnell & Marc**: Prickly (-2). Prickly after two years. Rough patch: Marc-André clashed with Darnell over the office aircon. It got petty.
+- `███░░░░░░░` **Jarrah & Wei**: Prickly (-2). Prickly after two years. Good times: Jarrah shared a 2am pizza with Wei on the night desk. Rough patch: Jarrah got sledged by Wei after a bad week and didn't laugh.
+- `███░░░░░░░` **Luis & Samira**: Prickly (-2). Prickly after two years. Good times: Samira apologised to Luis, properly. Rough patch: Samira got sledged by Luis after a bad week and didn't laugh.
+- `███░░░░░░░` **Hannah & Ray**: Prickly (-2). Prickly after two years. Good times: Ray apologised to Hannah, properly; Hannah finally cleared the air with Ray over a beer (lemon squash for some). Rough patch: Hannah argued with Ray over a call and it got personal.
+- `███░░░░░░░` **Carla & Tav**: Prickly (-2). Prickly after two years. Rough patch: Carla clashed with Tav over the office aircon. It got petty.
+- `███░░░░░░░` **Hannah & Tank**: Prickly (-2). Prickly after two years. Rough patch: Hannah felt Tank took credit for their research.
+- `███░░░░░░░` **Brett & Zara**: Prickly (-2). Prickly after two years. Good times: Zara backed Brett in a room argument, and Brett turned out to be right. Rough patch: Zara fell out with Brett over a fantasy trade.
+- `███░░░░░░░` **Kayla & Carla**: Prickly (-2). Prickly after two years. Rough patch: Kayla clashed with Carla over the office aircon. It got petty.
+- `███░░░░░░░` **Matty & Lucía**: Prickly (-2). Prickly after two years. Rough patch: Lucía fell out with Matty over a fantasy trade.
+- `███░░░░░░░` **Naomi & Raine**: Prickly (-2). Prickly after two years. Rough patch: Naomi Raine ate their clearly labelled lunch from the fridge.
+- `███░░░░░░░` **Rémy & Ray**: Prickly (-2). Prickly after two years. Rough patch: Ray got sledged by Rémy after a bad week and didn't laugh.
+- `███░░░░░░░` **Immy & Kiko**: Prickly (-2). Prickly after two years. Rough patch: Immy bickered with Kiko about Hanshin Tigers, Gold Coast Titans, and neither backed down.
+- `███░░░░░░░` **Naomi & Earl**: Prickly (-2). Prickly after two years. Rough patch: Naomi felt Earl took credit for their research.
+- `███░░░░░░░` **Kayla & Tav**: Prickly (-2). Prickly after two years. Rough patch: Tav got sledged by Kayla after a bad week and didn't laugh.
+- `███░░░░░░░` **Jasper & Ray**: Prickly (-2). Prickly after two years. Rough patch: Ray argued with Jasper over a call and it got personal.
+- `███░░░░░░░` **Earl & Kwame**: Prickly (-2). Prickly after two years. Rough patch: Earl felt Kwame took credit for their research.
+- `███░░░░░░░` **Rahul & Yuki**: Prickly (-2). Prickly after two years. Rough patch: Rahul felt Yuki talked over them in a meeting, twice.
+- `███░░░░░░░` **Theo & Tank**: Prickly (-2). Prickly after two years. Rough patch: Tank bickered with Theo about Jacksonville Jaguars, and neither backed down.
+- `███░░░░░░░` **Darnell & Jarrah**: Prickly (-2). Prickly after two years. Good times: Jarrah backed Darnell in a room argument, and Darnell turned out to be right. Rough patch: Darnell fell out with Jarrah over a fantasy trade.
+- `███░░░░░░░` **Cilla & Kenny**: Prickly (-2). Prickly after two years. Rough patch: Cilla argued with Kenny over a call and it got personal.
+- `███░░░░░░░` **Rahul & Carla**: Prickly (-2). Prickly after two years. Rough patch: Rahul felt Carla took credit for their research.
+- `███░░░░░░░` **Thandi & Sanna**: Prickly (-2). Prickly after two years. Rough patch: Sanna fell out with Thandi over a fantasy trade.
+- `███░░░░░░░` **Jake & Callum**: Prickly (-2). Prickly after two years. Good times: Callum shared a 2am pizza with Jake on the night desk. Rough patch: Callum felt Jake took credit for their research.
+- `███░░░░░░░` **Lenny & Kwame**: Prickly (-2). Prickly after two years. Rough patch: Kwame felt Lenny talked over them in a meeting, twice.
+- `███░░░░░░░` **Earl & Yuki**: Prickly (-2). Prickly after two years. Rough patch: Earl got sledged by Yuki after a bad week and didn't laugh.
+- `███░░░░░░░` **Thandi & Ahmed**: Prickly (-2). Prickly after two years. Rough patch: Thandi clashed with Ahmed over the office aircon. It got petty.
+- `███░░░░░░░` **Rosa & Ray**: Prickly (-2). Prickly after two years. Good times: Ray helped Rosa rebuild a model that broke the night before a big slate; Rosa finally cleared the air with Ray over a beer (lemon squash for some). Rough patch: Rosa got sledged by Ray after a bad week and didn't laugh.
+- `███░░░░░░░` **Raine & Lucía**: Prickly (-2). Prickly after two years. Good times: Raine found out they both love sailing on the harbour. They lost an hour to it in the break room. Rough patch: Raine felt Lucía took credit for their research.
+- `███░░░░░░░` **Dale & Aiko**: Prickly (-2). Prickly after two years. Good times: Aiko talked Dale down after a horror losing week. Rough patch: Aiko argued with Dale over a call and it got personal.
+- `███░░░░░░░` **Fatima & Rosa**: Prickly (-2). Prickly after two years. Rough patch: Fatima argued with Rosa over a call and it got personal.
+- `███░░░░░░░` **Grace & Ahmed**: Prickly (-2). Prickly after two years. Rough patch: Grace clashed with Ahmed over the office aircon. It got petty.
+- `███░░░░░░░` **Aaliyah & Anjali**: Prickly (-2). Prickly after two years. Rough patch: Anjali Aaliyah ate their clearly labelled lunch from the fridge.
+- `███░░░░░░░` **Fatima & Rafi**: Prickly (-2). Prickly after two years. Rough patch: Fatima argued with Rafi over a call and it got personal.
+- `███░░░░░░░` **Jasper & Tank**: Prickly (-2). Prickly after two years. Rough patch: Jasper got sledged by Tank after a bad week and didn't laugh.
+- `███░░░░░░░` **Marlon & Theo**: Prickly (-2). Prickly after two years. Rough patch: Theo clashed with Marlon over the office aircon. It got petty.
+- `███░░░░░░░` **Zara & Tav**: Prickly (-2). Prickly after two years. Rough patch: Zara clashed with Tav over the office aircon. It got petty.
+- `███░░░░░░░` **Kiko & Matty**: Prickly (-2). Prickly after two years. Rough patch: Matty felt Kiko talked over them in a meeting, twice.
+- `███░░░░░░░` **Marlon & Marc**: Prickly (-2). Prickly after two years. Rough patch: Marlon argued with Marc-André over a call and it got personal.
+- `███░░░░░░░` **Fatima & Jasper**: Prickly (-2). Prickly after two years. Rough patch: Jasper got sledged by Fatima after a bad week and didn't laugh.
+- `███░░░░░░░` **Grace & Marc**: Prickly (-2). Prickly after two years. Rough patch: Marc-André got sledged by Grace after a bad week and didn't laugh.
+- `███░░░░░░░` **Earl & Ji-woo**: Prickly (-2). Prickly after two years. Rough patch: Earl got sledged by Ji-woo after a bad week and didn't laugh.
+- `███░░░░░░░` **Tash & Carla**: Prickly (-2). Prickly after two years. Good times: Carla shared a 2am pizza with Tash on the night desk. Rough patch: Carla clashed with Tash over the office aircon. It got petty.
+- `███░░░░░░░` **Matej & Earl**: Prickly (-2). Prickly after two years. Rough patch: Earl got sledged by Matej after a bad week and didn't laugh.
+- `███░░░░░░░` **Wei & Aiko**: Prickly (-2). Prickly after two years. Rough patch: Wei clashed with Aiko over the office aircon. It got petty.
+- `███░░░░░░░` **Marlon & Ray**: Prickly (-2). Prickly after two years. Good times: Marlon laughed with Ray about the old fight. Water under the bridge. Rough patch: Ray got sledged by Marlon after a bad week and didn't laugh.
+- `███░░░░░░░` **Naomi & Anjali**: Prickly (-2). Prickly after two years. Rough patch: Naomi clashed with Anjali over the office aircon. It got petty.
+- `███░░░░░░░` **Kiko & Callum**: Prickly (-2). Prickly after two years. Rough patch: Kiko felt Callum talked over them in a meeting, twice.
+- `███░░░░░░░` **Cody & Kayla**: Prickly (-2). Prickly after two years. Rough patch: Cody felt Kayla talked over them in a meeting, twice.
+- `███░░░░░░░` **Callum & Ray**: Prickly (-2). Prickly after two years. Rough patch: Callum got sledged by Ray after a bad week and didn't laugh.
+- `███░░░░░░░` **Jake & Kayla**: Prickly (-2). Prickly after two years. Rough patch: Jake felt Kayla took credit for their research.
+- `███░░░░░░░` **Darnell & Tank**: Prickly (-2). Prickly after two years. Good times: Darnell talked Tank down after a horror losing week. Rough patch: Darnell felt Tank talked over them in a meeting, twice.
+- `███░░░░░░░` **Jake & Aiko**: Prickly (-2). Prickly after two years. Rough patch: Jake Aiko ate their clearly labelled lunch from the fridge.
+- `███░░░░░░░` **Kiko & Lenny**: Prickly (-2). Prickly after two years. Rough patch: Lenny Kiko ate their clearly labelled lunch from the fridge.
+- `███░░░░░░░` **Darnell & Tav**: Prickly (-2). Prickly after two years. Rough patch: Tav felt Darnell took credit for their research.
+- `███░░░░░░░` **Immy & Theo**: Prickly (-2). Prickly after two years. Rough patch: Immy felt Theo talked over them in a meeting, twice.
+- `███░░░░░░░` **Theo & Tav**: Prickly (-2). Prickly after two years. Good times: Tav sent Theo a meme at exactly the right moment. Rough patch: Tav felt Theo talked over them in a meeting, twice.
+- `███░░░░░░░` **Raine & Ahmed**: Prickly (-2). Prickly after two years. Good times: Raine teamed up with Ahmed at quiz night and won the pink trophy. Rough patch: Raine got sledged by Ahmed after a bad week and didn't laugh.
+- `███░░░░░░░` **Sanna & Raine**: Prickly (-2). Prickly after two years. Rough patch: Raine felt Sanna took credit for their research.
+- `███░░░░░░░` **Dale & Jarrah**: Prickly (-2). Prickly after two years. Rough patch: Dale argued with Jarrah over a call and it got personal.
+- `███░░░░░░░` **Fatima & Danny**: Prickly (-2). Prickly after two years. Rough patch: Fatima got sledged by Danny after a bad week and didn't laugh.
+- `███░░░░░░░` **Rahul & Jasper**: Prickly (-2). Prickly after two years. Rough patch: Rahul felt Jasper talked over them in a meeting, twice.
+- `███░░░░░░░` **Zara & Rémy**: Prickly (-2). Prickly after two years. Rough patch: Zara felt Rémy talked over them in a meeting, twice.
+- `███░░░░░░░` **Cody & Tank**: Prickly (-2). Prickly after two years. Good times: Cody carpooled with Tank for a month while Tank's car was in the shop. Rough patch: Tank argued with Cody over a call and it got personal.
+- `███░░░░░░░` **Cody & Gunnar**: Prickly (-2). Prickly after two years. Rough patch: Cody argued with Gunnar over a call and it got personal.
+- `███░░░░░░░` **Cody & Tav**: Prickly (-2). Prickly after two years. Rough patch: Tav felt Cody talked over them in a meeting, twice.
+- `███░░░░░░░` **Immy & Dale**: Prickly (-2). Prickly after two years. Rough patch: Dale fell out with Immy over a fantasy trade.
+- `████░░░░░░` **Fatima & Immy**: Frosty (-1). Frosty after two years. Rough patch: Immy Fatima ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Marlon & Thandi**: Frosty (-1). Frosty after two years. Good times: Marlon sent Thandi a meme at exactly the right moment. Rough patch: Thandi argued with Marlon over a call and it got personal.
+- `████░░░░░░` **Marlon & Rahul**: Frosty (-1). Frosty after two years. Good times: Rahul found out they both love gardening (obviously). They lost an hour to it in the break room; Rahul sent Marlon a meme at exactly the right moment. Rough patch: Marlon argued with Rahul over a call and it got personal.
+- `████░░░░░░` **Rahul & Thandi**: Frosty (-1). Frosty after two years. Good times: Rahul apologised to Thandi, properly. Rough patch: Rahul felt Thandi talked over them in a meeting, twice.
+- `████░░░░░░` **Jake & Cody**: Frosty (-1). Frosty after two years. Good times: Cody found out they both love boxing at a bondi gym. They lost an hour to it in the break room; Jake shared a 2am pizza with Cody on the night desk. Rough patch: Jake felt Cody took credit for their research.
+- `████░░░░░░` **Dale & Naomi**: Frosty (-1). Frosty after two years. Good times: Naomi covered Dale's shift when Dale was crook, no questions asked; Dale laughed with Naomi about the old fight. Water under the bridge. Rough patch: Dale argued with Naomi over a call and it got personal.
+- `████░░░░░░` **Jake & Rafi**: Frosty (-1). Frosty after two years. Rough patch: Rafi got sledged by Jake after a bad week and didn't laugh.
+- `████░░░░░░` **Gunnar & Matej**: Frosty (-1). Frosty after two years. Rough patch: Gunnar clashed with Matej over the office aircon. It got petty.
+- `████░░░░░░` **Gunnar & Danny**: Frosty (-1). Frosty after two years. Good times: Gunnar talked Danny down after a horror losing week; Danny sent Gunnar a meme at exactly the right moment. Rough patch: Danny bickered with Gunnar about Minnesota Timberwolves, and neither backed down.
+- `████░░░░░░` **Matej & Danny**: Frosty (-1). Frosty after two years. Good times: Danny carpooled with Matej for a month while Matej's car was in the shop; Matej shared a 2am pizza with Danny on the night desk. Rough patch: Matej felt Danny took credit for their research.
+- `████░░░░░░` **Rémy & Brett**: Frosty (-1). Frosty after two years. Good times: Rémy shared a 2am pizza with Brett on the night desk.
+- `████░░░░░░` **Kayla & Sanna**: Frosty (-1). Frosty after two years. Good times: Sanna went to a game with Kayla on a day off; Kayla carpooled with Sanna for a month while Sanna's car was in the shop. Rough patch: Sanna fell out with Kayla over a fantasy trade.
+- `████░░░░░░` **Ahmed & Wazza**: Frosty (-1). Frosty after two years. Rough patch: Wazza bickered with Ahmed about Liverpool, and neither backed down.
+- `████░░░░░░` **Callum & Kenny**: Frosty (-1). Frosty after two years. Good times: Kenny teamed up with Callum at quiz night and won the pink trophy. Rough patch: Kenny Callum ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Carla & Hannah**: Frosty (-1). Frosty after two years. Good times: Carla finally cleared the air with Hannah over a beer (lemon squash for some). Rough patch: Hannah Carla ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Tank & Tav**: Frosty (-1). Frosty after two years. Good times: Tank carpooled with Tav for a month while Tav's car was in the shop. Rough patch: Tav felt Tank talked over them in a meeting, twice.
+- `████░░░░░░` **Carla & Tank**: Frosty (-1). Frosty after two years. Rough patch: Carla felt Tank took credit for their research.
+- `████░░░░░░` **Gus & Jake**: Frosty (-1). Cubs vs White Sox. Chicago civil war.
+- `████░░░░░░` **Kiko & Brett**: Frosty (-1). Colleagues after two years. Good times: Brett teamed up with Kiko at quiz night and won the pink trophy.
+- `████░░░░░░` **Tank & Brett**: Frosty (-1). Colleagues after two years. Good times: Tank helped Brett rebuild a model that broke the night before a big slate.
+- `████░░░░░░` **Cilla & Tank**: Frosty (-1). Frosty after two years. Rough patch: Cilla felt Tank talked over them in a meeting, twice.
+- `████░░░░░░` **Mo & Lenny**: Frosty (-1). Frosty after two years. Rough patch: Mo got sledged by Lenny after a bad week and didn't laugh.
+- `████░░░░░░` **Mo & Grace**: Frosty (-1). Frosty after two years. Good times: Grace talked Mo down after a horror losing week. Rough patch: Grace argued with Mo over a call and it got personal.
+- `████░░░░░░` **Tash & Rafi**: Frosty (-1). Frosty after two years. Good times: Tash talked Rafi down after a horror losing week. Rough patch: Rafi Tash ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Fatima & Kenny**: Frosty (-1). Frosty after two years. Good times: Kenny apologised to Fatima, properly. Rough patch: Fatima bickered with Kenny about Manchester United, and neither backed down.
+- `████░░░░░░` **Grace & Ji-woo**: Frosty (-1). Frosty after two years. Rough patch: Grace fell out with Ji-woo over a fantasy trade.
+- `████░░░░░░` **Dale & Samira**: Frosty (-1). Frosty after two years. Good times: Dale went to a game with Samira on a day off. Rough patch: Dale clashed with Samira over the office aircon. It got petty.
+- `████░░░░░░` **Gus & Matty**: Frosty (-1). Frosty after two years. Rough patch: Gus got sledged by Matty after a bad week and didn't laugh.
+- `████░░░░░░` **Naomi & Hannah**: Frosty (-1). Frosty after two years. Good times: Hannah laughed with Naomi about the old fight. Water under the bridge. Rough patch: Hannah argued with Naomi over a call and it got personal.
+- `████░░░░░░` **Rafi & Carla**: Frosty (-1). Frosty after two years. Rough patch: Carla felt Rafi took credit for their research.
+- `████░░░░░░` **Tash & Matej**: Frosty (-1). Frosty after two years. Rough patch: Tash Matej ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Zara & Ji-woo**: Frosty (-1). Frosty after two years. Good times: Ji-woo sent Zara a meme at exactly the right moment. Rough patch: Ji-woo got sledged by Zara after a bad week and didn't laugh.
+- `████░░░░░░` **Rémy & Wei**: Frosty (-1). Frosty after two years. Rough patch: Rémy felt Wei talked over them in a meeting, twice.
+- `████░░░░░░` **Theo & Kayla**: Frosty (-1). Frosty after two years. Rough patch: Kayla fell out with Theo over a fantasy trade.
+- `████░░░░░░` **Brett & Wei**: Frosty (-1). Frosty after two years. Rough patch: Wei bickered with Brett about Atlanta Falcons, and neither backed down.
+- `████░░░░░░` **Ahmed & Samira**: Frosty (-1). Frosty after two years. Rough patch: Samira felt Ahmed talked over them in a meeting, twice.
+- `████░░░░░░` **Anjali & Kwame**: Frosty (-1). Frosty after two years. Good times: Anjali found out they both love choir. They lost an hour to it in the break room. Rough patch: Anjali felt Kwame took credit for their research.
+- `████░░░░░░` **Wazza & Rosa**: Frosty (-1). Frosty after two years. Rough patch: Rosa Wazza ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Callum & Jasper**: Frosty (-1). Frosty after two years. Rough patch: Jasper clashed with Callum over the office aircon. It got petty.
+- `████░░░░░░` **Immy & Ji-woo**: Frosty (-1). Frosty after two years. Rough patch: Ji-woo clashed with Immy over the office aircon. It got petty.
+- `████░░░░░░` **Aaliyah & Luis**: Frosty (-1). Frosty after two years. Rough patch: Aaliyah bickered with Luis about Athletic Club (Bilbao), and neither backed down.
+- `████░░░░░░` **Thandi & Raine**: Frosty (-1). Frosty after two years. Rough patch: Thandi bickered with Raine about Cronulla-Sutherland Sharks, and neither backed down.
+- `████░░░░░░` **Immy & Grace**: Frosty (-1). Frosty after two years. Rough patch: Grace argued with Immy over a call and it got personal.
+- `████░░░░░░` **Gus & Tav**: Frosty (-1). Frosty after two years. Rough patch: Tav argued with Gus over a call and it got personal.
+- `████░░░░░░` **Zara & Darnell**: Frosty (-1). Frosty after two years. Rough patch: Zara Darnell ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Priya & Carla**: Frosty (-1). Frosty after two years. Rough patch: Carla fell out with Priya over a fantasy trade.
+- `████░░░░░░` **Wei & Luis**: Frosty (-1). Frosty after two years. Rough patch: Wei bickered with Luis about Athletic Club (Bilbao), and neither backed down.
+- `████░░░░░░` **Wazza & Tav**: Frosty (-1). Frosty after two years. Good times: Wazza backed Tav in a room argument, and Tav turned out to be right. Rough patch: Wazza clashed with Tav over the office aircon. It got petty.
+- `████░░░░░░` **Mo & Ji-woo**: Frosty (-1). Frosty after two years. Good times: Ji-woo covered Mo's shift when Mo was crook, no questions asked. Rough patch: Ji-woo argued with Mo over a call and it got personal.
+- `████░░░░░░` **Kiko & Kwame**: Frosty (-1). Frosty after two years. Good times: Kiko finally cleared the air with Kwame over a beer (lemon squash for some). Rough patch: Kiko bickered with Kwame about Novak Djokovic, and neither backed down.
+- `████░░░░░░` **Ahmed & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Yuki Ahmed ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Ahmed & Carla**: Frosty (-1). Frosty after two years. Rough patch: Ahmed felt Carla talked over them in a meeting, twice.
+- `████░░░░░░` **Rosa & Tav**: Frosty (-1). Frosty after two years. Rough patch: Tav fell out with Rosa over a fantasy trade.
+- `████░░░░░░` **Thandi & Kenny**: Frosty (-1). Frosty after two years. Rough patch: Kenny bickered with Thandi about South Africa (Proteas), and neither backed down.
+- `████░░░░░░` **Aiko & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Hannah felt Aiko talked over them in a meeting, twice.
+- `████░░░░░░` **Immy & Lucía**: Frosty (-1). Frosty after two years. Rough patch: Lucía felt Immy took credit for their research.
+- `████░░░░░░` **Marc & Lucía**: Frosty (-1). Frosty after two years. Rough patch: Marc-André bickered with Lucía about Rafael Nadal, and neither backed down.
+- `████░░░░░░` **Yuki & Tank**: Frosty (-1). Frosty after two years. Rough patch: Yuki got sledged by Tank after a bad week and didn't laugh.
+- `████░░░░░░` **Cilla & Jarrah**: Frosty (-1). Frosty after two years. Rough patch: Jarrah felt Cilla talked over them in a meeting, twice.
+- `████░░░░░░` **Cilla & Immy**: Frosty (-1). Frosty after two years. Rough patch: Cilla Immy ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Rahul & Kiko**: Frosty (-1). Frosty after two years. Rough patch: Kiko got sledged by Rahul after a bad week and didn't laugh.
+- `████░░░░░░` **Aaliyah & Tank**: Frosty (-1). Frosty after two years. Good times: Aaliyah finally cleared the air with Tank over a beer (lemon squash for some). Rough patch: Tank got sledged by Aaliyah after a bad week and didn't laugh.
+- `████░░░░░░` **Marlon & Matej**: Frosty (-1). Frosty after two years. Rough patch: Matej clashed with Marlon over the office aircon. It got petty.
+- `████░░░░░░` **Matej & Tank**: Frosty (-1). Frosty after two years. Good times: Matej found out they both love boxing. They lost an hour to it in the break room; Tank apologised to Matej, properly. Rough patch: Tank clashed with Matej over the office aircon. It got petty.
+- `████░░░░░░` **Brett & Wazza**: Frosty (-1). Frosty after two years. Good times: Brett found out they both love fishing. They lost an hour to it in the break room. Rough patch: Wazza bickered with Brett about Atlanta Falcons, and neither backed down.
+- `████░░░░░░` **Thandi & Earl**: Frosty (-1). Frosty after two years. Rough patch: Thandi got sledged by Earl after a bad week and didn't laugh.
+- `████░░░░░░` **Immy & Priya**: Frosty (-1). Frosty after two years. Rough patch: Priya felt Immy talked over them in a meeting, twice.
+- `████░░░░░░` **Mo & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Yuki fell out with Mo over a fantasy trade.
+- `████░░░░░░` **Matty & Mo**: Frosty (-1). Frosty after two years. Rough patch: Matty argued with Mo over a call and it got personal.
+- `████░░░░░░` **Gus & Raine**: Frosty (-1). Frosty after two years. Good times: Gus covered Raine's shift when Raine was crook, no questions asked. Rough patch: Gus bickered with Raine about Cronulla-Sutherland Sharks, and neither backed down.
+- `████░░░░░░` **Cilla & Wazza**: Frosty (-1). Frosty after two years. Rough patch: Cilla Wazza ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Matty & Ji-woo**: Frosty (-1). Frosty after two years. Rough patch: Matty argued with Ji-woo over a call and it got personal.
+- `████░░░░░░` **Cody & Luis**: Frosty (-1). Frosty after two years. Rough patch: Cody argued with Luis over a call and it got personal.
+- `████░░░░░░` **Matej & Jasper**: Frosty (-1). Frosty after two years. Good times: Matej found out they both love storm chasing on weekends. They lost an hour to it in the break room. Rough patch: Matej bickered with Jasper about Alex de Minaur, and neither backed down.
+- `████░░░░░░` **Naomi & Lucía**: Frosty (-1). Frosty after two years. Good times: Lucía carpooled with Naomi for a month while Naomi's car was in the shop. Rough patch: Naomi bickered with Lucía about Rafael Nadal, and neither backed down.
+- `████░░░░░░` **Dale & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Yuki felt Dale talked over them in a meeting, twice.
+- `████░░░░░░` **Jake & Tav**: Frosty (-1). Frosty after two years. Good times: Tav backed Jake in a room argument, and Jake turned out to be right; Tav teamed up with Jake at quiz night and won the pink trophy. Rough patch: Tav felt Jake talked over them in a meeting, twice.
+- `████░░░░░░` **Fatima & Dale**: Frosty (-1). Frosty after two years. Rough patch: Fatima argued with Dale over a call and it got personal.
+- `████░░░░░░` **Immy & Darnell**: Frosty (-1). Frosty after two years. Rough patch: Darnell argued with Immy over a call and it got personal.
+- `████░░░░░░` **Cody & Rémy**: Frosty (-1). Frosty after two years. Rough patch: Rémy argued with Cody over a call and it got personal.
+- `████░░░░░░` **Kiko & Gus**: Frosty (-1). Frosty after two years. Rough patch: Kiko clashed with Gus over the office aircon. It got petty.
+- `████░░░░░░` **Naomi & Brett**: Frosty (-1). Frosty after two years. Rough patch: Brett bickered with Naomi about New York Mets, and neither backed down.
+- `████░░░░░░` **Priya & Kayla**: Frosty (-1). Frosty after two years. Good times: Priya finally cleared the air with Kayla over a beer (lemon squash for some); Kayla sent Priya a meme at exactly the right moment. Rough patch: Priya bickered with Kayla about Edmonton Oilers, and neither backed down.
+- `████░░░░░░` **Kayla & Wazza**: Frosty (-1). Frosty after two years. Rough patch: Kayla fell out with Wazza over a fantasy trade.
+- `████░░░░░░` **Rafi & Paddy**: Frosty (-1). Frosty after two years. Rough patch: Paddy argued with Rafi over a call and it got personal.
+- `████░░░░░░` **Jasper & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Hannah Jasper ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Lucía & Ray**: Frosty (-1). Frosty after two years. Rough patch: Ray argued with Lucía over a call and it got personal.
+- `████░░░░░░` **Danny & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Yuki felt Danny talked over them in a meeting, twice.
+- `████░░░░░░` **Fatima & Kiko**: Frosty (-1). Frosty after two years. Rough patch: Kiko argued with Fatima over a call and it got personal.
+- `████░░░░░░` **Immy & Gus**: Frosty (-1). Frosty after two years. Good times: Immy talked Gus down after a horror losing week. Rough patch: Gus felt Immy took credit for their research.
+- `████░░░░░░` **Gus & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Gus clashed with Hannah over the office aircon. It got petty.
+- `████░░░░░░` **Zara & Theo**: Frosty (-1). Frosty after two years. Rough patch: Zara Theo ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Marc & Samira**: Frosty (-1). Frosty after two years. Rough patch: Marc-André felt Samira took credit for their research.
+- `████░░░░░░` **Jake & Jarrah**: Frosty (-1). Frosty after two years. Rough patch: Jarrah clashed with Jake over the office aircon. It got petty.
+- `████░░░░░░` **Lenny & Luis**: Frosty (-1). Frosty after two years. Rough patch: Lenny bickered with Luis about Athletic Club (Bilbao), and neither backed down.
+- `████░░░░░░` **Raine & Ji-woo**: Frosty (-1). Frosty after two years. Rough patch: Ji-woo argued with Raine over a call and it got personal.
+- `████░░░░░░` **Samira & Tank**: Frosty (-1). Frosty after two years. Rough patch: Tank argued with Samira over a call and it got personal.
+- `████░░░░░░` **Rafi & Jasper**: Frosty (-1). Frosty after two years. Good times: Rafi talked Jasper down after a horror losing week. Rough patch: Jasper fell out with Rafi over a fantasy trade.
+- `████░░░░░░` **Wazza & Lucía**: Frosty (-1). Frosty after two years. Rough patch: Wazza got sledged by Lucía after a bad week and didn't laugh.
+- `████░░░░░░` **Sanna & Carla**: Frosty (-1). Frosty after two years. Good times: Carla teamed up with Sanna at quiz night and won the pink trophy. Rough patch: Carla felt Sanna talked over them in a meeting, twice.
+- `████░░░░░░` **Cody & Darnell**: Frosty (-1). Frosty after two years. Rough patch: Cody Darnell ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Dale & Rémy**: Frosty (-1). Frosty after two years. Rough patch: Dale felt Rémy talked over them in a meeting, twice.
+- `████░░░░░░` **Kayla & Kwame**: Frosty (-1). Frosty after two years. Rough patch: Kwame fell out with Kayla over a fantasy trade.
+- `████░░░░░░` **Gus & Marc**: Frosty (-1). Frosty after two years. Good times: Marc-André sent Gus a meme at exactly the right moment. Rough patch: Marc-André bickered with Gus about Chicago Cubs, and neither backed down.
+- `████░░░░░░` **Aiko & Callum**: Frosty (-1). Frosty after two years. Good times: Aiko shared a 2am pizza with Callum on the night desk. Rough patch: Aiko clashed with Callum over the office aircon. It got petty.
+- `████░░░░░░` **Jarrah & Kenny**: Frosty (-1). Frosty after two years. Rough patch: Jarrah felt Kenny talked over them in a meeting, twice.
+- `████░░░░░░` **Theo & Jasper**: Frosty (-1). Frosty after two years. Rough patch: Jasper clashed with Theo over the office aircon. It got petty.
+- `████░░░░░░` **Cilla & Kwame**: Frosty (-1). Frosty after two years. Rough patch: Cilla bickered with Kwame about Novak Djokovic, and neither backed down.
+- `████░░░░░░` **Brett & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Yuki felt Brett took credit for their research.
+- `████░░░░░░` **Marc & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Marc-André Hannah ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Dale & Tav**: Frosty (-1). Frosty after two years. Rough patch: Dale felt Tav talked over them in a meeting, twice.
+- `████░░░░░░` **Fatima & Kwame**: Frosty (-1). Frosty after two years. Rough patch: Kwame bickered with Fatima about Pakistan, and neither backed down.
+- `████░░░░░░` **Rafi & Matty**: Frosty (-1). Frosty after two years. Good times: Matty laughed with Rafi about the old fight. Water under the bridge. Rough patch: Matty bickered with Rafi about Boston Red Sox, and neither backed down.
+- `████░░░░░░` **Theo & Sanna**: Frosty (-1). Frosty after two years. Rough patch: Sanna Theo ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Paddy & Aiko**: Frosty (-1). Frosty after two years. Good times: Aiko laughed with Paddy about the old fight. Water under the bridge. Rough patch: Aiko bickered with Paddy about Canterbury-Bankstown Bulldogs, and neither backed down.
+- `████░░░░░░` **Wazza & Kenny**: Frosty (-1). Frosty after two years. Rough patch: Kenny felt Wazza talked over them in a meeting, twice.
+- `████░░░░░░` **Rémy & Jasper**: Frosty (-1). Frosty after two years. Rough patch: Jasper felt Rémy talked over them in a meeting, twice.
+- `████░░░░░░` **Rahul & Kwame**: Frosty (-1). Frosty after two years. Good times: Rahul shared a 2am pizza with Kwame on the night desk. Rough patch: Kwame fell out with Rahul over a fantasy trade.
+- `████░░░░░░` **Rahul & Brett**: Frosty (-1). Frosty after two years. Good times: Brett apologised to Rahul, properly. Rough patch: Rahul Brett ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Zara & Samira**: Frosty (-1). Frosty after two years. Rough patch: Samira clashed with Zara over the office aircon. It got petty.
+- `████░░░░░░` **Marlon & Jasper**: Frosty (-1). Frosty after two years. Rough patch: Marlon fell out with Jasper over a fantasy trade.
+- `████░░░░░░` **Immy & Brett**: Frosty (-1). Frosty after two years. Rough patch: Brett argued with Immy over a call and it got personal.
+- `████░░░░░░` **Cody & Marc**: Frosty (-1). Frosty after two years. Rough patch: Marc-André clashed with Cody over the office aircon. It got petty.
+- `████░░░░░░` **Jake & Brett**: Frosty (-1). Frosty after two years. Rough patch: Brett bickered with Jake about Chicago Bears, and neither backed down.
+- `████░░░░░░` **Brett & Aiko**: Frosty (-1). Frosty after two years. Rough patch: Brett felt Aiko talked over them in a meeting, twice.
+- `████░░░░░░` **Brett & Samira**: Frosty (-1). Frosty after two years. Rough patch: Samira got sledged by Brett after a bad week and didn't laugh.
+- `████░░░░░░` **Earl & Sanna**: Frosty (-1). Frosty after two years. Rough patch: Earl Sanna ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Jarrah & Ray**: Frosty (-1). Frosty after two years. Good times: Ray talked Jarrah down after a horror losing week. Rough patch: Ray fell out with Jarrah over a fantasy trade.
+- `████░░░░░░` **Danny & Paddy**: Frosty (-1). Frosty after two years. Rough patch: Danny argued with Paddy over a call and it got personal.
+- `████░░░░░░` **Naomi & Lenny**: Frosty (-1). Frosty after two years. Rough patch: Naomi bickered with Lenny about Wentworth Park, and neither backed down.
+- `████░░░░░░` **Gus & Kwame**: Frosty (-1). Frosty after two years. Rough patch: Gus felt Kwame took credit for their research.
+- `████░░░░░░` **Ji-woo & Lucía**: Frosty (-1). Frosty after two years. Rough patch: Lucía bickered with Ji-woo about Tottenham Hotspur, and neither backed down.
+- `████░░░░░░` **Luis & Tank**: Frosty (-1). Frosty after two years. Rough patch: Tank Luis ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Marlon & Rosa**: Frosty (-1). Frosty after two years. Rough patch: Rosa got sledged by Marlon after a bad week and didn't laugh.
+- `████░░░░░░` **Grace & Darnell**: Frosty (-1). Frosty after two years. Rough patch: Grace fell out with Darnell over a fantasy trade.
+- `████░░░░░░` **Raine & Carla**: Frosty (-1). Frosty after two years. Rough patch: Raine felt Carla took credit for their research.
+- `████░░░░░░` **Matty & Ahmed**: Frosty (-1). Frosty after two years. Rough patch: Matty bickered with Ahmed about Liverpool, and neither backed down.
+- `████░░░░░░` **Cilla & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Hannah got sledged by Cilla after a bad week and didn't laugh.
+- `████░░░░░░` **Darnell & Ray**: Frosty (-1). Frosty after two years. Rough patch: Darnell felt Ray took credit for their research.
+- `████░░░░░░` **Grace & Sanna**: Frosty (-1). Frosty after two years. Rough patch: Grace bickered with Sanna about Florida Panthers, and neither backed down.
+- `████░░░░░░` **Danny & Priya**: Frosty (-1). Frosty after two years. Good times: Priya teamed up with Danny at quiz night and won the pink trophy. Rough patch: Danny felt Priya talked over them in a meeting, twice.
+- `████░░░░░░` **Rémy & Kayla**: Frosty (-1). Frosty after two years. Rough patch: Rémy felt Kayla took credit for their research.
+- `████░░░░░░` **Mo & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Hannah felt Mo took credit for their research.
+- `████░░░░░░` **Raine & Wazza**: Frosty (-1). Frosty after two years. Rough patch: Wazza clashed with Raine over the office aircon. It got petty.
+- `████░░░░░░` **Wazza & Hannah**: Frosty (-1). Frosty after two years. Good times: Wazza stayed late to help Hannah hit a deadline. Rough patch: Hannah argued with Wazza over a call and it got personal.
+- `████░░░░░░` **Gunnar & Samira**: Frosty (-1). Frosty after two years. Good times: Gunnar went to a game with Samira on a day off. Rough patch: Gunnar felt Samira took credit for their research.
+- `████░░░░░░` **Kenny & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Yuki argued with Kenny over a call and it got personal.
+- `████░░░░░░` **Tash & Callum**: Frosty (-1). Frosty after two years. Rough patch: Tash felt Callum talked over them in a meeting, twice.
+- `████░░░░░░` **Thandi & Priya**: Frosty (-1). Frosty after two years. Rough patch: Priya felt Thandi talked over them in a meeting, twice.
+- `████░░░░░░` **Tash & Gunnar**: Frosty (-1). Frosty after two years. Good times: Tash teamed up with Gunnar at quiz night and won the pink trophy. Rough patch: Gunnar bickered with Tash about Saints, LSU, Pelicans, Roosters (hates the Falcons), and neither backed down.
+- `████░░░░░░` **Matej & Marc**: Frosty (-1). Frosty after two years. Rough patch: Matej clashed with Marc-André over the office aircon. It got petty.
+- `████░░░░░░` **Zara & Lenny**: Frosty (-1). Frosty after two years. Rough patch: Zara fell out with Lenny over a fantasy trade.
+- `████░░░░░░` **Brett & Lenny**: Frosty (-1). Frosty after two years. Good times: Lenny stayed late to help Brett hit a deadline; Brett covered Lenny's shift when Lenny was crook, no questions asked. Rough patch: Brett felt Lenny talked over them in a meeting, twice.
+- `████░░░░░░` **Kiko & Kayla**: Frosty (-1). Frosty after two years. Rough patch: Kayla felt Kiko talked over them in a meeting, twice.
+- `████░░░░░░` **Wei & Rosa**: Frosty (-1). Frosty after two years. Rough patch: Wei got sledged by Rosa after a bad week and didn't laugh.
+- `████░░░░░░` **Jake & Lenny**: Frosty (-1). Frosty after two years. Rough patch: Lenny felt Jake talked over them in a meeting, twice.
+- `████░░░░░░` **Thandi & Jake**: Frosty (-1). Frosty after two years. Rough patch: Jake clashed with Thandi over the office aircon. It got petty.
+- `████░░░░░░` **Kiko & Tav**: Frosty (-1). Frosty after two years. Good times: Kiko backed Tav in a room argument, and Tav turned out to be right. Rough patch: Kiko argued with Tav over a call and it got personal.
+- `████░░░░░░` **Brett & Lucía**: Frosty (-1). Frosty after two years. Rough patch: Lucía felt Brett talked over them in a meeting, twice.
+- `████░░░░░░` **Mo & Wazza**: Frosty (-1). Frosty after two years. Rough patch: Wazza bickered with Mo about Wests Tigers, and neither backed down.
+- `████░░░░░░` **Sanna & Lenny**: Frosty (-1). Frosty after two years. Rough patch: Sanna fell out with Lenny over a fantasy trade.
+- `████░░░░░░` **Samira & Rosa**: Frosty (-1). Frosty after two years. Good times: Samira backed Rosa in a room argument, and Rosa turned out to be right; Rosa remembered Samira's mum's name and asked after her. Rough patch: Rosa bickered with Samira about Arsenal, and neither backed down.
+- `████░░░░░░` **Thandi & Tank**: Frosty (-1). Frosty after two years. Good times: Thandi laughed with Tank about the old fight. Water under the bridge. Rough patch: Tank bickered with Thandi about South Africa (Proteas), and neither backed down.
+- `████░░░░░░` **Thandi & Gus**: Frosty (-1). Frosty after two years. Rough patch: Gus got sledged by Thandi after a bad week and didn't laugh.
+- `████░░░░░░` **Danny & Ahmed**: Frosty (-1). Frosty after two years. Good times: Danny covered Ahmed's shift when Ahmed was crook, no questions asked. Rough patch: Danny felt Ahmed took credit for their research.
+- `████░░░░░░` **Rémy & Callum**: Frosty (-1). Frosty after two years. Good times: Rémy teamed up with Callum at quiz night and won the pink trophy. Rough patch: Callum Rémy ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Sanna & Paddy**: Frosty (-1). Frosty after two years. Rough patch: Sanna felt Paddy took credit for their research.
+- `████░░░░░░` **Tash & Kenny**: Frosty (-1). Frosty after two years. Rough patch: Tash clashed with Kenny over the office aircon. It got petty.
+- `████░░░░░░` **Earl & Tank**: Frosty (-1). Frosty after two years. Rough patch: Tank felt Earl talked over them in a meeting, twice.
+- `████░░░░░░` **Marlon & Sanna**: Frosty (-1). Frosty after two years. Rough patch: Marlon fell out with Sanna over a fantasy trade.
+- `████░░░░░░` **Darnell & Mo**: Frosty (-1). Frosty after two years. Rough patch: Mo felt Darnell talked over them in a meeting, twice.
+- `████░░░░░░` **Matty & Paddy**: Frosty (-1). Frosty after two years. Rough patch: Matty clashed with Paddy over the office aircon. It got petty.
+- `████░░░░░░` **Matej & Samira**: Frosty (-1). Frosty after two years. Rough patch: Samira felt Matej took credit for their research.
+- `████░░░░░░` **Thandi & Kwame**: Frosty (-1). Frosty after two years. Good times: Kwame teamed up with Thandi at quiz night and won the pink trophy. Rough patch: Kwame fell out with Thandi over a fantasy trade.
+- `████░░░░░░` **Tash & Thandi**: Frosty (-1). Frosty after two years. Good times: Tash found out they both love choir. They lost an hour to it in the break room. Rough patch: Tash argued with Thandi over a call and it got personal.
+- `████░░░░░░` **Grace & Theo**: Frosty (-1). Frosty after two years. Rough patch: Grace clashed with Theo over the office aircon. It got petty.
+- `████░░░░░░` **Cody & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Cody argued with Yuki over a call and it got personal.
+- `████░░░░░░` **Dale & Kwame**: Frosty (-1). Frosty after two years. Good times: Dale stayed late to help Kwame hit a deadline. Rough patch: Dale felt Kwame talked over them in a meeting, twice.
+- `████░░░░░░` **Danny & Sanna**: Frosty (-1). Frosty after two years. Rough patch: Danny argued with Sanna over a call and it got personal.
+- `████░░░░░░` **Paddy & Ahmed**: Frosty (-1). Frosty after two years. Rough patch: Ahmed argued with Paddy over a call and it got personal.
+- `████░░░░░░` **Gunnar & Jasper**: Frosty (-1). Frosty after two years. Rough patch: Jasper got sledged by Gunnar after a bad week and didn't laugh.
+- `████░░░░░░` **Rahul & Rafi**: Frosty (-1). Frosty after two years. Rough patch: Rahul got sledged by Rafi after a bad week and didn't laugh.
+- `████░░░░░░` **Darnell & Raine**: Frosty (-1). Frosty after two years. Good times: Darnell backed Raine in a room argument, and Raine turned out to be right. Rough patch: Darnell bickered with Raine about Cronulla-Sutherland Sharks, and neither backed down.
+- `████░░░░░░` **Marc & Raine**: Frosty (-1). Frosty after two years. Rough patch: Marc-André argued with Raine over a call and it got personal.
+- `████░░░░░░` **Ahmed & Callum**: Frosty (-1). Frosty after two years. Rough patch: Callum felt Ahmed talked over them in a meeting, twice.
+- `████░░░░░░` **Luis & Tav**: Frosty (-1). Frosty after two years. Rough patch: Luis argued with Tav over a call and it got personal.
+- `████░░░░░░` **Thandi & Matty**: Frosty (-1). Frosty after two years. Rough patch: Thandi Matty ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Aaliyah & Paddy**: Frosty (-1). Frosty after two years. Good times: Aaliyah found out they both love coaching his grandson's under-9s. They lost an hour to it in the break room. Rough patch: Aaliyah bickered with Paddy about Canterbury-Bankstown Bulldogs, and neither backed down.
+- `████░░░░░░` **Gunnar & Ji-woo**: Frosty (-1). Frosty after two years. Rough patch: Gunnar argued with Ji-woo over a call and it got personal.
+- `████░░░░░░` **Earl & Tav**: Frosty (-1). Frosty after two years. Rough patch: Earl clashed with Tav over the office aircon. It got petty.
+- `████░░░░░░` **Priya & Ahmed**: Frosty (-1). Frosty after two years. Rough patch: Ahmed clashed with Priya over the office aircon. It got petty.
+- `████░░░░░░` **Gunnar & Kenny**: Frosty (-1). Frosty after two years. Rough patch: Kenny got sledged by Gunnar after a bad week and didn't laugh.
+- `████░░░░░░` **Rahul & Zara**: Frosty (-1). Frosty after two years. Good times: Rahul talked Zara down after a horror losing week. Rough patch: Zara felt Rahul talked over them in a meeting, twice.
+- `████░░░░░░` **Cilla & Kiko**: Frosty (-1). Frosty after two years. Good times: Kiko found out they both love badminton. They lost an hour to it in the break room; Kiko covered Cilla's shift when Cilla was crook, no questions asked. Rough patch: Kiko Cilla ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Earl & Darnell**: Frosty (-1). Frosty after two years. Good times: Darnell apologised to Earl, properly. Rough patch: Earl argued with Darnell over a call and it got personal.
+- `████░░░░░░` **Paddy & Anjali**: Frosty (-1). Frosty after two years. Good times: Paddy covered Anjali's shift when Anjali was crook, no questions asked. Rough patch: Paddy Anjali ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Cilla & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Yuki felt Cilla took credit for their research.
+- `████░░░░░░` **Grace & Carla**: Frosty (-1). Frosty after two years. Rough patch: Grace clashed with Carla over the office aircon. It got petty.
+- `████░░░░░░` **Zara & Marc**: Frosty (-1). Frosty after two years. Good times: Zara shared a 2am pizza with Marc-André on the night desk. Rough patch: Zara Marc-André ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Wei & Callum**: Frosty (-1). Frosty after two years. Rough patch: Callum got sledged by Wei after a bad week and didn't laugh.
+- `████░░░░░░` **Earl & Aiko**: Frosty (-1). Frosty after two years. Good times: Aiko teamed up with Earl at quiz night and won the pink trophy; Aiko sent Earl a meme at exactly the right moment. Rough patch: Earl felt Aiko took credit for their research.
+- `████░░░░░░` **Samira & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Samira felt Hannah talked over them in a meeting, twice.
+- `████░░░░░░` **Marlon & Zara**: Frosty (-1). Frosty after two years. Rough patch: Zara Marlon ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Jarrah & Anjali**: Frosty (-1). Frosty after two years. Rough patch: Jarrah Anjali ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Rafi & Rémy**: Frosty (-1). Frosty after two years. Rough patch: Rémy argued with Rafi over a call and it got personal.
+- `████░░░░░░` **Marc & Lenny**: Frosty (-1). Frosty after two years. Rough patch: Marc-André fell out with Lenny over a fantasy trade.
+- `████░░░░░░` **Anjali & Callum**: Frosty (-1). Frosty after two years. Rough patch: Callum felt Anjali took credit for their research.
+- `████░░░░░░` **Mo & Tank**: Frosty (-1). Frosty after two years. Good times: Tank talked Mo down after a horror losing week. Rough patch: Tank argued with Mo over a call and it got personal.
+- `████░░░░░░` **Darnell & Paddy**: Frosty (-1). Frosty after two years. Rough patch: Darnell clashed with Paddy over the office aircon. It got petty.
+- `████░░░░░░` **Marc & Wazza**: Frosty (-1). Frosty after two years. Rough patch: Marc-André bickered with Wazza about Winx, and neither backed down.
+- `████░░░░░░` **Thandi & Ji-woo**: Frosty (-1). Frosty after two years. Good times: Ji-woo teamed up with Thandi at quiz night and won the pink trophy. Rough patch: Ji-woo got sledged by Thandi after a bad week and didn't laugh.
+- `████░░░░░░` **Jarrah & Samira**: Frosty (-1). Frosty after two years. Rough patch: Jarrah got sledged by Samira after a bad week and didn't laugh.
+- `████░░░░░░` **Grace & Priya**: Frosty (-1). Frosty after two years. Rough patch: Priya Grace ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Cilla & Gunnar**: Frosty (-1). Frosty after two years. Good times: Cilla went to a game with Gunnar on a day off. Rough patch: Gunnar fell out with Cilla over a fantasy trade.
+- `████░░░░░░` **Earl & Luis**: Frosty (-1). Frosty after two years. Rough patch: Luis got sledged by Earl after a bad week and didn't laugh.
+- `████░░░░░░` **Darnell & Lucía**: Frosty (-1). Frosty after two years. Good times: Lucía covered Darnell's shift when Darnell was crook, no questions asked. Rough patch: Darnell felt Lucía talked over them in a meeting, twice.
+- `████░░░░░░` **Marlon & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Hannah Marlon ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Tash & Paddy**: Frosty (-1). Frosty after two years. Rough patch: Tash argued with Paddy over a call and it got personal.
+- `████░░░░░░` **Grace & Danny**: Frosty (-1). Frosty after two years. Good times: Danny carpooled with Grace for a month while Grace's car was in the shop. Rough patch: Grace felt Danny took credit for their research.
+- `████░░░░░░` **Marlon & Grace**: Frosty (-1). Frosty after two years. Good times: Marlon remembered Grace's mum's name and asked after her. Rough patch: Marlon felt Grace took credit for their research.
+- `████░░░░░░` **Brett & Marc**: Frosty (-1). Frosty after two years. Good times: Brett shared a 2am pizza with Marc-André on the night desk. Rough patch: Marc-André bickered with Brett about Atlanta Falcons, and neither backed down.
+- `████░░░░░░` **Matty & Kenny**: Frosty (-1). Frosty after two years. Rough patch: Kenny felt Matty talked over them in a meeting, twice.
+- `████░░░░░░` **Zara & Raine**: Frosty (-1). Frosty after two years. Rough patch: Zara bickered with Raine about Cronulla-Sutherland Sharks, and neither backed down.
+- `████░░░░░░` **Cody & Priya**: Frosty (-1). Frosty after two years. Good times: Priya shared a 2am pizza with Cody on the night desk. Rough patch: Cody Priya ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Matej & Theo**: Frosty (-1). Frosty after two years. Rough patch: Matej felt Theo talked over them in a meeting, twice.
+- `████░░░░░░` **Earl & Kayla**: Frosty (-1). Frosty after two years. Rough patch: Kayla bickered with Earl about Pittsburgh Steelers, and neither backed down.
+- `████░░░░░░` **Rahul & Matty**: Frosty (-1). Frosty after two years. Rough patch: Matty fell out with Rahul over a fantasy trade.
+- `████░░░░░░` **Tash & Jarrah**: Frosty (-1). Frosty after two years. Good times: Tash found out they both love coaching kids in redfern. They lost an hour to it in the break room; Jarrah sent Tash a meme at exactly the right moment. Rough patch: Jarrah felt Tash talked over them in a meeting, twice.
+- `████░░░░░░` **Priya & Ji-woo**: Frosty (-1). Frosty after two years. Good times: Ji-woo backed Priya in a room argument, and Priya turned out to be right. Rough patch: Priya bickered with Ji-woo about Tottenham Hotspur, and neither backed down.
+- `████░░░░░░` **Immy & Yuki**: Frosty (-1). Frosty after two years. Rough patch: Immy bickered with Yuki about Naomi Osaka, and neither backed down.
+- `████░░░░░░` **Rahul & Gunnar**: Frosty (-1). Frosty after two years. Rough patch: Gunnar argued with Rahul over a call and it got personal.
+- `████░░░░░░` **Brett & Kayla**: Frosty (-1). Frosty after two years. Rough patch: Brett got sledged by Kayla after a bad week and didn't laugh.
+- `████░░░░░░` **Matty & Aiko**: Frosty (-1). Frosty after two years. Rough patch: Aiko Matty ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Priya & Paddy**: Frosty (-1). Frosty after two years. Rough patch: Priya got sledged by Paddy after a bad week and didn't laugh.
+- `████░░░░░░` **Kenny & Rosa**: Frosty (-1). Frosty after two years. Rough patch: Kenny bickered with Rosa about Andre Agassi, and neither backed down.
+- `████░░░░░░` **Cody & Kwame**: Frosty (-1). Frosty after two years. Rough patch: Cody fell out with Kwame over a fantasy trade.
+- `████░░░░░░` **Kiko & Jasper**: Frosty (-1). Frosty after two years. Rough patch: Kiko got sledged by Jasper after a bad week and didn't laugh.
+- `████░░░░░░` **Aaliyah & Lenny**: Frosty (-1). Frosty after two years. Good times: Aaliyah teamed up with Lenny at quiz night and won the pink trophy. Rough patch: Lenny Aaliyah ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Rahul & Sanna**: Frosty (-1). Frosty after two years. Good times: Rahul remembered Sanna's mum's name and asked after her. Rough patch: Rahul felt Sanna talked over them in a meeting, twice.
+- `████░░░░░░` **Marc & Callum**: Frosty (-1). Frosty after two years. Rough patch: Callum clashed with Marc-André over the office aircon. It got petty.
+- `████░░░░░░` **Lucía & Tank**: Frosty (-1). Frosty after two years. Rough patch: Tank Lucía ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Danny & Mo**: Frosty (-1). Frosty after two years. Good times: Danny went to a game with Mo on a day off. Rough patch: Danny bickered with Mo about Wests Tigers, and neither backed down.
+- `████░░░░░░` **Brett & Mo**: Frosty (-1). Frosty after two years. Rough patch: Brett fell out with Mo over a fantasy trade.
+- `████░░░░░░` **Paddy & Tank**: Frosty (-1). Frosty after two years. Good times: Tank apologised to Paddy, properly. Rough patch: Tank felt Paddy took credit for their research.
+- `████░░░░░░` **Priya & Jasper**: Frosty (-1). Frosty after two years. Rough patch: Jasper clashed with Priya over the office aircon. It got petty.
+- `████░░░░░░` **Fatima & Hannah**: Frosty (-1). Frosty after two years. Rough patch: Hannah felt Fatima talked over them in a meeting, twice.
+- `████░░░░░░` **Tash & Matty**: Frosty (-1). Frosty after two years. Rough patch: Tash clashed with Matty over the office aircon. It got petty.
+- `████░░░░░░` **Cilla & Aaliyah**: Frosty (-1). Frosty after two years. Rough patch: Aaliyah argued with Cilla over a call and it got personal.
+- `████░░░░░░` **Theo & Carla**: Frosty (-1). Frosty after two years. Good times: Theo talked Carla down after a horror losing week. Rough patch: Theo Carla ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Jake & Wazza**: Frosty (-1). Frosty after two years. Rough patch: Jake felt Wazza talked over them in a meeting, twice.
+- `████░░░░░░` **Marlon & Mo**: Frosty (-1). Frosty after two years. Rough patch: Marlon Mo ate their clearly labelled lunch from the fridge.
+- `████░░░░░░` **Naomi & Rémy**: Frosty (-1). Frosty after two years. Rough patch: Rémy felt Naomi took credit for their research.
+- `████░░░░░░` **Zara & Sanna**: Frosty (-1). Frosty after two years. Rough patch: Sanna fell out with Zara over a fantasy trade.
+- `████░░░░░░` **Danny & Callum**: Frosty (-1). Frosty after two years. Rough patch: Callum Danny ate their clearly labelled lunch from the fridge.
+
+## Morale bars (1 to 10)
+
+- `██████████` 10 **Cody** (mlb)
+- `██████████` 10 **Naomi** (mlb)
+- `██████████` 10 **Tank** (ufc)
+- `█████████░`  9 **Immy** (cricket)
+- `█████████░`  9 **Kiko** (lobby)
+- `█████████░`  9 **Aaliyah** (nba)
+- `█████████░`  9 **Danny** (nba)
+- `█████████░`  9 **Earl** (nfl)
+- `█████████░`  9 **Theo** (nfl)
+- `█████████░`  9 **Kayla** (nhl)
+- `█████████░`  9 **Matty** (nhl)
+- `█████████░`  9 **Jarrah** (nrl)
+- `█████████░`  9 **Mo** (nrl)
+- `█████████░`  9 **Lenny** (racing)
+- `█████████░`  9 **Jasper** (tennis)
+- `█████████░`  9 **Lucía** (tennis)
+- `█████████░`  9 **Rosa** (tennis)
+- `█████████░`  9 **Carla** (ufc)
+- `█████████░`  9 **Hannah** (ufc)
+- `█████████░`  9 **Ray** (ufc)
+- `█████████░`  9 **Tav** (ufc)
+- `████████░░`  8 **Cilla** (boardroom)
+- `████████░░`  8 **Fatima** (cricket)
+- `████████░░`  8 **Marlon** (cricket)
+- `████████░░`  8 **Rahul** (cricket)
+- `████████░░`  8 **Thandi** (cricket)
+- `████████░░`  8 **Grace** (lobby)
+- `████████░░`  8 **Dale** (mlb)
+- `████████░░`  8 **Matej** (nba)
+- `████████░░`  8 **Zara** (nba)
+- `████████░░`  8 **Priya** (nfl)
+- `████████░░`  8 **Rémy** (nfl)
+- `████████░░`  8 **Darnell** (nhl)
+- `████████░░`  8 **Marc** (nhl)
+- `████████░░`  8 **Sanna** (nhl)
+- `████████░░`  8 **Paddy** (nrl)
+- `████████░░`  8 **Raine** (nrl)
+- `████████░░`  8 **Ahmed** (racing)
+- `████████░░`  8 **Aiko** (racing)
+- `████████░░`  8 **Anjali** (racing)
+- `████████░░`  8 **Wazza** (racing)
+- `████████░░`  8 **Callum** (soccer)
+- `████████░░`  8 **Ji-woo** (soccer)
+- `████████░░`  8 **Kenny** (soccer)
+- `████████░░`  8 **Luis** (soccer)
+- `████████░░`  8 **Samira** (soccer)
+- `████████░░`  8 **Kwame** (tennis)
+- `████████░░`  8 **Yuki** (tennis)
+- `███████░░░`  7 **Jake** (mlb)
+- `███████░░░`  7 **Rafi** (mlb)
+- `███████░░░`  7 **Gunnar** (nba)
+- `███████░░░`  7 **Brett** (nfl)
+- `███████░░░`  7 **Wei** (nrl)
+
+## Everyone's circle (best first)
+
+**Cilla** (boardroom, morale 8/10)
+- `███████░░░` Mates with Gus
+- `███████░░░` Mates with Ji-woo
+- `███████░░░` Mates with Aiko
+- `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Matej
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Lucía
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Darnell
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Jasper
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Jarrah
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Kwame
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Aaliyah
+- `███░░░░░░░` Prickly with Kenny
+
+**Tash** (boss, morale ?/10)
+- `███████░░░` Mates with Wei
+- `███████░░░` Mates with Ray
+- `██████░░░░` Friendly with Cilla
+- `██████░░░░` Friendly with Lucía
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Wazza
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Marlon
+- `████░░░░░░` Frosty with Rafi
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Callum
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Jarrah
+- `████░░░░░░` Frosty with Matty
+- `███░░░░░░░` Prickly with Carla
+- `██░░░░░░░░` Rivals with Brett
+- `██░░░░░░░░` Rivals with Hannah
+
+**Fatima** (cricket, morale 8/10)
+- `████████░░` Good mates with Carla
+- `████████░░` Good mates with Tav
+- `███████░░░` Mates with Naomi
+- `███████░░░` Mates with Anjali
+- `███████░░░` Mates with Jarrah
+- `███████░░░` Mates with Ahmed
+- `███████░░░` Mates with Samira
+- `██████░░░░` Friendly with Marlon
+- `██████░░░░` Friendly with Cody
+- `██████░░░░` Friendly with Jake
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Priya
+- `██████░░░░` Friendly with Tank
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Cilla
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Dale
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Kwame
+- `████░░░░░░` Frosty with Hannah
+- `███░░░░░░░` Prickly with Rahul
+- `███░░░░░░░` Prickly with Rosa
+- `███░░░░░░░` Prickly with Rafi
+- `███░░░░░░░` Prickly with Jasper
+- `███░░░░░░░` Prickly with Danny
+- `██░░░░░░░░` Rivals with Lenny
+
+**Immy** (cricket, morale 9/10)
+- `████████░░` Good mates with Rahul
+- `███████░░░` Mates with Cody
+- `███████░░░` Mates with Rémy
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Matty
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Rosa
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Wazza
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Aaliyah
+- `████░░░░░░` Frosty with Fatima
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Lucía
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Priya
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Yuki
+- `███░░░░░░░` Prickly with Kiko
+- `███░░░░░░░` Prickly with Theo
+- `███░░░░░░░` Prickly with Dale
+- `██░░░░░░░░` Rivals with Samira
+
+**Marlon** (cricket, morale 8/10)
+- `████████░░` Good mates with Naomi
+- `███████░░░` Mates with Wazza
+- `███████░░░` Mates with Jarrah
+- `██████░░░░` Friendly with Fatima
+- `██████░░░░` Friendly with Kwame
+- `██████░░░░` Friendly with Gus
+- `██████░░░░` Friendly with Tank
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Tav
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Raine
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Brett
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Jasper
+- `████░░░░░░` Frosty with Rosa
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Zara
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Mo
+- `███░░░░░░░` Prickly with Theo
+- `███░░░░░░░` Prickly with Marc
+- `███░░░░░░░` Prickly with Ray
+
+**Rahul** (cricket, morale 8/10)
+- `████████░░` Good mates with Immy
+- `███████░░░` Mates with Marc
+- `███████░░░` Mates with Raine
+- `███████░░░` Mates with Priya
+- `██████░░░░` Friendly with Grace
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Ji-woo
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Anjali
+- `██████░░░░` Friendly with Callum
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Jake
+- `██████░░░░` Friendly with Aiko
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Gus
+- `████░░░░░░` Frosty with Marlon
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Kwame
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Rafi
+- `████░░░░░░` Frosty with Zara
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Sanna
+- `███░░░░░░░` Prickly with Fatima
+- `███░░░░░░░` Prickly with Yuki
+- `███░░░░░░░` Prickly with Carla
+- `███░░░░░░░` Prickly with Jasper
+
+**Thandi** (cricket, morale 8/10)
+- `███████░░░` Mates with Aiko
+- `███████░░░` Mates with Aaliyah
+- `██████░░░░` Friendly with Immy
+- `██████░░░░` Friendly with Rosa
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Tav
+- `██████░░░░` Friendly with Cody
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Matej
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Cilla
+- `██████░░░░` Friendly with Rafi
+- `██████░░░░` Friendly with Lucía
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Wazza
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Anjali
+- `████░░░░░░` Frosty with Marlon
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Raine
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Earl
+- `████░░░░░░` Frosty with Priya
+- `████░░░░░░` Frosty with Jake
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Kwame
+- `████░░░░░░` Frosty with Tash
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Ji-woo
+- `███░░░░░░░` Prickly with Sanna
+- `███░░░░░░░` Prickly with Ahmed
+
+**Grace** (lobby, morale 8/10)
+- `████████░░` Good mates with Gunnar
+- `███████░░░` Mates with Kiko
+- `███████░░░` Mates with Earl
+- `███████░░░` Mates with Wazza
+- `███████░░░` Mates with Rémy
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Callum
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Matej
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Kenny
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Wei
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Theo
+- `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Priya
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Marlon
+- `███░░░░░░░` Prickly with Ahmed
+- `███░░░░░░░` Prickly with Marc
+- `██░░░░░░░░` Rivals with Tank
+
+**Kiko** (lobby, morale 9/10)
+- `███████░░░` Mates with Yuki
+- `███████░░░` Mates with Tank
+- `███████░░░` Mates with Grace
+- `███████░░░` Mates with Aiko
+- `██████░░░░` Friendly with Paddy
+- `██████░░░░` Friendly with Samira
+- `██████░░░░` Friendly with Dale
+- `██████░░░░` Friendly with Luis
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Ji-woo
+- `██████░░░░` Friendly with Marlon
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Ray
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Zara
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Wazza
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Matej
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Kwame
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Fatima
+- `████░░░░░░` Frosty with Kayla
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Jasper
+- `███░░░░░░░` Prickly with Immy
+- `███░░░░░░░` Prickly with Matty
+- `███░░░░░░░` Prickly with Callum
+- `███░░░░░░░` Prickly with Lenny
+- `██░░░░░░░░` Rivals with Rafi
+
+**Cody** (mlb, morale 10/10)
+- `████████░░` Good mates with Rafi
+- `███████░░░` Mates with Immy
+- `███████░░░` Mates with Aaliyah
+- `██████░░░░` Friendly with Gus
+- `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Matty
+- `██████░░░░` Friendly with Carla
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Fatima
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Ji-woo
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Wazza
+- `████░░░░░░` Frosty with Jake
+- `████░░░░░░` Frosty with Luis
+- `████░░░░░░` Frosty with Rémy
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Priya
+- `████░░░░░░` Frosty with Kwame
+- `███░░░░░░░` Prickly with Dale
+- `███░░░░░░░` Prickly with Naomi
+- `███░░░░░░░` Prickly with Kayla
+- `███░░░░░░░` Prickly with Tank
+- `███░░░░░░░` Prickly with Gunnar
+- `███░░░░░░░` Prickly with Tav
+
+**Dale** (mlb, morale 8/10)
+- `███████░░░` Mates with Rafi
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Gunnar
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Ji-woo
+- `██████░░░░` Friendly with Theo
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Kayla
+- `████░░░░░░` Frosty with Naomi
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Fatima
+- `████░░░░░░` Frosty with Rémy
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Kwame
+- `███░░░░░░░` Prickly with Cody
+- `███░░░░░░░` Prickly with Aiko
+- `███░░░░░░░` Prickly with Jarrah
+- `███░░░░░░░` Prickly with Immy
+- `██░░░░░░░░` Rivals with Danny
+- `█░░░░░░░░░` Bad blood with Jake
+
+**Gus** (mlb, morale ?/10)
+- `███████░░░` Mates with Rafi
+- `███████░░░` Mates with Cilla
+- `███████░░░` Mates with Ji-woo
+- `███████░░░` Mates with Ray
+- `███████░░░` Mates with Yuki
+- `██████░░░░` Friendly with Cody
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Marlon
+- `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Luis
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Jarrah
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Danny
+- `████░░░░░░` Frosty with Jake
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Raine
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Kwame
+- `████░░░░░░` Frosty with Thandi
+- `███░░░░░░░` Prickly with Jake
+
+**Jake** (mlb, morale 7/10)
+- `███████░░░` Mates with Lucía
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Fatima
+- `██████░░░░` Friendly with Rahul
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Grace
+- `████░░░░░░` Frosty with Cody
+- `████░░░░░░` Frosty with Rafi
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Jarrah
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Wazza
+- `███░░░░░░░` Prickly with Gus
+- `███░░░░░░░` Prickly with Callum
+- `███░░░░░░░` Prickly with Kayla
+- `███░░░░░░░` Prickly with Aiko
+- `██░░░░░░░░` Rivals with Rémy
+- `██░░░░░░░░` Rivals with Yuki
+- `█░░░░░░░░░` Bad blood with Dale
+
+**Naomi** (mlb, morale 10/10)
+- `████████░░` Good mates with Marlon
+- `███████░░░` Mates with Fatima
+- `██████░░░░` Friendly with Jake
+- `██████░░░░` Friendly with Gus
+- `██████░░░░` Friendly with Kwame
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Matej
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Ray
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Wei
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Priya
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Jasper
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Wazza
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Marc
+- `████░░░░░░` Frosty with Dale
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Lucía
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Rémy
+- `███░░░░░░░` Prickly with Cody
+- `███░░░░░░░` Prickly with Raine
+- `███░░░░░░░` Prickly with Earl
+- `███░░░░░░░` Prickly with Anjali
+- `█░░░░░░░░░` Bad blood with Rafi
+
+**Rafi** (mlb, morale 7/10)
+- `████████░░` Good mates with Cody
+- `███████░░░` Mates with Gus
+- `███████░░░` Mates with Dale
+- `███████░░░` Mates with Yuki
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Kwame
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Anjali
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Wazza
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Marlon
+- `████░░░░░░` Frosty with Jake
+- `████░░░░░░` Frosty with Tash
+- `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Jasper
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Rémy
+- `███░░░░░░░` Prickly with Fatima
+- `██░░░░░░░░` Rivals with Kiko
+- `█░░░░░░░░░` Bad blood with Naomi
+
+**Aaliyah** (nba, morale 9/10)
+- `███████░░░` Mates with Danny
+- `███████░░░` Mates with Earl
+- `███████░░░` Mates with Thandi
+- `███████░░░` Mates with Cody
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Gunnar
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Ray
+- `██████░░░░` Friendly with Callum
+- `██████░░░░` Friendly with Rafi
+- `██████░░░░` Friendly with Wei
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Darnell
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Lucía
+- `████░░░░░░` Frosty with Luis
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Cilla
+- `███░░░░░░░` Prickly with Anjali
+- `██░░░░░░░░` Rivals with Matej
+- `██░░░░░░░░` Rivals with Mo
+
+**Danny** (nba, morale 9/10)
+- `█████████░` Close friends with Kenny
+- `███████░░░` Mates with Aaliyah
+- `███████░░░` Mates with Jasper
+- `███████░░░` Mates with Lucía
+- `███████░░░` Mates with Darnell
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Carla
+- `██████░░░░` Friendly with Tav
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Anjali
+- `██████░░░░` Friendly with Hannah
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Rafi
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Lenny
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Gus
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Priya
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Callum
+- `███░░░░░░░` Prickly with Fatima
+- `██░░░░░░░░` Rivals with Dale
+
+**Gunnar** (nba, morale 7/10)
+- `████████░░` Good mates with Grace
+- `███████░░░` Mates with Lenny
+- `███████░░░` Mates with Paddy
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Dale
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Kwame
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Ray
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Tash
+- `████░░░░░░` Frosty with Jasper
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Rahul
+- `███░░░░░░░` Prickly with Cody
+- `██░░░░░░░░` Rivals with Priya
+
+**Matej** (nba, morale 8/10)
+- `█████████░` Close friends with Lucía
+- `█████████░` Close friends with Mo
+- `████████░░` Good mates with Jarrah
+- `███████░░░` Mates with Zara
+- `███████░░░` Mates with Kayla
+- `███████░░░` Mates with Priya
+- `███████░░░` Mates with Callum
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Cilla
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Grace
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Matty
+- `██████░░░░` Friendly with Kwame
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Wazza
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Kiko
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Tash
+- `████░░░░░░` Frosty with Marlon
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Jasper
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Theo
+- `███░░░░░░░` Prickly with Earl
+- `██░░░░░░░░` Rivals with Aaliyah
+
+**Zara** (nba, morale 8/10)
+- `████████░░` Good mates with Priya
+- `███████░░░` Mates with Matej
+- `███████░░░` Mates with Matty
+- `██████░░░░` Friendly with Gunnar
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Carla
+- `██████░░░░` Friendly with Paddy
+- `██████░░░░` Friendly with Dale
+- `██████░░░░` Friendly with Fatima
+- `██████░░░░` Friendly with Hannah
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Kiko
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Wazza
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Ray
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Theo
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Marlon
+- `████░░░░░░` Frosty with Raine
+- `████░░░░░░` Frosty with Sanna
+- `███░░░░░░░` Prickly with Brett
+- `███░░░░░░░` Prickly with Tav
+- `███░░░░░░░` Prickly with Rémy
+
+**Brett** (nfl, morale 7/10)
+- `█████████░` Close friends with Priya
+- `███████░░░` Mates with Theo
+- `███████░░░` Mates with Carla
+- `███████░░░` Mates with Ahmed
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Cody
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Luis
+- `██████░░░░` Friendly with Gus
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Fatima
+- `██████░░░░` Friendly with Tav
+- `██████░░░░` Friendly with Rosa
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Marlon
+- `████░░░░░░` Frosty with Rémy
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Wei
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Naomi
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Jake
+- `████░░░░░░` Frosty with Aiko
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Lucía
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Kayla
+- `████░░░░░░` Frosty with Mo
+- `███░░░░░░░` Prickly with Zara
+- `██░░░░░░░░` Rivals with Tash
+
+**Earl** (nfl, morale 9/10)
+- `██████████` Best friends with Rémy
+- `███████░░░` Mates with Aaliyah
+- `███████░░░` Mates with Grace
+- `███████░░░` Mates with Jarrah
+- `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Raine
+- `██████░░░░` Friendly with Mo
+- `██████░░░░` Friendly with Immy
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Cilla
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Marc
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Aiko
+- `████░░░░░░` Frosty with Luis
+- `████░░░░░░` Frosty with Kayla
+- `███░░░░░░░` Prickly with Naomi
+- `███░░░░░░░` Prickly with Kwame
+- `███░░░░░░░` Prickly with Yuki
+- `███░░░░░░░` Prickly with Ji-woo
+- `███░░░░░░░` Prickly with Matej
+- `██░░░░░░░░` Rivals with Priya
+- `██░░░░░░░░` Rivals with Theo
+
+**Priya** (nfl, morale 8/10)
+- `█████████░` Close friends with Brett
+- `█████████░` Close friends with Theo
+- `████████░░` Good mates with Zara
+- `███████░░░` Mates with Kwame
+- `███████░░░` Mates with Rahul
+- `███████░░░` Mates with Matej
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Lucía
+- `██████░░░░` Friendly with Samira
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Fatima
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Aiko
+- `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Kayla
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Cody
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Jasper
+- `███░░░░░░░` Prickly with Rémy
+- `██░░░░░░░░` Rivals with Earl
+- `██░░░░░░░░` Rivals with Gunnar
+
+**Rémy** (nfl, morale 8/10)
+- `██████████` Best friends with Earl
+- `████████░░` Good mates with Paddy
+- `███████░░░` Mates with Jarrah
+- `███████░░░` Mates with Immy
+- `███████░░░` Mates with Grace
+- `███████░░░` Mates with Anjali
+- `██████░░░░` Friendly with Matej
+- `██████░░░░` Friendly with Gus
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Tav
+- `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Rosa
+- `██████░░░░` Friendly with Fatima
+- `██████░░░░` Friendly with Danny
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Ahmed
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Wei
+- `████░░░░░░` Frosty with Cody
+- `████░░░░░░` Frosty with Dale
+- `████░░░░░░` Frosty with Jasper
+- `████░░░░░░` Frosty with Kayla
+- `████░░░░░░` Frosty with Callum
+- `████░░░░░░` Frosty with Rafi
+- `████░░░░░░` Frosty with Naomi
+- `███░░░░░░░` Prickly with Priya
+- `███░░░░░░░` Prickly with Ray
+- `███░░░░░░░` Prickly with Zara
+- `██░░░░░░░░` Rivals with Jake
+
+**Theo** (nfl, morale 9/10)
+- `█████████░` Close friends with Priya
+- `███████░░░` Mates with Brett
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Samira
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Rafi
+- `██████░░░░` Friendly with Paddy
+- `██████░░░░` Friendly with Rosa
+- `██████░░░░` Friendly with Raine
+- `██████░░░░` Friendly with Matty
+- `██████░░░░` Friendly with Dale
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Gus
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Cilla
+- `████░░░░░░` Frosty with Kayla
+- `████░░░░░░` Frosty with Zara
+- `████░░░░░░` Frosty with Jasper
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Carla
+- `███░░░░░░░` Prickly with Tank
+- `███░░░░░░░` Prickly with Marlon
+- `███░░░░░░░` Prickly with Immy
+- `███░░░░░░░` Prickly with Tav
+- `██░░░░░░░░` Rivals with Earl
+
+**Darnell** (nhl, morale 8/10)
+- `███████░░░` Mates with Danny
+- `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Jake
+- `██████░░░░` Friendly with Callum
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Aiko
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Cilla
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Samira
+- `████░░░░░░` Frosty with Zara
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Cody
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Ray
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Raine
+- `████░░░░░░` Frosty with Earl
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Lucía
+- `███░░░░░░░` Prickly with Marc
+- `███░░░░░░░` Prickly with Jarrah
+- `███░░░░░░░` Prickly with Tank
+- `███░░░░░░░` Prickly with Tav
+- `█░░░░░░░░░` Bad blood with Matty
+
+**Kayla** (nhl, morale 9/10)
+- `███████░░░` Mates with Matej
+- `███████░░░` Mates with Paddy
+- `██████░░░░` Friendly with Matty
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Hannah
+- `██████░░░░` Friendly with Tank
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Rafi
+- `██████░░░░` Friendly with Fatima
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Lucía
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Theo
+- `████░░░░░░` Frosty with Priya
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Kwame
+- `████░░░░░░` Frosty with Rémy
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Earl
+- `████░░░░░░` Frosty with Brett
+- `███░░░░░░░` Prickly with Carla
+- `███░░░░░░░` Prickly with Tav
+- `███░░░░░░░` Prickly with Cody
+- `███░░░░░░░` Prickly with Jake
+
+**Marc** (nhl, morale 8/10)
+- `███████░░░` Mates with Sanna
+- `███████░░░` Mates with Rahul
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Kwame
+- `██████░░░░` Friendly with Wei
+- `██████░░░░` Friendly with Priya
+- `██████░░░░` Friendly with Cilla
+- `██████░░░░` Friendly with Luis
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Paddy
+- `██████░░░░` Friendly with Tank
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Ray
+- `████░░░░░░` Frosty with Lucía
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Cody
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Raine
+- `████░░░░░░` Frosty with Zara
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Callum
+- `███░░░░░░░` Prickly with Matty
+- `███░░░░░░░` Prickly with Darnell
+- `███░░░░░░░` Prickly with Marlon
+- `███░░░░░░░` Prickly with Grace
+
+**Matty** (nhl, morale 9/10)
+- `████████░░` Good mates with Sanna
+- `███████░░░` Mates with Zara
+- `███████░░░` Mates with Callum
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Cody
+- `██████░░░░` Friendly with Immy
+- `██████░░░░` Friendly with Luis
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Matej
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Samira
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Rafi
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Aiko
+- `████░░░░░░` Frosty with Tash
+- `███░░░░░░░` Prickly with Marc
+- `███░░░░░░░` Prickly with Lucía
+- `███░░░░░░░` Prickly with Kiko
+- `██░░░░░░░░` Rivals with Wei
+- `█░░░░░░░░░` Bad blood with Darnell
+
+**Sanna** (nhl, morale 8/10)
+- `████████░░` Good mates with Matty
+- `███████░░░` Mates with Marc
+- `███████░░░` Mates with Jasper
+- `███████░░░` Mates with Tank
+- `██████░░░░` Friendly with Priya
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Jake
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Ray
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Wei
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Gus
+- `██████░░░░` Friendly with Cilla
+- `██████░░░░` Friendly with Jarrah
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Ahmed
+- `████░░░░░░` Frosty with Kayla
+- `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Theo
+- `████░░░░░░` Frosty with Earl
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Marlon
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Zara
+- `███░░░░░░░` Prickly with Thandi
+- `███░░░░░░░` Prickly with Raine
+
+**Jarrah** (nrl, morale 9/10)
+- `██████████` Best friends with Mo
+- `████████░░` Good mates with Matej
+- `███████░░░` Mates with Raine
+- `███████░░░` Mates with Lenny
+- `███████░░░` Mates with Rémy
+- `███████░░░` Mates with Earl
+- `███████░░░` Mates with Fatima
+- `███████░░░` Mates with Marlon
+- `██████░░░░` Friendly with Paddy
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Rafi
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Gus
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Cody
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Jake
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Ray
+- `████░░░░░░` Frosty with Anjali
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Tash
+- `███░░░░░░░` Prickly with Wei
+- `███░░░░░░░` Prickly with Darnell
+- `███░░░░░░░` Prickly with Dale
+
+**Mo** (nrl, morale 9/10)
+- `██████████` Best friends with Jarrah
+- `█████████░` Close friends with Matej
+- `████████░░` Good mates with Raine
+- `███████░░░` Mates with Rosa
+- `███████░░░` Mates with Jasper
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Tav
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Fatima
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Marlon
+- `██░░░░░░░░` Rivals with Wei
+- `██░░░░░░░░` Rivals with Aaliyah
+
+**Paddy** (nrl, morale 8/10)
+- `████████░░` Good mates with Raine
+- `████████░░` Good mates with Rémy
+- `████████░░` Good mates with Ray
+- `███████░░░` Mates with Gunnar
+- `███████░░░` Mates with Kayla
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Samira
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Yuki
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Wazza
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Rosa
+- `████░░░░░░` Frosty with Rafi
+- `████░░░░░░` Frosty with Aiko
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Aaliyah
+- `████░░░░░░` Frosty with Anjali
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Tash
+- `████░░░░░░` Frosty with Priya
+- `████░░░░░░` Frosty with Tank
+- `██░░░░░░░░` Rivals with Wei
+
+**Raine** (nrl, morale 8/10)
+- `████████░░` Good mates with Mo
+- `████████░░` Good mates with Paddy
+- `███████░░░` Mates with Jarrah
+- `███████░░░` Mates with Rahul
+- `██████░░░░` Friendly with Wei
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Kwame
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Marlon
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Danny
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Zara
+- `███░░░░░░░` Prickly with Naomi
+- `███░░░░░░░` Prickly with Lucía
+- `███░░░░░░░` Prickly with Ahmed
+- `███░░░░░░░` Prickly with Sanna
+
+**Wei** (nrl, morale 7/10)
+- `████████░░` Good mates with Yuki
+- `███████░░░` Mates with Hannah
+- `███████░░░` Mates with Anjali
+- `███████░░░` Mates with Tash
+- `███████░░░` Mates with Carla
+- `███████░░░` Mates with Wazza
+- `██████░░░░` Friendly with Raine
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Samira
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Grace
+- `████░░░░░░` Frosty with Rémy
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Luis
+- `████░░░░░░` Frosty with Rosa
+- `████░░░░░░` Frosty with Callum
+- `███░░░░░░░` Prickly with Jarrah
+- `███░░░░░░░` Prickly with Aiko
+- `██░░░░░░░░` Rivals with Paddy
+- `██░░░░░░░░` Rivals with Mo
+- `██░░░░░░░░` Rivals with Matty
+
+**Ahmed** (racing, morale 8/10)
+- `███████░░░` Mates with Lenny
+- `███████░░░` Mates with Anjali
+- `███████░░░` Mates with Brett
+- `███████░░░` Mates with Fatima
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Matej
+- `██████░░░░` Friendly with Mo
+- `██████░░░░` Friendly with Rosa
+- `██████░░░░` Friendly with Ji-woo
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Marlon
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Gus
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Rémy
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Callum
+- `████░░░░░░` Frosty with Priya
+- `███░░░░░░░` Prickly with Thandi
+- `███░░░░░░░` Prickly with Grace
+- `███░░░░░░░` Prickly with Raine
+
+**Aiko** (racing, morale 8/10)
+- `████████░░` Good mates with Luis
+- `███████░░░` Mates with Anjali
+- `███████░░░` Mates with Thandi
+- `███████░░░` Mates with Kiko
+- `███████░░░` Mates with Cilla
+- `███████░░░` Mates with Ji-woo
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Rahul
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Naomi
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Callum
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Earl
+- `████░░░░░░` Frosty with Matty
+- `███░░░░░░░` Prickly with Dale
+- `███░░░░░░░` Prickly with Wei
+- `███░░░░░░░` Prickly with Jake
+- `█░░░░░░░░░` Bad blood with Lenny
+
+**Anjali** (racing, morale 8/10)
+- `███████░░░` Mates with Aiko
+- `███████░░░` Mates with Lenny
+- `███████░░░` Mates with Wazza
+- `███████░░░` Mates with Ahmed
+- `███████░░░` Mates with Fatima
+- `███████░░░` Mates with Wei
+- `███████░░░` Mates with Rémy
+- `██████░░░░` Friendly with Rafi
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Ji-woo
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Raine
+- `████░░░░░░` Frosty with Kwame
+- `████░░░░░░` Frosty with Paddy
+- `████░░░░░░` Frosty with Jarrah
+- `████░░░░░░` Frosty with Callum
+- `███░░░░░░░` Prickly with Aaliyah
+- `███░░░░░░░` Prickly with Naomi
+
+**Lenny** (racing, morale 9/10)
+- `███████░░░` Mates with Ahmed
+- `███████░░░` Mates with Anjali
+- `███████░░░` Mates with Gunnar
+- `███████░░░` Mates with Jarrah
+- `███████░░░` Mates with Tav
+- `███████░░░` Mates with Hannah
+- `██████░░░░` Friendly with Wazza
+- `██████░░░░` Friendly with Tank
+- `██████░░░░` Friendly with Ji-woo
+- `██████░░░░` Friendly with Samira
+- `██████░░░░` Friendly with Callum
+- `██████░░░░` Friendly with Cody
+- `██████░░░░` Friendly with Paddy
+- `██████░░░░` Friendly with Wei
+- `██████░░░░` Friendly with Lucía
+- `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Danny
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Darnell
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Luis
+- `████░░░░░░` Frosty with Naomi
+- `████░░░░░░` Frosty with Zara
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Jake
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Aaliyah
+- `███░░░░░░░` Prickly with Kwame
+- `███░░░░░░░` Prickly with Kiko
+- `██░░░░░░░░` Rivals with Fatima
+- `█░░░░░░░░░` Bad blood with Aiko
+
+**Wazza** (racing, morale 8/10)
+- `███████░░░` Mates with Anjali
+- `███████░░░` Mates with Grace
+- `███████░░░` Mates with Marlon
+- `███████░░░` Mates with Tank
+- `███████░░░` Mates with Wei
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Aiko
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Gus
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Matty
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Fatima
+- `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Rafi
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Cody
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Rosa
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Kayla
+- `████░░░░░░` Frosty with Lucía
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Raine
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Jake
+- `██░░░░░░░░` Rivals with Luis
+
+**Callum** (soccer, morale 8/10)
+- `███████░░░` Mates with Luis
+- `███████░░░` Mates with Ji-woo
+- `███████░░░` Mates with Matty
+- `███████░░░` Mates with Matej
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Tav
+- `██████░░░░` Friendly with Grace
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Tank
+- `██████░░░░` Friendly with Hannah
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Rosa
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Jasper
+- `████░░░░░░` Frosty with Aiko
+- `████░░░░░░` Frosty with Tash
+- `████░░░░░░` Frosty with Rémy
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Wei
+- `████░░░░░░` Frosty with Anjali
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Danny
+- `███░░░░░░░` Prickly with Jake
+- `███░░░░░░░` Prickly with Kiko
+- `███░░░░░░░` Prickly with Ray
+- `██░░░░░░░░` Rivals with Samira
+
+**Ji-woo** (soccer, morale 8/10)
+- `████████░░` Good mates with Kenny
+- `███████░░░` Mates with Callum
+- `███████░░░` Mates with Cilla
+- `███████░░░` Mates with Aiko
+- `███████░░░` Mates with Gus
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Rahul
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Dale
+- `██████░░░░` Friendly with Ray
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Anjali
+- `██████░░░░` Friendly with Cody
+- `██████░░░░` Friendly with Hannah
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Tank
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Tav
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Zara
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Raine
+- `████░░░░░░` Frosty with Lucía
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Priya
+- `███░░░░░░░` Prickly with Earl
+- `██░░░░░░░░` Rivals with Samira
+
+**Kenny** (soccer, morale 8/10)
+- `█████████░` Close friends with Danny
+- `████████░░` Good mates with Ji-woo
+- `████████░░` Good mates with Luis
+- `██████░░░░` Friendly with Ray
+- `██████░░░░` Friendly with Priya
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Kwame
+- `██████░░░░` Friendly with Tank
+- `██████░░░░` Friendly with Earl
+- `██████░░░░` Friendly with Immy
+- `██████░░░░` Friendly with Lucía
+- `██████░░░░` Friendly with Grace
+- `██████░░░░` Friendly with Carla
+- `██████░░░░` Friendly with Raine
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Kiko
+- `████░░░░░░` Frosty with Callum
+- `████░░░░░░` Frosty with Fatima
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Jarrah
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Tash
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Matty
+- `████░░░░░░` Frosty with Rosa
+- `███░░░░░░░` Prickly with Cilla
+
+**Luis** (soccer, morale 8/10)
+- `████████░░` Good mates with Kenny
+- `████████░░` Good mates with Aiko
+- `███████░░░` Mates with Callum
+- `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Matty
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Gus
+- `██████░░░░` Friendly with Lucía
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Grace
+- `████░░░░░░` Frosty with Aaliyah
+- `████░░░░░░` Frosty with Wei
+- `████░░░░░░` Frosty with Cody
+- `████░░░░░░` Frosty with Lenny
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Earl
+- `███░░░░░░░` Prickly with Samira
+- `██░░░░░░░░` Rivals with Wazza
+
+**Samira** (soccer, morale 8/10)
+- `███████░░░` Mates with Fatima
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Priya
+- `██████░░░░` Friendly with Kwame
+- `██████░░░░` Friendly with Wei
+- `██████░░░░` Friendly with Paddy
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Matty
+- `████░░░░░░` Frosty with Dale
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Zara
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Rosa
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Jarrah
+- `███░░░░░░░` Prickly with Luis
+- `██░░░░░░░░` Rivals with Callum
+- `██░░░░░░░░` Rivals with Ji-woo
+- `██░░░░░░░░` Rivals with Immy
+
+**Jasper** (tennis, morale 9/10)
+- `███████░░░` Mates with Danny
+- `███████░░░` Mates with Sanna
+- `███████░░░` Mates with Mo
+- `██████░░░░` Friendly with Kwame
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Jarrah
+- `██████░░░░` Friendly with Ji-woo
+- `██████░░░░` Friendly with Aiko
+- `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Luis
+- `██████░░░░` Friendly with Grace
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Naomi
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Cilla
+- `████░░░░░░` Frosty with Callum
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Rafi
+- `████░░░░░░` Frosty with Theo
+- `████░░░░░░` Frosty with Rémy
+- `████░░░░░░` Frosty with Marlon
+- `████░░░░░░` Frosty with Gunnar
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Priya
+- `███░░░░░░░` Prickly with Ray
+- `███░░░░░░░` Prickly with Tank
+- `███░░░░░░░` Prickly with Fatima
+- `███░░░░░░░` Prickly with Rahul
+- `██░░░░░░░░` Rivals with Rosa
+
+**Kwame** (tennis, morale 8/10)
+- `███████░░░` Mates with Lucía
+- `███████░░░` Mates with Priya
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Marlon
+- `██████░░░░` Friendly with Rafi
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Samira
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Raine
+- `██████░░░░` Friendly with Gunnar
+- `██████░░░░` Friendly with Matej
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Tank
+- `████░░░░░░` Frosty with Anjali
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Kayla
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Fatima
+- `████░░░░░░` Frosty with Rahul
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Dale
+- `████░░░░░░` Frosty with Cody
+- `███░░░░░░░` Prickly with Earl
+- `███░░░░░░░` Prickly with Lenny
+
+**Lucía** (tennis, morale 9/10)
+- `█████████░` Close friends with Matej
+- `███████░░░` Mates with Kwame
+- `███████░░░` Mates with Yuki
+- `███████░░░` Mates with Danny
+- `███████░░░` Mates with Jake
+- `██████░░░░` Friendly with Rosa
+- `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Priya
+- `██████░░░░` Friendly with Carla
+- `██████░░░░` Friendly with Cilla
+- `██████░░░░` Friendly with Luis
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Thandi
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Marlon
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Kayla
+- `████░░░░░░` Frosty with Immy
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Naomi
+- `████░░░░░░` Frosty with Ray
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Ji-woo
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Darnell
+- `████░░░░░░` Frosty with Tank
+- `███░░░░░░░` Prickly with Matty
+- `███░░░░░░░` Prickly with Raine
+
+**Rosa** (tennis, morale 9/10)
+- `███████░░░` Mates with Mo
+- `██████░░░░` Friendly with Lucía
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Theo
+- `██████░░░░` Friendly with Tank
+- `██████░░░░` Friendly with Ahmed
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Immy
+- `██████░░░░` Friendly with Brett
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Kayla
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Carla
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Earl
+- `█████░░░░░` Colleagues with Paddy
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Marlon
+- `████░░░░░░` Frosty with Wei
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Kenny
+- `███░░░░░░░` Prickly with Ray
+- `███░░░░░░░` Prickly with Fatima
+- `██░░░░░░░░` Rivals with Jasper
+
+**Yuki** (tennis, morale 8/10)
+- `████████░░` Good mates with Wei
+- `███████░░░` Mates with Lucía
+- `███████░░░` Mates with Kiko
+- `███████░░░` Mates with Rafi
+- `███████░░░` Mates with Gus
+- `██████░░░░` Friendly with Jasper
+- `██████░░░░` Friendly with Luis
+- `██████░░░░` Friendly with Gunnar
+- `██████░░░░` Friendly with Darnell
+- `██████░░░░` Friendly with Ji-woo
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Aiko
+- `██████░░░░` Friendly with Marlon
+- `██████░░░░` Friendly with Anjali
+- `██████░░░░` Friendly with Hannah
+- `██████░░░░` Friendly with Tash
+- `██████░░░░` Friendly with Grace
+- `██████░░░░` Friendly with Tav
+- `██████░░░░` Friendly with Fatima
+- `██████░░░░` Friendly with Paddy
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Sanna
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Ray
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Kayla
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Dale
+- `████░░░░░░` Frosty with Danny
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Kenny
+- `████░░░░░░` Frosty with Cody
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Immy
+- `███░░░░░░░` Prickly with Rahul
+- `███░░░░░░░` Prickly with Earl
+- `██░░░░░░░░` Rivals with Jake
+
+**Carla** (ufc, morale 9/10)
+- `████████░░` Good mates with Fatima
+- `███████░░░` Mates with Ray
+- `███████░░░` Mates with Brett
+- `███████░░░` Mates with Wei
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Cody
+- `██████░░░░` Friendly with Lucía
+- `██████░░░░` Friendly with Kenny
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Rémy
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Callum
+- `█████░░░░░` Colleagues with Luis
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Jasper
+- `████░░░░░░` Frosty with Hannah
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Rafi
+- `████░░░░░░` Frosty with Priya
+- `████░░░░░░` Frosty with Ahmed
+- `████░░░░░░` Frosty with Sanna
+- `████░░░░░░` Frosty with Raine
+- `████░░░░░░` Frosty with Grace
+- `████░░░░░░` Frosty with Theo
+- `███░░░░░░░` Prickly with Tav
+- `███░░░░░░░` Prickly with Kayla
+- `███░░░░░░░` Prickly with Rahul
+- `███░░░░░░░` Prickly with Tash
+
+**Hannah** (ufc, morale 9/10)
+- `███████░░░` Mates with Wei
+- `███████░░░` Mates with Lenny
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Zara
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Callum
+- `██████░░░░` Friendly with Ji-woo
+- `█████░░░░░` Colleagues with Tav
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Darnell
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Rosa
+- `█████░░░░░` Colleagues with Brett
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Aaliyah
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Kiko
+- `█████░░░░░` Colleagues with Sanna
+- `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Naomi
+- `████░░░░░░` Frosty with Aiko
+- `████░░░░░░` Frosty with Jasper
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Marc
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Marlon
+- `████░░░░░░` Frosty with Fatima
+- `███░░░░░░░` Prickly with Ray
+- `███░░░░░░░` Prickly with Tank
+- `██░░░░░░░░` Rivals with Tash
+
+**Ray** (ufc, morale 9/10)
+- `████████░░` Good mates with Paddy
+- `███████░░░` Mates with Carla
+- `███████░░░` Mates with Tav
+- `███████░░░` Mates with Gus
+- `███████░░░` Mates with Tash
+- `██████░░░░` Friendly with Tank
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Aaliyah
+- `██████░░░░` Friendly with Naomi
+- `██████░░░░` Friendly with Sanna
+- `██████░░░░` Friendly with Kiko
+- `██████░░░░` Friendly with Ji-woo
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Cody
+- `█████░░░░░` Colleagues with Lenny
+- `█████░░░░░` Colleagues with Danny
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Dale
+- `█████░░░░░` Colleagues with Yuki
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Thandi
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Wazza
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Theo
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Samira
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Fatima
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Mo
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Marc
+- `████░░░░░░` Frosty with Lucía
+- `████░░░░░░` Frosty with Jarrah
+- `████░░░░░░` Frosty with Darnell
+- `███░░░░░░░` Prickly with Hannah
+- `███░░░░░░░` Prickly with Rémy
+- `███░░░░░░░` Prickly with Jasper
+- `███░░░░░░░` Prickly with Rosa
+- `███░░░░░░░` Prickly with Marlon
+- `███░░░░░░░` Prickly with Callum
+
+**Tank** (ufc, morale 10/10)
+- `███████░░░` Mates with Kiko
+- `███████░░░` Mates with Sanna
+- `███████░░░` Mates with Wazza
+- `██████░░░░` Friendly with Ray
+- `██████░░░░` Friendly with Lenny
+- `██████░░░░` Friendly with Rosa
+- `██████░░░░` Friendly with Kayla
+- `██████░░░░` Friendly with Marlon
+- `██████░░░░` Friendly with Kenny
+- `██████░░░░` Friendly with Callum
+- `██████░░░░` Friendly with Marc
+- `██████░░░░` Friendly with Fatima
+- `█████░░░░░` Colleagues with Aiko
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Zara
+- `█████░░░░░` Colleagues with Jake
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Gus
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Priya
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Rafi
+- `████░░░░░░` Frosty with Tav
+- `████░░░░░░` Frosty with Carla
+- `████░░░░░░` Frosty with Brett
+- `████░░░░░░` Frosty with Cilla
+- `████░░░░░░` Frosty with Yuki
+- `████░░░░░░` Frosty with Aaliyah
+- `████░░░░░░` Frosty with Matej
+- `████░░░░░░` Frosty with Samira
+- `████░░░░░░` Frosty with Luis
+- `████░░░░░░` Frosty with Thandi
+- `████░░░░░░` Frosty with Earl
+- `████░░░░░░` Frosty with Mo
+- `████░░░░░░` Frosty with Lucía
+- `████░░░░░░` Frosty with Paddy
+- `███░░░░░░░` Prickly with Hannah
+- `███░░░░░░░` Prickly with Theo
+- `███░░░░░░░` Prickly with Jasper
+- `███░░░░░░░` Prickly with Darnell
+- `███░░░░░░░` Prickly with Cody
+- `██░░░░░░░░` Rivals with Grace
+
+**Tav** (ufc, morale 9/10)
+- `████████░░` Good mates with Fatima
+- `███████░░░` Mates with Ray
+- `███████░░░` Mates with Lenny
+- `██████░░░░` Friendly with Danny
+- `██████░░░░` Friendly with Callum
+- `██████░░░░` Friendly with Thandi
+- `██████░░░░` Friendly with Marlon
+- `██████░░░░` Friendly with Rémy
+- `██████░░░░` Friendly with Brett
+- `██████░░░░` Friendly with Yuki
+- `██████░░░░` Friendly with Mo
+- `█████░░░░░` Colleagues with Hannah
+- `█████░░░░░` Colleagues with Tash
+- `█████░░░░░` Colleagues with Paddy
+- `█████░░░░░` Colleagues with Wei
+- `█████░░░░░` Colleagues with Gunnar
+- `█████░░░░░` Colleagues with Ahmed
+- `█████░░░░░` Colleagues with Grace
+- `█████░░░░░` Colleagues with Raine
+- `█████░░░░░` Colleagues with Marc
+- `█████░░░░░` Colleagues with Kenny
+- `█████░░░░░` Colleagues with Immy
+- `█████░░░░░` Colleagues with Matty
+- `█████░░░░░` Colleagues with Kwame
+- `█████░░░░░` Colleagues with Rahul
+- `█████░░░░░` Colleagues with Jarrah
+- `█████░░░░░` Colleagues with Naomi
+- `█████░░░░░` Colleagues with Matej
+- `█████░░░░░` Colleagues with Anjali
+- `█████░░░░░` Colleagues with Cilla
+- `█████░░░░░` Colleagues with Lucía
+- `█████░░░░░` Colleagues with Rafi
+- `█████░░░░░` Colleagues with Jasper
+- `█████░░░░░` Colleagues with Ji-woo
+- `█████░░░░░` Colleagues with Samira
+- `████░░░░░░` Frosty with Tank
+- `████░░░░░░` Frosty with Gus
+- `████░░░░░░` Frosty with Wazza
+- `████░░░░░░` Frosty with Rosa
+- `████░░░░░░` Frosty with Jake
+- `████░░░░░░` Frosty with Dale
+- `████░░░░░░` Frosty with Kiko
+- `████░░░░░░` Frosty with Luis
+- `████░░░░░░` Frosty with Earl
+- `███░░░░░░░` Prickly with Carla
+- `███░░░░░░░` Prickly with Kayla
+- `███░░░░░░░` Prickly with Zara
+- `███░░░░░░░` Prickly with Darnell
+- `███░░░░░░░` Prickly with Theo
+- `███░░░░░░░` Prickly with Cody
+

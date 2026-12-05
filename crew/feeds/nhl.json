@@ -1,0 +1,71 @@
+{
+ "room": "nhl",
+ "session": 7,
+ "title": "Session 2 · Watch list for tonight (quick run)",
+ "when": "Sat 5 Dec, 4pm quick run",
+ "speakers": [
+  {
+   "id": "matty",
+   "name": "Matty",
+   "role": "Director",
+   "color": "#e0a040"
+  },
+  {
+   "id": "marc",
+   "name": "Marc-André",
+   "role": "Deputy",
+   "color": "#c8102e"
+  },
+  {
+   "id": "darnell",
+   "name": "Darnell",
+   "role": "Goalies",
+   "color": "#00205b"
+  },
+  {
+   "id": "kayla",
+   "name": "Kayla",
+   "role": "Shots",
+   "color": "#ff4c00"
+  },
+  {
+   "id": "sanna",
+   "name": "Sanna",
+   "role": "xG model",
+   "color": "#c8a24a"
+  }
+ ],
+ "headline": "Birthday eve",
+ "watch": [
+  {
+   "game": "WPG @ VGK · Sun 11am Sydney",
+   "lesson": "Cap's Golden Knights. Fan rules: nobody in the room is a Vegas fan, but Matty keeps the Vegas card extra honest."
+  },
+  {
+   "game": "COL @ NYR · Sun 11am",
+   "lesson": "MacKinnon is at 1.5 points a game. 78% for 1+ point on Poisson."
+  },
+  {
+   "game": "Prop map",
+   "lesson": "crew/nhl/prop-map.md: McDavid 90% for 1+ point, Draisaitl 74% for 3+ shots on goal."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "matty",
+   "text": "Sanna, the room's chipping in for a cake. Lowkey it has a goalie on it."
+  },
+  {
+   "who": "sanna",
+   "text": "If it's a Leafs goalie, I'm not eating it."
+  }
+ ],
+ "card": [],
+ "directorNote": "Matty: first shift is research only. Personal slates start Tuesday once Darnell has confirmed goalies. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: a twenty-two-year-old running a room. Prove me right, baby.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
+ "postedAt": "2026-12-05T04:57:00Z",
+ "dripMinutes": 30
+}

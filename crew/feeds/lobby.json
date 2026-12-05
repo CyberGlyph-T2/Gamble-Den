@@ -1,0 +1,169 @@
+{
+ "room": "lobby",
+ "session": 15,
+ "title": "🎉 The Den Pinball Cup · Cap's office",
+ "when": "Sat 5 Dec, 7pm main run",
+ "speakers": [
+  {
+   "id": "kiko",
+   "name": "Kiko",
+   "role": "Host · bar",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Referee",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "earl",
+   "name": "Earl",
+   "role": "NFL",
+   "color": "#ffb612"
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "role": "Tennis",
+   "color": "#4a90d9"
+  },
+  {
+   "id": "brett",
+   "name": "Brett",
+   "role": "NFL",
+   "color": "#a71930"
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "role": "UFC",
+   "color": "#1c3f94"
+  },
+  {
+   "id": "matty",
+   "name": "Matty",
+   "role": "NHL",
+   "color": "#e0a040"
+  },
+  {
+   "id": "cody",
+   "name": "Cody",
+   "role": "MLB",
+   "color": "#ffd700"
+  },
+  {
+   "id": "kwame",
+   "name": "Kwame",
+   "role": "Tennis",
+   "color": "#006b3f"
+  },
+  {
+   "id": "marlon",
+   "name": "Marlon",
+   "role": "Cricket",
+   "color": "#7b1c2e"
+  },
+  {
+   "id": "samira",
+   "name": "Samira",
+   "role": "Soccer",
+   "color": "#ef0107"
+  },
+  {
+   "id": "grace",
+   "name": "Grace",
+   "role": "HR",
+   "color": "#f47920"
+  },
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "role": "Accountant",
+   "color": "#c0c0c0"
+  },
+  {
+   "id": "gunnar",
+   "name": "Gunnar",
+   "role": "NBA",
+   "color": "#78be20"
+  },
+  {
+   "id": "mo",
+   "name": "Mo",
+   "role": "NRL",
+   "color": "#f68b1f"
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny",
+   "role": "Racing · dogs",
+   "color": "#0057b8"
+  },
+  {
+   "id": "raine",
+   "name": "Raine",
+   "role": "NRL",
+   "color": "#003b73"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
+  }
+ ],
+ "headline": "7pm wrap",
+ "watch": [
+  {
+   "game": "Earl vs Danny (Caleb's tag)",
+   "lesson": "A real argument, settled properly. Their friendship held at Friendly. Danny owes a coffee if Caleb sits."
+  },
+  {
+   "game": "Brett tried to veto my trade",
+   "lesson": "Ice Queen sticker. Brett and me are Frosty now. Brett and Tank too."
+  },
+  {
+   "game": "Tank and me",
+   "lesson": "Mates now (+2). He laughed when I took Tank Dell with his pick."
+  },
+  {
+   "game": "New friendship board",
+   "lesson": "Everyone has a friendship level with everyone they've met (Nemesis to Best friends) and a morale bar. crew/friendships.md"
+  },
+  {
+   "game": "New face: Cilla the accountant",
+   "lesson": "Logs every pick before the start and keeps the books. Tank's already nervous."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "kiko",
+   "text": "NBA's got Monday locked, soccer kicks off overnight, the UFC boys are watching fights, and Mo's picking dogs with Lenny. Busy little den tonight, El Presidente. 💋"
+  }
+ ],
+ "card": [],
+ "directorNote": "",
+ "bossNote": "",
+ "comp": [
+  {
+   "id": "earl",
+   "points": 1,
+   "spicy": "Pinball Cup champion 🏆"
+  },
+  {
+   "id": "jasper",
+   "points": 0,
+   "spicy": "Lost the final by 11,300. Wants a rematch."
+  },
+  {
+   "id": "kwame",
+   "points": 0,
+   "spicy": "Top qualifier (9.98M), out in the quarters to Marlon."
+  }
+ ],
+ "record": "",
+ "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
+ "postedAt": "2026-12-05T07:59:00Z",
+ "dripMinutes": 60
+}

@@ -1,0 +1,358 @@
+{
+ "room": "nrl",
+ "updated": "2026-12-05",
+ "sessions": 1,
+ "crew": {
+  "paddy": {
+   "name": "Patrick \"Paddy\" Molloy",
+   "job": "Director",
+   "lane": "Ruck speed, completions, forward packs. Lines and totals",
+   "team": "Bulldogs",
+   "mood": "Wants the rooster covered.",
+   "arc": "Instant respect with Rémy."
+  },
+  "wei": {
+   "name": "Liang Wei",
+   "job": "Deputy director",
+   "lane": "Models, try-scorers, lines",
+   "team": "Storm",
+   "mood": "Quietly building.",
+   "arc": "Model presentation pending ('so, never')."
+  },
+  "jarrah": {
+   "name": "Jarrah Simpson",
+   "job": "Analyst",
+   "lane": "Young players, debutants, milestone and Indigenous Round motivation",
+   "team": "Rabbitohs",
+   "mood": "Pumped about the Perth Bears.",
+   "arc": "Raine's mentee. Started a notebook."
+  },
+  "raine": {
+   "name": "Lorraine \"Raine\" Fitzgerald",
+   "job": "Mentor and analyst",
+   "lane": "Long-term form, discipline, structure under pressure",
+   "team": "Sharks",
+   "mood": "Twinkly. Grading everything.",
+   "arc": "Retires on her 67th birthday, 9 Oct 2027. Wants 'a proper send-off, not a fuss.'"
+  }
+ },
+ "relationships": [
+  {
+   "a": "paddy",
+   "b": "wei",
+   "score": -3,
+   "note": "Rivals after two years. Rough patch: Wei bickered with Paddy about Canterbury-Bankstown Bulldogs, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Paddy bickered with Wei about Melbourne Storm, and neither backed down"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Paddy Wei ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M6",
+     "change": -1,
+     "why": "Wei bickered with Paddy about Canterbury-Bankstown Bulldogs, and neither backed down"
+    }
+   ]
+  },
+  {
+   "a": "raine",
+   "b": "jarrah",
+   "score": 2,
+   "note": "Mates after two years. Good times: Raine found out they both love coaching kids in redfern. They lost an hour to it in the break room; Raine helped Jarrah rebuild a model that broke the night before a big slate. Rough patch: Raine argued with Jarrah over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Raine found out they both love coaching kids in redfern. They lost an hour to it in the break room"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Raine felt Jarrah took credit for their research"
+    },
+    {
+     "when": "Y2 M6",
+     "change": -1,
+     "why": "Raine argued with Jarrah over a call and it got personal"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Raine helped Jarrah rebuild a model that broke the night before a big slate"
+    }
+   ]
+  },
+  {
+   "a": "paddy",
+   "b": "jarrah",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Paddy remembered Jarrah's mum's name and asked after her; Paddy teamed up with Jarrah at quiz night and won the pink trophy. Rough patch: Jarrah felt Paddy took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": 1,
+     "why": "Paddy carpooled with Jarrah for a month while Jarrah's car was in the shop"
+    },
+    {
+     "when": "Y1 M6",
+     "change": -1,
+     "why": "Paddy felt Jarrah took credit for their research"
+    },
+    {
+     "when": "Y1 M10",
+     "change": 1,
+     "why": "Paddy remembered Jarrah's mum's name and asked after her"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Jarrah felt Paddy talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M10",
+     "change": 1,
+     "why": "Paddy teamed up with Jarrah at quiz night and won the pink trophy"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Jarrah felt Paddy took credit for their research"
+    }
+   ]
+  },
+  {
+   "a": "raine",
+   "b": "mo",
+   "score": 3,
+   "note": "Good mates after two years. Good times: Raine found out they both love futsal. They lost an hour to it in the break room; Mo carpooled with Raine for a month while Raine's car was in the shop. Rough patch: Mo felt Raine took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": 1,
+     "why": "Mo covered Raine's shift when Raine was crook, no questions asked"
+    },
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Mo felt Raine took credit for their research"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Raine found out they both love futsal. They lost an hour to it in the break room"
+    },
+    {
+     "when": "Y2 M11",
+     "change": 1,
+     "why": "Mo carpooled with Raine for a month while Raine's car was in the shop"
+    }
+   ]
+  },
+  {
+   "a": "jarrah",
+   "b": "wei",
+   "score": -2,
+   "note": "Prickly after two years. Good times: Jarrah shared a 2am pizza with Wei on the night desk. Rough patch: Jarrah got sledged by Wei after a bad week and didn't laugh.",
+   "timeskip": [
+    {
+     "when": "Y1 M7",
+     "change": 1,
+     "why": "Jarrah shared a 2am pizza with Wei on the night desk"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Jarrah argued with Wei over a call and it got personal"
+    },
+    {
+     "when": "Y2 M3",
+     "change": -1,
+     "why": "Wei Jarrah ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Jarrah got sledged by Wei after a bad week and didn't laugh"
+    }
+   ]
+  },
+  {
+   "a": "jarrah",
+   "b": "mo",
+   "score": 5,
+   "note": "Best friends after two years. Good times: Jarrah stayed late to help Mo hit a deadline; Jarrah carpooled with Mo for a month while Mo's car was in the shop. Rough patch: Mo bickered with Jarrah about South Sydney Rabbitohs, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M5",
+     "change": 1,
+     "why": "Mo finally cleared the air with Jarrah over a beer (lemon squash for some)"
+    },
+    {
+     "when": "Y1 M5",
+     "change": 1,
+     "why": "Mo sent Jarrah a meme at exactly the right moment"
+    },
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Mo found out they both love coaching kids in redfern. They lost an hour to it in the break room"
+    },
+    {
+     "when": "Y2 M5",
+     "change": 1,
+     "why": "Jarrah talked Mo down after a horror losing week"
+    },
+    {
+     "when": "Y2 M6",
+     "change": 1,
+     "why": "Jarrah stayed late to help Mo hit a deadline"
+    },
+    {
+     "when": "Y2 M10",
+     "change": 1,
+     "why": "Jarrah carpooled with Mo for a month while Mo's car was in the shop"
+    }
+   ]
+  },
+  {
+   "a": "mo",
+   "b": "paddy",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Mo sent Paddy a meme at exactly the right moment. Rough patch: Paddy got sledged by Mo after a bad week and didn't laugh.",
+   "timeskip": [
+    {
+     "when": "Y1 M7",
+     "change": 1,
+     "why": "Mo sent Paddy a meme at exactly the right moment"
+    },
+    {
+     "when": "Y1 M9",
+     "change": -1,
+     "why": "Paddy got sledged by Mo after a bad week and didn't laugh"
+    }
+   ]
+  },
+  {
+   "a": "raine",
+   "b": "wei",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Raine backed Wei in a room argument, and Wei turned out to be right; Raine went to a game with Wei on a day off. Rough patch: Wei bickered with Raine about Cronulla-Sutherland Sharks, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": -1,
+     "why": "Wei bickered with Raine about Cronulla-Sutherland Sharks, and neither backed down"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Raine backed Wei in a room argument, and Wei turned out to be right"
+    },
+    {
+     "when": "Y2 M5",
+     "change": 1,
+     "why": "Raine went to a game with Wei on a day off"
+    }
+   ]
+  },
+  {
+   "a": "paddy",
+   "b": "raine",
+   "score": 3,
+   "note": "Good mates after two years. Good times: Raine carpooled with Paddy for a month while Paddy's car was in the shop; Raine helped Paddy rebuild a model that broke the night before a big slate. Rough patch: Paddy clashed with Raine over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M7",
+     "change": 1,
+     "why": "Paddy shared a 2am pizza with Raine on the night desk"
+    },
+    {
+     "when": "Y1 M8",
+     "change": 1,
+     "why": "Raine helped Paddy rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y1 M11",
+     "change": 1,
+     "why": "Raine carpooled with Paddy for a month while Paddy's car was in the shop"
+    },
+    {
+     "when": "Y1 M11",
+     "change": 1,
+     "why": "Raine helped Paddy rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y2 M6",
+     "change": -1,
+     "why": "Paddy clashed with Raine over the office aircon. It got petty"
+    }
+   ]
+  },
+  {
+   "a": "mo",
+   "b": "wei",
+   "score": -3,
+   "note": "Rivals after two years. Rough patch: Wei fell out with Mo over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Mo bickered with Wei about Melbourne Storm, and neither backed down"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Mo got sledged by Wei after a bad week and didn't laugh"
+    },
+    {
+     "when": "Y2 M10",
+     "change": -1,
+     "why": "Wei fell out with Mo over a fantasy trade"
+    }
+   ]
+  }
+ ],
+ "running_jokes": [
+  "The room is still painted Roosters and nobody barracks for them",
+  "Raine grades every pick A to F",
+  "Paddy's pie, sauce on top"
+ ],
+ "house_rules": [
+  "Win the middle: a ruck or forward reason on every pick (Paddy)",
+  "Model price first (Wei)",
+  "Show your working, graded A to F (Raine)",
+  "Kids check (Jarrah)",
+  "No bets on trials",
+  "Pre-match only",
+  "Weekly cap 5u, paper units, no chasing"
+ ],
+ "lessons": [],
+ "record": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "units": 0.0,
+  "pending": []
+ },
+ "comp": {
+  "standings": {
+   "paddy": 0,
+   "wei": 0,
+   "jarrah": 0,
+   "raine": 0
+  }
+ },
+ "watchlist": [
+  "Round 1 from 28 Feb 2027 (Las Vegas)",
+  "Perth Bears depth chart",
+  "Wei's model rebuild",
+  "10-year Round 1 overreaction study (Raine)",
+  "One desk still open"
+ ]
+}
