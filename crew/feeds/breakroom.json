@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 14,
+ "session": 15,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, 8pm quick run",
+ "when": "Sat 5 Dec, 9pm quick run",
  "speakers": [
   {
    "id": "tash",
@@ -129,9 +129,15 @@
    "name": "Callum",
    "role": "Set pieces",
    "color": "#018749"
+  },
+  {
+   "id": "tav",
+   "name": "Tav",
+   "role": "Camps",
+   "color": "#ff6f00"
   }
  ],
- "headline": "Fight night crowd",
+ "headline": "Late crowd",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -156,16 +162,12 @@
  ],
  "chatter": [
   {
-   "who": "callum",
-   "text": "UFC lads have taken over the couch. Dogs are on the small screen."
-  },
-  {
-   "who": "lenny",
-   "text": "Small screen's fine. The dogs don't need much."
+   "who": "tav",
+   "text": "Bag session after that last decision. Calm again."
   },
   {
    "who": "mo",
-   "text": "I'm keeping the race notes for you, Lenny."
+   "text": "Lenny's dogs had three winners from the notes tonight."
   }
  ],
  "card": [],
@@ -235,6 +237,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T08:57:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T09:57:00Z",
+ "dripMinutes": 30
 }

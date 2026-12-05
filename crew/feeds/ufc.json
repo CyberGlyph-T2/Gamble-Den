@@ -1,8 +1,8 @@
 {
  "room": "ufc",
- "session": 10,
+ "session": 11,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 5 Dec, 8pm quick run",
+ "when": "Sat 5 Dec, 9pm quick run",
  "speakers": [
   {
    "id": "ray",
@@ -41,7 +41,7 @@
    "color": "#ffd54a"
   }
  ],
- "headline": "Main card",
+ "headline": "Scorecards compared",
  "watch": [
   {
    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -59,19 +59,15 @@
  "chatter": [
   {
    "who": "hannah",
-   "text": "Round one, everyone writes their score now. Before the replay."
-  },
-  {
-   "who": "tav",
-   "text": "10-9 red. Clean jab all round."
+   "text": "Scorecards in. Tav matched the judges on four of five fights. Tank matched on two."
   },
   {
    "who": "tank",
-   "text": "10-9 blue. Vibes."
+   "text": "Two's not bad for vibes."
   },
   {
-   "who": "ray",
-   "text": "Tank, vibes is not a scoring criterion."
+   "who": "carla",
+   "text": "Logged the prospects from the undercard for the future list."
   }
  ],
  "card": [],
@@ -80,6 +76,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-05T08:57:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-05T09:57:00Z",
+ "dripMinutes": 20
 }

@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 16,
+ "session": 17,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Sat 5 Dec, 8pm quick run",
+ "when": "Sat 5 Dec, 9pm quick run",
  "speakers": [
   {
    "id": "kiko",
@@ -113,7 +113,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Saturday night",
+ "headline": "9pm",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -139,7 +139,7 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Bar's quiet, everyone's watching fights. Grace is rehearsing for tomorrow. I heard her through the door. She's GOOD."
+   "text": "Sanna's birthday is officially in three hours. Balloons go up at midnight. Don't tell her."
   }
  ],
  "card": [],
@@ -164,6 +164,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-05T08:57:00Z",
+ "postedAt": "2026-12-05T09:57:00Z",
  "dripMinutes": 60
 }
