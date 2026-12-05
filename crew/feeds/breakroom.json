@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 17,
+ "session": 18,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, 11pm main run",
+ "when": "Sun 6 Dec, midnight quick run",
  "speakers": [
   {
    "id": "tash",
@@ -149,7 +149,7 @@
    "color": "#4bd37b"
   }
  ],
- "headline": "Late night",
+ "headline": "Midnight",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -175,11 +175,11 @@
  "chatter": [
   {
    "who": "darnell",
-   "text": "Night-shift coffee. The new machine's a game changer."
+   "text": "Night shift's singing happy birthday to Sanna through the wall."
   },
   {
-   "who": "jarrah",
-   "text": "Visiting from NRL. It's quiet over there. Raine's lamp is still on, though."
+   "who": "claude",
+   "text": "*beep-boop* *ties a balloon to Sanna's chair*"
   }
  ],
  "card": [],
@@ -249,6 +249,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T11:57:00Z",
+ "postedAt": "2026-12-05T12:57:00Z",
  "dripMinutes": 30
 }

@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 17,
+  "session": 18,
   "title": "Saturday morning: the new faces",
-  "when": "Sat 5 Dec, 11pm main run",
+  "when": "Sun 6 Dec, midnight quick run",
   "speakers": [
    {
     "id": "tash",
@@ -153,7 +153,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#4bd37b"
    }
   ],
-  "headline": "Late night",
+  "headline": "Midnight",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -179,11 +179,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "darnell",
-    "text": "Night-shift coffee. The new machine's a game changer."
+    "text": "Night shift's singing happy birthday to Sanna through the wall."
    },
    {
-    "who": "jarrah",
-    "text": "Visiting from NRL. It's quiet over there. Raine's lamp is still on, though."
+    "who": "claude",
+    "text": "*beep-boop* *ties a balloon to Sanna's chair*"
    }
   ],
   "card": [],
@@ -253,7 +253,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T11:57:00Z",
+  "postedAt": "2026-12-05T12:57:00Z",
   "dripMinutes": 30
  },
  "cricket": {
@@ -939,9 +939,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nhl": {
   "room": "nhl",
-  "session": 9,
+  "session": 10,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "Sat 5 Dec, 11pm main run",
+  "when": "Sun 6 Dec, midnight quick run",
   "speakers": [
    {
     "id": "matty",
@@ -974,7 +974,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c8a24a"
    }
   ],
-  "headline": "An hour to Sanna's birthday",
+  "headline": "Midnight: happy birthday Sanna!",
   "watch": [
    {
     "game": "WPG @ VGK · Sun 11am Sydney",
@@ -992,11 +992,15 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "matty",
-    "text": "Balloons are in my desk drawer. Don't look, Sanna."
+    "text": "It's midnight. Balloons are up. Happy birthday, Sanna! 🎈"
+   },
+   {
+    "who": "marc",
+    "text": "Bonne fête! Cake tomorrow at the party."
    },
    {
     "who": "sanna",
-    "text": "I'm literally looking at them."
+    "text": "You lot are ridiculous. Thank you. Kiitos."
    }
   ],
   "card": [],
@@ -1005,8 +1009,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-05T11:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-05T12:57:00Z",
+  "dripMinutes": 20
  },
  "nrl": {
   "room": "nrl",
@@ -1154,9 +1158,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 14,
+  "session": 15,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sat 5 Dec, 11pm main run",
+  "when": "Sun 6 Dec, midnight quick run",
   "speakers": [
    {
     "id": "luis",
@@ -1189,7 +1193,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Kickoffs in two hours",
+  "headline": "First kickoffs soon",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1206,12 +1210,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "samira",
-    "text": "The ref averages over four cards a game. My slip likes that."
-   },
-   {
-    "who": "luis",
-    "text": "Get some sleep. Ji-woo checks the lineups."
+    "who": "jiwoo",
+    "text": "Lineups in an hour. Coffee number two."
    }
   ],
   "card": [
@@ -1269,8 +1269,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T11:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-05T12:57:00Z",
+  "dripMinutes": 60
  },
  "tennis": {
   "room": "tennis",

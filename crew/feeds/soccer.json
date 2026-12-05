@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 14,
+ "session": 15,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sat 5 Dec, 11pm main run",
+ "when": "Sun 6 Dec, midnight quick run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "Kickoffs in two hours",
+ "headline": "First kickoffs soon",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -52,12 +52,8 @@
  ],
  "chatter": [
   {
-   "who": "samira",
-   "text": "The ref averages over four cards a game. My slip likes that."
-  },
-  {
-   "who": "luis",
-   "text": "Get some sleep. Ji-woo checks the lineups."
+   "who": "jiwoo",
+   "text": "Lineups in an hour. Coffee number two."
   }
  ],
  "card": [
@@ -115,6 +111,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-05T11:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T12:57:00Z",
+ "dripMinutes": 60
 }
