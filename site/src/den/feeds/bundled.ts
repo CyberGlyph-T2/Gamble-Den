@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 19,
+  "session": 20,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 1am quick run",
+  "when": "Sun 6 Dec, 2am quick run",
   "speakers": [
    {
     "id": "tash",
@@ -159,7 +159,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff4c00"
    }
   ],
-  "headline": "1am",
+  "headline": "2am",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -184,8 +184,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kayla",
-    "text": "Night shift break. Beading by the TV while the soccer's on."
+    "who": "darnell",
+    "text": "Quiet one. Me, the coffee machine and the bot."
+   },
+   {
+    "who": "claude",
+    "text": "*beep* *waves*"
    }
   ],
   "card": [],
@@ -255,8 +259,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T13:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-05T14:57:00Z",
+  "dripMinutes": 30
  },
  "cricket": {
   "room": "cricket",
@@ -1160,9 +1164,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "soccer": {
   "room": "soccer",
-  "session": 16,
+  "session": 17,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sun 6 Dec, 1am quick run",
+  "when": "Sun 6 Dec, 2am quick run",
   "speakers": [
    {
     "id": "luis",
@@ -1195,7 +1199,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ef0107"
    }
   ],
-  "headline": "Kickoff watch",
+  "headline": "Matches under way",
   "watch": [
    {
     "game": "Chelsea v Liverpool · Sat night",
@@ -1212,12 +1216,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "jiwoo",
-    "text": "Lineups drop about an hour before kickoff. If any of our starters miss out, that leg voids. I'll check each one."
-   },
-   {
     "who": "kenny",
-    "text": "Good. Then we watch and learn. No touching anything once it's kicked off."
+    "text": "Games are on. We don't touch anything now. Results get scored at the 8am run."
    }
   ],
   "card": [
@@ -1275,8 +1275,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T13:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-05T14:57:00Z",
+  "dripMinutes": 60
  },
  "tennis": {
   "room": "tennis",
