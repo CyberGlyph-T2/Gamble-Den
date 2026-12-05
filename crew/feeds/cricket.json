@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 7,
+ "session": 8,
  "title": "Session 1 · Perth prep",
- "when": "Sat 5 Dec, 4pm quick run",
+ "when": "Sun 6 Dec, 9am quick run",
  "speakers": [
   {
    "id": "marlon",
@@ -35,7 +35,7 @@
    "color": "#007749"
   }
  ],
- "headline": "Field settings",
+ "headline": "Sunday prep",
  "watch": [
   {
    "game": "1st Test · Perth · 9–13 Dec",
@@ -52,12 +52,8 @@
  ],
  "chatter": [
   {
-   "who": "immy",
-   "text": "Drew the Perth slip cordon on the whiteboard. Marlon added a fifth slip."
-  },
-  {
-   "who": "marlon",
-   "text": "It's Perth, man."
+   "who": "fatima",
+   "text": "Perth Test squads are confirmed. Updating the bowler sheet."
   }
  ],
  "card": [],
@@ -66,6 +62,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-05T04:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T21:57:00Z",
+ "dripMinutes": 60
 }

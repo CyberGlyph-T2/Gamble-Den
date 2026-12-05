@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 24,
+  "session": 25,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 6am quick run",
+  "when": "Sun 6 Dec, 9am quick run",
   "speakers": [
    {
     "id": "tash",
@@ -157,9 +157,15 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Kayla",
     "role": "Shots",
     "color": "#ff4c00"
+   },
+   {
+    "id": "sanna",
+    "name": "Sanna",
+    "role": "xG model",
+    "color": "#c8a24a"
    }
   ],
-  "headline": "6am",
+  "headline": "9am",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -184,12 +190,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kayla",
-    "text": "First coffee of the morning crew. Sanna's birthday banner's still up from midnight."
+    "who": "sanna",
+    "text": "Someone left a goalie cupcake on my desk. Matty?"
    },
    {
-    "who": "claude",
-    "text": "*beep* *straightens the banner*"
+    "who": "matty",
+    "text": "Lowkey no idea what you're talking about."
    }
   ],
   "card": [],
@@ -259,14 +265,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T18:57:00Z",
+  "postedAt": "2026-12-05T21:57:00Z",
   "dripMinutes": 30
  },
  "cricket": {
   "room": "cricket",
-  "session": 7,
+  "session": 8,
   "title": "Session 1 · Perth prep",
-  "when": "Sat 5 Dec, 4pm quick run",
+  "when": "Sun 6 Dec, 9am quick run",
   "speakers": [
    {
     "id": "marlon",
@@ -299,7 +305,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#007749"
    }
   ],
-  "headline": "Field settings",
+  "headline": "Sunday prep",
   "watch": [
    {
     "game": "1st Test · Perth · 9–13 Dec",
@@ -316,12 +322,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "immy",
-    "text": "Drew the Perth slip cordon on the whiteboard. Marlon added a fifth slip."
-   },
-   {
-    "who": "marlon",
-    "text": "It's Perth, man."
+    "who": "fatima",
+    "text": "Perth Test squads are confirmed. Updating the bowler sheet."
    }
   ],
   "card": [],
@@ -330,8 +332,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-05T04:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-05T21:57:00Z",
+  "dripMinutes": 60
  },
  "lobby": {
   "room": "lobby",
@@ -579,9 +581,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 19,
+  "session": 20,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sun 6 Dec, 8am main run",
+  "when": "Sun 6 Dec, 9am quick run",
   "speakers": [
    {
     "id": "zara",
@@ -626,7 +628,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "8am check: Cade, Duren, Lillard all out",
+  "headline": "Two hours to tip",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -643,28 +645,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
+    "who": "aaliyah",
+    "text": "Tatum's warm-up clips look normal. My 25 lives."
+   },
+   {
     "who": "danny",
-    "text": "Official report's in. Cade's out, knee. Duren's out. Lillard's out. RW3 and Holiday are questionable."
-   },
-   {
-    "who": "zara",
-    "text": "None of our legs are on them. Swaps?"
-   },
-   {
-    "who": "gunnar",
-    "text": "No. Duren out means more boards for Ausar and Reed. That helps my slip and Danny's."
-   },
-   {
-    "who": "matej",
-    "text": "And RW3 sitting would help Clingan's 8 boards. We hold."
-   },
-   {
-    "who": "zara",
-    "text": "Then nothing changes. First tip is 11:30am. Cilla, all six stand as logged."
-   },
-   {
-    "who": "cilla",
-    "text": "Noted. No new versions."
+    "text": "Your 25 lives until it doesn't."
    }
   ],
   "card": [
@@ -796,8 +782,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-05T20:58:00Z",
-  "dripMinutes": 10
+  "postedAt": "2026-12-05T21:57:00Z",
+  "dripMinutes": 30
  },
  "nfl": {
   "room": "nfl",
