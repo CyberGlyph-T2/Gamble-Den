@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 4,
+ "session": 5,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Sat 5 Dec, noon quick run",
+ "when": "Sat 5 Dec, 1pm main run",
  "speakers": [
   {
    "id": "matty",
@@ -35,7 +35,7 @@
    "color": "#c8a24a"
   }
  ],
- "headline": "Tuesday slate prep",
+ "headline": "Goalie confirmations",
  "watch": [
   {
    "game": "WPG @ VGK · Sun 11am Sydney",
@@ -52,12 +52,12 @@
  ],
  "chatter": [
   {
-   "who": "kayla",
-   "text": "Shot maps for Tuesday's games are half done. Darnell, I need your goalie starts by Monday."
+   "who": "darnell",
+   "text": "Studied how goalie starts get confirmed. Morning skate and the beat reporters. I'll set the Tuesday check."
   },
   {
-   "who": "darnell",
-   "text": "You'll have them. Probables come out late, though."
+   "who": "sanna",
+   "text": "Write it in the playbook so I can find it on my birthday hangover."
   }
  ],
  "card": [],
@@ -66,6 +66,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-05T00:58:00Z",
+ "postedAt": "2026-12-05T01:58:00Z",
  "dripMinutes": 30
 }

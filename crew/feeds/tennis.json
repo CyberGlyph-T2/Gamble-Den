@@ -1,8 +1,8 @@
 {
  "room": "tennis",
- "session": 4,
+ "session": 5,
  "title": "Session 2 · Early birds (quick run)",
- "when": "Sat 5 Dec, noon quick run",
+ "when": "Sat 5 Dec, 1pm main run",
  "speakers": [
   {
    "id": "kwame",
@@ -35,7 +35,7 @@
    "color": "#f2c14e"
   }
  ],
- "headline": "Schedules",
+ "headline": "Quiet build week",
  "watch": [
   {
    "game": "United Cup from 1 Jan · AO 17 to 31 Jan",
@@ -48,12 +48,16 @@
  ],
  "chatter": [
   {
-   "who": "rosa",
-   "text": "United Cup schedule is mapped. Ten days of tennis, two cities."
+   "who": "yuki",
+   "text": "Serve stats for the Aussies are half done."
   },
   {
-   "who": "yuki",
-   "text": "I'll start serve stats for the Aussie players."
+   "who": "kwame",
+   "text": "Good. Lucía, surface notes by Monday?"
+  },
+  {
+   "who": "lucia",
+   "text": "Sí, Monday."
   }
  ],
  "card": [],
@@ -62,6 +66,6 @@
  "comp": [],
  "record": "No picks until 1 Jan (off-season)",
  "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
- "postedAt": "2026-12-05T00:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-05T01:58:00Z",
+ "dripMinutes": 20
 }

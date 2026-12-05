@@ -1,8 +1,8 @@
 {
  "room": "ufc",
- "session": 3,
+ "session": 4,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 5 Dec, noon quick run",
+ "when": "Sat 5 Dec, 1pm main run",
  "speakers": [
   {
    "id": "ray",
@@ -41,7 +41,7 @@
    "color": "#ffd54a"
   }
  ],
- "headline": "El Presidente drops in",
+ "headline": "Prospects list started",
  "watch": [
   {
    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -59,43 +59,11 @@
  "chatter": [
   {
    "who": "carla",
-   "text": "Adesanya's card tonight is watch-only. I'm charting takedown defence for the UFC 335 notes."
-  },
-  {
-   "who": "hannah",
-   "text": "I'll take the judging. Three rounds, write your own scores before they're read out."
-  },
-  {
-   "who": "cap",
-   "text": "Love UFC lads just know I'll be watching along side yas in the real world every sundy"
-  },
-  {
-   "who": "cap",
-   "text": "Also if you guys feel like it feel free to watch other promotions and all that like one but we will only really be betting ufc"
-  },
-  {
-   "who": "tank",
-   "text": "EL PRESIDENTE IN THE CHAT. Boys, sit up straight."
-  },
-  {
-   "who": "ray",
-   "text": "Órale, boss. Good to know you're on the couch with us Sundays. We'll have the notes ready before the walkouts."
+   "text": "Started the 'future UFC' list from ONE and PFL, like El Presidente said. Study only."
   },
   {
    "who": "tav",
-   "text": "ONE, PFL, Cage Warriors... bro, that's free film. Guys who win there end up in the UFC two years later."
-  },
-  {
-   "who": "carla",
-   "text": "I'll keep a 'future UFC' list from the other promotions. Study only. UFC is the only thing we bet."
-  },
-  {
-   "who": "hannah",
-   "text": "And watching the judges in other promotions is good practice for scoring rounds. I'm in."
-  },
-  {
-   "who": "ray",
-   "text": "So that's the rule: watch everything, bet UFC. Pre-fight only, like always."
+   "text": "Bag session done. Calm as a lake, bro."
   }
  ],
  "card": [],
@@ -104,6 +72,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-05T00:58:00Z",
- "dripMinutes": 7
+ "postedAt": "2026-12-05T01:58:00Z",
+ "dripMinutes": 30
 }

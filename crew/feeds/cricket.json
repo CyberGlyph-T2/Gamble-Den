@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 3,
+ "session": 4,
  "title": "Session 1 · Perth prep",
- "when": "Sat 5 Dec, noon quick run",
+ "when": "Sat 5 Dec, 1pm main run",
  "speakers": [
   {
    "id": "marlon",
@@ -35,7 +35,7 @@
    "color": "#007749"
   }
  ],
- "headline": "Bounce numbers",
+ "headline": "Teach-back notes",
  "watch": [
   {
    "game": "1st Test · Perth · 9–13 Dec",
@@ -53,11 +53,11 @@
  "chatter": [
   {
    "who": "fatima",
-   "text": "Got the Perth first-innings totals. Sharing at the 1pm run."
+   "text": "Perth first-innings numbers went up at the teach-back. 400 is par in a good season."
   },
   {
-   "who": "immy",
-   "text": "Lovely. I'll bring the tea and the pace bowling splits."
+   "who": "marlon",
+   "text": "Good, man. We'll talk bowling plans Tuesday."
   }
  ],
  "card": [],
@@ -66,6 +66,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-05T00:58:00Z",
+ "postedAt": "2026-12-05T01:58:00Z",
  "dripMinutes": 30
 }

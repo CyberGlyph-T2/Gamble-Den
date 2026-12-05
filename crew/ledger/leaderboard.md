@@ -14,8 +14,14 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 | 8 | Brett | NFL | $940.00 | $60.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 9 | Theo | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 10 | Remy | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 11 | NBA room bank (joint bets) | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 12 | NFL room bank (joint bets) | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 11 | Luis | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 12 | Jiwoo | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 13 | Kenny | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 14 | Callum | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 15 | Samira | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 16 | NBA room bank (joint bets) | NBA | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 17 | NFL room bank (joint bets) | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 18 | SOCCER room bank (joint bets) | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 
 ## Calibration (are their hit estimates honest?)
 
@@ -34,6 +40,7 @@ Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap'
 |---|---|---|---|---|---|---|---|
 | 1 | NBA | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 2 | NFL | 6 | 0-0 | 0% | - | +0% | +$0.00 |
+| 3 | SOCCER | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 
 ## Departments: full-year standings (every room, all season long)
 
@@ -50,6 +57,6 @@ Every room is on the table all year. Off-season rooms sit at 0 until their seaso
 | 7 | CRICKET | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 8 | RACING | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 9 | UFC | 0 | 0-0 | 0% | - | +0% | +$0.00 |
-| 10 | SOCCER | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 10 | SOCCER | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 
 Cap checks these tables. The directors of lagging rooms should be ready to explain what's going on.

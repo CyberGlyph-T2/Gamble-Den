@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 6,
+ "session": 7,
  "title": "Saturday morning: the new faces",
- "when": "Sat 5 Dec, noon quick run",
+ "when": "Sat 5 Dec, 1pm main run",
  "speakers": [
   {
    "id": "tash",
@@ -111,9 +111,15 @@
    "name": "Claude",
    "role": "Den maintenance (bot)",
    "color": "#d9895b"
+  },
+  {
+   "id": "jiwoo",
+   "name": "Ji-woo",
+   "role": "Deputy · data",
+   "color": "#132257"
   }
  ],
- "headline": "Lunch rush",
+ "headline": "Teach-back: shrinking small samples",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -138,16 +144,28 @@
  ],
  "chatter": [
   {
-   "who": "theo",
-   "text": "Espresso machine queue is longer than the NFL injury report."
+   "who": "jiwoo",
+   "text": "Today's teach-back. A player scores 3 in 3 games. Is he a 100% scorer?"
+  },
+  {
+   "who": "cody",
+   "text": "...no?"
+  },
+  {
+   "who": "jiwoo",
+   "text": "Right. Pull him toward the league average until there's more data. That's shrinkage."
+  },
+  {
+   "who": "danny",
+   "text": "So Klay going 8 from deep once doesn't mean he's back."
+  },
+  {
+   "who": "jiwoo",
+   "text": "Exactly. One hot night is a story, not a rate."
   },
   {
    "who": "matty",
-   "text": "First cup was worth it. Lowkey life-changing."
-  },
-  {
-   "who": "claude",
-   "text": "*beep* *refills the bean hopper*"
+   "text": "Lowkey that's the whole NHL prop map. Writing it down."
   }
  ],
  "card": [],
@@ -217,6 +235,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-05T00:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-05T01:58:00Z",
+ "dripMinutes": 10
 }

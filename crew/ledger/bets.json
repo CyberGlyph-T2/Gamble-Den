@@ -623,6 +623,247 @@
    "note": "Director's slate. JSN 100+ and a TD in 8 of 11 games together.",
    "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
    "blurb": "Rémy's betting on JSN, the best receiver in football right now. He's had 100 yards and a score in 8 of 11 games, with Dallas's ground game and Lamb's volume alongside."
+  },
+  {
+   "id": "SOC-20261205-team",
+   "room": "soccer",
+   "who": "soccer.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T02:05:00Z",
+   "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
+   "games": [
+    "Brentford v Manchester City (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)",
+    "Chelsea v Liverpool (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+   ],
+   "legs": [
+    {
+     "player": "Erling Haaland",
+     "milestone": "Anytime Goal",
+     "stat": "goal",
+     "threshold": 1,
+     "log_hits": "9 in 11",
+     "est_hit": 0.5,
+     "result": "pending"
+    },
+    {
+     "player": "João Pedro",
+     "milestone": "Anytime Goal",
+     "stat": "goal",
+     "threshold": 1,
+     "log_hits": "5 in 6",
+     "est_hit": 0.46,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.91,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Room bet: two in-form strikers, different games. Ji-woo's model and Kenny's market check agree on both.",
+   "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
+   "blurb": "The room's backing the two hottest finishers in the league. Haaland has 9 in 11, and João Pedro has 5 in 6 going into a Chelsea–Liverpool shootout."
+  },
+  {
+   "id": "SOC-20261205-luis",
+   "room": "soccer",
+   "who": "soccer.luis",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T02:05:00Z",
+   "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
+   "games": [
+    "Tottenham Hotspur v Arsenal (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+   ],
+   "legs": [
+    {
+     "player": "Tottenham v Arsenal",
+     "milestone": "Both Teams To Score",
+     "stat": "btts",
+     "threshold": 1,
+     "log_hits": "derby trend",
+     "est_hit": 0.58,
+     "result": "pending"
+    },
+    {
+     "player": "Tottenham v Arsenal",
+     "milestone": "Over 2.5 Goals",
+     "stat": "goals",
+     "threshold": 3,
+     "log_hits": "derby trend",
+     "est_hit": 0.52,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.14,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Luis builds the derby (Ji-woo and Samira recuse). North London derbies are chaotic. He wants goals at both ends.",
+   "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
+   "blurb": "Luis expects the north London derby to be as wild as ever. Both sides score and the match goes over 2.5 goals."
+  },
+  {
+   "id": "SOC-20261205-jiwoo",
+   "room": "soccer",
+   "who": "soccer.jiwoo",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T02:05:00Z",
+   "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
+   "games": [
+    "Chelsea v Liverpool (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+   ],
+   "legs": [
+    {
+     "player": "João Pedro",
+     "milestone": "Anytime Goal",
+     "stat": "goal",
+     "threshold": 1,
+     "log_hits": "5 in 6",
+     "est_hit": 0.46,
+     "result": "pending"
+    },
+    {
+     "player": "Chelsea v Liverpool",
+     "milestone": "Over 2.5 Goals",
+     "stat": "goals",
+     "threshold": 3,
+     "log_hits": "model",
+     "est_hit": 0.58,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.73,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Model slate: the highest-total game on her board, plus its best finisher. The legs move together.",
+   "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
+   "blurb": "Ji-woo's model rates Chelsea–Liverpool as the highest-scoring game of the weekend, and João Pedro is the man most likely to cash in."
+  },
+  {
+   "id": "SOC-20261205-kenny",
+   "room": "soccer",
+   "who": "soccer.kenny",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T02:05:00Z",
+   "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
+   "games": [
+    "Brentford v Manchester City (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+   ],
+   "legs": [
+    {
+     "player": "Erling Haaland",
+     "milestone": "Anytime Goal",
+     "stat": "goal",
+     "threshold": 1,
+     "log_hits": "9 in 11",
+     "est_hit": 0.5,
+     "result": "pending"
+    },
+    {
+     "player": "Brentford v Manchester City",
+     "milestone": "Manchester City Win",
+     "stat": "result",
+     "threshold": 1,
+     "log_hits": "market",
+     "est_hit": 0.55,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.5,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Kenny's market read: City win and Haaland scores are tied together. He'd rather pay a fair price for the obvious than chase a long shot.",
+   "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
+   "blurb": "Kenny keeps it simple. City win at Brentford and Haaland scores, which happens more often than not."
+  },
+  {
+   "id": "SOC-20261205-callum",
+   "room": "soccer",
+   "who": "soccer.callum",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T02:05:00Z",
+   "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
+   "games": [
+    "AFC Bournemouth v Hull City (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+   ],
+   "legs": [
+    {
+     "player": "Evanilson",
+     "milestone": "Anytime Goal",
+     "stat": "goal",
+     "threshold": 1,
+     "log_hits": "6 in 11",
+     "est_hit": 0.38,
+     "result": "pending"
+    },
+    {
+     "player": "AFC Bournemouth v Hull City",
+     "milestone": "AFC Bournemouth Win",
+     "stat": "result",
+     "threshold": 1,
+     "log_hits": "market",
+     "est_hit": 0.55,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.33,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Callum's set-piece angle: Bournemouth win a lot of corners at home, and Evanilson attacks the near post.",
+   "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
+   "blurb": "Callum's backing Bournemouth at home to a promoted Hull side, with Evanilson to get on the end of a set piece."
+  },
+  {
+   "id": "SOC-20261205-samira",
+   "room": "soccer",
+   "who": "soccer.samira",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-05T02:05:00Z",
+   "lock": "kickoff; legs void if the player doesn't start (lineups ~1hr before)",
+   "games": [
+    "Newcastle United v Sunderland (Sat 5 Dec UK, early Sun Sydney; kickoff TBC)"
+   ],
+   "legs": [
+    {
+     "player": "Newcastle v Sunderland",
+     "milestone": "Over 4.5 Total Cards",
+     "stat": "cards",
+     "threshold": 5,
+     "log_hits": "derby/ref",
+     "est_hit": 0.55,
+     "result": "pending"
+    },
+    {
+     "player": "Newcastle v Sunderland",
+     "milestone": "Newcastle Win",
+     "stat": "result",
+     "threshold": 1,
+     "log_hits": "market",
+     "est_hit": 0.55,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.81,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Samira sits out her own derby, so she takes the Tyne-Wear one. Derby referees book early, and Newcastle are stronger at home.",
+   "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
+   "blurb": "Samira's skipped her Arsenal derby for the other one. She expects a card-heavy Tyne-Wear derby and a Newcastle home win."
   }
  ],
  "bankroll_rules": {

@@ -1,8 +1,8 @@
 {
  "room": "soccer",
- "session": 4,
+ "session": 5,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sat 5 Dec, noon quick run",
+ "when": "Sat 5 Dec, 1pm main run",
  "speakers": [
   {
    "id": "luis",
@@ -35,7 +35,7 @@
    "color": "#ef0107"
   }
  ],
- "headline": "Slates due at 1pm",
+ "headline": "Six EPL slates locked",
  "watch": [
   {
    "game": "Chelsea v Liverpool · Sat night",
@@ -52,20 +52,85 @@
  ],
  "chatter": [
   {
+   "who": "jiwoo",
+   "text": "Model's done. Chelsea–Liverpool is the top total of the weekend. João Pedro plus overs for me."
+  },
+  {
+   "who": "kenny",
+   "text": "City win and Haaland to score. Don't be clever when the obvious is cheap."
+  },
+  {
    "who": "luis",
-   "text": "One hour to slates. Callum, your napkin goes in a spreadsheet first."
+   "text": "Derby's mine. Both teams score, over 2.5. Tactics go out of the window in that one."
+  },
+  {
+   "who": "samira",
+   "text": "I'm sitting out my own derby, so I'm taking the Tyne-Wear one. Over 4.5 cards and Newcastle."
   },
   {
    "who": "callum",
-   "text": "The napkin is a spreadsheet. Just smaller."
+   "text": "Bournemouth at home, Evanilson to score from a set piece. The napkin agrees."
+  },
+  {
+   "who": "luis",
+   "text": "Cilla has all six. Player legs void if they don't start. Check the lineups an hour before."
   }
  ],
- "card": [],
- "directorNote": "Luis: first personal slates for Sunday's games go in at the 1pm run. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "card": [
+  {
+   "pick": "Team · EPL",
+   "line": "Erling Haaland: Anytime Goal · João Pedro: Anytime Goal · @3.91 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Luis",
+   "why": "The room's backing the two hottest finishers in the league. Haaland has 9 in 11, and João Pedro has 5 in 6 going into a Chelsea–Liverpool shootout."
+  },
+  {
+   "pick": "luis · EPL",
+   "line": "Tottenham v Arsenal: Over 2.5 Goals + Both Teams To Score · @2.14 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Luis",
+   "why": "Luis expects the north London derby to be as wild as ever. Both sides score and the match goes over 2.5 goals."
+  },
+  {
+   "pick": "jiwoo · EPL",
+   "line": "João Pedro: Anytime Goal · Chelsea v Liverpool: Over 2.5 Goals · @2.73 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Ji-woo",
+   "why": "Ji-woo's model rates Chelsea–Liverpool as the highest-scoring game of the weekend, and João Pedro is the man most likely to cash in."
+  },
+  {
+   "pick": "kenny · EPL",
+   "line": "Erling Haaland: Anytime Goal · Brentford v Manchester City: Manchester City Win · @2.50 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Kenny",
+   "why": "Kenny keeps it simple. City win at Brentford and Haaland scores, which happens more often than not."
+  },
+  {
+   "pick": "callum · EPL",
+   "line": "Evanilson: Anytime Goal · AFC Bournemouth v Hull City: AFC Bournemouth Win · @3.33 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Callum",
+   "why": "Callum's backing Bournemouth at home to a promoted Hull side, with Evanilson to get on the end of a set piece."
+  },
+  {
+   "pick": "samira · EPL",
+   "line": "Newcastle v Sunderland: Over 4.5 Total Cards + Newcastle Win · @2.81 est.",
+   "stake": "$100 (paper)",
+   "status": "pending",
+   "by": "Samira",
+   "why": "Samira's skipped her Arsenal derby for the other one. She expects a card-heavy Tyne-Wear derby and a Newcastle home win."
+  }
+ ],
+ "directorNote": "Six slates logged with Cilla. Player legs are void if the player doesn't start. Check lineups an hour out. Gambling Help Online 1800 858 858. Research, not guarantees.",
  "bossNote": "Tash: two recusals on one derby. That's the system working.",
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
- "next": "1pm run today: personal slates for the Sat/Sun EPL games (logged with Cilla). The derby is built by Luis, Kenny and Callum.",
- "postedAt": "2026-12-05T00:58:00Z",
- "dripMinutes": 30
+ "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
+ "postedAt": "2026-12-05T01:58:00Z",
+ "dripMinutes": 10
 }

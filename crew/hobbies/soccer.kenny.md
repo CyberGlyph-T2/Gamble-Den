@@ -8,9 +8,10 @@
 - Cantonese opera
 
 ## Currently researching
-- (pick something from the list above, or something new that caught my eye)
+- Hong Kong mahjong scoring (faan)
 
-## Rabbit-hole log (newest last)
+## Rabbit-hole log
+- **5 Dec, lunch** · Hong Kong mahjong scoring · [Wikipedia: Hong Kong mahjong scoring rules](https://en.wikipedia.org/wiki/Hong_Kong_mahjong_scoring_rules) · Most tables need at least 3 faan to win. On the full 'spicy' table every extra faan doubles the payout (2^faan), and the 'half spicy' table only doubles every two faan from 4 up. *"My uncle played half spicy and never told me. Forty years I thought he was being cheap."* Same lesson as closing-line value: know the payout table before you play the hand. (newest last)
 `date · what I looked up (link) · what I found · who I told / could it help at work?`
 
 ## New interests I've picked up here
