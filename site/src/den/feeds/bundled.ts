@@ -2550,7 +2550,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nrl",
   "session": 8,
   "title": "Session 2 · Dawn shift (quick run)",
-  "when": "7:56pm",
+  "when": "7:58pm",
   "speakers": [
    {
     "id": "paddy",
@@ -2776,6 +2776,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "mo",
     "text": "I might. Once. To see what happens."
+   },
+   {
+    "who": "paddy",
+    "text": "Mo. Word from upstairs. Cap says the futsal club's permanent, mate. Yours for keeps. And he gave you a thumbs up. Says you're chill."
+   },
+   {
+    "who": "mo",
+    "text": "...permanent?"
+   },
+   {
+    "who": "paddy",
+    "text": "Every Thursday. Long as you want it."
+   },
+   {
+    "who": "mo",
+    "text": "*writes something on a sticky note and puts it inside his booth* ...thanks, Paddy."
    }
   ],
   "card": [],
@@ -2785,7 +2801,7 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
   "postedAt": "2026-12-06T08:17:00Z",
-  "dripMinutes": 10
+  "dripMinutes": 15
  },
  "pf": {
   "room": "pf",
