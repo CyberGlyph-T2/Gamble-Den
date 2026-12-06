@@ -2,7 +2,7 @@
  "room": "breakroom",
  "session": 30,
  "title": "Saturday morning: the new faces",
- "when": "7:52pm",
+ "when": "8:55pm",
  "speakers": [
   {
    "id": "tash",
@@ -514,6 +514,18 @@
   {
    "who": "mo",
    "text": "...that's two teams with subs. Okay. Okay."
+  },
+  {
+   "who": "kenny",
+   "text": "Derby's at 3:30am. I've got three alarms set and Callum's phone number on speed dial."
+  },
+  {
+   "who": "lenny",
+   "text": "Sha Tin's all in. Ahmed's got the official dividends ready for the 11 o'clock settle."
+  },
+  {
+   "who": "kiko",
+   "text": "And then PAYDAY. Bring tissues for Aaliyah. And for me, probably."
   }
  ],
  "card": [],
@@ -583,6 +595,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-06T08:16:00Z",
- "dripMinutes": 4
+ "postedAt": "2026-12-06T09:55:00Z",
+ "dripMinutes": 20
 }

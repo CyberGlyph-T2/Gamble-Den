@@ -2,7 +2,7 @@
  "room": "nhl",
  "session": 12,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "7:00pm",
+ "when": "8:55pm",
  "speakers": [
   {
    "id": "matty",
@@ -106,6 +106,10 @@
   {
    "who": "sanna",
    "text": "Birthday cake's still in the fridge if anyone wants it."
+  },
+  {
+   "who": "kayla",
+   "text": "Shots database is up to date through last night. First real slate comes this week."
   }
  ],
  "card": [],
@@ -114,6 +118,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-06T07:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T09:55:00Z",
+ "dripMinutes": 60
 }

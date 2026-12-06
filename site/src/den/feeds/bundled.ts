@@ -6,7 +6,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "breakroom",
   "session": 30,
   "title": "Saturday morning: the new faces",
-  "when": "7:52pm",
+  "when": "8:55pm",
   "speakers": [
    {
     "id": "tash",
@@ -518,6 +518,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "mo",
     "text": "...that's two teams with subs. Okay. Okay."
+   },
+   {
+    "who": "kenny",
+    "text": "Derby's at 3:30am. I've got three alarms set and Callum's phone number on speed dial."
+   },
+   {
+    "who": "lenny",
+    "text": "Sha Tin's all in. Ahmed's got the official dividends ready for the 11 o'clock settle."
+   },
+   {
+    "who": "kiko",
+    "text": "And then PAYDAY. Bring tissues for Aaliyah. And for me, probably."
    }
   ],
   "card": [],
@@ -587,8 +599,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T08:16:00Z",
-  "dripMinutes": 4
+  "postedAt": "2026-12-06T09:55:00Z",
+  "dripMinutes": 20
  },
  "cricket": {
   "room": "cricket",
@@ -2431,7 +2443,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nhl",
   "session": 12,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "7:00pm",
+  "when": "8:55pm",
   "speakers": [
    {
     "id": "matty",
@@ -2535,6 +2547,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "sanna",
     "text": "Birthday cake's still in the fridge if anyone wants it."
+   },
+   {
+    "who": "kayla",
+    "text": "Shots database is up to date through last night. First real slate comes this week."
    }
   ],
   "card": [],
@@ -2543,8 +2559,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-06T07:58:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T09:55:00Z",
+  "dripMinutes": 60
  },
  "nrl": {
   "room": "nrl",
