@@ -14,8 +14,6 @@ Staff → director → Tash. Tash approves day-to-day things after asking: does 
   - director backed: Rémy: 'Mon Dieu. Fine. Backed, but I will not look at it.'
   - questioned: Tash: 'Money: none. Morale: yours, sure. Mine? You know I'm a Saints woman, Brett. Why should I put up with a Falcons flag in my building?'
   - approved: Brett: 'Because Rémy's got a Saints mug, Priya has a Ravens cap, and if I'm the only one without my team out, I'm the outsider again.' Tash: 'Lord. That's a fair answer, and morale counts. Approved. Desk-sized, and it comes down during the Saints game.'
-- **REQ-014 · Kiko (lobby)**: Pink 'Den Social Club' sign for the bar. *"Cap blessed the social club"*
-  - approved: Grace + Cap's blessing, $40 from Kiko's budget
 
 ## Built
 - **REQ-001 · Earl (nfl)**: A proper ergonomic office chair. *"Fifty-eight years and a dodgy lower back from thirty years of Sunday film sessions. I'm not asking for a recliner. Yet."*
@@ -66,3 +64,6 @@ Staff → director → Tash. Tash approves day-to-day things after asking: does 
   - director backed: Wazza's own request. Ahmed backs it.
   - approved: Tash: My room, and I'd be lying if I said I wasn't biased. So I tested it hard. Money yes: overseas meetings are a real edge when Australian racing finishes early on a Sunday, like today. Cilla priced it at $1,200 with the GST credit claimable. Approved.
   - built: Drawn into the den on 6 Dec (site thread)
+- **REQ-014 · Kiko (lobby)**: Pink 'Den Social Club' sign for the bar. *"Cap blessed the social club"*
+  - approved: Grace + Cap's blessing, $40 from Kiko's budget
+  - built: Pink neon above the pinball, by the karaoke machine

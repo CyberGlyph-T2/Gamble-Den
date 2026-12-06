@@ -439,7 +439,7 @@
    "room": "lobby",
    "what": "Pink 'Den Social Club' sign for the bar",
    "why": "Cap blessed the social club",
-   "status": "approved",
+   "status": "built",
    "trail": [
     {
      "status": "raised",
@@ -450,6 +450,11 @@
     {
      "status": "approved",
      "note": "Grace + Cap's blessing, $40 from Kiko's budget",
+     "date": "2026-12-06"
+    },
+    {
+     "status": "built",
+     "note": "Pink neon above the pinball, by the karaoke machine",
      "date": "2026-12-06"
     }
    ]
