@@ -31,12 +31,20 @@ for w,pl in sorted(PL.items()):
         pr["swept"][w]=round(pr["swept"].get(w,0)+ex,2); lines.append((w,ex-comp,0,comp))
     else:
         pay=round(ex*S["pay"],2); keep=round(ex*S["keep"],2); comp=round(ex-pay-keep,2)
-        if w in breach: comp+=pay; pay=0
+        if w in breach or w in set(pr.get('suspended',[])): comp+=pay; pay=0
         pr["pay_packets"][w]=round(pr["pay_packets"].get(w,0)+pay,2)
         pr["swept"][w]=round(pr["swept"].get(w,0)+pay+comp,2)
         pr["hwm"][w]=round(pr["hwm"].get(w,1000)+keep,2); lines.append((w,pay,keep,comp))
     comp_total+=comp
+fl=pr.get("floor_weekly",0); sus=set(pr.get("suspended",[]))
+nfloor=0
+for k in staff:
+    if k in sus: continue
+    pr["pay_packets"][k]=round(pr["pay_packets"].get(k,0)+fl,2); nfloor+=1
+print(f"family floor: ${fl} x {nfloor} staff (head office)")
 lines=[l for l in lines if l[1] or l[3]]
+for w in sus:
+    if w in pr["pay_packets"]: pass
 for w,p,k,c in lines: print(f"{w}: pay ${p:.2f} · stays ${k:.2f} · company ${c:.2f}")
 print(f"company total ${comp_total:.2f}")
 if not dry:

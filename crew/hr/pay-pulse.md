@@ -15,3 +15,7 @@ Grace checks in at every main run for the first two weeks, then weekly. She logs
 | MLB: Jake | 😐 Wary | The ex-line maker: "The house always takes its cut." Tash's reply is below. |
 
 **Flags for Tash:** (1) Off-season rooms feel left out. Tash agreed that process bonuses explicitly count off-season prep. (2) Watch for anyone sizing up stakes to chase a pay packet. Cilla's exposure flag is on.
+
+## 2026-12-06 evening: family floor + performance clause
+- The off-season rooms are relieved: the $50 a week guaranteed answers the "left out" worry.
+- The performance clause landed seriously but not badly. Brett: "actually a good deal." Grace is watching the newer and quieter staff (Mo, Cody, Jarrah) in case it reads as a threat. Follow up at the next main run.

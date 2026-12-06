@@ -117,6 +117,12 @@
    "name": "Aaliyah · NBA",
    "role": "",
    "color": "#f2c14e"
+  },
+  {
+   "id": "yuki",
+   "name": "Yuki",
+   "role": "Challengers",
+   "color": "#ff9ecb"
   }
  ],
  "headline": "Public holidays off!",
@@ -362,6 +368,30 @@
   {
    "who": "grace",
    "text": "I'll be coming round every room this week. Not to sell it. To hear how you actually feel about it."
+  },
+  {
+   "who": "tash",
+   "text": "Two more things from Cap. First: everyone gets fifty dollars into their pay packet every Sunday, guaranteed. Win, lose or off-season. He wants your families looked after and you feeling appreciated."
+  },
+  {
+   "who": "yuki",
+   "text": "*from the doorway* Even tennis?"
+  },
+  {
+   "who": "tash",
+   "text": "Even tennis. Second, and I want this heard just as clearly: these benefits are earned. If someone stops performing, Cap will take back all of them. The floor, the win share, the bonus, the perks."
+  },
+  {
+   "who": "grace",
+   "text": "Performing means effort and process. One bad week is not underperforming. It's a review, a warning and a plan before anything happens, and you'll always know where you stand."
+  },
+  {
+   "who": "cilla",
+   "text": "And I'll keep the paperwork so it's fair. Pay packets go out at eleven tonight."
+  },
+  {
+   "who": "brett",
+   "text": "Okay. That's... actually a good deal."
   }
  ],
  "card": [],
@@ -386,6 +416,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T06:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T06:59:00Z",
+ "dripMinutes": 10
 }

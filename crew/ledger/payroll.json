@@ -1,9 +1,28 @@
 {
- "about": "Pay & Profit model, approved by Cap on 6 Dec 2026 (memos/2026-12-06-pay-and-profit-proposal.md). Pretend money. Wages are paid by head office, outside the treasury. Every Sunday at the 11pm run, Cilla sweeps each bankroll's realised profit above its high-water mark: 40% to the agent's pay packet (kept forever), 20% stays in the bankroll, 40% to the company treasury. Room bank: 50% company, 50% split across the room's staff pay packets. No win share in a week with a playbook breach (list the agent in the sweep's 'breach'). The side book and top-ups are never swept.",
- "split": {"pay": 0.4, "keep": 0.2, "company": 0.4, "room_company": 0.5},
- "wage_bands": {"analyst": 85000, "senior": 100000, "deputy": 115000, "director": 135000, "floor_head": 155000, "kiko": 95000, "grace": 120000, "cilla": 130000, "tash": 180000, "super": 0.12},
+ "about": "Pay & Profit model, approved by Cap on 6 Dec 2026 (memos/2026-12-06-pay-and-profit-proposal.md). Pretend money. Wages are paid by head office, outside the treasury. Every Sunday at the 11pm run, Cilla sweeps each bankroll's realised profit above its high-water mark: 40% to the agent's pay packet (kept forever), 20% stays in the bankroll, 40% to the company treasury. Room bank: 50% company, 50% split across the room's staff pay packets. No win share in a week with a playbook breach (list the agent in the sweep's 'breach'). The side book and top-ups are never swept. FAMILY FLOOR (Cap, 6 Dec: 'pay them a minimum amount to keep their families afloat'): every staff member gets a guaranteed $50 a week into their pay packet at each Sunday sweep, win or lose, paid by head office. PERFORMANCE CLAUSE (Cap): if someone doesn't perform, Cap can take back ALL these benefits (floor, win share, process bonus, perks). This goes through the accountability process: monthly review, warning, 4-week plan, then Tash recommends suspension and Cap decides. Suspended people go in 'suspended'.",
+ "split": {
+  "pay": 0.4,
+  "keep": 0.2,
+  "company": 0.4,
+  "room_company": 0.5
+ },
+ "wage_bands": {
+  "analyst": 85000,
+  "senior": 100000,
+  "deputy": 115000,
+  "director": 135000,
+  "floor_head": 155000,
+  "kiko": 95000,
+  "grace": 120000,
+  "cilla": 130000,
+  "tash": 180000,
+  "super": 0.12
+ },
  "hwm": {},
  "swept": {},
  "pay_packets": {},
- "sweeps": []
+ "sweeps": [],
+ "floor_weekly": 50,
+ "floor_paid_by": "head office (like wages), so the treasury isn't drained",
+ "suspended": []
 }
