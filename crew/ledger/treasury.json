@@ -625,6 +625,14 @@
    "amount": -460.0,
    "gst": 0,
    "why": "Cap's top-up from head office to cover squaring bankrolls to $5k (keeps treasury at $493,700)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "party",
+   "to": "xmas-party-2026",
+   "amount": -6000.0,
+   "gst": 0,
+   "why": "Cap toned the parties down: Christmas budget cut $10k to $4k, $6k returned"
   }
  ],
  "recurring": [

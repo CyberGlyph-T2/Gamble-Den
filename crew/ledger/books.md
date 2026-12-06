@@ -2,12 +2,12 @@
 
 *The Den Pty Ltd (pretend) · FY 1 July to 30 June · GST registered · company tax 25% (base rate entity). Pretend money. Real rules, for flavour only.*
 
-**Treasury:** $493,700.00 of $750,000
+**Treasury:** $499,700.00 of $750,000
 
 | Category | Spent |
 |---|---|
 | Capital_In | $-460.00 |
-| Party | $10,000.00 |
+| Party | $4,000.00 |
 | Spend | $6,300.00 |
 | Topup | $240,460.00 |
 
@@ -109,3 +109,4 @@
 | 2026-12-06 | topup | nba.zara | $150.00 | $0.00 | Cap: square every bankroll up to $5,000 at the switch; losses stay on the record |
 | 2026-12-06 | topup | nba.team | $100.00 | $0.00 | Cap: square every bankroll up to $5,000 at the switch; losses stay on the record |
 | 2026-12-06 | capital_in | treasury | $-460.00 | $0.00 | Cap's top-up from head office to cover squaring bankrolls to $5k (keeps treasury at $493,700) |
+| 2026-12-06 | party | xmas-party-2026 | $-6,000.00 | $0.00 | Cap toned the parties down: Christmas budget cut $10k to $4k, $6k returned |

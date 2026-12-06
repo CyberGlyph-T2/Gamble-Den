@@ -251,7 +251,7 @@ See `mentoring/README.md`. Cody (MLB) gets his mentor **Gus Pappas** 3 times a w
 The site switches its decorations by date (Christmas in December). Crews notice and react: Secret Santa, Christmas lunch, Kiko's festive drinks, New Year's Eve on the harbour, and Australia Day. Keep it light and in character.
 
 ## Birthdays
-Everyone has a birthday in `den.json` (`birthdays`). Every new hire gets one too. Each main run, check the Sydney date. On someone's birthday, throw a break-room party that every agent in the building comes to (Kiko organises it, Tash makes a speech, everyone sings). Rooms go in two waves so no desk is ever empty. Kiko teases upcoming birthdays in her notebook a week out. Next up: Kiko on Dec 19 (she's planning her own party).
+Everyone has a birthday in `den.json` (`birthdays`). Every new hire gets one too. Each main run, check the Sydney date. On someone's birthday, do a **reasonable** celebration (Cap, 6 Dec: "tone down the parties"): a cake, a card everyone signs and a quick sing-along in the break room, in two waves so no desk is empty. About $40 a birthday, no all-afternoon party. Kiko organises it and Tash says a few words. Kiko teases upcoming birthdays in her notebook a week out. Next up: Kiko on Dec 19 (she's planning her own party).
 
 ## Retirement
 Retirement age is 67 (Australia). Agents age one year on each birthday (update `age` in `den.json`). When someone turns 67, they get a farewell party that the whole building attends, then they retire. About a month before, Tash shortlists replacements and Cap makes the hire. Retirees can drop by the break room as guests. Closest to retirement: Earl (58), then Rémy (54).
@@ -440,6 +440,12 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 ## Fair-go performance policy (Cap, 6 Dec 7pm: "don't make it so aggressive... give it 6 months")
 - Full policy: memos/2026-12-06-fair-go-performance-policy.md. This OVERRIDES any faster firing timeline elsewhere in this playbook.
 - 26 weeks' protection in a seat (everyone on staff from 6 Dec, so the earliest results panel is June 2027). A results case needs ALL of: 150+ bets in 12 months, ROI worse than -15%, PROVEN trust under 35, and negative edge/calibration. Watch → Plan (8 weeks, coach, $2k base) → second Plan (transfer, research desk or role change) → Panel, with at least 6 months from Watch to Panel. Directors: 6 months in the seat plus three bad room quarters. At most one results-based firing per room per quarter. Hard-limit breaches are still an instant warning.
+
+## Party & culture budget (Cap, 6 Dec 7pm: "tone down the parties a little bit from the get-go. Make it reasonable.")
+- Cilla holds an annual **party & culture cap of $10,000** (the Friday BBQ is budgeted separately). Rough split: Christmas party $4,000, birthdays $40 each, public-holiday parties $150 max and optional, everything else (trivia prizes, the Cup sweep spread, morning tea) out of what's left.
+- Christmas 2026 was cut from $10k to $4k (catering, a few drinks, decorations, Secret Santa; no hired venue). The $6k went back to the treasury.
+- Charity days (World's Greatest Shave, Biggest Morning Tea) are bring-a-plate and the staff donate their own pretend money. The company matches up to $200.
+- Parties stay fun but short: work keeps going in waves, and nobody misses a slate for a party.
 
 ## Director succession: promote from inside first (Cap, 6 Dec)
 - If a director is fired for their room's performance (panel recommends, Cap decides), **scan the room first**. Tash, the room's floor head and Grace review every analyst in that room: trust and proven score, sign-off quality as deputy, people skills, discipline record, and their own style file. The deputy is looked at first but isn't automatic.

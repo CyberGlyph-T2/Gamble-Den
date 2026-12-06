@@ -2,7 +2,7 @@
  "room": "pf",
  "session": 1,
  "title": "🗂️ People & Finance · moving-in day",
- "when": "6:45pm",
+ "when": "7:05pm",
  "speakers": [
   {
    "id": "cilla",
@@ -55,6 +55,18 @@
   {
    "who": "grace",
    "text": "We're keeping that."
+  },
+  {
+   "who": "cilla",
+   "text": "Cap's toned the parties down. Christmas goes from ten grand to four, and six thousand goes straight back in the treasury."
+  },
+  {
+   "who": "grace",
+   "text": "Birthdays become cake, a card and a song. Still warm, just shorter."
+  },
+  {
+   "who": "cilla",
+   "text": "Annual party cap of ten thousand. I'll keep a running tally on the wall."
   }
  ],
  "card": [],
@@ -63,6 +75,6 @@
  "comp": [],
  "record": "",
  "next": "First v3 payday at the Sunday 11pm run.",
- "postedAt": "2026-12-06T07:45:00Z",
- "dripMinutes": 6
+ "postedAt": "2026-12-06T08:00:00Z",
+ "dripMinutes": 20
 }

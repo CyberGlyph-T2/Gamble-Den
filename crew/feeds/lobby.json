@@ -2,7 +2,7 @@
  "room": "lobby",
  "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "7:02pm",
+ "when": "7:05pm",
  "speakers": [
   {
    "id": "kiko",
@@ -648,6 +648,14 @@
   {
    "who": "kiko",
    "text": "And when someone does leave, they get a farewell drink at my bar. That's in the policy too, I checked."
+  },
+  {
+   "who": "kiko",
+   "text": "Four thousand for Christmas?! ...okay. Okay. I can do magic with four thousand. Fairy lights are cheap."
+  },
+  {
+   "who": "tash",
+   "text": "That's the spirit, baby. Reasonable, not miserable."
   }
  ],
  "card": [],
@@ -672,6 +680,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T07:56:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-06T08:00:00Z",
+ "dripMinutes": 30
 }

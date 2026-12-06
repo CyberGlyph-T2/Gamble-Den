@@ -40,3 +40,6 @@
 - **NFL fantasy 2027:** the draft goes in the week before NFL Week 1 (early Sep 2027, TBC). Invites go out on 1 Aug, managers included.
 - **NRL tipping 2027:** sign-ups close on the Thursday before Round 1 (early Mar 2027, TBC). Tips lock at 4pm Thursday each round (existing rule).
 - **Melbourne Cup sweep:** horses drawn the day after the final field is declared.
+
+
+**Budget note (Cap, 6 Dec 7pm):** parties are toned down. There's a $10k/yr party & culture cap (BBQ separate), Christmas is $4k, birthdays are a cake + card (~$40), holiday parties are $150 max. See the PLAYBOOK "Party & culture budget".

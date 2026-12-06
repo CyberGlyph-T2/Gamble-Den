@@ -611,7 +611,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "7:02pm",
+  "when": "7:05pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1257,6 +1257,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "And when someone does leave, they get a farewell drink at my bar. That's in the policy too, I checked."
+   },
+   {
+    "who": "kiko",
+    "text": "Four thousand for Christmas?! ...okay. Okay. I can do magic with four thousand. Fairy lights are cheap."
+   },
+   {
+    "who": "tash",
+    "text": "That's the spirit, baby. Reasonable, not miserable."
    }
   ],
   "card": [],
@@ -1281,8 +1289,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T07:56:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-06T08:00:00Z",
+  "dripMinutes": 30
  },
  "mlb": {
   "room": "mlb",
@@ -2269,7 +2277,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "pf",
   "session": 1,
   "title": "🗂️ People & Finance · moving-in day",
-  "when": "6:45pm",
+  "when": "7:05pm",
   "speakers": [
    {
     "id": "cilla",
@@ -2322,6 +2330,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "grace",
     "text": "We're keeping that."
+   },
+   {
+    "who": "cilla",
+    "text": "Cap's toned the parties down. Christmas goes from ten grand to four, and six thousand goes straight back in the treasury."
+   },
+   {
+    "who": "grace",
+    "text": "Birthdays become cake, a card and a song. Still warm, just shorter."
+   },
+   {
+    "who": "cilla",
+    "text": "Annual party cap of ten thousand. I'll keep a running tally on the wall."
    }
   ],
   "card": [],
@@ -2330,8 +2350,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "First v3 payday at the Sunday 11pm run.",
-  "postedAt": "2026-12-06T07:45:00Z",
-  "dripMinutes": 6
+  "postedAt": "2026-12-06T08:00:00Z",
+  "dripMinutes": 20
  },
  "racing": {
   "room": "racing",
