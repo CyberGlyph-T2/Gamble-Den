@@ -2,7 +2,7 @@
  "room": "lobby",
  "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "6:25pm",
+ "when": "6:46pm",
  "speakers": [
   {
    "id": "kiko",
@@ -616,6 +616,10 @@
   {
    "who": "kiko",
    "text": "So the directors are basically the bouncers of the bet slip now? Love that for them."
+  },
+  {
+   "who": "kiko",
+   "text": "MY KARAOKE MACHINE. It's pink. It has a mic. Sanna's birthday is about to get loud."
   }
  ],
  "card": [],
@@ -640,6 +644,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T07:21:00Z",
- "dripMinutes": 12
+ "postedAt": "2026-12-06T07:39:00Z",
+ "dripMinutes": 60
 }

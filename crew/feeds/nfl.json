@@ -2,7 +2,7 @@
  "room": "nfl",
  "session": 16,
  "title": "Session 5 · Week 14 slates",
- "when": "Sun 6 Dec, 3pm",
+ "when": "6:46pm",
  "speakers": [
   {
    "id": "remy",
@@ -144,6 +144,14 @@
   {
    "who": "priya",
    "text": "Friday, 7:30. Bacon, then TNF."
+  },
+  {
+   "who": "earl",
+   "text": "Somebody put a proper chair at my desk. High back, mesh, the lot. Thirty years of film rooms and my back finally forgives me."
+  },
+  {
+   "who": "brett",
+   "text": "Only his chair's the fancy one. I'm filing a request."
   }
  ],
  "card": [
@@ -227,6 +235,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-06T07:17:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T07:39:00Z",
+ "dripMinutes": 30
 }

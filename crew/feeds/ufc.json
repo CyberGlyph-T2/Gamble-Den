@@ -2,7 +2,7 @@
  "room": "ufc",
  "session": 11,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 5 Dec, 9pm quick run",
+ "when": "6:46pm",
  "speakers": [
   {
    "id": "ray",
@@ -200,6 +200,14 @@
   {
    "who": "tank",
    "text": "Whichever day has the most sausages."
+  },
+  {
+   "who": "tav",
+   "text": "HEAVY BAG IS IN. Tank, stand back, this isn't for you any more."
+  },
+  {
+   "who": "tank",
+   "text": "Thank God."
   }
  ],
  "card": [],
@@ -208,6 +216,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-06T07:17:00Z",
+ "postedAt": "2026-12-06T07:39:00Z",
  "dripMinutes": 30
 }

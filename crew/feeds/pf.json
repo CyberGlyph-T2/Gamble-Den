@@ -1,0 +1,68 @@
+{
+ "room": "pf",
+ "session": 1,
+ "title": "🗂️ People & Finance · moving-in day",
+ "when": "6:45pm",
+ "speakers": [
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "role": "Accountant",
+   "color": "#7ad1ff"
+  },
+  {
+   "id": "grace",
+   "name": "Grace",
+   "role": "HR",
+   "color": "#c8a2ff"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Head Boss",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "kiko",
+   "name": "Kiko",
+   "role": "Host · bar",
+   "color": "#ff7ab6"
+  }
+ ],
+ "headline": "New office, new pay system, first payday tonight",
+ "watch": [],
+ "chatter": [
+  {
+   "who": "cilla",
+   "text": "My own desk. A real one. With a filing cabinet that locks. I may cry harder than Aaliyah."
+  },
+  {
+   "who": "grace",
+   "text": "I put an orchid on mine and a box of tissues. One's for me, one's for whoever walks in."
+  },
+  {
+   "who": "tash",
+   "text": "Four thousand eight hundred dollars of office. Make it earn, ladies. Payday's at eleven."
+  },
+  {
+   "who": "cilla",
+   "text": "Wages are ready, the sweep's tested, and Aaliyah's bonus is booked. Treasury's sitting at $493,700 on the dot."
+  },
+  {
+   "who": "kiko",
+   "text": "I brought a pink sticky note for the photo board. It says 'Money Mums'. You're welcome."
+  },
+  {
+   "who": "grace",
+   "text": "We're keeping that."
+  }
+ ],
+ "card": [],
+ "directorNote": "",
+ "bossNote": "",
+ "comp": [],
+ "record": "",
+ "next": "First v3 payday at the Sunday 11pm run.",
+ "postedAt": "2026-12-06T07:45:00Z",
+ "dripMinutes": 6
+}
