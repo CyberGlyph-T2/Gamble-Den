@@ -2305,7 +2305,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "pf",
   "session": 1,
   "title": "🗂️ People & Finance · moving-in day",
-  "when": "7:05pm",
+  "when": "7:10pm",
   "speakers": [
    {
     "id": "cilla",
@@ -2370,6 +2370,42 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "cilla",
     "text": "Annual party cap of ten thousand. I'll keep a running tally on the wall."
+   },
+   {
+    "who": "grace",
+    "text": "Right. Kiko, you're the party runner. Cap wants your real list, not a polite one. What do you actually need?"
+   },
+   {
+    "who": "kiko",
+    "text": "I wrote it down. Pink pen, itemised, down to the candles. Fourteen thousand eight hundred and ten."
+   },
+   {
+    "who": "cilla",
+    "text": "Kiko, love, the forecast has us shrinking in every scenario. I can do ten."
+   },
+   {
+    "who": "kiko",
+    "text": "Parties aren't fluff, Cilla. A losing weekend and a cake on Monday is how people stay. I've watched it."
+   },
+   {
+    "who": "grace",
+    "text": "She's not wrong. Both of the biggest friendship jumps on the board came out of parties. And the morale fund is basically an HR tool."
+   },
+   {
+    "who": "tash",
+    "text": "Twelve three-ninety. You keep the morale fund and the photo wall, you lose the balloons. And every quarter the floor's in profit, you get five hundred more."
+   },
+   {
+    "who": "kiko",
+    "text": "So if they win, I get more cake money. ...That's actually genius. Deal."
+   },
+   {
+    "who": "cilla",
+    "text": "Signed. Kiko's plan goes on the wall chart."
+   },
+   {
+    "who": "kiko",
+    "text": "I put a heart over the i. It's legally binding now."
    }
   ],
   "card": [],
@@ -2378,8 +2414,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "First v3 payday at the Sunday 11pm run.",
-  "postedAt": "2026-12-06T08:00:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T08:02:00Z",
+  "dripMinutes": 6
  },
  "racing": {
   "room": "racing",

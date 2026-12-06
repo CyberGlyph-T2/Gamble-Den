@@ -633,6 +633,14 @@
    "amount": -6000.0,
    "gst": 0,
    "why": "Cap toned the parties down: Christmas budget cut $10k to $4k, $6k returned"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "party",
+   "to": "xmas-party-2026",
+   "amount": 500.0,
+   "gst": 0,
+   "why": "Kiko's negotiated Christmas budget: $4k to $4.5k (photo wall)"
   }
  ],
  "recurring": [
