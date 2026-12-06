@@ -428,6 +428,26 @@
   {
    "who": "kiko",
    "text": "*writes 'MOTIVATION LIST' in her pink notebook and underlines it twice*"
+  },
+  {
+   "who": "cilla",
+   "text": "Cap's right. In v2, head office paid wages out of thin air. If we put those wages on our own books, we're bankrupt by February."
+  },
+  {
+   "who": "grace",
+   "text": "So the wage gets smaller but stays guaranteed. Forty a week for analysts, every week, off-season included. And commission only out of real profit."
+  },
+  {
+   "who": "cilla",
+   "text": "Twenty-five percent of the floor's net profit goes to the commission pool, split among the week's winners. We keep seventy-five. Break-even is about three and a half percent ROI floor-wide."
+  },
+  {
+   "who": "tash",
+   "text": "And the money follows skill. Winners' bankrolls grow to ten thousand, losers' shrink to two. That's the margin."
+  },
+  {
+   "who": "cilla",
+   "text": "Sending it up. It goes in the monthly report every month, so it's never a surprise."
   }
  ],
  "card": [],
@@ -452,6 +472,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T07:03:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-06T07:05:00Z",
+ "dripMinutes": 12
 }
