@@ -2072,7 +2072,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "who": "zara",
-    "text": "Tip-offs are this morning. All five slips are locked. Danny's injury sweep came back clean on our guys."
+    "text": "Tip-offs are this morning. All five slips are locked. Danny's still checking the final injury report before tip."
    },
    {
     "who": "aaliyah",
