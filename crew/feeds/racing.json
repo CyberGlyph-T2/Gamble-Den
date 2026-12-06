@@ -39,6 +39,18 @@
    "name": "Tash",
    "role": "Head Boss",
    "color": "#ff7ab6"
+  },
+  {
+   "id": "tony",
+   "name": "Tony Ferraro",
+   "role": "Floor Head (Aus & world sports)",
+   "color": "#b5651d"
+  },
+  {
+   "id": "margo",
+   "name": "Margo Delacroix",
+   "role": "Floor Head (US sports)",
+   "color": "#5b7db1"
   }
  ],
  "headline": "Dry run scores",
@@ -116,6 +128,18 @@
   {
    "who": "aiko",
    "text": "So Naive goes in Race 10 at 8:45 our time. Purton."
+  },
+  {
+   "who": "wazza",
+   "text": "Good news from the summit: singles get a discount on the craziness score. A $9 single is tier 2 now. Margo checked the maths."
+  },
+  {
+   "who": "ahmed",
+   "text": "So Negentropy was never crazy. Just early."
+  },
+  {
+   "who": "tony",
+   "text": "*leans in the doorway* I'm your floor head now, fellas. Tash still owns the results. I just make sure nobody coasts. Espresso?"
   }
  ],
  "card": [],
@@ -124,6 +148,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
- "postedAt": "2026-12-06T06:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T07:14:00Z",
+ "dripMinutes": 20
 }

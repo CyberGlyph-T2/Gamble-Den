@@ -8,6 +8,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -38,6 +39,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -68,6 +70,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 60,
    "results": 0.0,
@@ -98,6 +101,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -128,6 +132,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -158,6 +163,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 35,
    "results": 0.0,
@@ -188,6 +194,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -218,6 +225,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -248,6 +256,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -278,6 +287,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 60,
    "results": 0.0,
@@ -308,6 +318,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.07,
   "parts": {
    "start": 45,
    "results": 5.8,
@@ -337,20 +348,21 @@
   ]
  },
  "nba.danny": {
-  "trust": 46.3,
+  "trust": 47.3,
   "band": 20.4,
-  "proven": 25.9,
+  "proven": 26.9,
   "max_tier": 2,
   "max_legs": 5,
   "cooling_off": false,
   "streak_losses": 1,
   "drawdown": 0.1,
+  "utilisation": 0.09,
   "parts": {
    "start": 45,
    "results": -1.3,
    "edge": 0.8,
    "calibration": 0.8,
-   "discipline": 1
+   "discipline": 2
   },
   "sample": {
    "slips": 1,
@@ -360,8 +372,8 @@
    "brier": 0.152
   },
   "guide": {
-   "max_stake_pct": 4.3,
-   "max_night_pct": 19.3
+   "max_stake_pct": 4.4,
+   "max_night_pct": 19.5
   },
   "ufc_max_fights": null,
   "pending": [
@@ -382,6 +394,7 @@
   "cooling_off": false,
   "streak_losses": 1,
   "drawdown": 0.06,
+  "utilisation": 0.11,
   "parts": {
    "start": 55,
    "results": -0.8,
@@ -419,6 +432,7 @@
   "cooling_off": false,
   "streak_losses": 1,
   "drawdown": 0.05,
+  "utilisation": 0.11,
   "parts": {
    "start": 45,
    "results": -0.7,
@@ -448,16 +462,17 @@
   ]
  },
  "nba.zara": {
-  "trust": 57.5,
+  "trust": 61.5,
   "band": 21.9,
-  "proven": 35.6,
+  "proven": 39.6,
   "max_tier": 2,
-  "max_legs": 5,
+  "max_legs": 6,
   "cooling_off": false,
   "streak_losses": 1,
   "drawdown": 0.15,
+  "utilisation": 0.14,
   "parts": {
-   "start": 60,
+   "start": 64,
    "results": -1.9,
    "edge": -1.5,
    "calibration": -0.0,
@@ -471,8 +486,8 @@
    "brier": 0.257
   },
   "guide": {
-   "max_stake_pct": 4.9,
-   "max_night_pct": 21.5
+   "max_stake_pct": 5.1,
+   "max_night_pct": 22.3
   },
   "ufc_max_fights": null,
   "pending": [
@@ -493,6 +508,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.06,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -530,6 +546,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.08,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -567,6 +584,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.12,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -596,16 +614,17 @@
   ]
  },
  "nfl.remy": {
-  "trust": 60.0,
+  "trust": 62.0,
   "band": 25.0,
-  "proven": 35.0,
+  "proven": 37.0,
   "max_tier": 2,
   "max_legs": 6,
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.1,
   "parts": {
-   "start": 60,
+   "start": 62,
    "results": 0.0,
    "edge": 0.0,
    "calibration": 0,
@@ -619,8 +638,8 @@
    "brier": null
   },
   "guide": {
-   "max_stake_pct": 5.0,
-   "max_night_pct": 22.0
+   "max_stake_pct": 5.1,
+   "max_night_pct": 22.4
   },
   "ufc_max_fights": null,
   "pending": [
@@ -641,6 +660,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.1,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -678,6 +698,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -708,6 +729,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -738,6 +760,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -760,16 +783,17 @@
   "pending": []
  },
  "nhl.matty": {
-  "trust": 60.0,
+  "trust": 54.0,
   "band": 25.0,
-  "proven": 35.0,
+  "proven": 29.0,
   "max_tier": 2,
-  "max_legs": 6,
+  "max_legs": 5,
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
-   "start": 60,
+   "start": 54,
    "results": 0.0,
    "edge": 0.0,
    "calibration": 0,
@@ -783,8 +807,8 @@
    "brier": null
   },
   "guide": {
-   "max_stake_pct": 5.0,
-   "max_night_pct": 22.0
+   "max_stake_pct": 4.7,
+   "max_night_pct": 20.8
   },
   "ufc_max_fights": null,
   "pending": []
@@ -798,6 +822,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -828,6 +853,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -858,6 +884,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -880,16 +907,17 @@
   "pending": []
  },
  "nrl.paddy": {
-  "trust": 60.0,
+  "trust": 62.0,
   "band": 25.0,
-  "proven": 35.0,
+  "proven": 37.0,
   "max_tier": 2,
   "max_legs": 6,
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
-   "start": 60,
+   "start": 62,
    "results": 0.0,
    "edge": 0.0,
    "calibration": 0,
@@ -903,8 +931,8 @@
    "brier": null
   },
   "guide": {
-   "max_stake_pct": 5.0,
-   "max_night_pct": 22.0
+   "max_stake_pct": 5.1,
+   "max_night_pct": 22.4
   },
   "ufc_max_fights": null,
   "pending": []
@@ -918,6 +946,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -948,6 +977,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -978,6 +1008,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.03,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -1000,7 +1031,7 @@
   "pending": [
    {
     "id": "RAC-20261206-ahmed",
-    "craziness": 5.35,
+    "craziness": 4.4,
     "tier": 3,
     "ok": false
    }
@@ -1015,6 +1046,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.04,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1037,9 +1069,9 @@
   "pending": [
    {
     "id": "RAC-20261206-aiko",
-    "craziness": 4.08,
-    "tier": 3,
-    "ok": false
+    "craziness": 3.39,
+    "tier": 2,
+    "ok": true
    }
   ]
  },
@@ -1052,6 +1084,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.06,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1074,7 +1107,7 @@
   "pending": [
    {
     "id": "RAC-20261206-anjali",
-    "craziness": 3.12,
+    "craziness": 2.61,
     "tier": 2,
     "ok": true
    }
@@ -1089,6 +1122,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.04,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1111,7 +1145,7 @@
   "pending": [
    {
     "id": "RAC-20261206-lenny",
-    "craziness": 3.49,
+    "craziness": 2.91,
     "tier": 2,
     "ok": true
    }
@@ -1126,6 +1160,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.05,
   "parts": {
    "start": 60,
    "results": 0.0,
@@ -1148,7 +1183,7 @@
   "pending": [
    {
     "id": "RAC-20261206-wazza",
-    "craziness": 3.85,
+    "craziness": 3.2,
     "tier": 2,
     "ok": true
    }
@@ -1163,6 +1198,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.1,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1200,6 +1236,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.1,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -1237,6 +1274,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.1,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1266,16 +1304,17 @@
   ]
  },
  "soccer.luis": {
-  "trust": 60.0,
+  "trust": 61.0,
   "band": 25.0,
-  "proven": 35.0,
+  "proven": 36.0,
   "max_tier": 2,
   "max_legs": 6,
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.1,
   "parts": {
-   "start": 60,
+   "start": 61,
    "results": 0.0,
    "edge": 0.0,
    "calibration": 0,
@@ -1290,7 +1329,7 @@
   },
   "guide": {
    "max_stake_pct": 5.0,
-   "max_night_pct": 22.0
+   "max_night_pct": 22.2
   },
   "ufc_max_fights": null,
   "pending": [
@@ -1311,6 +1350,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.1,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1348,6 +1388,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1370,16 +1411,17 @@
   "pending": []
  },
  "tennis.kwame": {
-  "trust": 60.0,
+  "trust": 63.0,
   "band": 25.0,
-  "proven": 35.0,
+  "proven": 38.0,
   "max_tier": 2,
   "max_legs": 6,
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
-   "start": 60,
+   "start": 63,
    "results": 0.0,
    "edge": 0.0,
    "calibration": 0,
@@ -1393,8 +1435,8 @@
    "brier": null
   },
   "guide": {
-   "max_stake_pct": 5.0,
-   "max_night_pct": 22.0
+   "max_stake_pct": 5.2,
+   "max_night_pct": 22.6
   },
   "ufc_max_fights": null,
   "pending": []
@@ -1408,6 +1450,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -1438,6 +1481,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1468,6 +1512,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1498,6 +1543,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.07,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1535,6 +1581,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.08,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1564,16 +1611,17 @@
   ]
  },
  "ufc.ray": {
-  "trust": 60.0,
+  "trust": 58.0,
   "band": 25.0,
-  "proven": 35.0,
+  "proven": 33.0,
   "max_tier": 2,
-  "max_legs": 6,
+  "max_legs": 5,
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.1,
   "parts": {
-   "start": 60,
+   "start": 58,
    "results": 0.0,
    "edge": 0.0,
    "calibration": 0,
@@ -1587,8 +1635,8 @@
    "brier": null
   },
   "guide": {
-   "max_stake_pct": 5.0,
-   "max_night_pct": 22.0
+   "max_stake_pct": 4.9,
+   "max_night_pct": 21.6
   },
   "ufc_max_fights": 3,
   "pending": [
@@ -1609,6 +1657,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.06,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -1631,8 +1680,8 @@
   "pending": [
    {
     "id": "UFC-20261213-tank",
-    "craziness": 2.7,
-    "tier": 2,
+    "craziness": 2.28,
+    "tier": 1,
     "ok": true
    }
   ]
@@ -1646,6 +1695,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
+  "utilisation": 0.12,
   "parts": {
    "start": 45,
    "results": 0.0,

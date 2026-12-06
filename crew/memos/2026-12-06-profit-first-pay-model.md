@@ -43,3 +43,25 @@ If the floor can't beat the bookie by about 3.6%, the den loses money, and no pa
 
 ## Grace's morale check
 The wage is small but guaranteed, and it's every week, off-season included. Commission is where the big money is, and it only comes from real winning. Grace: "People will feel it's fair if they see the rules, and they see the winners get more capital. That's a promotion they can feel."
+
+## Update after the summit and Cap's notes (6 Dec, 6:15pm)
+**Managers get wages and have to earn them** (Cap: "give all the directors and managers wages too... make them earn their money"):
+| Role | Wage/week | At risk |
+|---|---|---|
+| Director | $60 | 25% is paid only if their management-meter score is 55+ that week |
+| Floor Head (Margo, Tony) | $80 | 25% at risk on the same test |
+| Tash | $100 | 25% at risk (her meter) |
+| Grace, Cilla, Kiko | $50 | 25% at risk (Grace: the morale and complaints KPIs; Cilla: books closed on time; Kiko: digest and calendar delivered) |
+**Manager performance pool:** the 25% commission pool is now split **20% to the bettors** (directors included, for their own bets) and **5% to managers**, shared by management-meter score above 55. Managers only get paid extra when the floor wins *and* they're running it well.
+**Total wages:** $2,610 a week. With at-risk pay withheld from underperformers, the real fixed cost is lower.
+
+| Floor ROI | Net/wk | Commission + manager pool (25%) | Wages | **Company/wk** | Margin |
+|---|---|---|---|---|---|
+| 4% | $3,600 | $900 | $2,610 | **+$90** | 3% |
+| 5% | $4,500 | $1,125 | $2,610 | **+$765** | 17% |
+| 6% | $5,400 | $1,350 | $2,610 | **+$1,440** | 27% |
+| 8% | $7,200 | $1,800 | $2,610 | **+$2,790** | 39% |
+**Break-even is about 3.9% ROI.** At-risk wages withheld add up to $252 a week back to the company.
+**Leave:** 20 days annual, 10 personal/carer's, 2 doona days, plus compassionate, family and domestic violence leave, long service and public holidays (crew/hr/leave.json). Leave is paid at the weekly wage.
+**Health benefits:** NOT a guarantee. Cilla switches them on only after 3 straight months of treasury growth, with the treasury above $750k and 12 months of cover funded.
+**BBQ breakfast:** on Cap (head office), about $690 a week.

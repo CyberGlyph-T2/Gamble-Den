@@ -147,6 +147,18 @@
    "name": "Luis",
    "role": "Director",
    "color": "#ee2523"
+  },
+  {
+   "id": "tony",
+   "name": "Tony Ferraro",
+   "role": "Floor Head (Aus & world sports)",
+   "color": "#b5651d"
+  },
+  {
+   "id": "margo",
+   "name": "Margo Delacroix",
+   "role": "Floor Head (US sports)",
+   "color": "#5b7db1"
   }
  ],
  "headline": "Public holidays off!",
@@ -496,6 +508,58 @@
   {
    "who": "tash",
    "text": "And every slip still goes past its director. The meter is the ceiling, not a licence. Meeting closed."
+  },
+  {
+   "who": "kiko",
+   "text": "*watching the boardroom door* They've been in there over two hours. Tony's on his third espresso. I got kicked out before item one."
+  },
+  {
+   "who": "tash",
+   "text": "*door opens* Summit's done. Two new Floor Heads: Margo Delacroix runs the US sports, Tony Ferraro runs the Aussie and world sports. Both report to me."
+  },
+  {
+   "who": "tony",
+   "text": "G'day, everyone. Nobody gets left behind, and nobody coasts. And I'm on the BBQ tongs every Monday. That part isn't negotiable."
+  },
+  {
+   "who": "margo",
+   "text": "Hello. I'm Margo. I read mandates for fun. I'll be visiting every room this week, gently."
+  },
+  {
+   "who": "kiko",
+   "text": "Tony, you look like you run a very nice restaurant that nobody asks questions about."
+  },
+  {
+   "who": "tony",
+   "text": "*rolls eyes* There it is. First one's free, Kiko."
+  },
+  {
+   "who": "grace",
+   "text": "Directors will brief their rooms tonight. What Cap wants: win, research, core props, discipline, look after each other, keep it fun."
+  },
+  {
+   "who": "grace",
+   "text": "Payroll news from People & Finance. Cap wants it done like a real business. Twenty days annual leave. Ten days personal and carer's leave. Compassionate leave, and family and domestic violence leave. Long service after ten years."
+  },
+  {
+   "who": "cilla",
+   "text": "And two doona days a year. No questions asked. Cap's words were less polite."
+  },
+  {
+   "who": "kiko",
+   "text": "DOONA DAYS. I'm booking one for the day after the Christmas party."
+  },
+  {
+   "who": "grace",
+   "text": "One person per room away at a time, and leave never touches your trust meter. Off is off."
+  },
+  {
+   "who": "tash",
+   "text": "And health cover for you and your families, IF we make money. It's a goal, not a promise. Let's earn it."
+  },
+  {
+   "who": "tony",
+   "text": "Managers too, by the way. Cap's paying us, but a quarter of it rides on our scores. Nobody coasts. Not even me."
   }
  ],
  "card": [],
@@ -520,6 +584,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T07:06:00Z",
- "dripMinutes": 6
+ "postedAt": "2026-12-06T07:15:00Z",
+ "dripMinutes": 10
 }

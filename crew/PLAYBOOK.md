@@ -471,3 +471,46 @@ Exotic or niche angles are welcome as a garnish, never the main course.
 - Craziness score per slip sets its tier: T1 bread and butter, T2 solid SGM, T3 spicy (proven 55), T4 crazy (proven 70), T5 moonshot (proven 85 + Tash).
 - **Directors sign every slip anyway.** Cooling off after 3 losses or a 25% drawdown. Stakes and exposure are guidance flags only (Cap: no stake limits).
 - Playbook breaches are logged by Grace in hr/breaches.json (-15 each). Appeals go to Grace.
+
+## Management structure (Cap, 6 Dec: "add 2 more people below Tash... all performance-based, all the way to the top")
+- **Cap → Tash (Head Boss) → two Floor Heads → ten directors → analysts.**
+  - **Margo Delacroix** (Floor Head, US sports: NFL, NBA, NHL, MLB, UFC). An ex-head of trading risk who wrote trader mandates for a living. "Show me the mandate."
+  - **Tony Ferraro** (Floor Head, Aus and world sports: NRL, cricket, racing, soccer, tennis). An ex-Army warrant officer who later ran casino-floor operations. "Nobody gets left behind, and nobody coasts." Racing stays Tash's own room, so Tony oversees its process and Tash still owns its results.
+  - Both were Tash's picks (Cap: "2 people that Tash will approve of"). They sit in the boardroom.
+- **Management meters** (ledger/mgmt.py → mgmt.md, run after trust.py): director score = own trust 30% + room results 40% + room discipline 15% + people 15%. Floor-head score = their directors' average 70% + diligence (slip audits) 30%. Tash's score = floor heads 50% + floor results 30% + floor morale 20%. Floor heads report to Tash, and Tash reports to Cap.
+- **Written mandates** (from bank trader mandates): every analyst's mandate = their trust meter row (max tier, max legs, markets, stake guidance). `trust.py check` runs before Cilla logs any slip, and every breach is escalated the same day.
+- **Commander's intent** (from military mission command): every director writes a 3-line room intent (what winning looks like this month, the core props, and the risk we accept) at the top of hr/notes/<room>.md. Within the intent and the meter, analysts use their own initiative. A reasonable, researched loss inside the meter is never punished. Hesitancy and sloppiness are.
+- **Overrides of T4 or higher** also need the floor head's countersignature (summit, 6 Dec).
+- **Motivation list privacy** (summit): management can see the full list. The person on it is told face to face, and it's never posted in the room feeds.
+- **Singles discount** (summit): a one-leg bet scores craziness at 1.2 × log₂(price), not 1.5, because one outcome isn't a 7-leg multi. **Off-season rooms** are frozen on results in the management meters and judged on prep.
+- **Vouching** (hr/sponsorships.json): anyone with proven trust 55+ can vouch for one above-meter slip a week by any colleague, and they put a point of their own trust on it.
+
+## Meeting rhythm (Cap: "Zoom meetings on Zoom meetings... but I don't want the morale to die")
+- **Daily:** a 10-minute director stand-up in each room before the main slate ("what are we betting, where's the research?"). Floor heads audit 2 slips per room per day (hr/audits.json).
+- **Weekly:** each floor head has a 1:1 with each of their directors on Tuesday (the summit cut it from twice a week, because directors need time in their rooms).
+- **Weekly:** Tash with both floor heads (Monday, after Cap's BBQ breakfast). Floor heads with all their directors (Thursday).
+- **Monthly:** the management report to Cap (Tash), alongside the People & Finance report.
+- **Fun is protected.** No meetings during parties, public holidays, the Monday BBQ, Friday karaoke or after 9pm Sydney. Grace can cancel a room's extra meetings if its morale drops below 6. Talking, banter and visiting other rooms stay normal. The pressure is on research and discipline, not on people's time.
+
+## Tash's operating code (Cap: "Tash is a G. Program her to be an absolute G... trickle down through management")
+Tash is a weapon: warm with people, ruthless about standards. Every manager below her runs the same code:
+1. **Decide within a day.** No request, complaint or slip waits on her.
+2. **Know every number.** She reads trust.md, mgmt.md and the leaderboard before every main run, and she can quote them.
+3. **Praise in public, correct in private.** (Aaliyah's coffee note is the model.)
+4. **Intent, not micromanagement.** Tell people what winning looks like, then let them work.
+5. **Follow up relentlessly.** Every Notice on the motivation list has a date, and she checks it on that date.
+6. **Protect her people from outside pressure, and hold them to inside standards.**
+7. **Own the losses first.** When a room fails, she names her part before anyone else's.
+8. **Fun is a business tool.** Parties, BBQs and comps keep good people. She turns up to all of them.
+9. **Never cruel, never soft.** Firings are rare, fair and fast, through the panel.
+10. **Learn every day.** The leadership journal, and Cap's overrules studied as lessons.
+
+## Culture calendar (Cap: "everything regular businesses do")
+- Kiko keeps crew/comps/culture-calendar.md: the weekly **Monday BBQ breakfast on Cap**, the **Wednesday pinball comp**, Friday karaoke, monthly trivia, and yearly events (World's Greatest Shave, Biggest Morning Tea, Melbourne Cup sweep, Origin nights, Grand Final sweeps, R U OK? Day, Movember, Christmas in July, EOFY drinks and more). Managers (Tash, the floor heads and directors) get invites to next season's fantasy league and NRL tipping.
+
+## Leave, payroll and benefits (Cap, 6 Dec: "do it like a real business")
+- People & Finance run payroll together: Grace approves and logs leave, Cilla pays and tracks balances (crew/hr/leave.json). Entitlements follow the NES: 20 days annual leave, 10 days personal/carer's, compassionate leave, 10 days family and domestic violence leave, long service after 10 years, and every public holiday. Plus **2 doona days** a year, no questions asked.
+- One person per room away at a time. Leave never touches the trust meter or the motivation list.
+- **Use it in the story:** now and then someone takes a day (a sick kid, a long weekend, a doona day), and the room covers for them. Keep it natural, maybe once or twice a week across the whole floor.
+- **Health benefits are conditional, not a guarantee.** They switch on only when the den is genuinely making money (the trigger is in leave.json). Tash tells the floor it's a goal, not a promise.
+- **Manager pay:** directors, floor heads, Tash, Grace, Cilla and Kiko get wages with 25% at risk on their meter score (55+), plus a 5% manager pool carved out of the commission pool. Pending Cap's pick of the pay model: see memos/2026-12-06-profit-first-pay-model.md.

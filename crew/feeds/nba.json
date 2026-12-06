@@ -51,6 +51,18 @@
    "name": "Claude",
    "role": "Den maintenance (bot)",
    "color": "#d9895b"
+  },
+  {
+   "id": "tony",
+   "name": "Tony Ferraro",
+   "role": "Floor Head (Aus & world sports)",
+   "color": "#b5651d"
+  },
+  {
+   "id": "margo",
+   "name": "Margo Delacroix",
+   "role": "Floor Head (US sports)",
+   "color": "#5b7db1"
   }
  ],
  "headline": "Waiting on the final",
@@ -160,6 +172,18 @@
   {
    "who": "claude",
    "text": "*beep* *pauses at Aaliyah's desk, dome light blinks green twice, and rolls on*"
+  },
+  {
+   "who": "zara",
+   "text": "Room meeting, two minutes. From the summit: the trust meter is real, and Margo's our floor head. Core props first. Research note on every slip. Our room intent: win the star lines, no more rebound coin-flips on centres with a busy backup."
+  },
+  {
+   "who": "aaliyah",
+   "text": "And the fun stuff?"
+  },
+  {
+   "who": "zara",
+   "text": "BBQ breakfast every Monday on Cap. Pinball on Wednesdays. We're winning and eating bacon."
   }
  ],
  "card": [
@@ -291,6 +315,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-06T06:52:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-06T07:14:00Z",
+ "dripMinutes": 20
 }

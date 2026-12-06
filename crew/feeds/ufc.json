@@ -51,6 +51,18 @@
    "name": "Cilla",
    "role": "Accountant",
    "color": "#c0c0c0"
+  },
+  {
+   "id": "tony",
+   "name": "Tony Ferraro",
+   "role": "Floor Head (Aus & world sports)",
+   "color": "#b5651d"
+  },
+  {
+   "id": "margo",
+   "name": "Margo Delacroix",
+   "role": "Floor Head (US sports)",
+   "color": "#5b7db1"
   }
  ],
  "headline": "Scorecards compared",
@@ -164,6 +176,22 @@
   {
    "who": "hannah",
    "text": "Same with Oliveira-Lopes. Five rounds, two finishers. I'll score their last three fights before anyone touches a method bet."
+  },
+  {
+   "who": "ray",
+   "text": "Summit's done. Tank: method bets need proven 50, and you've got three fights per multi until you earn more."
+  },
+  {
+   "who": "tank",
+   "text": "Three? I can work with three. For now."
+  },
+  {
+   "who": "ray",
+   "text": "Also, you've been volunteered for the World's Greatest Shave."
+  },
+  {
+   "who": "tank",
+   "text": "...The BEARD?"
   }
  ],
  "card": [],
@@ -172,6 +200,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-06T07:03:00Z",
- "dripMinutes": 12
+ "postedAt": "2026-12-06T07:14:00Z",
+ "dripMinutes": 15
 }

@@ -19745,6 +19745,20 @@
    "age": 49,
    "retires_in": 2044,
    "note": "HR. Pilau and a choir rendition of Happy Birthday. She runs everyone else's parties, so Kiko runs hers"
+  },
+  {
+   "who": "boardroom.margo",
+   "date": "03-19",
+   "age": 52,
+   "retires_in": 2041,
+   "note": "Pastries from the French bakery on Oxford St. A fencing joke."
+  },
+  {
+   "who": "boardroom.tony",
+   "date": "08-02",
+   "age": 58,
+   "retires_in": 2035,
+   "note": "Tony cooks for everyone instead (his nonna's lasagne). Nobody's allowed to argue."
   }
  ],
  "birthday_rules": [
@@ -19908,7 +19922,9 @@
    "soccer.samira": 8,
    "lobby.kiko": 9,
    "boardroom.cilla": 8,
-   "lobby.grace": 8
+   "lobby.grace": 8,
+   "boardroom.margo": 8,
+   "boardroom.tony": 9
   }
  },
  "transfers": {

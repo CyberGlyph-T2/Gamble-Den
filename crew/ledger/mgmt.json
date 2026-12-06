@@ -1,0 +1,137 @@
+{
+ "directors": {
+  "nfl.remy": {
+   "room": "nfl",
+   "score": 60.4,
+   "own_trust": 62.0,
+   "room_results": 47.5,
+   "room_pl": 0,
+   "discipline": 70,
+   "people": 82.0,
+   "motivation_entries": 0
+  },
+  "nba.zara": {
+   "room": "nba",
+   "score": 63.3,
+   "own_trust": 61.5,
+   "room_results": 50.5,
+   "room_pl": 2.0,
+   "discipline": 80,
+   "people": 84.0,
+   "motivation_entries": 0
+  },
+  "tennis.kwame": {
+   "room": "tennis",
+   "score": 62.3,
+   "own_trust": 63.0,
+   "room_results": 50.0,
+   "room_pl": 0,
+   "discipline": 70,
+   "people": 86.0,
+   "motivation_entries": 0
+  },
+  "nrl.paddy": {
+   "room": "nrl",
+   "score": 61.4,
+   "own_trust": 62.0,
+   "room_results": 50.0,
+   "room_pl": 0,
+   "discipline": 70,
+   "people": 82.0,
+   "motivation_entries": 0
+  },
+  "mlb.rafi": {
+   "room": "mlb",
+   "score": 61.1,
+   "own_trust": 60.0,
+   "room_results": 50.0,
+   "room_pl": 0,
+   "discipline": 70,
+   "people": 84.0,
+   "motivation_entries": 0
+  },
+  "nhl.matty": {
+   "room": "nhl",
+   "score": 58.3,
+   "own_trust": 54.0,
+   "room_results": 47.5,
+   "room_pl": 0,
+   "discipline": 70,
+   "people": 84.0,
+   "motivation_entries": 0
+  },
+  "cricket.marlon": {
+   "room": "cricket",
+   "score": 59.8,
+   "own_trust": 60.0,
+   "room_results": 47.5,
+   "room_pl": 0,
+   "discipline": 70,
+   "people": 82.0,
+   "motivation_entries": 0
+  },
+  "racing.wazza": {
+   "room": "racing",
+   "score": 58.3,
+   "own_trust": 60.0,
+   "room_results": 47.5,
+   "room_pl": 0,
+   "discipline": 60,
+   "people": 82.0,
+   "motivation_entries": 1
+  },
+  "ufc.ray": {
+   "room": "ufc",
+   "score": 58.2,
+   "own_trust": 58.0,
+   "room_results": 45.0,
+   "room_pl": 0,
+   "discipline": 60,
+   "people": 92.0,
+   "motivation_entries": 1
+  },
+  "soccer.luis": {
+   "room": "soccer",
+   "score": 59.8,
+   "own_trust": 61.0,
+   "room_results": 47.5,
+   "room_pl": 0,
+   "discipline": 70,
+   "people": 80.0,
+   "motivation_entries": 0
+  }
+ },
+ "floor_heads": {
+  "boardroom.margo": {
+   "rooms": [
+    "nfl",
+    "nba",
+    "nhl",
+    "mlb",
+    "ufc"
+   ],
+   "score": 57.2,
+   "directors_avg": 60.3,
+   "diligence": 50,
+   "audits_7d": 0
+  },
+  "boardroom.tony": {
+   "rooms": [
+    "nrl",
+    "cricket",
+    "racing",
+    "soccer",
+    "tennis"
+   ],
+   "score": 57.2,
+   "directors_avg": 60.3,
+   "diligence": 50,
+   "audits_7d": 0
+  }
+ },
+ "tash": {
+  "score": 60.4,
+  "floor_pl": 2.0,
+  "floor_morale": 8.4
+ }
+}

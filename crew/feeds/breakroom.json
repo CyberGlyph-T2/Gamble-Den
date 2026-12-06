@@ -195,6 +195,18 @@
    "name": "El Presidente",
    "role": "The boss of bosses",
    "color": "#ffd54a"
+  },
+  {
+   "id": "tony",
+   "name": "Tony Ferraro",
+   "role": "Floor Head (Aus & world sports)",
+   "color": "#b5651d"
+  },
+  {
+   "id": "margo",
+   "name": "Margo Delacroix",
+   "role": "Floor Head (US sports)",
+   "color": "#5b7db1"
   }
  ],
  "headline": "Secret Santa drawn at Sanna's party!",

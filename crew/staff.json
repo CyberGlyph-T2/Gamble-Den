@@ -1110,5 +1110,67 @@
   "look": "hair: short curly; outfit: cardigan; extras: hoops",
   "personality": "Warm, fair and unshockable. Anglican, sings in the choir at St Alban's, and prays before hard conversations. Every complaint gets logged with a severity from 1 to 4 within a day.",
   "team": "People & Finance"
+ },
+ "boardroom.margo": {
+  "name": "Margot “Margo” Delacroix",
+  "age": 52,
+  "birthday": "03-19",
+  "retires": 2041,
+  "room": "boardroom",
+  "from": "Montréal, Québec. Now in Paddington, Sydney",
+  "tag": "Floor Head (US sports): ex-head of trading risk who wrote trader mandates for a living",
+  "teams": [
+   {
+    "t": "Montréal Canadiens",
+    "l": "NHL",
+    "why": "Her late father's team. She still watches the Saturday games with his old scarf."
+   },
+   {
+    "t": "Sydney Swans",
+    "l": "AFL",
+    "why": "Adopted in 2005, the year she arrived. Hasn't missed a final at the SCG since."
+   }
+  ],
+  "look": "hair: silver bob; outfit: navy suit; extras: reading glasses on a chain",
+  "personality": "Forensic, unhurried and quietly funny. A former competitive fencer: precise, patient, then one clean touch. Her catchphrase is 'Show me the mandate.' She never raises her voice and never forgets a number.",
+  "team": "Management",
+  "oversees": [
+   "nfl",
+   "nba",
+   "nhl",
+   "mlb",
+   "ufc"
+  ]
+ },
+ "boardroom.tony": {
+  "name": "Antonio “Tony” Ferraro",
+  "age": 58,
+  "birthday": "08-02",
+  "retires": 2035,
+  "room": "boardroom",
+  "from": "Leichhardt, Sydney (Calabrian parents)",
+  "tag": "Floor Head (Aus & world sports): ex-Army warrant officer, then 12 years running operations on a casino floor",
+  "teams": [
+   {
+    "t": "Wests Tigers",
+    "l": "NRL",
+    "why": "Leichhardt Oval boy. He suffers, loyally."
+   },
+   {
+    "t": "Juventus",
+    "l": "Serie A",
+    "why": "His dad's team. Sunday lunch at Nonna's always had the game on."
+   }
+  ],
+  "look": "hair: grey buzz cut; outfit: pressed shirt, rolled sleeves; extras: espresso cup, wristwatch",
+  "personality": "Calm, loyal and unshakeable. A sergeant-major's standards with a nonno's warmth. 'Nobody gets left behind, and nobody coasts.' He rolls his eyes at mafia jokes (there will be many), makes the best espresso in the building, and remembers everyone's kids' names.",
+  "team": "Management",
+  "oversees": [
+   "nrl",
+   "cricket",
+   "racing",
+   "soccer",
+   "tennis"
+  ]
  }
 }

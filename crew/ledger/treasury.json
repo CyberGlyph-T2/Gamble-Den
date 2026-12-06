@@ -33,5 +33,13 @@
    "gst": 109.09,
    "why": "REQ-013 second TV, racing room"
   }
+ ],
+ "recurring": [
+  {
+   "what": "Monday BBQ breakfast (Cap's shout)",
+   "paid_by": "head office (Cap)",
+   "budget_per_week": 690,
+   "note": "About $12 a head x 57. Cilla tracks it and flags any overspend."
+  }
  ]
 }

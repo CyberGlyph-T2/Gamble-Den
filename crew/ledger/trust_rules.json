@@ -7,7 +7,32 @@
   "overrides": {
    "ufc.tank": 45,
    "mlb.cody": 35
-  }
+  },
+  "directors": {
+   "nba.zara": 64,
+   "tennis.kwame": 63,
+   "nfl.remy": 62,
+   "nrl.paddy": 62,
+   "racing.wazza": 60,
+   "soccer.luis": 61,
+   "mlb.rafi": 60,
+   "cricket.marlon": 60,
+   "ufc.ray": 58,
+   "nhl.matty": 54
+  },
+  "director_reasons": {
+   "nba.zara": "Ex-bookie pricing. She's the only director who has actually set prices for a living. Highest start.",
+   "tennis.kwame": "Modeller, and Tash ranked him first. Strong process, off-season, so his band stays wide until January.",
+   "nfl.remy": "Tash's first pick for NFL. Twenty years in the trenches. His Saints homer streak is checked by Priya on Saints games.",
+   "nrl.paddy": "Long NRL coaching and video background. Cap's own sport.",
+   "soccer.luis": "Tash's dream director for soccer. Proven but new to this den.",
+   "racing.wazza": "Form expert. Starts on the full 60 but already has a Notice (no slips on day one). His trust is earned back through process.",
+   "mlb.rafi": "Off-season, solid CV. Standard start.",
+   "cricket.marlon": "First director's chair for cricket. Standard start.",
+   "ufc.ray": "Strong fight IQ, but missed the Riyadh card. Starts 2 under the standard 60.",
+   "nhl.matty": "Brilliant but 22, and the youngest director. Cap's bet on youth comes with a net: Marc-André covers the people side. Starts at 54 and climbs fast if he hits."
+  },
+  "floor_heads": 65
  },
  "update": {
   "see": "crew/TRUST-METER.md and the docstring in ledger/trust.py"

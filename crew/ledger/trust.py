@@ -25,14 +25,15 @@ S=json.load(open(os.path.join(C,"staff.json")))
 def jl(p,d):
     p=os.path.join(C,p); return json.load(open(p)) if os.path.exists(p) else d
 BREACH=jl("hr/breaches.json",{"breaches":[]})["breaches"]; OVR=jl("hr/overrides.json",{"overrides":[]})["overrides"]
+SPON=jl("hr/sponsorships.json",{"sponsorships":[]})["sponsorships"]
 VOL=set(R.get("volatile_list",[])); FREE={"soccer","nhl","ufc"}
 EXOTIC=re.compile(r"first|last|exact|correct score|scorecast|wincast|round \d|by (ko|sub|dec)|method",re.I)
 DIR={"nfl.remy","nba.zara","tennis.kwame","nrl.paddy","mlb.rafi","nhl.matty","cricket.marlon","racing.wazza","ufc.ray","soccer.luis"}
 DEP={"nfl.priya","nba.gunnar","tennis.lucia","nrl.wei","mlb.naomi","nhl.marc","cricket.rahul","racing.ahmed","ufc.tank","soccer.jiwoo"}
 TIERS=R["tiers"]
-def start(w): return R["start"]["overrides"].get(w, R["start"]["director"] if w in DIR else R["start"]["deputy"] if w in DEP else R["start"]["analyst"])
+def start(w): return R["start"]["overrides"].get(w, R["start"].get("directors",{}).get(w, R["start"]["director"] if w in DIR else R["start"]["deputy"] if w in DEP else R["start"]["analyst"]))
 def craziness(b):
-    p=b.get("settled_price") or b["est_price"]; legs=b["legs"]; c=1.5*math.log2(max(p,1.01))
+    p=b.get("settled_price") or b["est_price"]; legs=b["legs"]; c=(1.2 if len(legs)==1 else 1.5)*math.log2(max(p,1.01))  # singles discount (summit, 6 Dec: one outcome is not a 7-leg multi)
     c+=0.4*max(0,len(legs)-3)+0.6*sum(1 for l in legs if l.get("est_hit",0.6)<0.5)
     if any(l["player"] in VOL for l in legs): c+=1.0
     if b["room"] not in FREE and any(EXOTIC.search(l["milestone"]) for l in legs): c+=0.5
@@ -51,11 +52,19 @@ for w in agents:
     mine=sorted([b for b in B if b["who"]==w],key=lambda b:b.get("logged_at",""))
     done=[b for b in mine if b["status"] in("won","lost")]
     staked=sum(b["stake"] for b in done); pl=sum((b.get("returned") or 0)-b["stake"] for b in done)
-    legs=[l for b in done for l in b["legs"] if l["result"] in("hit","miss")]
+    import datetime as _dt
+    now=_dt.datetime.now(_dt.timezone.utc)
+    def wt(b):
+        try: age=(now-_dt.datetime.fromisoformat(b["logged_at"].replace("Z","+00:00"))).days
+        except Exception: age=0
+        return 1.0 if age<=30 else 0.5   # FICO-style recency: the last 30 days count double
+    wlegs=[(l,wt(b)) for b in done for l in b["legs"] if l["result"] in("hit","miss")]
+    legs=[l for l,_ in wlegs]
     n=len(legs); hits=sum(l["result"]=="hit" for l in legs); exp=sum(l.get("est_hit",0.5) for l in legs)
     brier=(sum((l.get("est_hit",0.5)-(l["result"]=="hit"))**2 for l in legs)/n) if n else None
     results=max(-20,min(20,40*pl/(staked+3000)))
-    edge=max(-15,min(15,150*(hits-exp)/(n+30)))
+    wn=sum(w_ for _,w_ in wlegs); wdiff=sum(w_*((l["result"]=="hit")-l.get("est_hit",0.5)) for l,w_ in wlegs)
+    edge=max(-15,min(15,150*wdiff/(wn+30)))
     calib=max(-5,min(5,(0.25-brier)*40*n/(n+20))) if n else 0
     # chasing: a stake more than 1.5x the previous slip, placed after a loss settled
     chase=0
@@ -64,7 +73,19 @@ for w in agents:
     nb=sum(1 for x in BREACH if x["who"]==w)
     les=min(3,lessons(w))
     ov=-2*sum(1 for o in OVR if o.get("director")==w and o.get("result")=="lost")
-    disc=les-5*chase-15*nb+ov
+    # utilisation (FICO "amounts owed"): more than 30% of the bankroll in play at once costs trust
+    held=sum(b["stake"] for b in mine if b["status"]=="pending"); bank=1000+pl
+    util=held/bank if bank>0 else 1
+    utilp=-min(5,max(0,(util-0.30)*100/5))
+    # sprees (FICO "new credit"): more than 6 slips logged inside 24h
+    times=sorted(b.get("logged_at","") for b in mine)
+    spree=any(len([t for t in times if a_<=t<=(_dt.datetime.fromisoformat(a_.replace("Z","+00:00"))+_dt.timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")])>6 for a_ in times if a_)
+    # mix: 3+ different core markets across settled legs shows range
+    mkts=set(re.sub(r"[\d+]","",l["milestone"]).strip().lower() for l in legs)
+    mixp=1 if len(mkts)>=3 else 0
+    # sponsorship (vouching): a sponsor gains or loses 1 per vouched slip result
+    sp=sum((1 if x.get("result")=="won" else -1) for x in SPON if x.get("sponsor")==w and x.get("result") in("won","lost"))
+    disc=les-5*chase-15*nb+ov+round(utilp,1)-(2 if spree else 0)+mixp+sp
     t=max(0,min(100,start(w)+results+edge+calib+disc))
     band=25/math.sqrt(1+n/10); proven=max(0,t-band)
     streak=0
@@ -85,7 +106,7 @@ for w in agents:
     mt=maxtier(t,proven)
     out[w]={"trust":round(t,1),"band":round(band,1),"proven":round(proven,1),"max_tier":mt,"max_legs":2+int(t)//15,
       "cooling_off":cool,"streak_losses":streak,"drawdown":round(dd,3),
-      "parts":{"start":start(w),"results":round(results,1),"edge":round(edge,1),"calibration":round(calib,1),"discipline":disc},
+      "utilisation":round(util,2),"parts":{"start":start(w),"results":round(results,1),"edge":round(edge,1),"calibration":round(calib,1),"discipline":disc},
       "sample":{"slips":len(done),"legs":n,"hits":hits,"expected":round(exp,1),"brier":round(brier,3) if brier is not None else None},
       "guide":{"max_stake_pct":round(2+t/20,1),"max_night_pct":round(10+t/5,1)},
       "ufc_max_fights":2+int(proven)//20 if w.startswith("ufc.") else None,

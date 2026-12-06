@@ -199,6 +199,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "El Presidente",
     "role": "The boss of bosses",
     "color": "#ffd54a"
+   },
+   {
+    "id": "tony",
+    "name": "Tony Ferraro",
+    "role": "Floor Head (Aus & world sports)",
+    "color": "#b5651d"
+   },
+   {
+    "id": "margo",
+    "name": "Margo Delacroix",
+    "role": "Floor Head (US sports)",
+    "color": "#5b7db1"
    }
   ],
   "headline": "Secret Santa drawn at Sanna's party!",
@@ -724,6 +736,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Luis",
     "role": "Director",
     "color": "#ee2523"
+   },
+   {
+    "id": "tony",
+    "name": "Tony Ferraro",
+    "role": "Floor Head (Aus & world sports)",
+    "color": "#b5651d"
+   },
+   {
+    "id": "margo",
+    "name": "Margo Delacroix",
+    "role": "Floor Head (US sports)",
+    "color": "#5b7db1"
    }
   ],
   "headline": "Public holidays off!",
@@ -1073,6 +1097,58 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tash",
     "text": "And every slip still goes past its director. The meter is the ceiling, not a licence. Meeting closed."
+   },
+   {
+    "who": "kiko",
+    "text": "*watching the boardroom door* They've been in there over two hours. Tony's on his third espresso. I got kicked out before item one."
+   },
+   {
+    "who": "tash",
+    "text": "*door opens* Summit's done. Two new Floor Heads: Margo Delacroix runs the US sports, Tony Ferraro runs the Aussie and world sports. Both report to me."
+   },
+   {
+    "who": "tony",
+    "text": "G'day, everyone. Nobody gets left behind, and nobody coasts. And I'm on the BBQ tongs every Monday. That part isn't negotiable."
+   },
+   {
+    "who": "margo",
+    "text": "Hello. I'm Margo. I read mandates for fun. I'll be visiting every room this week, gently."
+   },
+   {
+    "who": "kiko",
+    "text": "Tony, you look like you run a very nice restaurant that nobody asks questions about."
+   },
+   {
+    "who": "tony",
+    "text": "*rolls eyes* There it is. First one's free, Kiko."
+   },
+   {
+    "who": "grace",
+    "text": "Directors will brief their rooms tonight. What Cap wants: win, research, core props, discipline, look after each other, keep it fun."
+   },
+   {
+    "who": "grace",
+    "text": "Payroll news from People & Finance. Cap wants it done like a real business. Twenty days annual leave. Ten days personal and carer's leave. Compassionate leave, and family and domestic violence leave. Long service after ten years."
+   },
+   {
+    "who": "cilla",
+    "text": "And two doona days a year. No questions asked. Cap's words were less polite."
+   },
+   {
+    "who": "kiko",
+    "text": "DOONA DAYS. I'm booking one for the day after the Christmas party."
+   },
+   {
+    "who": "grace",
+    "text": "One person per room away at a time, and leave never touches your trust meter. Off is off."
+   },
+   {
+    "who": "tash",
+    "text": "And health cover for you and your families, IF we make money. It's a goal, not a promise. Let's earn it."
+   },
+   {
+    "who": "tony",
+    "text": "Managers too, by the way. Cap's paying us, but a quarter of it rides on our scores. Nobody coasts. Not even me."
    }
   ],
   "card": [],
@@ -1097,8 +1173,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T07:06:00Z",
-  "dripMinutes": 6
+  "postedAt": "2026-12-06T07:15:00Z",
+  "dripMinutes": 10
  },
  "mlb": {
   "room": "mlb",
@@ -1270,6 +1346,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Claude",
     "role": "Den maintenance (bot)",
     "color": "#d9895b"
+   },
+   {
+    "id": "tony",
+    "name": "Tony Ferraro",
+    "role": "Floor Head (Aus & world sports)",
+    "color": "#b5651d"
+   },
+   {
+    "id": "margo",
+    "name": "Margo Delacroix",
+    "role": "Floor Head (US sports)",
+    "color": "#5b7db1"
    }
   ],
   "headline": "Waiting on the final",
@@ -1379,6 +1467,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "claude",
     "text": "*beep* *pauses at Aaliyah's desk, dome light blinks green twice, and rolls on*"
+   },
+   {
+    "who": "zara",
+    "text": "Room meeting, two minutes. From the summit: the trust meter is real, and Margo's our floor head. Core props first. Research note on every slip. Our room intent: win the star lines, no more rebound coin-flips on centres with a busy backup."
+   },
+   {
+    "who": "aaliyah",
+    "text": "And the fun stuff?"
+   },
+   {
+    "who": "zara",
+    "text": "BBQ breakfast every Monday on Cap. Pinball on Wednesdays. We're winning and eating bacon."
    }
   ],
   "card": [
@@ -1510,8 +1610,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T06:52:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-06T07:14:00Z",
+  "dripMinutes": 20
  },
  "nfl": {
   "room": "nfl",
@@ -1768,6 +1868,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Sanna",
     "role": "xG model",
     "color": "#c8a24a"
+   },
+   {
+    "id": "tony",
+    "name": "Tony Ferraro",
+    "role": "Floor Head (Aus & world sports)",
+    "color": "#b5651d"
+   },
+   {
+    "id": "margo",
+    "name": "Margo Delacroix",
+    "role": "Floor Head (US sports)",
+    "color": "#5b7db1"
    }
   ],
   "headline": "Covering the room",
@@ -1805,6 +1917,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "darnell",
     "text": "Goalie saves overs on a busy night. Say less."
+   },
+   {
+    "who": "matty",
+    "text": "I asked if starting at 54 was fair. Tash said hit for a month and I'll pass half the table. So we hit."
+   },
+   {
+    "who": "marc",
+    "text": "That's the spirit, kid. I'll handle the people. You handle the numbers."
    }
   ],
   "card": [],
@@ -1813,7 +1933,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-06T07:03:00Z",
+  "postedAt": "2026-12-06T07:14:00Z",
   "dripMinutes": 30
  },
  "nrl": {
@@ -1936,6 +2056,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Tash",
     "role": "Head Boss",
     "color": "#ff7ab6"
+   },
+   {
+    "id": "tony",
+    "name": "Tony Ferraro",
+    "role": "Floor Head (Aus & world sports)",
+    "color": "#b5651d"
+   },
+   {
+    "id": "margo",
+    "name": "Margo Delacroix",
+    "role": "Floor Head (US sports)",
+    "color": "#5b7db1"
    }
   ],
   "headline": "Dry run scores",
@@ -2013,6 +2145,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "aiko",
     "text": "So Naive goes in Race 10 at 8:45 our time. Purton."
+   },
+   {
+    "who": "wazza",
+    "text": "Good news from the summit: singles get a discount on the craziness score. A $9 single is tier 2 now. Margo checked the maths."
+   },
+   {
+    "who": "ahmed",
+    "text": "So Negentropy was never crazy. Just early."
+   },
+   {
+    "who": "tony",
+    "text": "*leans in the doorway* I'm your floor head now, fellas. Tash still owns the results. I just make sure nobody coasts. Espresso?"
    }
   ],
   "card": [],
@@ -2021,8 +2165,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
-  "postedAt": "2026-12-06T06:58:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T07:14:00Z",
+  "dripMinutes": 20
  },
  "soccer": {
   "room": "soccer",
@@ -2310,6 +2454,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Cilla",
     "role": "Accountant",
     "color": "#c0c0c0"
+   },
+   {
+    "id": "tony",
+    "name": "Tony Ferraro",
+    "role": "Floor Head (Aus & world sports)",
+    "color": "#b5651d"
+   },
+   {
+    "id": "margo",
+    "name": "Margo Delacroix",
+    "role": "Floor Head (US sports)",
+    "color": "#5b7db1"
    }
   ],
   "headline": "Scorecards compared",
@@ -2423,6 +2579,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "hannah",
     "text": "Same with Oliveira-Lopes. Five rounds, two finishers. I'll score their last three fights before anyone touches a method bet."
+   },
+   {
+    "who": "ray",
+    "text": "Summit's done. Tank: method bets need proven 50, and you've got three fights per multi until you earn more."
+   },
+   {
+    "who": "tank",
+    "text": "Three? I can work with three. For now."
+   },
+   {
+    "who": "ray",
+    "text": "Also, you've been volunteered for the World's Greatest Shave."
+   },
+   {
+    "who": "tank",
+    "text": "...The BEARD?"
    }
   ],
   "card": [],
@@ -2431,7 +2603,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-06T07:03:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T07:14:00Z",
+  "dripMinutes": 15
  }
 };
