@@ -2199,7 +2199,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nfl",
   "session": 16,
   "title": "Session 5 · Week 14 slates",
-  "when": "7:00pm",
+  "when": "2:00am",
   "speakers": [
    {
     "id": "remy",
@@ -2361,6 +2361,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "theo",
     "text": "Brett's still mad about the chair, by the way."
+   },
+   {
+    "who": "brett",
+    "text": "Late watch. Sunday's US games run through our morning. Slips are locked, I'm just watching the injury wires."
    }
   ],
   "card": [
@@ -2444,8 +2448,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-06T07:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T14:57:00Z",
+  "dripMinutes": 60
  },
  "nhl": {
   "room": "nhl",
@@ -3172,7 +3176,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "soccer",
   "session": 20,
   "title": "Session 2 · Team news (quick run)",
-  "when": "7:00pm",
+  "when": "2:00am",
   "speakers": [
    {
     "id": "luis",
@@ -3268,6 +3272,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kenny",
     "text": "Alarm's set. And the Origin money's still in my drawer, before anyone asks."
+   },
+   {
+    "who": "kenny",
+    "text": "Night shift. Derby kicks off in ninety minutes. Lineups drop an hour before, and I'll check our slips against them."
+   },
+   {
+    "who": "callum",
+    "text": "I'm awake. Mostly. Kenny rang me three times."
    }
   ],
   "card": [
@@ -3325,7 +3337,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-06T07:58:00Z",
+  "postedAt": "2026-12-06T14:57:00Z",
   "dripMinutes": 30
  },
  "tennis": {

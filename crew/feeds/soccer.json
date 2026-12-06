@@ -2,7 +2,7 @@
  "room": "soccer",
  "session": 20,
  "title": "Session 2 · Team news (quick run)",
- "when": "7:00pm",
+ "when": "2:00am",
  "speakers": [
   {
    "id": "luis",
@@ -98,6 +98,14 @@
   {
    "who": "kenny",
    "text": "Alarm's set. And the Origin money's still in my drawer, before anyone asks."
+  },
+  {
+   "who": "kenny",
+   "text": "Night shift. Derby kicks off in ninety minutes. Lineups drop an hour before, and I'll check our slips against them."
+  },
+  {
+   "who": "callum",
+   "text": "I'm awake. Mostly. Kenny rang me three times."
   }
  ],
  "card": [
@@ -155,6 +163,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-06T07:58:00Z",
+ "postedAt": "2026-12-06T14:57:00Z",
  "dripMinutes": 30
 }
