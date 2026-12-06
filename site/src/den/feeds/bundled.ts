@@ -1353,7 +1353,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 24,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "6:28pm",
+  "when": "6:30pm",
   "speakers": [
    {
     "id": "zara",
@@ -1414,6 +1414,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Margo Delacroix",
     "role": "Floor Head (US sports)",
     "color": "#5b7db1"
+   },
+   {
+    "id": "kiko",
+    "name": "Kiko",
+    "role": "Host · bar",
+    "color": "#ff7ab6"
    }
   ],
   "headline": "Waiting on the final",
@@ -1567,6 +1573,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "cilla",
     "text": "One-off, mind you. From next Sunday everything above base sweeps back like the rules say. But this one's yours."
+   },
+   {
+    "who": "kiko",
+    "text": "Maintenance! El Presidente says someone look at the air con in here. Apparently it's making people's eyes leak."
+   },
+   {
+    "who": "claude",
+    "text": "Checked the NBA room air con: filter's clean, humidity's normal. No fault found. Logged as 'emotional weather'."
+   },
+   {
+    "who": "gunnar",
+    "text": "So it was never the air con."
+   },
+   {
+    "who": "aaliyah",
+    "text": "It was the air con. Leave me alone."
    }
   ],
   "card": [
@@ -1698,8 +1720,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T07:23:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T07:24:00Z",
+  "dripMinutes": 15
  },
  "nfl": {
   "room": "nfl",
