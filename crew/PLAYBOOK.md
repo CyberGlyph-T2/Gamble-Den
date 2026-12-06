@@ -452,6 +452,10 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - **Asking for more staff.** A director who thinks their room can carry another analyst writes a headcount request (requests.py, type `headcount`) to their floor head, then Tash. **Grace** checks the room can absorb and train a new person. **Cilla** checks the room can afford it: room net profit over the last 8 weeks must cover the new wage ($40/wk) plus their $5k capital, with the treasury above the $250k reserve. If both say yes, Tash takes it to Cap, who approves the hire. Hiring goes through the usual panel.
 - **New rooms** follow the same test at a bigger scale: Cilla writes the business case (cost of 5 wages + capital + fit-out vs. the floor's profit trend), Tash recommends, Cap decides.
 
+## Two-year forecast check (Cap, 6 Dec)
+- sim/forecast-2026-12-06.md/json is a FROZEN speculative forecast (3 scenarios). Never re-run future_sim.py over it, and never let it leak into the feeds: the agents don't know about it.
+- On the 1st of every month, with Cilla's finance report, run `python3 crew/sim/compare.py` (it appends to sim/tracking.md) and give Cap a short "forecast vs reality" note: which scenario reality is tracking, and anything the forecast got wrong (firings, hires, new rooms).
+
 ## Pay & Profit (SUPERSEDED by v3 above; APPROVED by Cap, 6 Dec: 40/20/40)
 - Full model: memos/2026-12-06-pay-and-profit-proposal.md. Data: ledger/payroll.json. Tool: ledger/sweep.py.
 - **Wages:** bands from $85k (analyst) to $135k (director), with Tash on $180k, plus 12% super. Head office pays them, outside the treasury. Cilla issues fortnightly payslips on request.
