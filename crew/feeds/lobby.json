@@ -1,6 +1,6 @@
 {
  "room": "lobby",
- "session": 23,
+ "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
  "when": "Sun 6 Dec, 2pm party run",
  "speakers": [
@@ -113,7 +113,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Party on",
+ "headline": "Secret Santa is on",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -139,7 +139,11 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Wave one's in the break room. Wave two at 3. Every room's still covered."
+   "text": "All 55 names drawn! Even Tash put her name in. I'll find out who has who by Friday. Probably."
+  },
+  {
+   "who": "tash",
+   "text": "You will not, baby."
   }
  ],
  "card": [],
@@ -164,6 +168,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T02:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-06T03:49:00Z",
+ "dripMinutes": 30
 }

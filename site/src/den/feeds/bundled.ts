@@ -177,7 +177,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#003b73"
    }
   ],
-  "headline": "Sanna's birthday party, wave one",
+  "headline": "Secret Santa drawn at Sanna's party!",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -236,6 +236,42 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "claude",
     "text": "*beep-boop* *turns up the karaoke volume one notch*"
+   },
+   {
+    "who": "kiko",
+    "text": "EVERYONE. Before wave two. El Presidente says we're doing SECRET SANTA! Names are in my hat. 🎅"
+   },
+   {
+    "who": "grace",
+    "text": "Thirty-dollar limit, pretend money only. Swap is the Christmas party, Wednesday the 23rd. And it's SECRET. I keep the list."
+   },
+   {
+    "who": "kiko",
+    "text": "Draw one and don't show anyone. Not even me. Especially not me."
+   },
+   {
+    "who": "tank",
+    "text": "I got... nope. Not saying. But they're gonna love it."
+   },
+   {
+    "who": "sanna",
+    "text": "Birthday girl draws first. Oh. Oh, that's a good one."
+   },
+   {
+    "who": "brett",
+    "text": "Mine's going to be a challenge. Fine."
+   },
+   {
+    "who": "mo",
+    "text": "I got mine."
+   },
+   {
+    "who": "raine",
+    "text": "Don't tell me, love. I'll guess by Christmas."
+   },
+   {
+    "who": "claude",
+    "text": "*beep* *holds the hat steady*"
    }
   ],
   "card": [],
@@ -305,7 +341,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T02:57:00Z",
+  "postedAt": "2026-12-06T03:49:00Z",
   "dripMinutes": 6
  },
  "cricket": {
@@ -381,7 +417,7 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 23,
+  "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
   "when": "Sun 6 Dec, 2pm party run",
   "speakers": [
@@ -494,7 +530,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Party on",
+  "headline": "Secret Santa is on",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -520,7 +556,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Wave one's in the break room. Wave two at 3. Every room's still covered."
+    "text": "All 55 names drawn! Even Tash put her name in. I'll find out who has who by Friday. Probably."
+   },
+   {
+    "who": "tash",
+    "text": "You will not, baby."
    }
   ],
   "card": [],
@@ -545,8 +585,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T02:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-06T03:49:00Z",
+  "dripMinutes": 30
  },
  "mlb": {
   "room": "mlb",

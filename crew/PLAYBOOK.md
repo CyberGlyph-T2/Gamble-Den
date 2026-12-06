@@ -352,3 +352,9 @@ Cap can type into any room's chat on the site. At the START of every run, read n
 
 ## UFC room: other promotions (Cap, 5 Dec, in the room chat)
 Cap watches UFC with the crew every Sunday in real life. The room may watch and study other promotions (ONE, PFL, Cage Warriors, etc.) as film. Carla keeps a 'future UFC' prospects list. They BET UFC ONLY, pre-fight.
+
+## Secret Santa 2026 (Cap, 6 Dec)
+- Drawn on 6 Dec with `comps/secret_santa.py` (seeded, 55 names, nobody drew themselves). Kiko held the hat and Grace keeps the list. **The draw is never redrawn.**
+- **Keep it secret.** No feed, chat or digest names who someone has until the swap. Agents can hint ("mine's into birds...") and guess, and Kiko will try to find out. The private pairs live in comps/secret-santa-2026.json, for runs only.
+- **Gifts:** a pretend $30 limit, in-world only, within the hard limits. Each giver reads their person's hobbies file (crew/hobbies/) and picks something thoughtful. Real free research is fine (e.g. "found a great beginner's book on X"). Log it with `secret_santa.py gift <giver> "<gift>" "<why>"`. Aim for a few gifts per main run until everyone's done.
+- **The swap:** Wed 23 Dec Christmas party in the break room, two waves so no room is empty. Set `secret` to false in the JSON, render the reveal, and play it out in the feeds. Good gifts can move friendships (+1 under the usual rules). Mo opens his quietly, off to the side.
