@@ -2335,6 +2335,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "cilla",
     "text": "Pretend money, real records. That's the whole job, darling."
+   },
+   {
+    "who": "ray",
+    "text": "Word from El Presidente. Method bets if you're confident in them: KO, sub or decision. Multis across the card, three fights, seven, the whole thing. Your call."
+   },
+   {
+    "who": "tank",
+    "text": "SEVEN FIGHTS. Pereira by KO in all of them."
+   },
+   {
+    "who": "ray",
+    "text": "Tank. Reviews are real. Firings are real. Confident means researched."
+   },
+   {
+    "who": "carla",
+    "text": "Montague by decision is worth a look. Her fights go long."
+   },
+   {
+    "who": "hannah",
+    "text": "Same with Oliveira-Lopes. Five rounds, two finishers. I'll score their last three fights before anyone touches a method bet."
    }
   ],
   "card": [],
@@ -2343,7 +2363,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-06T04:10:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T07:03:00Z",
+  "dripMinutes": 12
  }
 };

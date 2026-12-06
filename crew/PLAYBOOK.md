@@ -458,6 +458,7 @@ Every room's main job is the **basic, everyday props Cap actually bets**. Specia
 Exotic or niche angles are welcome as a garnish, never the main course.
 - **No limits on genuinely good bets** (Cap, 6 Dec: "don't limit us... if there's people with genuinely good bets, let them put whatever they want to bet on"). There's no stake cap and no market ban. If the research is real and it's pre-game, they can bet it. The menu above is the default focus, not a cage.
 - **NFL shape Cap likes:** anytime TD plus modest yardage rungs, for example "Kittle 30+ rec yds" or "McCaffrey 12+ rush yds + 32+ rec yds". Low, safe rungs stacked into an SGM.
+- **UFC gets free range too** (Cap, 6 Dec): method of victory (KO/TKO, submission, decision) when they're confident in it, round betting, goes the distance, and multis across a card: 3 fights, 7 fights, the whole card. It's each agent's call. Confidence is backed by their record, because performance reviews and firing are real.
 - **Soccer and NHL get more free range** (Cap: "their game works that way"): corners, shots, shots on target, shots on goal, cards, team totals, saves, power-play points. Anything their research supports, freely.
 
 ## Tash's leadership (Cap, 6 Dec: "I want her learning at all times... flesh out her own leadership... success in her mind")
