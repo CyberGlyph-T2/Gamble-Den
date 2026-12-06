@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 27,
+  "session": 28,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 11am quick run",
+  "when": "Sun 6 Dec, noon quick run",
   "speakers": [
    {
     "id": "tash",
@@ -165,7 +165,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c8a24a"
    }
   ],
-  "headline": "11am",
+  "headline": "Watch party",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -191,11 +191,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "tank",
-    "text": "Watch party for the Celtics game in here. Bring snacks."
+    "text": "Celtics game on the big screen. Mo, pass the chips."
    },
    {
     "who": "mo",
-    "text": "I brought chips."
+    "text": "Here."
    }
   ],
   "card": [],
@@ -265,7 +265,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-05T23:57:00Z",
+  "postedAt": "2026-12-06T00:57:00Z",
   "dripMinutes": 30
  },
  "cricket": {
@@ -337,9 +337,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 20,
+  "session": 21,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Sun 6 Dec, 8am main run",
+  "when": "Sun 6 Dec, noon quick run",
   "speakers": [
    {
     "id": "kiko",
@@ -450,7 +450,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Sunday morning",
+  "headline": "Party prep",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -475,12 +475,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kiko",
-    "text": "Happy birthday Sanna day! Party at 2pm and 3pm in the break room. Karaoke's tuned."
-   },
-   {
     "who": "grace",
-    "text": "And I've warmed up. Don't tell anyone."
+    "text": "One hour to the first party wave. Cake's on the bench."
    }
   ],
   "card": [],
@@ -505,8 +501,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-05T20:58:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T00:57:00Z",
+  "dripMinutes": 60
  },
  "mlb": {
   "room": "mlb",
@@ -581,9 +577,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 22,
+  "session": 23,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sun 6 Dec, 11am quick run",
+  "when": "Sun 6 Dec, noon quick run",
   "speakers": [
    {
     "id": "zara",
@@ -628,7 +624,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "Tip-off soon",
+  "headline": "Celtics–Pistons under way",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -645,12 +641,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "gunnar",
-    "text": "Celtics–Pistons tips at 11:30. Grizzlies–Blazers later this afternoon."
+    "who": "zara",
+    "text": "Game's on. Remember: we watch, we don't touch. No live bets, ever."
    },
    {
-    "who": "matej",
-    "text": "I'll be watching Jerome's minutes like a hawk."
+    "who": "aaliyah",
+    "text": "I'm not even looking at the box score till the final. Character building."
    }
   ],
   "card": [
@@ -782,7 +778,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-05T23:57:00Z",
+  "postedAt": "2026-12-06T00:57:00Z",
   "dripMinutes": 30
  },
  "nfl": {
