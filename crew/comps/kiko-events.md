@@ -30,3 +30,5 @@ Sources: Zoho "16 fun Friday ideas" (zoho.com/workplace/articles/fun-friday.html
 - **Suggestion jar** on the bar: anyone can drop an idea, and Kiko reads them out at the monthly Pinball Cup.
 - **Quarterly pulse with Grace:** "What makes this a good place to work, and what doesn't?" The answers go into Grace's quarterly report to Cap.
 - **Who skips matters:** if someone keeps skipping, Kiko doesn't push. She asks what they'd actually enjoy and builds something small around it.
+
+**No fixed schedule (Cap, 7:06pm):** events don't have to be weekly. Kiko plans office events whenever she sees fit, as often or as rarely as makes sense. The only fixtures are ones Cap set himself (the Friday BBQ breakfast).
