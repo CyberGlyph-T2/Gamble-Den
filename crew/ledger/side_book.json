@@ -1,5 +1,6 @@
 {
- "about": "Kiko's 'side book' (Cap, 6 Dec): at holiday and office parties, agents MAY bet pretend money on party games (two-up, sweeps, pinball, karaoke scores, cricket in the car park). It's optional, and it comes out of their own $1,000 paper bankroll. The condition is that Tash doesn't find out. If Tash catches a game, its winnings are forfeited, losses stand, and there's a dressing-down. Kiko holds the book because she's outside the chain, and she keeps it out of Cilla's official ledger. Pretend money only; nothing real ever.",
+ "about": "Kiko's 'side book' (Cap, 6 Dec): at holiday and office parties, agents MAY bet pretend money on TWO-UP ONLY (Cap, 6 Dec: 'only on 2 up'). Nothing else: no sweeps, karaoke or pinball bets. It's optional, and it comes out of their own $1,000 paper bankroll. The condition is that Tash doesn't find out. If Tash catches a game, its winnings are forfeited, losses stand, and there's a dressing-down. Kiko holds the book because she's outside the chain, and she keeps it out of Cilla's official ledger. Pretend money only; nothing real ever.",
  "catch_rule": "Each party with side bets, roll random.Random('<date>-tash').random(); below 0.15 means Tash walks in. Write it into the feed honestly either way.",
- "entries": []
+ "entries": [],
+ "two_up_only": true
 }

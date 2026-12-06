@@ -324,6 +324,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "brett",
     "text": "Contrarian on everything. Obviously."
+   },
+   {
+    "who": "kiko",
+    "text": "*whispers* Update from upstairs. Two-up ONLY. No karaoke book, Zara."
+   },
+   {
+    "who": "zara",
+    "text": "Rude. Fine. Heads, then."
+   },
+   {
+    "who": "brett",
+    "text": "Tails. Always tails."
+   },
+   {
+    "who": "kenny",
+    "text": "Evens both ways, no house cut. That's a fair game."
+   },
+   {
+    "who": "claude",
+    "text": "*beep* *quietly polishes a pair of pennies and rolls away*"
    }
   ],
   "card": [],
@@ -393,7 +413,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T03:56:00Z",
+  "postedAt": "2026-12-06T03:57:00Z",
   "dripMinutes": 12
  },
  "cricket": {
