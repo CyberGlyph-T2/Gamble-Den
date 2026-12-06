@@ -450,6 +450,7 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 ## Kiko's events desk (Cap, 6 Dec: "she's the party person")
 - Kiko plans the weekly and monthly events herself (crew/comps/kiko-events.md) and may change any of them. She moved pinball to a monthly Cup on 6 Dec and added Wildcard Wednesday.
 - At the Monday 1pm main run she does GENUINE web research for event ideas (free public pages, no sign-ups), logs sources, and pitches up to 3 for the next fortnight. Grace approves inclusivity, and Tash approves timing (no clashes with slates). Then it goes on the culture calendar. Costs come from her party budget.
+- ALWAYS EVOLVING (Cap: "I believe in her"): after every event Kiko collects 1-5 ratings + a line from attendees (comps/event-feedback.json, privately from the quiet ones). 4+ stays, 3-4 gets tweaked, under 3 is retired, plus one new idea a fortnight. A suggestion jar on the bar, read out at the monthly Cup. A quarterly pulse with Grace goes to Cap.
 
 ## Director succession: promote from inside first (Cap, 6 Dec)
 - If a director is fired for their room's performance (panel recommends, Cap decides), **scan the room first**. Tash, the room's floor head and Grace review every analyst in that room: trust and proven score, sign-off quality as deputy, people skills, discipline record, and their own style file. The deputy is looked at first but isn't automatic.

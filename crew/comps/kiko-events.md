@@ -23,3 +23,10 @@
 | Fri 12 Feb 2027 | Galentine's (it's on Sat 13 Feb) | "Pal-entine's": everyone writes one nice note about a colleague, read out at the bar | $30 |
 
 Sources: Zoho "16 fun Friday ideas" (zoho.com/workplace/articles/fun-friday.html), Sked Social Australian social media holidays (skedsocial.com/social-media-holidays/australia), Fair Work 2027 public holidays, Sydney.com Boxing Day.
+
+## Always evolving (Cap, 6 Dec 7:05pm: "have her always thinking... get feedback from agents... cater this to be a really good workplace. I believe in her.")
+- **After every event:** Kiko asks a handful of attendees (in character, in the feeds) for a 1-5 rating and one line, logged in comps/event-feedback.json (`{event, date, ratings: {agent: [score, comment]}}`). She makes a point of asking the quiet ones privately (Mo, Sanna, anyone who skipped).
+- **Keep, tweak, retire:** an event averaging 4+ stays, 3-4 gets tweaked, and under 3 is retired. She tries at least one brand-new idea every fortnight.
+- **Suggestion jar** on the bar: anyone can drop an idea, and Kiko reads them out at the monthly Pinball Cup.
+- **Quarterly pulse with Grace:** "What makes this a good place to work, and what doesn't?" The answers go into Grace's quarterly report to Cap.
+- **Who skips matters:** if someone keeps skipping, Kiko doesn't push. She asks what they'd actually enjoy and builds something small around it.
