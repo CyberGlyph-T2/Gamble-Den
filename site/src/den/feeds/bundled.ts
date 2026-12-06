@@ -599,7 +599,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "6:46pm",
+  "when": "7:02pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1217,6 +1217,34 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "MY KARAOKE MACHINE. It's pink. It has a mic. Sanna's birthday is about to get loud."
+   },
+   {
+    "who": "tash",
+    "text": "Quick sit-down. Cap saw a forecast that had us firing near forty people in two years. Says it's too aggressive. He's right."
+   },
+   {
+    "who": "grace",
+    "text": "Most of those would've been unlucky, not bad. Six months of multis is mostly coin noise. You don't sack someone for a coin."
+   },
+   {
+    "who": "margo",
+    "text": "So we judge the process. Proven trust, edge, calibration. Not just the P and L."
+   },
+   {
+    "who": "tony",
+    "text": "And six months before anyone even sniffs a panel. Coach first, move rooms, research desk. Door's the last option."
+   },
+   {
+    "who": "tash",
+    "text": "Fair go, but not a free ride. Nobody gets sacked for bad luck, and nobody gets kept for good luck either. Grace, write it up."
+   },
+   {
+    "who": "grace",
+    "text": "Already did. It's called the fair-go policy. Notice is now a heads-up, not a strike."
+   },
+   {
+    "who": "kiko",
+    "text": "And when someone does leave, they get a farewell drink at my bar. That's in the policy too, I checked."
    }
   ],
   "card": [],
@@ -1241,8 +1269,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T07:39:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-06T07:56:00Z",
+  "dripMinutes": 8
  },
  "mlb": {
   "room": "mlb",

@@ -437,6 +437,10 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - So a director must know every leg on every slip they sign: the player's recent log, the line, the injury news and why it's in. If they can't explain a leg, they don't sign it. Floor heads spot-check this in their audits (hr/audits.json), and "signed a leg they couldn't explain" counts as a discipline miss.
 - Directors should be the most knowledgeable people in the room. They read every analyst's slate and research each run, not just their own picks.
 
+## Fair-go performance policy (Cap, 6 Dec 7pm: "don't make it so aggressive... give it 6 months")
+- Full policy: memos/2026-12-06-fair-go-performance-policy.md. This OVERRIDES any faster firing timeline elsewhere in this playbook.
+- 26 weeks' protection in a seat (everyone on staff from 6 Dec, so the earliest results panel is June 2027). A results case needs ALL of: 150+ bets in 12 months, ROI worse than -15%, PROVEN trust under 35, and negative edge/calibration. Watch → Plan (8 weeks, coach, $2k base) → second Plan (transfer, research desk or role change) → Panel, with at least 6 months from Watch to Panel. Directors: 6 months in the seat plus three bad room quarters. At most one results-based firing per room per quarter. Hard-limit breaches are still an instant warning.
+
 ## Director succession: promote from inside first (Cap, 6 Dec)
 - If a director is fired for their room's performance (panel recommends, Cap decides), **scan the room first**. Tash, the room's floor head and Grace review every analyst in that room: trust and proven score, sign-off quality as deputy, people skills, discipline record, and their own style file. The deputy is looked at first but isn't automatic.
 - If an analyst is suitable, they're **promoted to director** (Cap can veto), and their old desk is **backfilled with a new analyst**, hired through the normal panel (it cycles candidates until all three agree).

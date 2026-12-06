@@ -12,7 +12,7 @@ BETS={"nba":6,"nhl":5,"ufc":3,"racing":5}
 NEWROOMS=[("cfb","College Football (Tash's LSU dream)"),("afl","AFL"),("darts","Darts"),("golf","Golf")]
 FIRST=["Ari","Bex","Chen","Dima","Eli","Femi","Gia","Hamish","Ines","Jun","Kaia","Leo","Mira","Nash","Odette","Pita","Quinn","Rania","Sol","Tobi","Uma","Vic","Wren","Xavi","Yara","Zed","Amara","Bodhi","Cleo","Dev","Esme","Finn","Hana","Ivo","Jada","Kofi","Lina","Mateus","Nia","Omar","Petra","Ravi","Sione","Talia","Vera","Wiremu"]
 LAST=["Abara","Brandt","Costa","Dube","Ekström","Farah","Gill","Hoang","Ivanova","Jensen","Kahananui","Lopez","Mercer","Nair","O'Brien","Park","Quispe","Rossi","Sato","Tupou","Usman","Vance","Walsh","Yilmaz","Zhou","Bianchi","Clarke","Delgado","Eze","Fonoti"]
-START=datetime.date(2026,12,7); WEEKS=104; MEAN=-0.06
+START=datetime.date(2026,12,7); WEEKS=104; MEAN=-0.06; SOFT=False
 def short(k): return k.split(".")[1]
 def init():
     A={}
@@ -84,9 +84,18 @@ def run(seed,story=False):
                 a=A[k]
                 if a["role"]=="director": continue
                 r_,s_,n_=roi(a,26)
-                if n_>=40 and r_<-0.15: a["notice"]+=1
-                elif r_>-0.05: a["notice"]=0
-                if a["notice"]>=2:
+                tenure=w-max(a["hired"],0)
+                if SOFT:
+                    r52,s52,n52=roi(a,52)
+                    bad = tenure>=26 and n52>=150 and r52<-0.15 and a["edge"]+a["coach_boost"]<-0.04+R.gauss(0,0.03)
+                    if bad: a["notice"]+=1
+                    elif r_>-0.08: a["notice"]=max(0,a["notice"]-1)
+                    if a["notice"]==2 and not a.get("moved"):
+                        a["moved"]=1; a["coach_boost"]=min(0.02,a["coach_boost"]+0.006); ev.append((w,f"PLAN: {a['name']} ({a['room'].upper()}) moved to a smaller bankroll + coach for 2 quarters instead of the panel"))
+                else:
+                    if n_>=40 and r_<-0.15: a["notice"]+=1
+                    elif r_>-0.05: a["notice"]=0
+                if a["notice"]>=(4 if SOFT else 2):
                     fires+=1; ev.append((w,f"FIRED {a['name']} ({a['room'].upper()} {a['role']}), 26-wk ROI {r_*100:.0f}% (panel recommended, Cap signed)")); room=a["room"]; role=a["role"]; T+=A[k]["bank"]; del A[k]
                     if not austerity or sum(1 for x in A.values() if x['room']==room)<4: k2,c=hire(room,role,w,"panel replacement"); T-=c
                 elif R.random()<0.012:
@@ -99,8 +108,8 @@ def run(seed,story=False):
                 h=[x for k in ks for x in A[k]["hist"][-26:]]; s=sum(x[0] for x in h); rr=sum(x[1] for x in h)/s if s else 0
                 dk=next((k for k in ks if A[k]["role"]=="director"),None)
                 if dk is None: continue
-                A[dk].setdefault("bad",0); A[dk]["bad"]=A[dk]["bad"]+1 if (s>0 and rr<-0.12) else 0
-                if A[dk]["bad"]>=2:
+                A[dk].setdefault("bad",0); A[dk]["bad"]=A[dk]["bad"]+1 if (s>0 and rr<-0.12 and (not SOFT or w-max(A[dk]["hired"],0)>=26)) else 0
+                if A[dk]["bad"]>=(3 if SOFT else 2):
                     fires+=1; ev.append((w,f"FIRED director {A[dk]['name']} ({room.upper()}), room 26-wk ROI {rr*100:.0f}%")); T+=A[dk]["bank"]; del A[dk]
                     cands=sorted([k for k in A if A[k]["room"]==room and roi(A[k],26)[2]>=60],key=lambda k:-roi(A[k],26)[0])
                     if cands and roi(A[cands[0]],26)[0]>-0.03:
@@ -144,6 +153,12 @@ def scenario(mean,N):
       "newrooms":st.mean(r["newrooms"] for r in res),"monthly":band,"survival":{k:round(v/N,2) for k,v in surv.items()},
       "story":{"seed":pick,"T":S["T"],"broke":S["broke"],"ev":S["ev"],"q":[(w,str(d),round(T),n,round(f)) for w,d,T,n,f in S["q"]],
                "roster":{k:{"name":a["name"],"room":a["room"],"role":a["role"],"orig":a["orig"]} for k,a in S["A"].items()}}}
+if __name__=="__main__" and "--soft" in sys.argv:
+    SOFT=True; N=300
+    out={"made":"2026-12-06 19:05 Sydney","policy":"soft (Tash/Grace HR rethink)","scenarios":{"typical":scenario(-0.06,N),"trained":scenario(-0.03,N),"sharp":scenario(0.0,N)}}
+    json.dump(out,open(os.path.join(H,"forecast-2026-12-06-soft.json"),"w"),indent=1,ensure_ascii=False,default=str)
+    for k,v in out["scenarios"].items(): print(k,"worth",round(v["W_med"]),"fires",round(v["fires"]),"hires",round(v["hires"]),"broke",v["broke_pct"])
+    sys.exit()
 if __name__=="__main__":
     N=int(sys.argv[1]) if len(sys.argv)>1 else 300
     out={"made":"2026-12-06 18:40 Sydney","frozen":True,"note":"SPECULATION. Frozen forecast, never re-run over this file; compare with sim/compare.py.","start_treasury":493700,
