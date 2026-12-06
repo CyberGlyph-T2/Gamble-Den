@@ -2,7 +2,7 @@
  "room": "soccer",
  "session": 20,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sun 6 Dec, 8am main run",
+ "when": "Sun 6 Dec, 4pm",
  "speakers": [
   {
    "id": "luis",
@@ -58,6 +58,18 @@
   {
    "who": "luis",
    "text": "The derby's tomorrow morning our time. Patience."
+  },
+  {
+   "who": "luis",
+   "text": "North London derby at 3:30am Monday our time. Who's staying up?"
+  },
+  {
+   "who": "samira",
+   "text": "The only Arsenal fan in the building. Obviously I am."
+  },
+  {
+   "who": "kenny",
+   "text": "I double-checked the kickoff on two sources this time. Lesson learned."
   }
  ],
  "card": [
@@ -115,6 +127,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-05T20:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T04:58:00Z",
+ "dripMinutes": 20
 }

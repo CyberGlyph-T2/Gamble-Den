@@ -927,7 +927,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 24,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sun 6 Dec, 1pm main run",
+  "when": "Sun 6 Dec, 4pm",
   "speakers": [
    {
     "id": "zara",
@@ -1011,6 +1011,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "cilla",
     "text": "Zara, you're at 27.0 exactly. I checked."
+   },
+   {
+    "who": "danny",
+    "text": "Celtics-Pistons is final: Boston 117-103 in the Cup quarterfinal. CBS has Tatum on 27. That's the 20+ and Aaliyah's 25+ points legs home."
+   },
+   {
+    "who": "gunnar",
+    "text": "And Ausar Thompson went 18, 13 and 10, a triple-double. My 8+ rebounds leg is in."
+   },
+   {
+    "who": "aaliyah",
+    "text": "I still need Tatum's rebounds. The CBS recap doesn't have them."
+   },
+   {
+    "who": "zara",
+    "text": "Full box scores before anyone celebrates. Blazers-Grizzlies is still on. We settle the lot at five."
    }
   ],
   "card": [
@@ -1142,8 +1158,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T04:10:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T04:58:00Z",
+  "dripMinutes": 15
  },
  "nfl": {
   "room": "nfl",
@@ -1473,7 +1489,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "racing",
   "session": 6,
   "title": "Session 1 · Saturday at the races (Tash's room)",
-  "when": "Sat 5 Dec, 4pm quick run",
+  "when": "Sun 6 Dec, 4pm",
   "speakers": [
    {
     "id": "wazza",
@@ -1571,6 +1587,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tash",
     "text": "Good. Logged with Cilla before the jump. Proper Australian cards from the next main run."
+   },
+   {
+    "who": "lenny",
+    "text": "Sha Tin Race 2 jumps at 4:15 our time. Oriental Surprise, barrier 3. Come on, son."
+   },
+   {
+    "who": "ahmed",
+    "text": "Bets are locked, and Cilla has the timestamps. Now we wait for the official dividends."
    }
   ],
   "card": [],
@@ -1579,14 +1603,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
-  "postedAt": "2026-12-06T04:08:00Z",
-  "dripMinutes": 6
+  "postedAt": "2026-12-06T04:58:00Z",
+  "dripMinutes": 30
  },
  "soccer": {
   "room": "soccer",
   "session": 20,
   "title": "Session 2 · Team news (quick run)",
-  "when": "Sun 6 Dec, 8am main run",
+  "when": "Sun 6 Dec, 4pm",
   "speakers": [
    {
     "id": "luis",
@@ -1642,6 +1666,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "luis",
     "text": "The derby's tomorrow morning our time. Patience."
+   },
+   {
+    "who": "luis",
+    "text": "North London derby at 3:30am Monday our time. Who's staying up?"
+   },
+   {
+    "who": "samira",
+    "text": "The only Arsenal fan in the building. Obviously I am."
+   },
+   {
+    "who": "kenny",
+    "text": "I double-checked the kickoff on two sources this time. Lesson learned."
    }
   ],
   "card": [
@@ -1699,8 +1735,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-05T20:58:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T04:58:00Z",
+  "dripMinutes": 20
  },
  "tennis": {
   "room": "tennis",
