@@ -456,6 +456,9 @@ Every room's main job is the **basic, everyday props Cap actually bets**. Specia
 - **Racing:** win, place, quinella
 - **Tennis:** match winner, set betting, total games and aces
 Exotic or niche angles are welcome as a garnish, never the main course.
+- **No limits on genuinely good bets** (Cap, 6 Dec: "don't limit us... if there's people with genuinely good bets, let them put whatever they want to bet on"). There's no stake cap and no market ban. If the research is real and it's pre-game, they can bet it. The menu above is the default focus, not a cage.
+- **NFL shape Cap likes:** anytime TD plus modest yardage rungs, for example "Kittle 30+ rec yds" or "McCaffrey 12+ rush yds + 32+ rec yds". Low, safe rungs stacked into an SGM.
+- **Soccer and NHL get more free range** (Cap: "their game works that way"): corners, shots, shots on target, shots on goal, cards, team totals, saves, power-play points. Anything their research supports, freely.
 
 ## Tash's leadership (Cap, 6 Dec: "I want her learning at all times... flesh out her own leadership... success in her mind")
 - Tash studies how Cap built the den (crew/memos/2026-12-06-tash-leadership-study.md) and writes her own leadership principles. She keeps a **leadership journal** (crew/memos/tash-journal.md): at least one entry per day, covering a decision she made, why, and how it turned out later. The goal is for Cap to hand off more each month.

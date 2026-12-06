@@ -39,6 +39,18 @@
    "name": "Grace",
    "role": "HR",
    "color": "#f47920"
+  },
+  {
+   "id": "gus",
+   "name": "Gus Pappas",
+   "role": "Cody's mentor (part-time)",
+   "color": "#8fa3b8"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Referee",
+   "color": "#ff7ab6"
   }
  ],
  "headline": "Hot stove",
@@ -76,6 +88,22 @@
   {
    "who": "jake",
    "text": "*long pause* Better than Vegas ever did. I'll give it that."
+  },
+  {
+   "who": "tash",
+   "text": "*stops by the MLB room* Cody. Gus. How's the Monday staking going?"
+  },
+  {
+   "who": "cody",
+   "text": "Gus made me write 'flat stakes' a hundred times. I made it a song."
+  },
+  {
+   "who": "gus",
+   "text": "He's getting there, Tash. Slowly. Like a good actuary."
+  },
+  {
+   "who": "tash",
+   "text": "Good. Cap built this pairing on purpose. I'm studying why."
   }
  ],
  "card": [],
@@ -84,6 +112,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "More hot-stove moves. Spring training in Feb.",
- "postedAt": "2026-12-06T06:57:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T07:03:00Z",
+ "dripMinutes": 15
 }

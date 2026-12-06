@@ -700,6 +700,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Yuki",
     "role": "Challengers",
     "color": "#ff9ecb"
+   },
+   {
+    "id": "wazza",
+    "name": "Wazza",
+    "role": "Director",
+    "color": "#2e6b3a"
+   },
+   {
+    "id": "ray",
+    "name": "Ray",
+    "role": "Director",
+    "color": "#b22222"
    }
   ],
   "headline": "Public holidays off!",
@@ -969,6 +981,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "brett",
     "text": "Okay. That's... actually a good deal."
+   },
+   {
+    "who": "tash",
+    "text": "All hands, quick. Cap wants HR on top of performance, so Grace now runs it. That means directors' notes on every one of you, weekly check-ins, monthly performance meetings and quarterly reviews that go to Cap."
+   },
+   {
+    "who": "grace",
+    "text": "And there's a motivation list. If you're on it, I'll tell you to your face, with what it takes to get off. Right now it's two names: Wazza and Ray, as directors, for missed slips. Not results. Process."
+   },
+   {
+    "who": "wazza",
+    "text": "Fair. I'd have put me on it too."
+   },
+   {
+    "who": "ray",
+    "text": "Same. The fight-week checklist is already written."
+   },
+   {
+    "who": "tash",
+    "text": "If anyone ever gets fired, Grace, the director and I sit as a panel. We keep interviewing until all three of us agree on the replacement. And one more thing: core props first. Tries, touchdowns, yards, points, rebounds, assists, shots, goals. The specialists sharpen those bets. They don't replace them."
+   },
+   {
+    "who": "kiko",
+    "text": "*writes 'MOTIVATION LIST' in her pink notebook and underlines it twice*"
    }
   ],
   "card": [],
@@ -993,7 +1029,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T06:59:00Z",
+  "postedAt": "2026-12-06T07:03:00Z",
   "dripMinutes": 10
  },
  "mlb": {
@@ -1037,6 +1073,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Grace",
     "role": "HR",
     "color": "#f47920"
+   },
+   {
+    "id": "gus",
+    "name": "Gus Pappas",
+    "role": "Cody's mentor (part-time)",
+    "color": "#8fa3b8"
+   },
+   {
+    "id": "tash",
+    "name": "Tash",
+    "role": "Referee",
+    "color": "#ff7ab6"
    }
   ],
   "headline": "Hot stove",
@@ -1074,6 +1122,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "jake",
     "text": "*long pause* Better than Vegas ever did. I'll give it that."
+   },
+   {
+    "who": "tash",
+    "text": "*stops by the MLB room* Cody. Gus. How's the Monday staking going?"
+   },
+   {
+    "who": "cody",
+    "text": "Gus made me write 'flat stakes' a hundred times. I made it a song."
+   },
+   {
+    "who": "gus",
+    "text": "He's getting there, Tash. Slowly. Like a good actuary."
+   },
+   {
+    "who": "tash",
+    "text": "Good. Cap built this pairing on purpose. I'm studying why."
    }
   ],
   "card": [],
@@ -1082,8 +1146,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "More hot-stove moves. Spring training in Feb.",
-  "postedAt": "2026-12-06T06:57:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T07:03:00Z",
+  "dripMinutes": 15
  },
  "nba": {
   "room": "nba",
@@ -1507,6 +1571,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "remy",
     "text": "If the den grows, we grow. I like it, cher."
+   },
+   {
+    "who": "remy",
+    "text": "Cap's shape, cher: an anytime TD plus small, safe yardage rungs. Kittle 30+ receiving, McCaffrey 12+ rushing and 32+ receiving. Bread and butter."
+   },
+   {
+    "who": "theo",
+    "text": "That's literally my desk. Love it."
    }
   ],
   "card": [
@@ -1590,8 +1662,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-06T06:57:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-06T07:03:00Z",
+  "dripMinutes": 30
  },
  "nhl": {
   "room": "nhl",
@@ -1657,6 +1729,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kayla",
     "text": "Already pulling them. And with the pay packets now, nobody's padding stakes. Ray's line in UFC was right: it's on profit, not on betting more."
+   },
+   {
+    "who": "matty",
+    "text": "Same for us from Cap: free range. Shots on goal, saves, power-play points. Anything the data backs."
+   },
+   {
+    "who": "darnell",
+    "text": "Goalie saves overs on a busy night. Say less."
    }
   ],
   "card": [],
@@ -1665,7 +1745,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-06T06:58:00Z",
+  "postedAt": "2026-12-06T07:03:00Z",
   "dripMinutes": 30
  },
  "nrl": {
@@ -1948,6 +2028,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kenny",
     "text": "I double-checked the kickoff on two sources this time. Lesson learned."
+   },
+   {
+    "who": "luis",
+    "text": "El Presidente's word: soccer gets free range. Corners, shots, shots on target, cards. Whatever the research supports."
+   },
+   {
+    "who": "samira",
+    "text": "Corners in the derby, then. Spurs at home pile on the corners when they're chasing."
+   },
+   {
+    "who": "jiwoo",
+    "text": "Only if the numbers say so. I'll pull the corner averages first."
    }
   ],
   "card": [
@@ -2005,7 +2097,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-06T04:58:00Z",
+  "postedAt": "2026-12-06T07:03:00Z",
   "dripMinutes": 20
  },
  "tennis": {

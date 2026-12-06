@@ -70,6 +70,18 @@
   {
    "who": "kenny",
    "text": "I double-checked the kickoff on two sources this time. Lesson learned."
+  },
+  {
+   "who": "luis",
+   "text": "El Presidente's word: soccer gets free range. Corners, shots, shots on target, cards. Whatever the research supports."
+  },
+  {
+   "who": "samira",
+   "text": "Corners in the derby, then. Spurs at home pile on the corners when they're chasing."
+  },
+  {
+   "who": "jiwoo",
+   "text": "Only if the numbers say so. I'll pull the corner averages first."
   }
  ],
  "card": [
@@ -127,6 +139,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-06T04:58:00Z",
+ "postedAt": "2026-12-06T07:03:00Z",
  "dripMinutes": 20
 }
