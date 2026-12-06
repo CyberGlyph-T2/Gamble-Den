@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 29,
+  "session": 30,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 1pm main run",
+  "when": "Sun 6 Dec, 2pm party run",
   "speakers": [
    {
     "id": "tash",
@@ -163,9 +163,21 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Sanna",
     "role": "xG model",
     "color": "#c8a24a"
+   },
+   {
+    "id": "grace",
+    "name": "Grace",
+    "role": "HR",
+    "color": "#f47920"
+   },
+   {
+    "id": "raine",
+    "name": "Raine",
+    "role": "NRL",
+    "color": "#003b73"
    }
   ],
-  "headline": "Teach-back: reading injury reports",
+  "headline": "Sanna's birthday party, wave one",
   "watch": [
    {
     "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -190,24 +202,40 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "earl",
-    "text": "Today's teach-back. Questionable means coin flip, no matter what the coach says."
-   },
-   {
-    "who": "danny",
-    "text": "And a Wednesday DNP?"
-   },
-   {
-    "who": "earl",
-    "text": "Wednesday DNP is a red flag, son. A Friday 'limited' is mostly rest. Read the whole week, not the last line."
-   },
-   {
-    "who": "jarrah",
-    "text": "Same in the NRL. Team lists on Tuesday lie, the final ones on game day don't."
+    "who": "kiko",
+    "text": "HAPPY BIRTHDAY SANNA! 🎂 Wave one, grab cake!"
    },
    {
     "who": "sanna",
-    "text": "Can we finish before my party? I've been promised cake."
+    "text": "Thank you, everyone. Kiitos. The goalie on the cake is a Golden Knight. Matty, you're forgiven."
+   },
+   {
+    "who": "matty",
+    "text": "Lowkey my best work."
+   },
+   {
+    "who": "grace",
+    "text": "Karaoke's open. Birthday girl picks first."
+   },
+   {
+    "who": "sanna",
+    "text": "Fine. One song. ABBA. Don't argue with a Finn on her birthday."
+   },
+   {
+    "who": "tank",
+    "text": "Dancing Queen? I'm in."
+   },
+   {
+    "who": "mo",
+    "text": "I'll hold the cake plate."
+   },
+   {
+    "who": "raine",
+    "text": "Good lad. Sit with me, Mo. Best view of Tank making a fool of himself."
+   },
+   {
+    "who": "claude",
+    "text": "*beep-boop* *turns up the karaoke volume one notch*"
    }
   ],
   "card": [],
@@ -277,8 +305,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T01:57:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T02:57:00Z",
+  "dripMinutes": 6
  },
  "cricket": {
   "room": "cricket",
@@ -353,9 +381,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 22,
+  "session": 23,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Sun 6 Dec, 1pm main run",
+  "when": "Sun 6 Dec, 2pm party run",
   "speakers": [
    {
     "id": "kiko",
@@ -466,7 +494,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "One hour to the party",
+  "headline": "Party on",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -492,7 +520,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "First wave at 2, second at 3. Every room keeps someone on. Grace has the roster."
+    "text": "Wave one's in the break room. Wave two at 3. Every room's still covered."
    }
   ],
   "card": [],
@@ -517,7 +545,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T01:57:00Z",
+  "postedAt": "2026-12-06T02:57:00Z",
   "dripMinutes": 60
  },
  "mlb": {
@@ -955,9 +983,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nhl": {
   "room": "nhl",
-  "session": 11,
+  "session": 12,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "Sun 6 Dec, 6am quick run",
+  "when": "Sun 6 Dec, 2pm party run",
   "speakers": [
    {
     "id": "matty",
@@ -990,7 +1018,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c8a24a"
    }
   ],
-  "headline": "Birthday morning",
+  "headline": "Covering the room",
   "watch": [
    {
     "game": "WPG @ VGK · Sun 11am Sydney",
@@ -1007,8 +1035,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kayla",
-    "text": "Happy birthday again, Sanna. Party's at 2pm."
+    "who": "darnell",
+    "text": "I've got the room till wave two. Bring me cake, Kayla."
    }
   ],
   "card": [],
@@ -1017,7 +1045,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-05T18:57:00Z",
+  "postedAt": "2026-12-06T02:57:00Z",
   "dripMinutes": 60
  },
  "nrl": {

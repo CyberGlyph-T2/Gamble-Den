@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 29,
+ "session": 30,
  "title": "Saturday morning: the new faces",
- "when": "Sun 6 Dec, 1pm main run",
+ "when": "Sun 6 Dec, 2pm party run",
  "speakers": [
   {
    "id": "tash",
@@ -159,9 +159,21 @@
    "name": "Sanna",
    "role": "xG model",
    "color": "#c8a24a"
+  },
+  {
+   "id": "grace",
+   "name": "Grace",
+   "role": "HR",
+   "color": "#f47920"
+  },
+  {
+   "id": "raine",
+   "name": "Raine",
+   "role": "NRL",
+   "color": "#003b73"
   }
  ],
- "headline": "Teach-back: reading injury reports",
+ "headline": "Sanna's birthday party, wave one",
  "watch": [
   {
    "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
@@ -186,24 +198,40 @@
  ],
  "chatter": [
   {
-   "who": "earl",
-   "text": "Today's teach-back. Questionable means coin flip, no matter what the coach says."
-  },
-  {
-   "who": "danny",
-   "text": "And a Wednesday DNP?"
-  },
-  {
-   "who": "earl",
-   "text": "Wednesday DNP is a red flag, son. A Friday 'limited' is mostly rest. Read the whole week, not the last line."
-  },
-  {
-   "who": "jarrah",
-   "text": "Same in the NRL. Team lists on Tuesday lie, the final ones on game day don't."
+   "who": "kiko",
+   "text": "HAPPY BIRTHDAY SANNA! 🎂 Wave one, grab cake!"
   },
   {
    "who": "sanna",
-   "text": "Can we finish before my party? I've been promised cake."
+   "text": "Thank you, everyone. Kiitos. The goalie on the cake is a Golden Knight. Matty, you're forgiven."
+  },
+  {
+   "who": "matty",
+   "text": "Lowkey my best work."
+  },
+  {
+   "who": "grace",
+   "text": "Karaoke's open. Birthday girl picks first."
+  },
+  {
+   "who": "sanna",
+   "text": "Fine. One song. ABBA. Don't argue with a Finn on her birthday."
+  },
+  {
+   "who": "tank",
+   "text": "Dancing Queen? I'm in."
+  },
+  {
+   "who": "mo",
+   "text": "I'll hold the cake plate."
+  },
+  {
+   "who": "raine",
+   "text": "Good lad. Sit with me, Mo. Best view of Tank making a fool of himself."
+  },
+  {
+   "who": "claude",
+   "text": "*beep-boop* *turns up the karaoke volume one notch*"
   }
  ],
  "card": [],
@@ -273,6 +301,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-06T01:57:00Z",
- "dripMinutes": 12
+ "postedAt": "2026-12-06T02:57:00Z",
+ "dripMinutes": 6
 }
