@@ -10,6 +10,7 @@ event=any(d["date"]==today.isoformat() for d in hol["days"]) or any(b.get("date"
 B=json.load(open(os.path.join(H,"ledger/bets.json")))["bets"]
 game_rooms={b["who"].split(".")[0] for b in B if b["status"]=="pending" and today.strftime("%Y%m%d") in b["id"]}
 SAME={"racing.wazza","ufc.tank","nfl.earl"}  # creatures of habit
+SEASON='christmas' if (today.month==12 and today.day<=26) else None
 out={}
 for k in list(s)+["tash"]:
     room=k.split(".")[0]
@@ -17,6 +18,8 @@ for k in list(s)+["tash"]:
     elif event: v="dressy" if R.random()<0.7 else "casual"
     elif room in game_rooms: v="game_day" if R.random()<0.75 else "work"
     else: v=R.choice(["work","work","casual"])
+    if SEASON and v in ('work','casual') and k!='tash' and R.random()<0.6: v='seasonal'
+    if SEASON and k=='tash' and R.random()<0.4: v='seasonal'
     out[k]=v
-json.dump({"date":today.isoformat(),"event_day":event,"picks":out},open(os.path.join(H,"outfit_today.json"),"w"),indent=1)
+json.dump({"date":today.isoformat(),"season":SEASON,"event_day":event,"picks":out},open(os.path.join(H,"outfit_today.json"),"w"),indent=1)
 from collections import Counter; print("outfits", today, dict(Counter(out.values())))
