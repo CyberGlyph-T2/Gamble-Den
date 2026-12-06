@@ -611,7 +611,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "7:16pm",
+  "when": "7:20pm",
   "speakers": [
    {
     "id": "kiko",
@@ -768,6 +768,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Margo Delacroix",
     "role": "Floor Head (US sports)",
     "color": "#5b7db1"
+   },
+   {
+    "id": "tav",
+    "name": "Tav",
+    "role": "Camps",
+    "color": "#ff6f00"
    }
   ],
   "headline": "Public holidays off!",
@@ -1321,6 +1327,38 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "...and the photo wall's getting a sign that says 'Thanks El Presidente'. Don't argue with me."
+   },
+   {
+    "who": "tash",
+    "text": "Kiko. Cap's made you events boss. You plan the weekly stuff, you can change anything, and you go find ideas yourself. Grace and I just sign off."
+   },
+   {
+    "who": "kiko",
+    "text": "Anything? Even pinball?"
+   },
+   {
+    "who": "grace",
+    "text": "Even pinball. If everyone can join and it doesn't clash with a slate, it's yours."
+   },
+   {
+    "who": "kiko",
+    "text": "Okay. Pinball goes monthly. A proper Cup, first Wednesday, with a trophy. Weekly was starting to feel like homework."
+   },
+   {
+    "who": "kiko",
+    "text": "The other Wednesdays are Wildcard Wednesday. First one's Guess the Desk. Then a gingerbread house build-off on Friday for Gingerbread House Day. I looked it up, it's real."
+   },
+   {
+    "who": "earl",
+    "text": "As the reigning pinball champion, I accept this. A monthly title's more prestigious anyway."
+   },
+   {
+    "who": "tav",
+    "text": "Put a push-up contest on the list."
+   },
+   {
+    "who": "kiko",
+    "text": "Already on it, babe."
    }
   ],
   "card": [],
@@ -1345,8 +1383,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T08:03:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T08:05:00Z",
+  "dripMinutes": 7
  },
  "mlb": {
   "room": "mlb",

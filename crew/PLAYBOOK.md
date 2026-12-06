@@ -447,6 +447,10 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - Charity days (World's Greatest Shave, Biggest Morning Tea) are bring-a-plate and the staff donate their own pretend money. The company matches up to $200.
 - Parties stay fun but short: work keeps going in waves, and nobody misses a slate for a party.
 
+## Kiko's events desk (Cap, 6 Dec: "she's the party person")
+- Kiko plans the weekly and monthly events herself (crew/comps/kiko-events.md) and may change any of them. She moved pinball to a monthly Cup on 6 Dec and added Wildcard Wednesday.
+- At the Monday 1pm main run she does GENUINE web research for event ideas (free public pages, no sign-ups), logs sources, and pitches up to 3 for the next fortnight. Grace approves inclusivity, and Tash approves timing (no clashes with slates). Then it goes on the culture calendar. Costs come from her party budget.
+
 ## Director succession: promote from inside first (Cap, 6 Dec)
 - If a director is fired for their room's performance (panel recommends, Cap decides), **scan the room first**. Tash, the room's floor head and Grace review every analyst in that room: trust and proven score, sign-off quality as deputy, people skills, discipline record, and their own style file. The deputy is looked at first but isn't automatic.
 - If an analyst is suitable, they're **promoted to director** (Cap can veto), and their old desk is **backfilled with a new analyst**, hired through the normal panel (it cycles candidates until all three agree).
@@ -549,7 +553,7 @@ Tash is a weapon: warm with people, ruthless about standards. Every manager belo
 10. **Learn every day.** The leadership journal, and Cap's overrules studied as lessons.
 
 ## Culture calendar (Cap: "everything regular businesses do")
-- Kiko keeps crew/comps/culture-calendar.md: the weekly **Friday BBQ breakfast on Cap**, the **Wednesday pinball comp**, Friday karaoke, monthly trivia, and yearly events (World's Greatest Shave, Biggest Morning Tea, Melbourne Cup sweep, Origin nights, Grand Final sweeps, R U OK? Day, Movember, Christmas in July, EOFY drinks and more). Managers (Tash, the floor heads and directors) get invites to next season's fantasy league and NRL tipping.
+- Kiko keeps crew/comps/culture-calendar.md: the weekly **Friday BBQ breakfast on Cap**, the **monthly Pinball Cup (first Wednesday) + Wildcard Wednesday**, Friday karaoke, monthly trivia, and yearly events (World's Greatest Shave, Biggest Morning Tea, Melbourne Cup sweep, Origin nights, Grand Final sweeps, R U OK? Day, Movember, Christmas in July, EOFY drinks and more). Managers (Tash, the floor heads and directors) get invites to next season's fantasy league and NRL tipping.
 
 ## Leave, payroll and benefits (Cap, 6 Dec: "do it like a real business")
 - People & Finance run payroll together: Grace approves and logs leave, Cilla pays and tracks balances (crew/hr/leave.json). Entitlements follow the NES: 20 days annual leave, 10 days personal/carer's, compassionate leave, 10 days family and domestic violence leave, long service after 10 years, and every public holiday. Plus **2 doona days** a year, no questions asked.
