@@ -2,7 +2,7 @@
  "room": "lobby",
  "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Sun 6 Dec, 2pm party run",
+ "when": "Sun 6 Dec, 5pm",
  "speakers": [
   {
    "id": "kiko",
@@ -268,6 +268,18 @@
   {
    "who": "kiko",
    "text": "*from the bar* A finance and HR power couple. The den's never been safer or more boring. I love it."
+  },
+  {
+   "who": "tash",
+   "text": "Five o'clock list, going up to Cap. Three new requests today. I approved two, and one goes to him."
+  },
+  {
+   "who": "cilla",
+   "text": "All priced. The treasury is at $733,700 after today."
+  },
+  {
+   "who": "kiko",
+   "text": "And Aaliyah's buying the drinks. Pretend drinks. Cilla's watching."
   }
  ],
  "card": [],
@@ -292,6 +304,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T04:12:00Z",
- "dripMinutes": 7
+ "postedAt": "2026-12-06T05:58:00Z",
+ "dripMinutes": 20
 }

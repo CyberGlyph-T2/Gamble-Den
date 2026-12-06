@@ -3,6 +3,11 @@
 Staff → director → Tash. Tash approves day-to-day things after asking: does it make us money, or lift morale? Big decisions (hiring, firing, transfers, promotions, real money) go to Cap. Approved perks become part of the den. Zero real money: these are in-world perks.
 
 
+## 📥 Waiting on Cap
+- **REQ-012 · Sanna (nhl)**: A small sauna in the break room. *"In Finland every workplace has one. Best recovery there is, and it would lift the whole floor"*
+  - director backed: Matty: 'Backed. It's her birthday, and honestly I want one too.'
+  - with cap: Tash: Morale yes, money no. Cilla priced it at $28,000 plus plumbing, power and an insurance question. That's a building change, so it's Cap's call. My recommendation: not now. Revisit when the den expands, and give Sanna a heated towel rail for the break room this week ($300, I've approved that part).
+
 ## Approved
 - **REQ-001 · Earl (nfl)**: A proper ergonomic office chair. *"Fifty-eight years and a dodgy lower back from thirty years of Sunday film sessions. I'm not asking for a recliner. Yet."*
   - director backed: Rémy: 'Mon ami Earl has earned a good chair. I back it.'
@@ -43,3 +48,9 @@ Staff → director → Tash. Tash approves day-to-day things after asking: does 
   - director backed: Rémy: 'Mon Dieu. Fine. Backed, but I will not look at it.'
   - questioned: Tash: 'Money: none. Morale: yours, sure. Mine? You know I'm a Saints woman, Brett. Why should I put up with a Falcons flag in my building?'
   - approved: Brett: 'Because Rémy's got a Saints mug, Priya has a Ravens cap, and if I'm the only one without my team out, I'm the outsider again.' Tash: 'Lord. That's a fair answer, and morale counts. Approved. Desk-sized, and it comes down during the Saints game.'
+- **REQ-011 · Grace (lobby)**: A shared People & Finance office: partition the back corner of the boardroom, two desks and a door that closes. *"Private chats need a closed door, and Cilla and I work together now"*
+  - director backed: Tash (their manager): backed. Grace needs a closed door for complaints.
+  - approved: Tash: Morale yes. Confidential complaints need privacy. Cilla priced it at $4,800 for a partition, two desks and a door, and it's in the budget. Approved.
+- **REQ-013 · Wazza (racing)**: A second TV in the racing room for overseas meetings (Hong Kong, UK). *"We bet Sha Tin today off one screen. Tracks overlap, and the extra form will make us money"*
+  - director backed: Wazza's own request. Ahmed backs it.
+  - approved: Tash: My room, and I'd be lying if I said I wasn't biased. So I tested it hard. Money yes: overseas meetings are a real edge when Australian racing finishes early on a Sunday, like today. Cilla priced it at $1,200 with the GST credit claimable. Approved.

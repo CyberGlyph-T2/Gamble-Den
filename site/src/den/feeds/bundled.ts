@@ -559,7 +559,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Sun 6 Dec, 2pm party run",
+  "when": "Sun 6 Dec, 5pm",
   "speakers": [
    {
     "id": "kiko",
@@ -825,6 +825,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "*from the bar* A finance and HR power couple. The den's never been safer or more boring. I love it."
+   },
+   {
+    "who": "tash",
+    "text": "Five o'clock list, going up to Cap. Three new requests today. I approved two, and one goes to him."
+   },
+   {
+    "who": "cilla",
+    "text": "All priced. The treasury is at $733,700 after today."
+   },
+   {
+    "who": "kiko",
+    "text": "And Aaliyah's buying the drinks. Pretend drinks. Cilla's watching."
    }
   ],
   "card": [],
@@ -849,8 +861,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T04:12:00Z",
-  "dripMinutes": 7
+  "postedAt": "2026-12-06T05:58:00Z",
+  "dripMinutes": 20
  },
  "mlb": {
   "room": "mlb",
@@ -927,7 +939,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 24,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sun 6 Dec, 4pm",
+  "when": "Sun 6 Dec, 5pm",
   "speakers": [
    {
     "id": "zara",
@@ -1027,6 +1039,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "zara",
     "text": "Full box scores before anyone celebrates. Blazers-Grizzlies is still on. We settle the lot at five."
+   },
+   {
+    "who": "cilla",
+    "text": "Saturday's slate is settled from the official NBA box scores. Aaliyah: four from four, $200 returns $662. Everyone else lost."
+   },
+   {
+    "who": "aaliyah",
+    "text": "TATUM 27 AND 6. AVDIJA 23 AND 9. Let a star be a star!"
+   },
+   {
+    "who": "zara",
+    "text": "Clingan got six boards in 28 minutes. Robert Williams came off the bench and took ten. That one leg killed me, Gunnar, Matej and the team bet."
+   },
+   {
+    "who": "gunnar",
+    "text": "Lesson logged: rebound legs on a centre with an active backup big need a lower line."
+   },
+   {
+    "who": "danny",
+    "text": "Paul Reed played twelve minutes and got one rebound. Four from five. I hate this game."
+   },
+   {
+    "who": "cilla",
+    "text": "Aaliyah, that's $1,362 in your bank. Please don't triple your stakes on Monday. Grace and I are watching. Lovingly."
    }
   ],
   "card": [
@@ -1158,8 +1194,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T04:58:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-06T05:58:00Z",
+  "dripMinutes": 10
  },
  "nfl": {
   "room": "nfl",

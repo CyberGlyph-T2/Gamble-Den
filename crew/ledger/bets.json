@@ -19,31 +19,35 @@
      "milestone": "To Score 20+ Points",
      "season_avg": 26.4,
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "hit",
+     "actual": 27
     },
     {
      "player": "Deni Avdija",
      "milestone": "To Score 20+ Points",
      "season_avg": 23.7,
      "est_hit": 0.72,
-     "result": "pending"
+     "result": "hit",
+     "actual": 23
     },
     {
      "player": "Donovan Clingan",
      "milestone": "To Record 8+ Rebounds",
      "season_avg": 11.3,
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "miss",
+     "actual": 6
     }
    ],
    "est_price": 1.9,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 150,
-   "returned": null,
+   "returned": 0,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
-   "blurb": "The safest ticket in the building. Three players who've cleared these marks in 85–90% of their games, at a short price with a big stake."
+   "blurb": "The safest ticket in the building. Three players who've cleared these marks in 85–90% of their games, at a short price with a big stake.",
+   "settled_price": 1.9
   },
   {
    "id": "NBA-20261206-gunnar",
@@ -63,38 +67,43 @@
      "milestone": "To Record 8+ Rebounds",
      "season_avg": 11.3,
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "miss",
+     "actual": 6
     },
     {
      "player": "Ausar Thompson",
      "milestone": "To Record 8+ Rebounds",
      "season_avg": 8.2,
      "est_hit": 0.59,
-     "result": "pending"
+     "result": "hit",
+     "actual": 13
     },
     {
      "player": "Neemias Queta",
      "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.5,
      "est_hit": 0.76,
-     "result": "pending"
+     "result": "hit",
+     "actual": 6
     },
     {
      "player": "Cedric Coward",
      "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.9,
      "est_hit": 0.79,
-     "result": "pending"
+     "result": "hit",
+     "actual": 8
     }
    ],
    "est_price": 3.15,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 60,
-   "returned": null,
+   "returned": 0,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
-   "blurb": "A rebounding raid. With Duren sidelined and a low Celtics–Pistons total, Gunnar's betting on missed shots and long boards."
+   "blurb": "A rebounding raid. With Duren sidelined and a low Celtics–Pistons total, Gunnar's betting on missed shots and long boards.",
+   "settled_price": 3.15
   },
   {
    "id": "NBA-20261206-matej",
@@ -113,38 +122,43 @@
      "milestone": "To Score 20+ Points",
      "season_avg": 23.7,
      "est_hit": 0.72,
-     "result": "pending"
+     "result": "hit",
+     "actual": 23
     },
     {
      "player": "Ty Jerome",
      "milestone": "To Score 15+ Points",
      "season_avg": 22.6,
      "est_hit": 0.88,
-     "result": "pending"
+     "result": "hit",
+     "actual": 15
     },
     {
      "player": "Cedric Coward",
      "milestone": "To Score 15+ Points",
      "season_avg": 16.0,
      "est_hit": 0.62,
-     "result": "pending"
+     "result": "miss",
+     "actual": 9
     },
     {
      "player": "Donovan Clingan",
      "milestone": "To Record 8+ Rebounds",
      "season_avg": 11.3,
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "miss",
+     "actual": 6
     }
    ],
    "est_price": 2.79,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 50,
-   "returned": null,
+   "returned": 0,
    "note": "v5 (Sat 4am): Jerome 20+ swapped to 15+ after slate_check flagged it (9/17 season, 4/10 L10). Logged before any game. v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
-   "blurb": "A one-game play on Grizzlies–Blazers. Memphis is short-handed, so Jerome and Coward get the shots, and Matej trimmed Jerome to 15+ after the logs said 20 was a stretch."
+   "blurb": "A one-game play on Grizzlies–Blazers. Memphis is short-handed, so Jerome and Coward get the shots, and Matej trimmed Jerome to 15+ after the logs said 20 was a stretch.",
+   "settled_price": 2.79
   },
   {
    "id": "NBA-20261206-aaliyah",
@@ -164,38 +178,43 @@
      "milestone": "To Score 25+ Points",
      "season_avg": 26.4,
      "est_hit": 0.59,
-     "result": "pending"
+     "result": "hit",
+     "actual": 27
     },
     {
      "player": "Jayson Tatum",
      "milestone": "To Record 6+ Rebounds",
      "season_avg": 6.9,
      "est_hit": 0.7,
-     "result": "pending"
+     "result": "hit",
+     "actual": 6
     },
     {
      "player": "Deni Avdija",
      "milestone": "To Score 20+ Points",
      "season_avg": 23.7,
      "est_hit": 0.72,
-     "result": "pending"
+     "result": "hit",
+     "actual": 23
     },
     {
      "player": "Deni Avdija",
      "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.1,
      "est_hit": 0.72,
-     "result": "pending"
+     "result": "hit",
+     "actual": 9
     }
    ],
    "est_price": 3.31,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 200,
-   "returned": null,
+   "returned": 662.0,
    "note": "v4 kept (Sat 4am): slate_check flagged Tatum 25+ (8/20 season). Aaliyah defended it in the room (Duren out, Pistons thin at the rim) and kept it. Her call. v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
-   "blurb": "Aaliyah's swinging for the fences. Tatum dropped 41 a fortnight ago, and she reckons a Detroit side with nobody at the rim lets him do it again."
+   "blurb": "Aaliyah's swinging for the fences. Tatum dropped 41 a fortnight ago, and she reckons a Detroit side with nobody at the rim lets him do it again.",
+   "settled_price": 3.31
   },
   {
    "id": "NBA-20261206-danny",
@@ -214,45 +233,51 @@
      "milestone": "To Score 20+ Points",
      "season_avg": 26.4,
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "hit",
+     "actual": 27
     },
     {
      "player": "Jayson Tatum",
      "milestone": "To Record 6+ Assists",
      "season_avg": 6.9,
      "est_hit": 0.67,
-     "result": "pending"
+     "result": "hit",
+     "actual": 6
     },
     {
      "player": "Paul George",
      "milestone": "To Score 15+ Points",
      "season_avg": 19.2,
      "est_hit": 0.79,
-     "result": "pending"
+     "result": "hit",
+     "actual": 16
     },
     {
      "player": "Ausar Thompson",
      "milestone": "To Record 6+ Rebounds",
      "season_avg": 8.2,
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "hit",
+     "actual": 13
     },
     {
      "player": "Paul Reed",
      "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.2,
      "est_hit": 0.73,
-     "result": "pending"
+     "result": "miss",
+     "actual": 1
     }
    ],
    "est_price": 3.25,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
-   "blurb": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren."
+   "blurb": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren.",
+   "settled_price": 3.25
   },
   {
    "id": "NBA-20261206-team",
@@ -272,45 +297,51 @@
      "milestone": "To Score 20+ Points",
      "season_avg": 26.4,
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "hit",
+     "actual": 27
     },
     {
      "player": "Jayson Tatum",
      "milestone": "To Record 6+ Rebounds",
      "season_avg": 6.9,
      "est_hit": 0.7,
-     "result": "pending"
+     "result": "hit",
+     "actual": 6
     },
     {
      "player": "Deni Avdija",
      "milestone": "To Score 20+ Points",
      "season_avg": 23.7,
      "est_hit": 0.72,
-     "result": "pending"
+     "result": "hit",
+     "actual": 23
     },
     {
      "player": "Deni Avdija",
      "milestone": "To Record 6+ Rebounds",
      "season_avg": 7.1,
      "est_hit": 0.72,
-     "result": "pending"
+     "result": "hit",
+     "actual": 9
     },
     {
      "player": "Donovan Clingan",
      "milestone": "To Record 8+ Rebounds",
      "season_avg": 11.3,
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "miss",
+     "actual": 6
     }
    ],
    "est_price": 3.15,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
-   "blurb": "Tatum and Avdija carry their teams most nights, and Clingan has owned the glass with Detroit's Duren out of the picture. The room's backing its stars to do star things."
+   "blurb": "Tatum and Avdija carry their teams most nights, and Clingan has owned the glass with Detroit's Duren out of the picture. The room's backing its stars to do star things.",
+   "settled_price": 3.15
   },
   {
    "id": "NFL-20261207-team",

@@ -2,13 +2,14 @@
 
 *The Den Pty Ltd (pretend) · FY 1 July to 30 June · GST registered · company tax 25% (base rate entity). Pretend money. Real rules, for flavour only.*
 
-**Treasury:** $740,000.00 of $750,000
+**Treasury:** $733,700.00 of $750,000
 
 | Category | Spent |
 |---|---|
 | Party | $10,000.00 |
+| Spend | $6,300.00 |
 
-**GST credits to claim on the next BAS:** $0.00
+**GST credits to claim on the next BAS:** $572.72
 
 ## Coming up
 
@@ -37,3 +38,6 @@
 | Date | Kind | To | Amount | GST | Why |
 |---|---|---|---|---|---|
 | 2026-12-06 | party | xmas-party-2026 | $10,000.00 | $0.00 | Christmas party budget Cap set (already in comps/xmas-party-2026.json) |
+| 2026-12-06 | spend |  | $4,800.00 | $436.36 | REQ-011 People & Finance office partition and desks |
+| 2026-12-06 | spend |  | $300.00 | $27.27 | REQ-012 heated towel rail for the break room (Sanna) |
+| 2026-12-06 | spend |  | $1,200.00 | $109.09 | REQ-013 second TV, racing room |

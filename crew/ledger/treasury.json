@@ -8,6 +8,30 @@
    "to": "xmas-party-2026",
    "amount": 10000,
    "why": "Christmas party budget Cap set (already in comps/xmas-party-2026.json)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "spend",
+   "to": "",
+   "amount": 4800.0,
+   "gst": 436.36,
+   "why": "REQ-011 People & Finance office partition and desks"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "spend",
+   "to": "",
+   "amount": 300.0,
+   "gst": 27.27,
+   "why": "REQ-012 heated towel rail for the break room (Sanna)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "spend",
+   "to": "",
+   "amount": 1200.0,
+   "gst": 109.09,
+   "why": "REQ-013 second TV, racing room"
   }
  ]
 }

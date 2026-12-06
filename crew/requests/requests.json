@@ -304,6 +304,84 @@
      "date": "2026-12-05"
     }
    ]
+  },
+  {
+   "id": "REQ-011",
+   "who": "lobby.grace",
+   "room": "lobby",
+   "what": "A shared People & Finance office: partition the back corner of the boardroom, two desks and a door that closes",
+   "why": "Private chats need a closed door, and Cilla and I work together now",
+   "status": "approved",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "lobby.grace",
+     "note": "Private chats need a closed door, and Cilla and I work together now",
+     "date": "2026-12-06"
+    },
+    {
+     "status": "director_backed",
+     "note": "Tash (their manager): backed. Grace needs a closed door for complaints.",
+     "date": "2026-12-06"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: Morale yes. Confidential complaints need privacy. Cilla priced it at $4,800 for a partition, two desks and a door, and it's in the budget. Approved.",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "REQ-012",
+   "who": "nhl.sanna",
+   "room": "nhl",
+   "what": "A small sauna in the break room",
+   "why": "In Finland every workplace has one. Best recovery there is, and it would lift the whole floor",
+   "status": "with_cap",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "nhl.sanna",
+     "note": "In Finland every workplace has one. Best recovery there is, and it would lift the whole floor",
+     "date": "2026-12-06"
+    },
+    {
+     "status": "director_backed",
+     "note": "Matty: 'Backed. It's her birthday, and honestly I want one too.'",
+     "date": "2026-12-06"
+    },
+    {
+     "status": "with_cap",
+     "note": "Tash: Morale yes, money no. Cilla priced it at $28,000 plus plumbing, power and an insurance question. That's a building change, so it's Cap's call. My recommendation: not now. Revisit when the den expands, and give Sanna a heated towel rail for the break room this week ($300, I've approved that part).",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "REQ-013",
+   "who": "racing.wazza",
+   "room": "racing",
+   "what": "A second TV in the racing room for overseas meetings (Hong Kong, UK)",
+   "why": "We bet Sha Tin today off one screen. Tracks overlap, and the extra form will make us money",
+   "status": "approved",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "racing.wazza",
+     "note": "We bet Sha Tin today off one screen. Tracks overlap, and the extra form will make us money",
+     "date": "2026-12-06"
+    },
+    {
+     "status": "director_backed",
+     "note": "Wazza's own request. Ahmed backs it.",
+     "date": "2026-12-06"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: My room, and I'd be lying if I said I wasn't biased. So I tested it hard. Money yes: overseas meetings are a real edge when Australian racing finishes early on a Sunday, like today. Cilla priced it at $1,200 with the GST credit claimable. Approved.",
+     "date": "2026-12-06"
+    }
+   ]
   }
  ]
 }
