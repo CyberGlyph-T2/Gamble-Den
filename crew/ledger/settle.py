@@ -24,6 +24,7 @@ for b in d['bets']:
     if b['status']!='pending': continue
     res=[]
     for l in b['legs']:
+        if b['room'] in ('racing','ufc') or not re.search(r"\d+\+",l['milestone']): res=None; break  # settled by hand from official results
         n,stat=need(l['milestone']); a=actual(l['player'],stat)
         if a is None: res=None; break
         res.append(('void',None) if a=='void' else (('hit' if a>=n else 'miss'),a))

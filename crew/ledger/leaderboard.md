@@ -19,9 +19,21 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 | 13 | Kenny | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 14 | Callum | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 | 15 | Samira | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 16 | NBA room bank (joint bets) | NBA | $800.00 | $200.00 | 2 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 17 | NFL room bank (joint bets) | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
-| 18 | SOCCER room bank (joint bets) | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 16 | Wazza | RACING | $950.00 | $50.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 17 | Ahmed | RACING | $970.00 | $30.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 18 | Anjali | RACING | $940.00 | $60.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 19 | Lenny | RACING | $960.00 | $40.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 20 | Aiko | RACING | $960.00 | $40.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 21 | Ray | UFC | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 22 | Tank | UFC | $940.00 | $60.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 23 | Tav | UFC | $880.00 | $120.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 24 | Carla | UFC | $930.00 | $70.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 25 | Hannah | UFC | $920.00 | $80.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 26 | NBA room bank (joint bets) | NBA | $800.00 | $200.00 | 2 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 27 | NFL room bank (joint bets) | NFL | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 28 | SOCCER room bank (joint bets) | SOCCER | $900.00 | $100.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 29 | RACING room bank (joint bets) | RACING | $950.00 | $50.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
+| 30 | UFC room bank (joint bets) | UFC | $950.00 | $50.00 | 1 | 0-0 | 0% | - | - | 0/0 | +$0.00 | +0% |
 
 ## Calibration (are their hit estimates honest?)
 
@@ -41,6 +53,8 @@ Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap'
 | 1 | NBA | 12 | 0-0 | 0% | - | +0% | +$0.00 |
 | 2 | NFL | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 3 | SOCCER | 6 | 0-0 | 0% | - | +0% | +$0.00 |
+| 4 | RACING | 6 | 0-0 | 0% | - | +0% | +$0.00 |
+| 5 | UFC | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 
 ## Departments: full-year standings (every room, all season long)
 
@@ -55,8 +69,8 @@ Every room is on the table all year. Off-season rooms sit at 0 until their seaso
 | 5 | MLB | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 6 | NHL | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 7 | CRICKET | 0 | 0-0 | 0% | - | +0% | +$0.00 |
-| 8 | RACING | 0 | 0-0 | 0% | - | +0% | +$0.00 |
-| 9 | UFC | 0 | 0-0 | 0% | - | +0% | +$0.00 |
+| 8 | RACING | 6 | 0-0 | 0% | - | +0% | +$0.00 |
+| 9 | UFC | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 10 | SOCCER | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 
 Cap checks these tables. The directors of lagging rooms should be ready to explain what's going on.

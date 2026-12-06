@@ -98,6 +98,34 @@
   {
    "who": "ray",
    "text": "Good tape, boss. Thanks for the tip. Study only, like always. We bet UFC."
+  },
+  {
+   "who": "ray",
+   "text": "Bad news first. Riyadh went off this morning and we had nothing on it. Our first session was after the card. Won't happen again."
+  },
+  {
+   "who": "hannah",
+   "text": "UFC 335 is next Sunday: Oliveira v Lopes, Pereira v Pavlovich. Public moneylines are already out."
+  },
+  {
+   "who": "tav",
+   "text": "Pavlovich and Pinas for me. Film doesn't lie."
+  },
+  {
+   "who": "tank",
+   "text": "Pereira. Heart says Pereira."
+  },
+  {
+   "who": "ray",
+   "text": "Write down why, Tank. Then fine. I've got Oliveira and Moreno. Team treble: Pavlovich, Moreno, Conceição."
+  },
+  {
+   "who": "carla",
+   "text": "My prospects treble: Montague, Haddon, Pasley."
+  },
+  {
+   "who": "ray",
+   "text": "All logged with Cilla. Locks at the first early prelim, 9am Sunday."
   }
  ],
  "card": [],
@@ -106,6 +134,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-06T04:05:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-06T04:08:00Z",
+ "dripMinutes": 8
 }

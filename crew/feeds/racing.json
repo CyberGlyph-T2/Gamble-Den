@@ -64,6 +64,42 @@
   {
    "who": "anjali",
    "text": "Forty percent at decent prices is a theory that works, Wazza."
+  },
+  {
+   "who": "tash",
+   "text": "Wazza. Cap looked for our slips and there's nothing there. In MY room. Explain."
+  },
+  {
+   "who": "wazza",
+   "text": "We did the form yesterday and never put a ticket in, boss. That's on me."
+  },
+  {
+   "who": "tash",
+   "text": "Fix it. Today."
+  },
+  {
+   "who": "ahmed",
+   "text": "Australian Sunday meetings are nearly done, but Sha Tin's on tonight. Races from 4:15 our time. The Standard has a full race-by-race."
+  },
+  {
+   "who": "anjali",
+   "text": "I'm off Robot Lucky Star. Heart irregularity last run. Tycoon Star for me."
+  },
+  {
+   "who": "lenny",
+   "text": "Dogs man on horses. I'm going on the draw: Oriental Surprise, barrier 3, Purton."
+  },
+  {
+   "who": "aiko",
+   "text": "So Naive in Race 10. Purton from a low draw."
+  },
+  {
+   "who": "wazza",
+   "text": "Another World in Race 7. The room bank goes on Aurora Phoenix in Race 3. Prices are Ahmed's rated prices, and they settle at the official HK dividend."
+  },
+  {
+   "who": "tash",
+   "text": "Good. Logged with Cilla before the jump. Proper Australian cards from the next main run."
   }
  ],
  "card": [],
@@ -72,6 +108,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
- "postedAt": "2026-12-05T04:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T04:08:00Z",
+ "dripMinutes": 6
 }

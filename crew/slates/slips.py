@@ -29,7 +29,7 @@ def oneline(bet):  # for feed cards: "CMC: Anytime TD + 40+ Rush Yds · Kittle: 
 def slip_lines(bet):
     who="Room bank" if bet['type']=='team' else bet['who'].split('.')[1].capitalize()
     game=" / ".join(g.split(' (')[0] for g in bet['games'])
-    kind="SGM" if len(bet['games'])==1 else "Multi"
+    kind=bet.get('bet_label') or ("SGM" if len(bet['games'])==1 else "Multi")
     price=bet.get('actual_price') or bet['est_price']; est="" if bet.get('actual_price') else " (est.)"
     st={"pending":"","won":" ✅ WON","lost":" ❌ LOST","void":" ↩ VOID"}.get(bet['status'],"")
     L=[f"**{who}** · {game}{st}","```"]

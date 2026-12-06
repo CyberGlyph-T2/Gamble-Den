@@ -1431,6 +1431,42 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "anjali",
     "text": "Forty percent at decent prices is a theory that works, Wazza."
+   },
+   {
+    "who": "tash",
+    "text": "Wazza. Cap looked for our slips and there's nothing there. In MY room. Explain."
+   },
+   {
+    "who": "wazza",
+    "text": "We did the form yesterday and never put a ticket in, boss. That's on me."
+   },
+   {
+    "who": "tash",
+    "text": "Fix it. Today."
+   },
+   {
+    "who": "ahmed",
+    "text": "Australian Sunday meetings are nearly done, but Sha Tin's on tonight. Races from 4:15 our time. The Standard has a full race-by-race."
+   },
+   {
+    "who": "anjali",
+    "text": "I'm off Robot Lucky Star. Heart irregularity last run. Tycoon Star for me."
+   },
+   {
+    "who": "lenny",
+    "text": "Dogs man on horses. I'm going on the draw: Oriental Surprise, barrier 3, Purton."
+   },
+   {
+    "who": "aiko",
+    "text": "So Naive in Race 10. Purton from a low draw."
+   },
+   {
+    "who": "wazza",
+    "text": "Another World in Race 7. The room bank goes on Aurora Phoenix in Race 3. Prices are Ahmed's rated prices, and they settle at the official HK dividend."
+   },
+   {
+    "who": "tash",
+    "text": "Good. Logged with Cilla before the jump. Proper Australian cards from the next main run."
    }
   ],
   "card": [],
@@ -1439,8 +1475,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
-  "postedAt": "2026-12-05T04:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T04:08:00Z",
+  "dripMinutes": 6
  },
  "soccer": {
   "room": "soccer",
@@ -1614,6 +1650,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kwame",
     "text": "Player files start tomorrow. Today, rest."
+   },
+   {
+    "who": "kwame",
+    "text": "For the record, since El Presidente asked: no slips until the United Cup on 2 January. Off-season. Our bankrolls sit at $1,000 untouched."
+   },
+   {
+    "who": "lucia",
+    "text": "Untouched and rested. Like a good clay court."
    }
   ],
   "card": [],
@@ -1622,8 +1666,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until 1 Jan (off-season)",
   "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
-  "postedAt": "2026-12-05T22:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-06T04:08:00Z",
+  "dripMinutes": 30
  },
  "ufc": {
   "room": "ufc",
@@ -1725,6 +1769,34 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "ray",
     "text": "Good tape, boss. Thanks for the tip. Study only, like always. We bet UFC."
+   },
+   {
+    "who": "ray",
+    "text": "Bad news first. Riyadh went off this morning and we had nothing on it. Our first session was after the card. Won't happen again."
+   },
+   {
+    "who": "hannah",
+    "text": "UFC 335 is next Sunday: Oliveira v Lopes, Pereira v Pavlovich. Public moneylines are already out."
+   },
+   {
+    "who": "tav",
+    "text": "Pavlovich and Pinas for me. Film doesn't lie."
+   },
+   {
+    "who": "tank",
+    "text": "Pereira. Heart says Pereira."
+   },
+   {
+    "who": "ray",
+    "text": "Write down why, Tank. Then fine. I've got Oliveira and Moreno. Team treble: Pavlovich, Moreno, Conceição."
+   },
+   {
+    "who": "carla",
+    "text": "My prospects treble: Montague, Haddon, Pasley."
+   },
+   {
+    "who": "ray",
+    "text": "All logged with Cilla. Locks at the first early prelim, 9am Sunday."
    }
   ],
   "card": [],
@@ -1733,7 +1805,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-06T04:05:00Z",
-  "dripMinutes": 10
+  "postedAt": "2026-12-06T04:08:00Z",
+  "dripMinutes": 8
  }
 };
