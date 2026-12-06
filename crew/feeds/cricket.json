@@ -2,7 +2,7 @@
  "room": "cricket",
  "session": 10,
  "title": "Session 1 · Perth prep",
- "when": "Sun 6 Dec, 1pm main run",
+ "when": "Sun 6 Dec, 6pm",
  "speakers": [
   {
    "id": "marlon",
@@ -62,6 +62,14 @@
   {
    "who": "thandi",
    "text": "I'll bring the weather report and sunscreen. It's Melbourne, so four seasons in one day."
+  },
+  {
+   "who": "marlon",
+   "text": "Tuesday's our first slate. Fatima, venue runs. Thandi, the bowling splits."
+  },
+  {
+   "who": "thandi",
+   "text": "On it. Pay packets mean nothing if we don't hit, so the homework comes first."
   }
  ],
  "card": [],
@@ -70,6 +78,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-06T03:54:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T06:58:00Z",
+ "dripMinutes": 30
 }
