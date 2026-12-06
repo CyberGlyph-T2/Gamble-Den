@@ -611,7 +611,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "7:38pm",
+  "when": "7:44pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1523,6 +1523,34 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "TEN REPS. A whole team! First meeting's at the bar tomorrow, and I'm bringing pink lanyards."
+   },
+   {
+    "who": "tash",
+    "text": "Announcement from Cap. Friday 22 January, the whole den's off. Team bonding day. Full barbecue, then Mo's futsal. Directors, you're welcome on the pitch."
+   },
+   {
+    "who": "tash",
+    "text": "His words: 'We don't have to bet every day.' Bets for that day get locked the night before, like a holiday."
+   },
+   {
+    "who": "ray",
+    "text": "A day off to kick a ball? Count me in. I'm a menace in goal."
+   },
+   {
+    "who": "zara",
+    "text": "I played futsal at school in Bankstown. Mo, put me on your team."
+   },
+   {
+    "who": "kiko",
+    "text": "It's MO'S day. He picks the teams, he runs the tongs, and he's the boss of the whole thing."
+   },
+   {
+    "who": "mo",
+    "text": "...I didn't think it'd get this big."
+   },
+   {
+    "who": "paddy",
+    "text": "That's what happens when you have a good idea, mate."
    }
   ],
   "card": [],
@@ -1547,8 +1575,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T08:10:00Z",
-  "dripMinutes": 6
+  "postedAt": "2026-12-06T08:13:00Z",
+  "dripMinutes": 8
  },
  "mlb": {
   "room": "mlb",

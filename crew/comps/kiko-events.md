@@ -59,3 +59,5 @@ Not just volunteers: **every room's director must supply one social club rep.** 
 ## Mo's Futsal Day: Fri 22 Jan 2027, after work (Cap asked, Kiko planned, Mo chose)
 - Indoor court at Mo's old club in Granville (pretend court hire about $90 from the party budget). Mixed-room teams picked by Mo. No slide tackles (Tav). Mo chose to organise, and can play or ref on the day as he likes.
 - Kiko checks in with him quietly the week before. If he wants to postpone, it moves with no questions.
+
+**Upgraded (Cap, 7:12pm): it's now the Den Team Bonding Day.** The whole den has Fri 22 Jan 2027 off: a full BBQ lunch, then futsal, with directors and managers welcome. It's in holidays.json, so bets are locked the run before, like a public holiday. Cap: "We don't have to bet every day."
