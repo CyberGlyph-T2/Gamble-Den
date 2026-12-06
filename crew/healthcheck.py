@@ -23,7 +23,7 @@ ids=[x.get("id") for x in bets]
 for i in {i for i in ids if ids.count(i)>1}: bad.append(f"ledger: duplicate bet id {i}")
 for x in bets:
     if not x.get("blurb"): bad.append(f"ledger: {x.get('id')} has no blurb")
-OK={"raised","director_backed","director_declined","with_tash","questioned","with_cap","approved","declined","done"}
+OK={"raised","director_backed","director_declined","with_tash","questioned","with_cap","approved","built","declined","done"}
 for r in json.load(open("requests/requests.json"))["requests"]:
     if r["status"] not in OK: bad.append(f"requests: {r['id']} bad status {r['status']}")
 print("\n".join(bad) if bad else "✅ den healthy"); sys.exit(1 if bad else 0)
