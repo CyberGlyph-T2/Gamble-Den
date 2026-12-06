@@ -444,6 +444,14 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - Only if Tash and both floor heads agree there's no suitable internal pick does the den **hire an outside director**, again through the panel with Cap's veto.
 - Grace writes the scan up in crew/hr/reviews/ so the reasoning is on file, and whoever was passed over gets told face to face what they'd need to be ready next time.
 
+## Training the den: keep the good ones, pass it on, grow (Cap, 6 Dec)
+- **The whole point is training the agents.** Cap isn't betting real money yet. The den rolls through agents until it has good ones, keeps them, and they train the rest. Hiring, firing, trust, morale and pay all serve that.
+- **Good agents teach.** Anyone with PROVEN trust 60+ over at least 20 settled bets becomes a **coach**. Each coach takes one weaker analyst (Grace pairs them, cross-room allowed), meets once a week (logged in crew/mentoring/<coach>.<learner>.md), and gets +1 people score in mgmt.py terms when the learner's trust rises. Coaching is part of a good agent's job, not a favour.
+- **Pass on what works.** Every Sunday after the sweep, Tash writes crew/lessons/_what-works.md: the 3-5 habits behind that week's winning slips and the 3-5 mistakes behind the losers, with bet ids. Every agent reads it before their next slate. New hires read the whole file on day one.
+- **New hires get onboarded**, not thrown in: a coach for their first four weeks, T1 tier until 15 settled bets, then the normal trust meter.
+- **Asking for more staff.** A director who thinks their room can carry another analyst writes a headcount request (requests.py, type `headcount`) to their floor head, then Tash. **Grace** checks the room can absorb and train a new person. **Cilla** checks the room can afford it: room net profit over the last 8 weeks must cover the new wage ($40/wk) plus their $5k capital, with the treasury above the $250k reserve. If both say yes, Tash takes it to Cap, who approves the hire. Hiring goes through the usual panel.
+- **New rooms** follow the same test at a bigger scale: Cilla writes the business case (cost of 5 wages + capital + fit-out vs. the floor's profit trend), Tash recommends, Cap decides.
+
 ## Pay & Profit (SUPERSEDED by v3 above; APPROVED by Cap, 6 Dec: 40/20/40)
 - Full model: memos/2026-12-06-pay-and-profit-proposal.md. Data: ledger/payroll.json. Tool: ledger/sweep.py.
 - **Wages:** bands from $85k (analyst) to $135k (director), with Tash on $180k, plus 12% super. Head office pays them, outside the treasury. Cilla issues fortnightly payslips on request.
