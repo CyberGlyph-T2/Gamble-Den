@@ -37,3 +37,19 @@ Sources: Zoho "16 fun Friday ideas" (zoho.com/workplace/articles/fun-friday.html
 Cap asked if Kiko wanted fewer duties. She kept everything (bar, Cap's notebook, events, parties) but asked for a volunteer social club: one person per floor who helps set up and tells her what their room wants. Unpaid, opt-in, never during slate time. First members: Tav (UFC), Samira (soccer), and Jasper (tennis, if he says yes). If she gets stretched, she tells Grace first.
 
 Cap blessed the social club personally (7:09pm: "she can have what she wants"). Her only ask was a pink "Den Social Club" sign for the bar.
+
+## Social club is now official (Cap, 7:10pm)
+Not just volunteers: **every room's director must supply one social club rep.** If nobody volunteers, the director picks someone ("voluntold"). Reps help Kiko set up, carry their room's ideas and feedback to her, and do what she needs for events. Never during slate time.
+
+| Room | Rep | How |
+|---|---|---|
+| UFC | Tav | volunteered |
+| Soccer | Samira | volunteered |
+| Tennis | Jasper | volunteered (Kiko asked nicely) |
+| MLB | Cody | volunteered before Rafi finished the sentence |
+| NFL | Theo | voluntold by Rémy |
+| NBA | Danny | voluntold by Zara ("you've got three monitors, you can carry a box") |
+| NRL | Jarrah | voluntold by Paddy (Mo was left out of it, on purpose) |
+| NHL | Kayla | volunteered |
+| Cricket | Thandi | voluntold by Marlon |
+| Racing | Aiko | volunteered |
