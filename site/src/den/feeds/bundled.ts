@@ -1813,7 +1813,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 24,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "5:00am",
+  "when": "11:00am",
   "speakers": [
    {
     "id": "zara",
@@ -2069,6 +2069,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "danny",
     "text": "Early start. Pulling the overnight injury report before the 8am check."
+   },
+   {
+    "who": "zara",
+    "text": "Tip-offs are this morning. All five slips are locked. Danny's injury sweep came back clean on our guys."
+   },
+   {
+    "who": "aaliyah",
+    "text": "SGA and Luka in the same building. I'm trying to stay calm."
    }
   ],
   "card": [
@@ -2200,14 +2208,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T17:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-06T23:57:00Z",
+  "dripMinutes": 30
  },
  "nfl": {
   "room": "nfl",
   "session": 16,
   "title": "Session 5 · Week 14 slates",
-  "when": "10:15am",
+  "when": "11:00am",
   "speakers": [
    {
     "id": "remy",
@@ -2397,6 +2405,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "earl",
     "text": "Lesson goes in the file: catch-count legs on a tight end in a blowout script. He gets fewer targets once they're up."
+   },
+   {
+    "who": "brett",
+    "text": "Fourth quarter at Foxborough. I'm not watching. I'm absolutely watching."
    }
   ],
   "card": [
@@ -2480,8 +2492,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-06T23:00:00Z",
-  "dripMinutes": 10
+  "postedAt": "2026-12-06T23:57:00Z",
+  "dripMinutes": 60
  },
  "nhl": {
   "room": "nhl",

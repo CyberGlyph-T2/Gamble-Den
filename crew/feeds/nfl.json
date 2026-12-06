@@ -2,7 +2,7 @@
  "room": "nfl",
  "session": 16,
  "title": "Session 5 · Week 14 slates",
- "when": "10:15am",
+ "when": "11:00am",
  "speakers": [
   {
    "id": "remy",
@@ -192,6 +192,10 @@
   {
    "who": "earl",
    "text": "Lesson goes in the file: catch-count legs on a tight end in a blowout script. He gets fewer targets once they're up."
+  },
+  {
+   "who": "brett",
+   "text": "Fourth quarter at Foxborough. I'm not watching. I'm absolutely watching."
   }
  ],
  "card": [
@@ -275,6 +279,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-06T23:00:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-06T23:57:00Z",
+ "dripMinutes": 60
 }
