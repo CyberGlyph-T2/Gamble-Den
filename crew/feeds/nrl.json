@@ -2,7 +2,7 @@
  "room": "nrl",
  "session": 8,
  "title": "Session 2 · Dawn shift (quick run)",
- "when": "7:48pm",
+ "when": "7:52pm",
  "speakers": [
   {
    "id": "paddy",
@@ -180,6 +180,30 @@
   {
    "who": "kiko",
    "text": "It's going to be a medium thing."
+  },
+  {
+   "who": "kiko",
+   "text": "Mo. Cap gave you a thumbs up for the slide-tackle thing. Very sensible, he said. And he was wondering... would you want to run an after-work futsal and fitness club? Totally optional. You'd be in charge."
+  },
+  {
+   "who": "mo",
+   "text": "...in charge? Of people?"
+  },
+  {
+   "who": "kiko",
+   "text": "Of a ball and a sign-up sheet. You don't have to give speeches. If you need an announcement, I'll be your voice. I'm loud enough for both of us."
+  },
+  {
+   "who": "mo",
+   "text": "...a sheet on the corkboard. People write their names if they want. No pressure on anyone. Thursdays after work, starting after the team day."
+  },
+  {
+   "who": "mo",
+   "text": "Okay. I'll do it. If nobody signs up, that's fine too."
+  },
+  {
+   "who": "kiko",
+   "text": "Mo Hamdan, Den Fitness Coordinator. I'm making you a lanyard. You still don't have to wear it."
   }
  ],
  "card": [],
@@ -188,6 +212,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-06T08:14:00Z",
- "dripMinutes": 7
+ "postedAt": "2026-12-06T08:16:00Z",
+ "dripMinutes": 10
 }

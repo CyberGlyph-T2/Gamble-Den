@@ -6,7 +6,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "breakroom",
   "session": 30,
   "title": "Saturday morning: the new faces",
-  "when": "7:00pm",
+  "when": "7:52pm",
   "speakers": [
    {
     "id": "tash",
@@ -211,6 +211,24 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Margo Delacroix",
     "role": "Floor Head (US sports)",
     "color": "#5b7db1"
+   },
+   {
+    "id": "ray",
+    "name": "Ray",
+    "role": "Director",
+    "color": "#b22222"
+   },
+   {
+    "id": "samira",
+    "name": "Samira",
+    "role": "Soccer",
+    "color": "#ef0107"
+   },
+   {
+    "id": "hannah",
+    "name": "Hannah",
+    "role": "Weight cuts",
+    "color": "#6a0dad"
    }
   ],
   "headline": "Secret Santa drawn at Sanna's party!",
@@ -448,6 +466,58 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "aaliyah",
     "text": "It was the AIR CON."
+   },
+   {
+    "who": "kiko",
+    "text": "ANNOUNCEMENT on behalf of our new Fitness Coordinator, who is too humble to say it: Mo's Thursday Futsal Club! Sheet's on the corkboard. Optional, after work, all levels."
+   },
+   {
+    "who": "tav",
+    "text": "FIRST NAME ON IT."
+   },
+   {
+    "who": "zara",
+    "text": "Second."
+   },
+   {
+    "who": "ray",
+    "text": "Put me down. In goal, obviously."
+   },
+   {
+    "who": "kenny",
+    "text": "Me and Callum. And Luis, he doesn't know yet."
+   },
+   {
+    "who": "samira",
+    "text": "Me! And Ji-woo."
+   },
+   {
+    "who": "kayla",
+    "text": "Hockey legs. I'm in."
+   },
+   {
+    "who": "theo",
+    "text": "Yeah go on."
+   },
+   {
+    "who": "jarrah",
+    "text": "Course I'm in, it's Mo."
+   },
+   {
+    "who": "hannah",
+    "text": "I'll come to make sure Tav survives."
+   },
+   {
+    "who": "matty",
+    "text": "Lowkey in."
+   },
+   {
+    "who": "kiko",
+    "text": "That's FOURTEEN, Mo! Fourteen!"
+   },
+   {
+    "who": "mo",
+    "text": "...that's two teams with subs. Okay. Okay."
    }
   ],
   "card": [],
@@ -517,8 +587,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T07:58:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T08:16:00Z",
+  "dripMinutes": 4
  },
  "cricket": {
   "room": "cricket",
@@ -611,7 +681,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "7:46pm",
+  "when": "7:52pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1555,6 +1625,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "IT'S UP. Pink, cursive, right above the pinball. 'Den Social Club.' I've taken eleven photos of it already."
+   },
+   {
+    "who": "grace",
+    "text": "Kiko, before anything: Cap knows he's put a lot on you tonight. He asked whether you'd be okay helping Mo with one more thing. Genuinely, you can say no."
+   },
+   {
+    "who": "kiko",
+    "text": "Is it for Mo? Then yes. Easy yes. What is it?"
    }
   ],
   "card": [],
@@ -1579,8 +1657,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T08:13:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-06T08:16:00Z",
+  "dripMinutes": 30
  },
  "mlb": {
   "room": "mlb",
@@ -2472,7 +2550,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nrl",
   "session": 8,
   "title": "Session 2 · Dawn shift (quick run)",
-  "when": "7:48pm",
+  "when": "7:52pm",
   "speakers": [
    {
     "id": "paddy",
@@ -2650,6 +2728,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "It's going to be a medium thing."
+   },
+   {
+    "who": "kiko",
+    "text": "Mo. Cap gave you a thumbs up for the slide-tackle thing. Very sensible, he said. And he was wondering... would you want to run an after-work futsal and fitness club? Totally optional. You'd be in charge."
+   },
+   {
+    "who": "mo",
+    "text": "...in charge? Of people?"
+   },
+   {
+    "who": "kiko",
+    "text": "Of a ball and a sign-up sheet. You don't have to give speeches. If you need an announcement, I'll be your voice. I'm loud enough for both of us."
+   },
+   {
+    "who": "mo",
+    "text": "...a sheet on the corkboard. People write their names if they want. No pressure on anyone. Thursdays after work, starting after the team day."
+   },
+   {
+    "who": "mo",
+    "text": "Okay. I'll do it. If nobody signs up, that's fine too."
+   },
+   {
+    "who": "kiko",
+    "text": "Mo Hamdan, Den Fitness Coordinator. I'm making you a lanyard. You still don't have to wear it."
    }
   ],
   "card": [],
@@ -2658,8 +2760,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
-  "postedAt": "2026-12-06T08:14:00Z",
-  "dripMinutes": 7
+  "postedAt": "2026-12-06T08:16:00Z",
+  "dripMinutes": 10
  },
  "pf": {
   "room": "pf",

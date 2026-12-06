@@ -61,3 +61,9 @@ Not just volunteers: **every room's director must supply one social club rep.** 
 - Kiko checks in with him quietly the week before. If he wants to postpone, it moves with no questions.
 
 **Upgraded (Cap, 7:12pm): it's now the Den Team Bonding Day.** The whole den has Fri 22 Jan 2027 off: a full BBQ lunch, then futsal, with directors and managers welcome. It's in holidays.json, so bets are locked the run before, like a public holiday. Cap: "We don't have to bet every day."
+
+## Mo's Thursday Futsal & Fitness Club (Cap, 7:16pm)
+- Cap gave Mo a thumbs up for the slide-tackle call and offered him the role of **Den Fitness Coordinator**, optional and his choice. He said yes on his terms: a sign-up sheet on the corkboard, no speeches, no pressure, and "if nobody signs up, that's fine too."
+- Kiko was asked first if she was okay taking it on (Cap knows he's put a lot on her) and said "easy yes". She does Mo's announcements when he needs a voice.
+- Thursdays after work, from Thu 28 Jan 2027 (after the Team Bonding Day). Granville court. Players chip in a pretend $6 each for court hire. Tash and Grace are fine with it, since it's off the clock.
+- First sign-ups (14): Tav, Zara, Ray (goal), Kenny, Callum, Luis (volunteered by Kenny), Samira, Ji-woo, Kayla, Theo, Jarrah, Hannah ("to make sure Tav survives"), Matty, plus Mo. Tav's legal-slide lesson is private, between him and Mo, and stays a small thing.

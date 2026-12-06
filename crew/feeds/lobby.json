@@ -2,7 +2,7 @@
  "room": "lobby",
  "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "7:46pm",
+ "when": "7:52pm",
  "speakers": [
   {
    "id": "kiko",
@@ -946,6 +946,14 @@
   {
    "who": "kiko",
    "text": "IT'S UP. Pink, cursive, right above the pinball. 'Den Social Club.' I've taken eleven photos of it already."
+  },
+  {
+   "who": "grace",
+   "text": "Kiko, before anything: Cap knows he's put a lot on you tonight. He asked whether you'd be okay helping Mo with one more thing. Genuinely, you can say no."
+  },
+  {
+   "who": "kiko",
+   "text": "Is it for Mo? Then yes. Easy yes. What is it?"
   }
  ],
  "card": [],
@@ -970,6 +978,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T08:13:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-06T08:16:00Z",
+ "dripMinutes": 30
 }

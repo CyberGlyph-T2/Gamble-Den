@@ -49,3 +49,5 @@
 **Kiko's events desk (6 Dec):** pinball is now a MONTHLY Cup (first Wednesday). The other Wednesdays are Wildcard Wednesday. Upcoming dated events are in comps/kiko-events.md.
 
 - **Fri 22 Jan 2027, after work:** DEN TEAM BONDING DAY (whole den off, Cap's gift): full BBQ lunch, then Mo's futsal at Granville, mixed-room teams picked by Mo, directors welcome (Kiko + Mo hosting).
+
+- **Thursdays after work, from 28 Jan 2027:** Mo's Futsal & Fitness Club (optional, Granville, sign-up sheet on the corkboard).
