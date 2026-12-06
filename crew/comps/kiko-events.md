@@ -35,3 +35,5 @@ Sources: Zoho "16 fun Friday ideas" (zoho.com/workplace/articles/fun-friday.html
 
 ## Social club (6 Dec, Kiko asked, Tash approved)
 Cap asked if Kiko wanted fewer duties. She kept everything (bar, Cap's notebook, events, parties) but asked for a volunteer social club: one person per floor who helps set up and tells her what their room wants. Unpaid, opt-in, never during slate time. First members: Tav (UFC), Samira (soccer), and Jasper (tennis, if he says yes). If she gets stretched, she tells Grace first.
+
+Cap blessed the social club personally (7:09pm: "she can have what she wants"). Her only ask was a pink "Den Social Club" sign for the bar.

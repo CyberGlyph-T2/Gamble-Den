@@ -2,7 +2,7 @@
  "room": "lobby",
  "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "7:32pm",
+ "when": "7:34pm",
  "speakers": [
   {
    "id": "kiko",
@@ -842,6 +842,18 @@
   {
    "who": "tash",
    "text": "That's a good boss, baby. Now go plan your gingerbread thing."
+  },
+  {
+   "who": "grace",
+   "text": "Kiko, Cap's signed off your social club himself. His words: 'She can have what she wants.'"
+  },
+  {
+   "who": "kiko",
+   "text": "WHAT SHE WANTS. Grace, I want... a little sign for the club. 'Den Social Club'. Pink. That's it. That's all I want."
+  },
+  {
+   "who": "grace",
+   "text": "That's the cheapest request I've had all year. Done."
   }
  ],
  "card": [],

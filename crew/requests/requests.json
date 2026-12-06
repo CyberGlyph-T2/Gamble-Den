@@ -432,6 +432,27 @@
      "date": "2026-12-06"
     }
    ]
+  },
+  {
+   "id": "REQ-014",
+   "who": "lobby.kiko",
+   "room": "lobby",
+   "what": "Pink 'Den Social Club' sign for the bar",
+   "why": "Cap blessed the social club",
+   "status": "approved",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "lobby.kiko",
+     "note": "Cap blessed the social club",
+     "date": "2026-12-06"
+    },
+    {
+     "status": "approved",
+     "note": "Grace + Cap's blessing, $40 from Kiko's budget",
+     "date": "2026-12-06"
+    }
+   ]
   }
  ]
 }
