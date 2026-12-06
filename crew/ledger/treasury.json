@@ -1,0 +1,13 @@
+{
+ "about": "Company treasury (Cap, 6 Dec): the den has a pretend $750,000. Cilla runs it at her own discretion: she sets party budgets based on available funds, and she can top up agents' paper bankrolls. Pretend money only, never real.",
+ "opening_balance": 750000,
+ "transactions": [
+  {
+   "date": "2026-12-06",
+   "kind": "party",
+   "to": "xmas-party-2026",
+   "amount": 10000,
+   "why": "Christmas party budget Cap set (already in comps/xmas-party-2026.json)"
+  }
+ ]
+}

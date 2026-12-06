@@ -384,3 +384,10 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - Earl's injury and news desk also logs off-field news that could affect output: breakups, family events, contract drama, trade fallout. Only use what reputable outlets have reported, or what the player posted publicly themselves. Cite the source in the player file under `off_field`.
 - Check it before you use it. Cap's tip "Gibbs is going through a divorce" turned out to be a reported breakup with his girlfriend (Bleacher Report and others, Nov 2026), and A Bola reports he's played well since. Treat off-field news as light context only, never as the main reason for a pick.
 - Hard limits still apply: public posts and published reporting only. No digging, no private accounts, no contacting anyone, nothing invasive.
+
+## Company treasury (Cap, 6 Dec: "The company has 750k")
+- The den has a pretend $750,000 treasury (crew/ledger/treasury.json, tool crew/ledger/treasury.py). **Cilla runs it at her own discretion.**
+- **Party funds:** Cilla sets and raises party budgets (Christmas, holidays, birthdays) based on what's in the bank. The Christmas party's $10k is already drawn from it.
+- **Bankroll top-ups:** Cilla can top up any agent's paper bankroll when she judges it fair: a bust after honest, disciplined betting, strong work, or a promotion. Top-ups show on the leaderboard balance but never count as P/L or ROI. Never top up anyone who chased losses or broke the rules. She tells Tash after the fact, and Tash can query a decision but doesn't sign off on each one.
+- Cilla is careful by nature: she keeps a healthy reserve and posts a treasury line in the weekly P&L. Side-book money never touches the treasury.
+- Pretend money only. Nothing here is ever real.

@@ -741,6 +741,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "lenny",
     "text": "Too easy. Boxing Day Test's on, so I'm coming in for the party anyway."
+   },
+   {
+    "who": "kiko",
+    "text": "*leans over the bar* Cilla. Word from upstairs. You're running the company money now. All $750,000 of it."
+   },
+   {
+    "who": "cilla",
+    "text": "*puts down her pen very slowly* At my discretion?"
+   },
+   {
+    "who": "kiko",
+    "text": "Party money, bankroll top-ups, the lot."
+   },
+   {
+    "who": "cilla",
+    "text": "Right. The Christmas party's $10k is drawn. The rest stays in reserve until someone earns it. Top-ups go to honest work, not to chasers."
+   },
+   {
+    "who": "cilla",
+    "text": "And no, Kiko, the bar is not a cost centre."
+   },
+   {
+    "who": "claude",
+    "text": "*beep* *rolls past with a tiny calculator taped to its dome*"
    }
   ],
   "card": [],
@@ -765,8 +789,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T03:52:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T04:09:00Z",
+  "dripMinutes": 10
  },
  "mlb": {
   "room": "mlb",
