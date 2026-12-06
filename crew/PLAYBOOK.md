@@ -364,3 +364,10 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - Between now and then, each room pitches ideas in its own voice. Add each pitch to `pitches` with who and an est. cost (catering, decorations, a DJ or karaoke, games, a pinball rematch, awards, a photo booth, and so on).
 - Kiko (lead) and Grace (people) build the plan, Tash signs off, and Cilla books each line into `spend` and keeps `spent` at or under $10k. Over budget means something gets cut, and the crew argues about what.
 - Tash posts the final plan in her 5pm list once she signs it off. The Secret Santa swap is part of the party.
+
+## Public holidays off (Cap, 6 Dec: "give the agents Christmas Day off... public holidays off too")
+- Every NSW public holiday in crew/holidays.json (Sydney date) is a **day off for everyone**. No room shifts, no research, no new slates, and no hourly room beats.
+- **Pre-plan bets:** at the last main run before a holiday (or run of holidays), each room builds and locks every bet for games on the holiday(s), logged with Cilla as usual. Add `"preplanned": true` and a note that there's no day-of injury check. Standard voids still apply (a player who doesn't play voids that leg). Results get settled at the first main run after the holiday.
+- **Holiday party:** each holiday there's a small, optional party in the break room. Whoever wants to drops in, and plenty have family plans. Put one break-room feed beat at a couple of runs on the day (food, the TV, games, who came and who's with family). Mo comes if he wants and sits where it's calm. Nobody is made to come.
+- On holidays the hourly runs only check Cap's room-chat inbox (answer him, even if just from whoever dropped into the party) and write the party beat. Tash's 5pm list is a one-liner unless something genuinely needs Cap.
+- The Christmas party (Wed 23 Dec) is a work day. Christmas Day is family time, with a small break-room lunch for anyone who'd rather be with the den.

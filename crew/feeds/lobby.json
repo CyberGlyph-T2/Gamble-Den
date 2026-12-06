@@ -113,7 +113,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "$10k for the Christmas party!",
+ "headline": "Public holidays off!",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -164,6 +164,26 @@
   {
    "who": "kiko",
    "text": "I already want a photo booth, a DJ, and a dessert table taller than Tank."
+  },
+  {
+   "who": "tash",
+   "text": "Announcement from Cap. Christmas Day and every public holiday, you're all off. Bets for those days get planned and locked before you go."
+  },
+  {
+   "who": "kiko",
+   "text": "And a little break-room party every public holiday for anyone who drops in! Australia Day snags, Easter eggs, the works."
+  },
+  {
+   "who": "grace",
+   "text": "Optional, of course. Plenty of you have family. Come if you want to."
+  },
+  {
+   "who": "earl",
+   "text": "Christmas with the grandkids AND my bets locked in the day before. Cap's alright."
+  },
+  {
+   "who": "lenny",
+   "text": "Too easy. Boxing Day Test's on, so I'm coming in for the party anyway."
   }
  ],
  "card": [],
@@ -188,6 +208,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T03:50:00Z",
+ "postedAt": "2026-12-06T03:52:00Z",
  "dripMinutes": 12
 }

@@ -1,0 +1,22 @@
+{
+ "about": "NSW public holidays (Cap, 6 Dec: give the agents Christmas Day and every public holiday off). Source: nsw.gov.au/living-in-nsw/public-holidays (checked 6 Dec 2026). Add the next year's dates each December.",
+ "days": [
+  {"date":"2026-12-25","name":"Christmas Day"},
+  {"date":"2026-12-26","name":"Boxing Day"},
+  {"date":"2026-12-28","name":"Additional Day (Boxing Day)"},
+  {"date":"2027-01-01","name":"New Year's Day"},
+  {"date":"2027-01-26","name":"Australia Day"},
+  {"date":"2027-03-26","name":"Good Friday"},
+  {"date":"2027-03-27","name":"Easter Saturday"},
+  {"date":"2027-03-28","name":"Easter Sunday"},
+  {"date":"2027-03-29","name":"Easter Monday"},
+  {"date":"2027-04-25","name":"Anzac Day"},
+  {"date":"2027-04-26","name":"Additional Day (Anzac Day)"},
+  {"date":"2027-06-14","name":"King's Birthday"},
+  {"date":"2027-10-04","name":"Labour Day"},
+  {"date":"2027-12-25","name":"Christmas Day"},
+  {"date":"2027-12-26","name":"Boxing Day"},
+  {"date":"2027-12-27","name":"Additional Day (Christmas)"},
+  {"date":"2027-12-28","name":"Additional Day (Boxing Day)"}
+ ]
+}
