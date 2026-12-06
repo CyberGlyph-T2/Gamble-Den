@@ -39,6 +39,12 @@
    "name": "El Presidente",
    "role": "The boss of bosses",
    "color": "#ffd54a"
+  },
+  {
+   "id": "kiko",
+   "name": "Kiko",
+   "role": "Host · bar",
+   "color": "#ff7ab6"
   }
  ],
  "headline": "Scorecards compared",
@@ -68,6 +74,30 @@
   {
    "who": "carla",
    "text": "Logged the prospects from the undercard for the future list."
+  },
+  {
+   "who": "kiko",
+   "text": "*pokes head in* Message from El Presidente: \"ONE was sick the other night, check it out.\""
+  },
+  {
+   "who": "tank",
+   "text": "Say less. Projector's on."
+  },
+  {
+   "who": "tav",
+   "text": "ONE Samurai 6 in Yokohama. Cageside Press has the results. Minowa won with a Scottish Twister in the third round. A SCOTTISH TWISTER, boys."
+  },
+  {
+   "who": "carla",
+   "text": "Minowa's a veteran, so he's not one for the prospect list. I'm noting Taiga Orii, though. He stopped Hirayama in the second, but both missed weight, so that one gets an asterisk."
+  },
+  {
+   "who": "hannah",
+   "text": "Siasarani over Wajima on a unanimous decision in the kickboxing main event. I'm scoring it round by round myself for practice."
+  },
+  {
+   "who": "ray",
+   "text": "Good tape, boss. Thanks for the tip. Study only, like always. We bet UFC."
   }
  ],
  "card": [],
@@ -76,6 +106,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-05T09:57:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T04:05:00Z",
+ "dripMinutes": 10
 }
