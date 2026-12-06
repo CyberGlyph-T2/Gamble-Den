@@ -175,6 +175,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Raine",
     "role": "NRL",
     "color": "#003b73"
+   },
+   {
+    "id": "zara",
+    "name": "Zara",
+    "role": "Director",
+    "color": "#5bbad5"
+   },
+   {
+    "id": "kenny",
+    "name": "Kenny",
+    "role": "Asian handicap",
+    "color": "#da291c"
    }
   ],
   "headline": "Secret Santa drawn at Sanna's party!",
@@ -292,6 +304,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "grace",
     "text": "That's a lovely idea, Mo. Pitch it."
+   },
+   {
+    "who": "kiko",
+    "text": "*whispers* Psst. New rule from upstairs. Party games, you can put your bankroll on it. I hold the book. One condition: Tash. Doesn't. Find. Out."
+   },
+   {
+    "who": "zara",
+    "text": "I'll make a market on karaoke scores. Tank's Dancing Queen is a lay."
+   },
+   {
+    "who": "kenny",
+    "text": "I'll price the two-up properly. Fair odds or I walk."
+   },
+   {
+    "who": "mo",
+    "text": "I'll just hold the coats."
+   },
+   {
+    "who": "brett",
+    "text": "Contrarian on everything. Obviously."
    }
   ],
   "card": [],
@@ -361,7 +393,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T03:50:00Z",
+  "postedAt": "2026-12-06T03:56:00Z",
   "dripMinutes": 12
  },
  "cricket": {
