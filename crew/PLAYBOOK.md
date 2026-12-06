@@ -435,6 +435,13 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - So a director must know every leg on every slip they sign: the player's recent log, the line, the injury news and why it's in. If they can't explain a leg, they don't sign it. Floor heads spot-check this in their audits (hr/audits.json), and "signed a leg they couldn't explain" counts as a discipline miss.
 - Directors should be the most knowledgeable people in the room. They read every analyst's slate and research each run, not just their own picks.
 
+## Director succession: promote from inside first (Cap, 6 Dec)
+- If a director is fired for their room's performance (panel recommends, Cap decides), **scan the room first**. Tash, the room's floor head and Grace review every analyst in that room: trust and proven score, sign-off quality as deputy, people skills, discipline record, and their own style file. The deputy is looked at first but isn't automatic.
+- If an analyst is suitable, they're **promoted to director** (Cap can veto), and their old desk is **backfilled with a new analyst**, hired through the normal panel (it cycles candidates until all three agree).
+- If nobody in the room is suitable, the scan widens to deputies and seniors in other rooms (a transfer and promotion, with Cap's OK).
+- Only if Tash and both floor heads agree there's no suitable internal pick does the den **hire an outside director**, again through the panel with Cap's veto.
+- Grace writes the scan up in crew/hr/reviews/ so the reasoning is on file, and whoever was passed over gets told face to face what they'd need to be ready next time.
+
 ## Pay & Profit (SUPERSEDED by v3 above; APPROVED by Cap, 6 Dec: 40/20/40)
 - Full model: memos/2026-12-06-pay-and-profit-proposal.md. Data: ledger/payroll.json. Tool: ledger/sweep.py.
 - **Wages:** bands from $85k (analyst) to $135k (director), with Tash on $180k, plus 12% super. Head office pays them, outside the treasury. Cilla issues fortnightly payslips on request.
