@@ -1097,5 +1097,18 @@
   ],
   "look": "hair: buzz; facial hair: beard; outfit: hoodie; extras: chain",
   "personality": "Huge, gentle and hilarious. A big kid who laughs at everything and gives the best hugs in the building. Terrifying until he smiles."
+ },
+ "lobby.grace": {
+  "name": "Grace Mwangi",
+  "age": 49,
+  "birthday": "04-27",
+  "retires": 2044,
+  "room": "lobby",
+  "from": "Nairobi, Kenya. Now in Blacktown, Sydney",
+  "tag": "The hospitality HR director who's heard it all",
+  "teams": [],
+  "look": "hair: short curly; outfit: cardigan; extras: hoops",
+  "personality": "Warm, fair and unshockable. Anglican, sings in the choir at St Alban's, and prays before hard conversations. Every complaint gets logged with a severity from 1 to 4 within a day.",
+  "team": "People & Finance"
  }
 }
