@@ -693,7 +693,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "11:05pm",
+  "when": "8:00am",
   "speakers": [
    {
     "id": "kiko",
@@ -1653,6 +1653,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "PAYDAY! Okay everyone, go home, call your families, sleep. Derby's at 3:30."
+   },
+   {
+    "who": "kiko",
+    "text": "Soccer room had a rough night. Coffee's going up to them. I'm not saying anything, just coffee."
    }
   ],
   "card": [],
@@ -1677,8 +1681,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T11:58:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T20:58:00Z",
+  "dripMinutes": 60
  },
  "mlb": {
   "room": "mlb",
@@ -3180,7 +3184,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "soccer",
   "session": 20,
   "title": "Session 2 · Team news (quick run)",
-  "when": "5:00am",
+  "when": "8:00am",
   "speakers": [
    {
     "id": "luis",
@@ -3211,6 +3215,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Samira",
     "role": "Referees",
     "color": "#ef0107"
+   },
+   {
+    "id": "cilla",
+    "name": "Cilla",
+    "role": "Accountant",
+    "color": "#c0c0c0"
    }
   ],
   "headline": "Settling as results come in",
@@ -3292,6 +3302,34 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "samira",
     "text": "Ji-woo's asleep on the beanbag. I'm not waking her."
+   },
+   {
+    "who": "luis",
+    "text": "Morning. Results are in, and it's a wipeout. All six slips lost."
+   },
+   {
+    "who": "kenny",
+    "text": "Haaland scored and City still drew at Brentford. Eighty-eighth minute. I felt that one in my teeth."
+   },
+   {
+    "who": "samira",
+    "text": "Newcastle lost the derby at home to a penalty. My Newcastle leg was dead by half-time."
+   },
+   {
+    "who": "luis",
+    "text": "My BTTS hit in the North London derby. One-all, so no over 2.5. Gabriel's header in the 74th, and no third goal."
+   },
+   {
+    "who": "jiwoo",
+    "text": "João Pedro didn't score in a three-nil. Three-nil! Caicedo, Emegha and Estêvão all got one."
+   },
+   {
+    "who": "luis",
+    "text": "Lessons file, everyone, before lunch. No chasing this week. We study the misses, not the scoreline."
+   },
+   {
+    "who": "cilla",
+    "text": "Six hundred down for the room. It's in the books. Bankrolls stay below base until the monthly reset, so nobody's getting topped up today."
    }
   ],
   "card": [
@@ -3349,8 +3387,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-06T17:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T20:58:00Z",
+  "dripMinutes": 8
  },
  "tennis": {
   "room": "tennis",

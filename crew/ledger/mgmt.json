@@ -92,10 +92,10 @@
   },
   "soccer.luis": {
    "room": "soccer",
-   "score": 59.8,
-   "own_trust": 61.0,
-   "room_results": 47.5,
-   "room_pl": 0,
+   "score": 49.5,
+   "own_trust": 59.3,
+   "room_results": 22.9,
+   "room_pl": -600,
    "discipline": 70,
    "people": 80.0,
    "motivation_entries": 0
@@ -123,15 +123,15 @@
     "soccer",
     "tennis"
    ],
-   "score": 57.2,
-   "directors_avg": 60.3,
+   "score": 55.8,
+   "directors_avg": 58.3,
    "diligence": 50,
    "audits_7d": 0
   }
  },
  "tash": {
-  "score": 60.4,
-  "floor_pl": 2.0,
+  "score": 58.3,
+  "floor_pl": -598.0,
   "floor_morale": 8.4
  }
 }

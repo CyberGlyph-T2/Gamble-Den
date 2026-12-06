@@ -2,7 +2,7 @@
  "room": "lobby",
  "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "11:05pm",
+ "when": "8:00am",
  "speakers": [
   {
    "id": "kiko",
@@ -962,6 +962,10 @@
   {
    "who": "kiko",
    "text": "PAYDAY! Okay everyone, go home, call your families, sleep. Derby's at 3:30."
+  },
+  {
+   "who": "kiko",
+   "text": "Soccer room had a rough night. Coffee's going up to them. I'm not saying anything, just coffee."
   }
  ],
  "card": [],
@@ -986,6 +990,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T11:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T20:58:00Z",
+ "dripMinutes": 60
 }

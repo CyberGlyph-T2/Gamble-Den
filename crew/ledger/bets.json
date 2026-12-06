@@ -681,7 +681,7 @@
      "threshold": 1,
      "log_hits": "9 in 11",
      "est_hit": 0.5,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "João Pedro",
@@ -690,17 +690,19 @@
      "threshold": 1,
      "log_hits": "5 in 6",
      "est_hit": 0.46,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 3.91,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Room bet: two in-form strikers, different games. Ji-woo's model and Kenny's market check agree on both.",
    "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
-   "blurb": "The room's backing the two hottest finishers in the league. Haaland has 9 in 11, and João Pedro has 5 in 6 going into a Chelsea–Liverpool shootout."
+   "blurb": "The room's backing the two hottest finishers in the league. Haaland has 9 in 11, and João Pedro has 5 in 6 going into a Chelsea–Liverpool shootout.",
+   "settled_at": "2026-12-06T20:58:21+00:00",
+   "result_note": "Settled 7 Dec from worldinsport.com PL round-up (Chelsea 3-0 Liverpool, Spurs 1-1 Arsenal, Brentford 1-1 City (Haaland pen), Bournemouth 0-2 Hull, Newcastle 0-1 Sunderland)."
   },
   {
    "id": "SOC-20261205-luis",
@@ -721,7 +723,7 @@
      "threshold": 1,
      "log_hits": "derby trend",
      "est_hit": 0.58,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Tottenham v Arsenal",
@@ -730,17 +732,19 @@
      "threshold": 3,
      "log_hits": "derby trend",
      "est_hit": 0.52,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 2.14,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Luis builds the derby (Ji-woo and Samira recuse). North London derbies are chaotic. He wants goals at both ends.",
    "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
-   "blurb": "Luis expects the north London derby to be as wild as ever. Both sides score and the match goes over 2.5 goals."
+   "blurb": "Luis expects the north London derby to be as wild as ever. Both sides score and the match goes over 2.5 goals.",
+   "settled_at": "2026-12-06T20:58:21+00:00",
+   "result_note": "Settled 7 Dec from worldinsport.com PL round-up (Chelsea 3-0 Liverpool, Spurs 1-1 Arsenal, Brentford 1-1 City (Haaland pen), Bournemouth 0-2 Hull, Newcastle 0-1 Sunderland)."
   },
   {
    "id": "SOC-20261205-jiwoo",
@@ -761,7 +765,7 @@
      "threshold": 1,
      "log_hits": "5 in 6",
      "est_hit": 0.46,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Chelsea v Liverpool",
@@ -770,17 +774,19 @@
      "threshold": 3,
      "log_hits": "model",
      "est_hit": 0.58,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.73,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Model slate: the highest-total game on her board, plus its best finisher. The legs move together.",
    "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
-   "blurb": "Ji-woo's model rates Chelsea–Liverpool as the highest-scoring game of the weekend, and João Pedro is the man most likely to cash in."
+   "blurb": "Ji-woo's model rates Chelsea–Liverpool as the highest-scoring game of the weekend, and João Pedro is the man most likely to cash in.",
+   "settled_at": "2026-12-06T20:58:21+00:00",
+   "result_note": "Settled 7 Dec from worldinsport.com PL round-up (Chelsea 3-0 Liverpool, Spurs 1-1 Arsenal, Brentford 1-1 City (Haaland pen), Bournemouth 0-2 Hull, Newcastle 0-1 Sunderland)."
   },
   {
    "id": "SOC-20261205-kenny",
@@ -801,7 +807,7 @@
      "threshold": 1,
      "log_hits": "9 in 11",
      "est_hit": 0.5,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Brentford v Manchester City",
@@ -810,17 +816,19 @@
      "threshold": 1,
      "log_hits": "market",
      "est_hit": 0.55,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 2.5,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Kenny's market read: City win and Haaland scores are tied together. He'd rather pay a fair price for the obvious than chase a long shot.",
    "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
-   "blurb": "Kenny keeps it simple. City win at Brentford and Haaland scores, which happens more often than not."
+   "blurb": "Kenny keeps it simple. City win at Brentford and Haaland scores, which happens more often than not.",
+   "settled_at": "2026-12-06T20:58:21+00:00",
+   "result_note": "Settled 7 Dec from worldinsport.com PL round-up (Chelsea 3-0 Liverpool, Spurs 1-1 Arsenal, Brentford 1-1 City (Haaland pen), Bournemouth 0-2 Hull, Newcastle 0-1 Sunderland)."
   },
   {
    "id": "SOC-20261205-callum",
@@ -841,7 +849,7 @@
      "threshold": 1,
      "log_hits": "6 in 11",
      "est_hit": 0.38,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "AFC Bournemouth v Hull City",
@@ -850,17 +858,19 @@
      "threshold": 1,
      "log_hits": "market",
      "est_hit": 0.55,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 3.33,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Callum's set-piece angle: Bournemouth win a lot of corners at home, and Evanilson attacks the near post.",
    "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
-   "blurb": "Callum's backing Bournemouth at home to a promoted Hull side, with Evanilson to get on the end of a set piece."
+   "blurb": "Callum's backing Bournemouth at home to a promoted Hull side, with Evanilson to get on the end of a set piece.",
+   "settled_at": "2026-12-06T20:58:21+00:00",
+   "result_note": "Settled 7 Dec from worldinsport.com PL round-up (Chelsea 3-0 Liverpool, Spurs 1-1 Arsenal, Brentford 1-1 City (Haaland pen), Bournemouth 0-2 Hull, Newcastle 0-1 Sunderland)."
   },
   {
    "id": "SOC-20261205-samira",
@@ -881,7 +891,7 @@
      "threshold": 5,
      "log_hits": "derby/ref",
      "est_hit": 0.55,
-     "result": "pending"
+     "result": "unknown"
     },
     {
      "player": "Newcastle v Sunderland",
@@ -890,17 +900,19 @@
      "threshold": 1,
      "log_hits": "market",
      "est_hit": 0.55,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 2.81,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Samira sits out her own derby, so she takes the Tyne-Wear one. Derby referees book early, and Newcastle are stronger at home.",
    "price_source": "Sportsbet soccer markets; player prices load in-app only, so est. from crew/soccer/scorer-map-EPL.md (shrunk goals/app) with a 10% margin",
-   "blurb": "Samira's skipped her Arsenal derby for the other one. She expects a card-heavy Tyne-Wear derby and a Newcastle home win."
+   "blurb": "Samira's skipped her Arsenal derby for the other one. She expects a card-heavy Tyne-Wear derby and a Newcastle home win.",
+   "settled_at": "2026-12-06T20:58:21+00:00",
+   "result_note": "Settled 7 Dec from worldinsport.com PL round-up (Chelsea 3-0 Liverpool, Spurs 1-1 Arsenal, Brentford 1-1 City (Haaland pen), Bournemouth 0-2 Hull, Newcastle 0-1 Sunderland)."
   },
   {
    "id": "NBA-20261207-team",
