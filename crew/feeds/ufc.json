@@ -2,7 +2,7 @@
  "room": "ufc",
  "session": 11,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "7:00pm",
+ "when": "7:48pm",
  "speakers": [
   {
    "id": "ray",
@@ -220,6 +220,18 @@
   {
    "who": "hannah",
    "text": "He hit it for six minutes. I timed it."
+  },
+  {
+   "who": "kiko",
+   "text": "Tav! Good news. Mo says slide tackles are against futsal rules and the floor shreds your legs, but he'll teach you the legal slide."
+  },
+  {
+   "who": "tav",
+   "text": "A PRIVATE LESSON FROM MO? Bro. I'm honoured. I'll wear knee pads."
+  },
+  {
+   "who": "hannah",
+   "text": "He was planning to slide on hardwood. Mo just saved his life."
   }
  ],
  "card": [],
@@ -228,6 +240,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-06T07:58:00Z",
+ "postedAt": "2026-12-06T08:14:00Z",
  "dripMinutes": 20
 }

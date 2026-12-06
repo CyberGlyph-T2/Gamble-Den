@@ -2,7 +2,7 @@
  "room": "nrl",
  "session": 8,
  "title": "Session 2 · Dawn shift (quick run)",
- "when": "7:42pm",
+ "when": "7:48pm",
  "speakers": [
   {
    "id": "paddy",
@@ -148,6 +148,38 @@
   {
    "who": "kiko",
    "text": "Friday 22 January, Granville, Mo's rules. It's in the book."
+  },
+  {
+   "who": "kiko",
+   "text": "*leans on the booth door, swinging a lanyard* Mo-o. Little question, just from me. Why can't Tav slide tackle? He's going to be soooo sad. He told me he's been practising on the carpet."
+  },
+  {
+   "who": "mo",
+   "text": "Oh! It's not a Tav thing. I promise. In futsal you're not allowed to slide-tackle someone who's playing the ball anyway. It's a foul in the rules. Direct free kick."
+  },
+  {
+   "who": "mo",
+   "text": "And the court in Granville is hard floor, not grass. My cousin slid on it once and lost half the skin off his leg. I just don't want Tav, or whoever he hits, going to hospital on our day off."
+  },
+  {
+   "who": "kiko",
+   "text": "Ohhh, so you're protecting him. That's so sweet."
+  },
+  {
+   "who": "mo",
+   "text": "...he can slide to block a shot if nobody's near him. That's allowed. I'll show him how without wrecking his knees."
+  },
+  {
+   "who": "kiko",
+   "text": "I'm telling him you're giving him a private lesson. He'll lose his mind."
+  },
+  {
+   "who": "mo",
+   "text": "Please don't make it a big thing."
+  },
+  {
+   "who": "kiko",
+   "text": "It's going to be a medium thing."
   }
  ],
  "card": [],
@@ -156,6 +188,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-06T08:12:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-06T08:14:00Z",
+ "dripMinutes": 7
 }

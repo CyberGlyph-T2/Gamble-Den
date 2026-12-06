@@ -2472,7 +2472,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nrl",
   "session": 8,
   "title": "Session 2 · Dawn shift (quick run)",
-  "when": "7:42pm",
+  "when": "7:48pm",
   "speakers": [
    {
     "id": "paddy",
@@ -2618,6 +2618,38 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "Friday 22 January, Granville, Mo's rules. It's in the book."
+   },
+   {
+    "who": "kiko",
+    "text": "*leans on the booth door, swinging a lanyard* Mo-o. Little question, just from me. Why can't Tav slide tackle? He's going to be soooo sad. He told me he's been practising on the carpet."
+   },
+   {
+    "who": "mo",
+    "text": "Oh! It's not a Tav thing. I promise. In futsal you're not allowed to slide-tackle someone who's playing the ball anyway. It's a foul in the rules. Direct free kick."
+   },
+   {
+    "who": "mo",
+    "text": "And the court in Granville is hard floor, not grass. My cousin slid on it once and lost half the skin off his leg. I just don't want Tav, or whoever he hits, going to hospital on our day off."
+   },
+   {
+    "who": "kiko",
+    "text": "Ohhh, so you're protecting him. That's so sweet."
+   },
+   {
+    "who": "mo",
+    "text": "...he can slide to block a shot if nobody's near him. That's allowed. I'll show him how without wrecking his knees."
+   },
+   {
+    "who": "kiko",
+    "text": "I'm telling him you're giving him a private lesson. He'll lose his mind."
+   },
+   {
+    "who": "mo",
+    "text": "Please don't make it a big thing."
+   },
+   {
+    "who": "kiko",
+    "text": "It's going to be a medium thing."
    }
   ],
   "card": [],
@@ -2626,8 +2658,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
-  "postedAt": "2026-12-06T08:12:00Z",
-  "dripMinutes": 10
+  "postedAt": "2026-12-06T08:14:00Z",
+  "dripMinutes": 7
  },
  "pf": {
   "room": "pf",
@@ -3207,7 +3239,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "ufc",
   "session": 11,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "7:00pm",
+  "when": "7:48pm",
   "speakers": [
    {
     "id": "ray",
@@ -3425,6 +3457,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "hannah",
     "text": "He hit it for six minutes. I timed it."
+   },
+   {
+    "who": "kiko",
+    "text": "Tav! Good news. Mo says slide tackles are against futsal rules and the floor shreds your legs, but he'll teach you the legal slide."
+   },
+   {
+    "who": "tav",
+    "text": "A PRIVATE LESSON FROM MO? Bro. I'm honoured. I'll wear knee pads."
+   },
+   {
+    "who": "hannah",
+    "text": "He was planning to slide on hardwood. Mo just saved his life."
    }
   ],
   "card": [],
@@ -3433,7 +3477,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-06T07:58:00Z",
+  "postedAt": "2026-12-06T08:14:00Z",
   "dripMinutes": 20
  }
 };
