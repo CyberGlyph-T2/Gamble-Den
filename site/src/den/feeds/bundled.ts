@@ -611,7 +611,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "7:24pm",
+  "when": "7:26pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1387,6 +1387,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tash",
     "text": "He does. Don't make me regret it. BBQ's still Fridays, that one's his."
+   },
+   {
+    "who": "tash",
+    "text": "Kiko. Direct from Cap, word for word near enough: 'I'm leaving it all up to her. She's the morale. Full faith. She's gotta get it done.'"
+   },
+   {
+    "who": "kiko",
+    "text": "..."
+   },
+   {
+    "who": "tash",
+    "text": "New title on the door too. Head of Morale."
+   },
+   {
+    "who": "kiko",
+    "text": "Head of Morale. Okay. Okay! Then nobody in this building has a bad week without me knowing about it. That's my job now."
+   },
+   {
+    "who": "grace",
+    "text": "I'll review it with you quarterly. Morale scores and event ratings. You'll smash it."
+   },
+   {
+    "who": "kiko",
+    "text": "Tell El Presidente I won't let him down. Pinky promise. Again. It counts double."
    }
   ],
   "card": [],
@@ -1411,8 +1435,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T08:06:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T08:07:00Z",
+  "dripMinutes": 10
  },
  "mlb": {
   "room": "mlb",
