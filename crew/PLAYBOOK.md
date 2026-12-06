@@ -469,7 +469,7 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - **New rooms** follow the same test at a bigger scale: Cilla writes the business case (cost of 5 wages + capital + fit-out vs. the floor's profit trend), Tash recommends, Cap decides.
 
 ## Two-year forecast check (Cap, 6 Dec)
-- sim/forecast-2026-12-06.md/json is a FROZEN speculative forecast (3 scenarios). Never re-run future_sim.py over it, and never let it leak into the feeds: the agents don't know about it.
+- sim/forecast-2026-12-06.md/json is a FROZEN speculative forecast (3 scenarios). Never re-run future_sim.py over it. The crew knows Cap saw a forecast that showed too many firings (Tash said so at the fair-go sit-down), but never the details or names: keep those out of the feeds.
 - On the 1st of every month, with Cilla's finance report, run `python3 crew/sim/compare.py` (it appends to sim/tracking.md) and give Cap a short "forecast vs reality" note: which scenario reality is tracking, and anything the forecast got wrong (firings, hires, new rooms).
 
 ## Pay & Profit (SUPERSEDED by v3 above; APPROVED by Cap, 6 Dec: 40/20/40)
