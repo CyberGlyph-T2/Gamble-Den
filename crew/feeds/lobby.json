@@ -123,6 +123,18 @@
    "name": "Yuki",
    "role": "Challengers",
    "color": "#ff9ecb"
+  },
+  {
+   "id": "wazza",
+   "name": "Wazza",
+   "role": "Director",
+   "color": "#2e6b3a"
+  },
+  {
+   "id": "ray",
+   "name": "Ray",
+   "role": "Director",
+   "color": "#b22222"
   }
  ],
  "headline": "Public holidays off!",
@@ -392,6 +404,30 @@
   {
    "who": "brett",
    "text": "Okay. That's... actually a good deal."
+  },
+  {
+   "who": "tash",
+   "text": "All hands, quick. Cap wants HR on top of performance, so Grace now runs it. That means directors' notes on every one of you, weekly check-ins, monthly performance meetings and quarterly reviews that go to Cap."
+  },
+  {
+   "who": "grace",
+   "text": "And there's a motivation list. If you're on it, I'll tell you to your face, with what it takes to get off. Right now it's two names: Wazza and Ray, as directors, for missed slips. Not results. Process."
+  },
+  {
+   "who": "wazza",
+   "text": "Fair. I'd have put me on it too."
+  },
+  {
+   "who": "ray",
+   "text": "Same. The fight-week checklist is already written."
+  },
+  {
+   "who": "tash",
+   "text": "If anyone ever gets fired, Grace, the director and I sit as a panel. We keep interviewing until all three of us agree on the replacement. And one more thing: core props first. Tries, touchdowns, yards, points, rebounds, assists, shots, goals. The specialists sharpen those bets. They don't replace them."
+  },
+  {
+   "who": "kiko",
+   "text": "*writes 'MOTIVATION LIST' in her pink notebook and underlines it twice*"
   }
  ],
  "card": [],
@@ -416,6 +452,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T06:59:00Z",
+ "postedAt": "2026-12-06T07:03:00Z",
  "dripMinutes": 10
 }

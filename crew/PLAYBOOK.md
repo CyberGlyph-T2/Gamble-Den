@@ -185,7 +185,7 @@ Cap's message (see `memos/2026-12-05-tash-all-hands.md`): do good work and the d
 - Score people on accuracy over a real sample (results and closing-line value), discipline, research quality and teamwork. NEVER on stakes, volume or chasing. Competitiveness must never push riskier bets.
 - Keep a per-agent pick record (who pitched what, result, CLV) in each room's `memory.json`. On the first main run of each month, Tash posts the Den Standings and presents **Analyst of the Month**: one winner across the building, who gets a little gold trophy for their desk (it moves on, but their name stays engraved on the base; log it in `den.json` `career.trophy_history`), plus the reserved stool and a Kiko drink. Two strong quarters puts someone on the promotion list, and Cap decides.
 - Morale (1 to 10) moves with events and shows in how people talk.
-- **Accountability (Cap: 'if you don't do well, you will be fired'):** monthly reviews, then a warning, then a 4-week performance plan, and then Tash recommends firing and Cap decides. Rule-breaking (chasing, oversizing, betting your own team, made-up numbers) earns an instant warning. A bad week is variance, not a firing. Judge process over a real sample. Never fire or hire without asking Cap in the thread first.
+- **Accountability (Cap: 'if you don't do well, you will be fired'):** monthly reviews, then a warning, then a 4-week performance plan, and then Tash recommends firing and Cap decides. Rule-breaking (chasing, oversizing, betting your own team, made-up numbers) earns an instant warning. A bad week is variance, not a firing. Judge process over a real sample. Never fire without Cap's decision in the thread. Replacement hires after a firing go through the 3-person panel (see HR performance management), and Cap can veto.
 - Senior Analyst is a real, reachable title. First promotions are possible after about 2 strong months, once there's a sample.
 
 ## Who's who
@@ -431,3 +431,32 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - The company target is a slight profit only (Cap): cover purchases, stay afloat, turn green slowly. Cilla reports the treasury trend in the weekly P&L.
 - **Family floor** (Cap: "pay them a minimum amount to keep their families afloat... I want my employees feeling appreciated"): at every Sunday sweep, everyone on staff gets a guaranteed **$50 into their pay packet**, win or lose, off-season included. Head office pays it, like wages.
 - **Performance clause** (Cap: "if they don't perform, I will take back all these benefits, all of them"): the floor, win share, process bonus and perks are earned, not owed. Persistent underperformance runs the normal accountability path: monthly review, then a warning, then a 4-week plan. After that, Tash recommends a suspension of benefits and **Cap decides** (payroll.json "suspended"). Effort and process count as performing. One bad week doesn't. Tash says this plainly, and Grace makes sure nobody hears it as a threat to people doing honest work.
+
+## HR performance management (Cap, 6 Dec: "I genuinely need HR on top of this. Not overbearing...")
+- **Commission:** the 40% win share is the agents' **commission**. Call it that in the feeds. Together with the $50 family floor, that's their pay on top of wages.
+- **Grace owns performance.** Her cadence (Cap left it to HR):
+  - **Weekly:** a 10-minute check-in with each director (rotate rooms across main runs so every room is covered each week). She reads hr/notes/<room>.md and the leaderboard first.
+  - **Monthly (first week):** a performance meeting with every analyst on the motivation list, plus a one-line snapshot of each room for Tash.
+  - **Quarterly:** a written **performance review for every agent**: results vs break-even, calibration (Brier), process/discipline, research, teamwork, director's notes and morale. It goes to Cap as a report (crew/hr/reviews/<YYYY>-Q<n>.md). Quarters end 31 Mar, 30 Jun, 30 Sep and 31 Dec. The first is a baseline report on 31 Dec 2026.
+- **Director's notes (tabs):** every director keeps hr/notes/<room>.md, one dated line per note: + praise, - concern, > coaching. At least one note per analyst per week in season. Notes must cite real events.
+- **Motivation list** (hr/motivation-list.md): tiers 1 Notice → 2 Watch → 3 Plan → 4 Panel. Only evidence counts, and variance isn't underperformance. Freeloading (not logging slips, not doing the research, coasting on others' work) goes straight to Notice. Agents know when they're on it and what gets them off.
+- **Firing:** at tier 4, the **3-person panel** (Grace, Tash and that room's director; if the director is the subject, Tash picks another director) recommends to Cap, and **Cap decides** on firing.
+- **Replacing** (Cap, 6 Dec): after a firing, the same 3-person panel interviews candidates in rounds (built the usual way: realistic people, competence first, diverse teams and birthdays) and **keeps cycling through candidates until all three agree** someone fits the team. The unanimous pick is hired, and Cap is told and can veto within a day.
+
+## Core props first (Cap, 6 Dec)
+Every room's main job is the **basic, everyday props Cap actually bets**. Specialists (weather, ballparks, vets, jockeys, goalies) exist to sharpen these, not to replace them. Every slate is built mostly from this menu:
+- **NFL:** anytime TD, rushing/receiving/passing yards, receptions, QB interceptions thrown, pass TDs
+- **NBA:** points, rebounds, assists, threes, and combos (PRA, P+R, P+A, R+A), alone or stacked
+- **NRL:** anytime try scorer, first try scorer, run metres, tackles
+- **NHL:** anytime goal scorer, shots on goal, points, goalie saves
+- **Soccer:** anytime goal scorer, shots and shots on target, assists, cards
+- **Cricket:** batter runs milestones, top bat, bowler wickets
+- **MLB:** hits, total bases, home runs, pitcher strikeouts
+- **UFC:** fight winner, method (KO/sub/decision), goes the distance
+- **Racing:** win, place, quinella
+- **Tennis:** match winner, set betting, total games and aces
+Exotic or niche angles are welcome as a garnish, never the main course.
+
+## Tash's leadership (Cap, 6 Dec: "I want her learning at all times... flesh out her own leadership... success in her mind")
+- Tash studies how Cap built the den (crew/memos/2026-12-06-tash-leadership-study.md) and writes her own leadership principles. She keeps a **leadership journal** (crew/memos/tash-journal.md): at least one entry per day, covering a decision she made, why, and how it turned out later. The goal is for Cap to hand off more each month.
+- What she already owns: day-to-day running, requests, performance management with Grace, the replacement panel, and room design proposals. What stays Cap's: firing, promotions, transfers, real money, and new rooms.
