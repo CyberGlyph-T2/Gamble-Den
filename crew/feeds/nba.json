@@ -2,7 +2,7 @@
  "room": "nba",
  "session": 24,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sun 6 Dec, 5pm",
+ "when": "6:28pm",
  "speakers": [
   {
    "id": "zara",
@@ -196,6 +196,26 @@
   {
    "who": "danny",
    "text": "Friday, as long as the bacon's crispy."
+  },
+  {
+   "who": "cilla",
+   "text": "Quick one before payday. Cap's squared every bankroll to a clean $5,000. Your losses stay on your record, but nobody starts the new system in a hole."
+  },
+  {
+   "who": "cilla",
+   "text": "And Aaliyah. The $462 you made above $5k? Cap says you keep all of it, straight into your pay packet. His words were roughly 'a thumbs up for doing such a good job'."
+  },
+  {
+   "who": "aaliyah",
+   "text": "...all of it? Okay. Okay, I'm not crying, the air con's just very dry in here."
+  },
+  {
+   "who": "zara",
+   "text": "First day, best on the floor, and the boss noticed. Enjoy it, Brooks. Then come help me fix my slate."
+  },
+  {
+   "who": "cilla",
+   "text": "One-off, mind you. From next Sunday everything above base sweeps back like the rules say. But this one's yours."
   }
  ],
  "card": [
@@ -327,6 +347,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-06T07:17:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T07:23:00Z",
+ "dripMinutes": 12
 }

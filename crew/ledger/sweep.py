@@ -43,7 +43,10 @@ for w,base in pr["base"].items():
         pr["swept"][w]=round(pr["swept"].get(w,0)+ex,2)
         if not w.endswith(".team") and w not in breach and w not in sus: pos[w]=ex
         lines.append((w,ex))
-swept_total=sum(e for _,e in lines)
+keep=pr.get("keep_excess_once",{}); kept={}
+for w,e in lines:
+    if w in keep: kept[w]=e; pr["pay_packets"][w]=round(pr["pay_packets"].get(w,0)+e,2)
+swept_total=sum(e for w,e in lines if w not in kept)
 # (3) commission
 comm={}; mgr={}
 if floor_net>0:
@@ -59,13 +62,16 @@ for d in (comm,mgr):
     for w,a in d.items(): pr["pay_packets"][w]=round(pr["pay_packets"].get(w,0)+a,2)
 paid_comm=sum(comm.values())+sum(mgr.values())
 print(f"wages ${wages_total:,.2f} | swept to treasury ${swept_total:,.2f} | floor net this week ${floor_net:,.2f} | commission ${sum(comm.values()):,.2f} + managers ${sum(mgr.values()):,.2f}")
-for w,e in lines: print(f"  swept {w}: ${e:,.2f}" + (f" → commission ${comm[w]:,.2f}" if w in comm else ""))
+for w,e in lines: print(f"  {'KEPT (Cap bonus)' if w in kept else 'swept'} {w}: ${e:,.2f}" + (f" → commission ${comm[w]:,.2f}" if w in comm else ""))
 for w,a in mgr.items(): print(f"  manager pool {w}: ${a:,.2f}")
 print(f"company net this sweep: ${swept_total-wages_total-paid_comm:,.2f}")
 if not dry:
-    pr["sweeps"].append({"date":today,"model":"v3","wages":round(wages_total,2),"swept":round(swept_total,2),"floor_net":round(floor_net,2),"commission":comm,"manager_pool":mgr,"breach":sorted(breach)})
+    for w in kept: keep.pop(w,None)
+if not dry:
+    pr["sweeps"].append({"date":today,"model":"v3","wages":round(wages_total,2),"swept":round(swept_total,2),"floor_net":round(floor_net,2),"commission":comm,"manager_pool":mgr,"breach":sorted(breach),"kept_bonus":kept})
     json.dump(pr,open(P,"w"),indent=1,ensure_ascii=False)
     tr["transactions"].append({"date":today,"kind":"wages","to":"payroll","amount":round(wages_total,2),"gst":0,"why":"Weekly wages (v3)"})
     if swept_total: tr["transactions"].append({"date":today,"kind":"sweep","to":"treasury","amount":-round(swept_total,2),"gst":0,"why":"Bankroll profits above base swept back"})
+    if kept: tr["transactions"].append({"date":today,"kind":"note","to":"payroll","amount":0,"gst":0,"why":"Cap's first-payday thumbs up: "+", ".join(f"{w} keeps ${e:,.2f}" for w,e in kept.items())})
     if paid_comm: tr["transactions"].append({"date":today,"kind":"commission","to":"payroll","amount":round(paid_comm,2),"gst":0,"why":"Commission pool (20% bettors, 5% managers) from floor net profit"})
     json.dump(tr,open(TP,"w"),indent=1,ensure_ascii=False)

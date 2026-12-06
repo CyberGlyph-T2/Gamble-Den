@@ -572,6 +572,51 @@
    "amount": 4000,
    "gst": 0,
    "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "to": "nba.danny",
+   "amount": 100,
+   "gst": 0,
+   "capital": true,
+   "why": "Cap: square every bankroll up to $5,000 at the switch; losses stay on the record"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "to": "nba.gunnar",
+   "amount": 60,
+   "gst": 0,
+   "capital": true,
+   "why": "Cap: square every bankroll up to $5,000 at the switch; losses stay on the record"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "to": "nba.matej",
+   "amount": 50,
+   "gst": 0,
+   "capital": true,
+   "why": "Cap: square every bankroll up to $5,000 at the switch; losses stay on the record"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "to": "nba.zara",
+   "amount": 150,
+   "gst": 0,
+   "capital": true,
+   "why": "Cap: square every bankroll up to $5,000 at the switch; losses stay on the record"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "to": "nba.team",
+   "amount": 100,
+   "gst": 0,
+   "capital": true,
+   "why": "Cap: square every bankroll up to $5,000 at the switch; losses stay on the record"
   }
  ],
  "recurring": [

@@ -304,5 +304,8 @@
   "ufc.team": 5000,
   "soccer.team": 5000
  },
- "last_sweep_pl": {}
+ "last_sweep_pl": {},
+ "keep_excess_once": {
+  "nba.aaliyah": "Cap, 6 Dec: first payday, she keeps everything above $5,000 as a thumbs up. One-off."
+ }
 }
