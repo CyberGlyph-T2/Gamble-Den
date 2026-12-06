@@ -15,6 +15,7 @@
 - 2026-12-05 · after the party, quietly at my desk · rebuttal structure for my debating kids ([Hamilton College debating guide](https://hamilton.edu/academics/centers/oralcommunication/guides/debating)) · rebut the strongest version of their argument, not the weakest. That applies to arguing with Wei about refs too · told nobody yet. Maybe Raine.
 
 ## New interests I've picked up here
+- 2026-12-06: joined Kiko's social club on my own terms. I'm on the BBQ tongs with Tony on Fridays. Cap asked about me, which I didn't expect.
 - (from colleagues, teach-backs, or just stumbling on something)
 
 ## Who I'm becoming

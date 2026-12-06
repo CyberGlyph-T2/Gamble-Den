@@ -53,3 +53,5 @@ Not just volunteers: **every room's director must supply one social club rep.** 
 | NHL | Kayla | volunteered |
 | Cricket | Thandi | voluntold by Marlon |
 | Racing | Aiko | volunteered |
+
+**Mo (NRL), 7:40pm, his own terms:** Cap asked that Mo be invited. Kiko asked him privately at his booth, and he said yes to helping Tony on the BBQ tongs on Fridays (his family grills every weekend on the Parramatta River: "you don't have to talk much on the tongs, people just come to you"). Maybe a futsal kickabout one day, when he's ready. Never push it. Let him come out of his shell at his own pace.

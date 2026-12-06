@@ -2,7 +2,7 @@
  "room": "nrl",
  "session": 8,
  "title": "Session 2 · Dawn shift (quick run)",
- "when": "7:00pm",
+ "when": "7:40pm",
  "speakers": [
   {
    "id": "paddy",
@@ -33,6 +33,12 @@
    "name": "Mo",
    "role": "NRL",
    "color": "#f68b1f"
+  },
+  {
+   "id": "kiko",
+   "name": "Kiko",
+   "role": "Host · bar",
+   "color": "#ff7ab6"
   }
  ],
  "headline": "Quiet NRL room",
@@ -82,6 +88,42 @@
   {
    "who": "mo",
    "text": "...it's quiet in here. Good quiet."
+  },
+  {
+   "who": "kiko",
+   "text": "*knocks on the booth door softly* Hey Mo. No pressure at all, and you can say no. Would you want to be part of the social club? Any way you like."
+  },
+  {
+   "who": "mo",
+   "text": "...me? I'm not really a lanyard person."
+  },
+  {
+   "who": "kiko",
+   "text": "You don't have to be a lanyard person. Cap asked about you specifically. He thought you might like it."
+  },
+  {
+   "who": "mo",
+   "text": "...he asked about me?"
+  },
+  {
+   "who": "mo",
+   "text": "I could help Tony on the barbecue on Fridays. My family does it every weekend on the Parramatta River. You don't have to talk much on the tongs. People just come to you."
+  },
+  {
+   "who": "kiko",
+   "text": "Mo, that's PERFECT."
+  },
+  {
+   "who": "mo",
+   "text": "And maybe... one day... a futsal kickabout. Not soon. Maybe."
+  },
+  {
+   "who": "kiko",
+   "text": "Whenever you're ready. I'll save you a lanyard anyway. You don't have to wear it."
+  },
+  {
+   "who": "mo",
+   "text": "...okay. Thanks, Kiko."
   }
  ],
  "card": [],
@@ -90,6 +132,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-06T07:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T08:11:00Z",
+ "dripMinutes": 6
 }
