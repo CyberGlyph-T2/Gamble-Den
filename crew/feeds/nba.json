@@ -45,6 +45,12 @@
    "name": "Cilla",
    "role": "Accountant",
    "color": "#c0c0c0"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
   }
  ],
  "headline": "Waiting on the final",
@@ -126,6 +132,34 @@
   {
    "who": "cilla",
    "text": "Aaliyah, that's $1,362 in your bank. Please don't triple your stakes on Monday. Grace and I are watching. Lovingly."
+  },
+  {
+   "who": "tash",
+   "text": "*walks through the NBA room, sets a flat white down on Aaliyah's desk without breaking stride, and keeps walking*"
+  },
+  {
+   "who": "aaliyah",
+   "text": "*lifts the cup. There's a folded yellow sticky note under it. She reads it, goes very still, then smiles at her screen*"
+  },
+  {
+   "who": "zara",
+   "text": "What's that?"
+  },
+  {
+   "who": "aaliyah",
+   "text": "Coffee order. *tucks the note into the corner of her monitor, writing facing in*"
+  },
+  {
+   "who": "danny",
+   "text": "Tash never brings me coffee."
+  },
+  {
+   "who": "aaliyah",
+   "text": "Go four from four, Danny."
+  },
+  {
+   "who": "claude",
+   "text": "*beep* *pauses at Aaliyah's desk, dome light blinks green twice, and rolls on*"
   }
  ],
  "card": [
@@ -257,6 +291,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-06T05:58:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-06T06:52:00Z",
+ "dripMinutes": 8
 }
