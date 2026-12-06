@@ -2,14 +2,17 @@
 
 *The Den Pty Ltd (pretend) · FY 1 July to 30 June · GST registered · company tax 25% (base rate entity). Pretend money. Real rules, for flavour only.*
 
-**Treasury:** $493,700.00 of $750,000
+**Treasury:** $491,089.49 of $750,000
 
 | Category | Spent |
 |---|---|
 | Capital_In | $-460.00 |
+| Commission | $0.51 |
+| Note | $0.00 |
 | Party | $10,000.00 |
 | Spend | $6,300.00 |
 | Topup | $240,460.00 |
+| Wages | $2,610.00 |
 
 **GST credits to claim on the next BAS:** $572.72
 
@@ -112,3 +115,6 @@
 | 2026-12-06 | party | xmas-party-2026 | $-6,000.00 | $0.00 | Cap toned the parties down: Christmas budget cut $10k to $4k, $6k returned |
 | 2026-12-06 | party | xmas-party-2026 | $500.00 | $0.00 | Kiko's negotiated Christmas budget: $4k to $4.5k (photo wall) |
 | 2026-12-06 | party | xmas-party-2026 | $5,500.00 | $0.00 | Cap: keep the big Christmas party this year, budget restored to $10k (one-off) |
+| 2026-12-06 | wages | payroll | $2,610.00 | $0.00 | Weekly wages (v3) |
+| 2026-12-06 | note | payroll | $0.00 | $0.00 | Cap's first-payday thumbs up: nba.aaliyah keeps $462.00 |
+| 2026-12-06 | commission | payroll | $0.51 | $0.00 | Commission pool (20% bettors, 5% managers) from floor net profit |

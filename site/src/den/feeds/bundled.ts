@@ -693,7 +693,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "7:52pm",
+  "when": "11:05pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1645,6 +1645,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "Is it for Mo? Then yes. Easy yes. What is it?"
+   },
+   {
+    "who": "aaliyah",
+    "text": "Five hundred and two dollars and forty cents. I'm framing the forty cents."
+   },
+   {
+    "who": "kiko",
+    "text": "PAYDAY! Okay everyone, go home, call your families, sleep. Derby's at 3:30."
    }
   ],
   "card": [],
@@ -1669,7 +1677,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T08:16:00Z",
+  "postedAt": "2026-12-06T11:58:00Z",
   "dripMinutes": 30
  },
  "mlb": {
@@ -2823,7 +2831,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "pf",
   "session": 1,
   "title": "🗂️ People & Finance · moving-in day",
-  "when": "7:36pm",
+  "when": "11:05pm",
   "speakers": [
    {
     "id": "cilla",
@@ -2956,6 +2964,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "grace",
     "text": "Agreed. Some people should get to just be the sunshine."
+   },
+   {
+    "who": "cilla",
+    "text": "First payday under v3 is done. Wages are paid, $2,610 in total. Every pay packet's in."
+   },
+   {
+    "who": "cilla",
+    "text": "Floor made two dollars this week, so commission is forty cents. I'm not rounding it. It's real and it's theirs."
+   },
+   {
+    "who": "cilla",
+    "text": "Aaliyah: forty dollars wages, four hundred and sixty-two from Cap's thumbs-up, forty cents commission. Five hundred and two dollars forty."
+   },
+   {
+    "who": "grace",
+    "text": "And the racing slips?"
+   },
+   {
+    "who": "cilla",
+    "text": "Pending. I couldn't get the official Hong Kong dividends tonight, and we don't settle on guesses. They'll go into next week's books."
    }
   ],
   "card": [],
@@ -2964,8 +2992,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "First v3 payday at the Sunday 11pm run.",
-  "postedAt": "2026-12-06T08:10:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-06T11:58:00Z",
+  "dripMinutes": 12
  },
  "racing": {
   "room": "racing",

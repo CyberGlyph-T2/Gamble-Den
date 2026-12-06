@@ -649,6 +649,30 @@
    "amount": 5500.0,
    "gst": 0,
    "why": "Cap: keep the big Christmas party this year, budget restored to $10k (one-off)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "wages",
+   "to": "payroll",
+   "amount": 2610,
+   "gst": 0,
+   "why": "Weekly wages (v3)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "note",
+   "to": "payroll",
+   "amount": 0,
+   "gst": 0,
+   "why": "Cap's first-payday thumbs up: nba.aaliyah keeps $462.00"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "commission",
+   "to": "payroll",
+   "amount": 0.51,
+   "gst": 0,
+   "why": "Commission pool (20% bettors, 5% managers) from floor net profit"
   }
  ],
  "recurring": [
