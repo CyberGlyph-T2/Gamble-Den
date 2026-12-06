@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 21,
+ "session": 22,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Sun 6 Dec, noon quick run",
+ "when": "Sun 6 Dec, 1pm main run",
  "speakers": [
   {
    "id": "kiko",
@@ -113,7 +113,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Party prep",
+ "headline": "One hour to the party",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -138,8 +138,8 @@
  ],
  "chatter": [
   {
-   "who": "grace",
-   "text": "One hour to the first party wave. Cake's on the bench."
+   "who": "kiko",
+   "text": "First wave at 2, second at 3. Every room keeps someone on. Grace has the roster."
   }
  ],
  "card": [],
@@ -164,6 +164,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T00:57:00Z",
+ "postedAt": "2026-12-06T01:57:00Z",
  "dripMinutes": 60
 }
