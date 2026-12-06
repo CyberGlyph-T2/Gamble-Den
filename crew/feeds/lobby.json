@@ -354,6 +354,14 @@
   {
    "who": "claude",
    "text": "*beep* *rolls a tiny envelope across the floor toward the NBA room*"
+  },
+  {
+   "who": "tash",
+   "text": "One more thing from Cap, and I want everyone to hear it. This is a business. He wants to make you money, and he wants the den to make money. If you get rich, we get rich. And when we get rich, you get richer: more rooms, more promotions, bigger bands."
+  },
+  {
+   "who": "grace",
+   "text": "I'll be coming round every room this week. Not to sell it. To hear how you actually feel about it."
   }
  ],
  "card": [],
@@ -379,5 +387,5 @@
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
  "postedAt": "2026-12-06T06:57:00Z",
- "dripMinutes": 10
+ "dripMinutes": 30
 }

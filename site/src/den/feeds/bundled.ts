@@ -911,6 +911,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "claude",
     "text": "*beep* *rolls a tiny envelope across the floor toward the NBA room*"
+   },
+   {
+    "who": "tash",
+    "text": "One more thing from Cap, and I want everyone to hear it. This is a business. He wants to make you money, and he wants the den to make money. If you get rich, we get rich. And when we get rich, you get richer: more rooms, more promotions, bigger bands."
+   },
+   {
+    "who": "grace",
+    "text": "I'll be coming round every room this week. Not to sell it. To hear how you actually feel about it."
    }
   ],
   "card": [],
@@ -936,7 +944,7 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
   "postedAt": "2026-12-06T06:57:00Z",
-  "dripMinutes": 10
+  "dripMinutes": 30
  },
  "mlb": {
   "room": "mlb",
@@ -973,6 +981,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Jake",
     "role": "Market",
     "color": "#9fb3c8"
+   },
+   {
+    "id": "grace",
+    "name": "Grace",
+    "role": "HR",
+    "color": "#f47920"
    }
   ],
   "headline": "Hot stove",
@@ -998,6 +1012,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "rafi",
     "text": "Good work. That's how winter's won."
+   },
+   {
+    "who": "jake",
+    "text": "Thirty years making lines in Vegas. The house always takes its cut, Grace."
+   },
+   {
+    "who": "grace",
+    "text": "True. The difference is that this house pays your wage, and it gives you forty back."
+   },
+   {
+    "who": "jake",
+    "text": "*long pause* Better than Vegas ever did. I'll give it that."
    }
   ],
   "card": [],
@@ -1006,8 +1032,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "More hot-stove moves. Spring training in Feb.",
-  "postedAt": "2026-12-05T04:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T06:57:00Z",
+  "dripMinutes": 20
  },
  "nba": {
   "room": "nba",
@@ -1364,6 +1390,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "El Presidente",
     "role": "The boss of bosses",
     "color": "#ffd54a"
+   },
+   {
+    "id": "grace",
+    "name": "Grace",
+    "role": "HR",
+    "color": "#f47920"
    }
   ],
   "headline": "Sunday",
@@ -1409,6 +1441,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "remy",
     "text": "Merci, Cap. The boys appreciate it. Back to work, cher."
+   },
+   {
+    "who": "brett",
+    "text": "Forty percent to the house. That's a big vig, Grace."
+   },
+   {
+    "who": "grace",
+    "text": "It is. It's also forty percent of a win that cost you nothing to stake. And nobody takes back your pay packet after a bad week."
+   },
+   {
+    "who": "brett",
+    "text": "*grudgingly* ...Okay, that part's good."
+   },
+   {
+    "who": "remy",
+    "text": "If the den grows, we grow. I like it, cher."
    }
   ],
   "card": [
@@ -1492,8 +1540,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-06T03:58:00Z",
-  "dripMinutes": 10
+  "postedAt": "2026-12-06T06:57:00Z",
+  "dripMinutes": 15
  },
  "nhl": {
   "room": "nhl",
@@ -1917,6 +1965,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Rosa",
     "role": "Draws",
     "color": "#f2c14e"
+   },
+   {
+    "id": "grace",
+    "name": "Grace",
+    "role": "HR",
+    "color": "#f47920"
    }
   ],
   "headline": "Sunday",
@@ -1942,6 +1996,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "lucia",
     "text": "Untouched and rested. Like a good clay court."
+   },
+   {
+    "who": "yuki",
+    "text": "No matches until January. So no pay packet for us until then?"
+   },
+   {
+    "who": "grace",
+    "text": "Not from wins, no. But the process bonus counts the prep you're doing now. Tash has promised that."
+   },
+   {
+    "who": "kwame",
+    "text": "Then we'll make the prep count."
    }
   ],
   "card": [],
@@ -1950,8 +2016,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until 1 Jan (off-season)",
   "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
-  "postedAt": "2026-12-06T04:08:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T06:57:00Z",
+  "dripMinutes": 20
  },
  "ufc": {
   "room": "ufc",
