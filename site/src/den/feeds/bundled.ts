@@ -765,6 +765,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "claude",
     "text": "*beep* *rolls past with a tiny calculator taped to its dome*"
+   },
+   {
+    "who": "kiko",
+    "text": "Update! Not just parties. ALL the company money. Everything."
+   },
+   {
+    "who": "cilla",
+    "text": "Everything. Room banks, the espresso machine, new desks, expansion. Tash approves what people want, and I decide if we can pay for it."
+   },
+   {
+    "who": "tash",
+    "text": "Suits me. I say yes or no to the idea, she says yes or no to the cheque."
+   },
+   {
+    "who": "cilla",
+    "text": "Weekly P&L will have a treasury line. Nobody spends a cent without a receipt in my ledger."
    }
   ],
   "card": [],
@@ -790,7 +806,7 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
   "postedAt": "2026-12-06T04:09:00Z",
-  "dripMinutes": 10
+  "dripMinutes": 15
  },
  "mlb": {
   "room": "mlb",
