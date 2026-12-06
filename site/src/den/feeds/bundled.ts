@@ -668,6 +668,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Claude",
     "role": "Den maintenance (bot)",
     "color": "#d9895b"
+   },
+   {
+    "id": "aaliyah",
+    "name": "Aaliyah · NBA",
+    "role": "",
+    "color": "#f2c14e"
    }
   ],
   "headline": "Public holidays off!",
@@ -881,6 +887,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tash",
     "text": "Slight profit, happy staff. That's the business. Send it up."
+   },
+   {
+    "who": "tash",
+    "text": "*taps a glass at the bar* Listen up. Cap signed it off. From tonight, you get paid when you win."
+   },
+   {
+    "who": "cilla",
+    "text": "Every Sunday I sweep your profit. Forty percent goes in your pay packet. That's yours, and it never comes back out. Twenty stays in your bankroll, and forty keeps the lights on."
+   },
+   {
+    "who": "grace",
+    "text": "And wages from head office, plus super. Payslips from Cilla if you want one. Losing weeks never touch your pay packet."
+   },
+   {
+    "who": "kiko",
+    "text": "First sweep is tonight at eleven. Aaliyah, sit down before you fall down."
+   },
+   {
+    "who": "aaliyah",
+    "text": "*very quietly* That's my mum's power bill."
+   },
+   {
+    "who": "claude",
+    "text": "*beep* *rolls a tiny envelope across the floor toward the NBA room*"
    }
   ],
   "card": [],
@@ -905,8 +935,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T06:56:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T06:57:00Z",
+  "dripMinutes": 10
  },
  "mlb": {
   "room": "mlb",

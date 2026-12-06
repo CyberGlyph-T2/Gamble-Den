@@ -29,9 +29,11 @@ TOPUP={}
 if _os.path.exists(_tp):
     for t in json.load(open(_tp)).get("transactions",[]):
         if t.get("kind")=="topup": TOPUP[t["to"]]=TOPUP.get(t["to"],0)+t["amount"]
+_pp=_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),"payroll.json")
+PAY=json.load(open(_pp)) if _os.path.exists(_pp) else {"swept":{},"pay_packets":{}}
 def name(w): return w.split(".")[0].upper()+" room bank (joint bets)" if w.endswith('.team') else w.split('.')[1].capitalize()
 out=["# Analyst leaderboard (Cilla's ledger)","","Pretend money only (Cap's paper period). Every analyst started with a $1,000 bankroll. Each room's joint bets use a separate $1,000 room bank. Every bet was logged before the start. Ranked by bankroll, then leg hit rate.","",
-"| # | Analyst | Room | Bankroll | In play | Slates | Won-Lost | Slate hit % | Break-even % | Beating the price? | Legs hit | P/L | ROI |","|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+"| # | Analyst | Room | Bankroll | In play | Slates | Won-Lost | Slate hit % | Break-even % | Beating the price? | Legs hit | P/L | ROI | Pay packet |","|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
 def key(x):
     r=x[1]; return (-(r['ret']-r['staked']), x[0].endswith('.team'), -(r['lh']/r['lt'] if r['lt'] else 0))
 for i,(w,r) in enumerate(sorted(rows.items(),key=key),1):
@@ -39,8 +41,8 @@ for i,(w,r) in enumerate(sorted(rows.items(),key=key),1):
     be_v=(sum(1/o for o in r['odds'])/len(r['odds'])) if r['odds'] else None
     be=f"{100*be_v:.0f}%" if be_v else "-"
     beat="-" if not settled else ("YES" if r['won']/settled>be_v else "not yet")
-    bal=1000+TOPUP.get(w,0)+pl+SIDE.get(w,0)-r['held']; bust=" (BUST)" if bal+r['held']<1 else ""
-    out.append(f"| {i} | {name(w)} | {r['room'].upper()} | ${bal:.2f}{bust} | ${r['held']:.2f} | {r['n']} | {r['won']}-{r['lost']} | {(100*r['won']/settled if settled else 0):.0f}% | {be} | {beat} | {r['lh']}/{r['lt']} | {'+' if pl>=0 else '-'}${abs(pl):.2f} | {(100*pl/r['staked'] if r['staked'] else 0):+.0f}% |")
+    bal=1000+TOPUP.get(w,0)+pl+SIDE.get(w,0)-PAY['swept'].get(w,0)-r['held']; bust=" (BUST)" if bal+r['held']<1 else ""
+    out.append(f"| {i} | {name(w)} | {r['room'].upper()} | ${bal:.2f}{bust} | ${r['held']:.2f} | {r['n']} | {r['won']}-{r['lost']} | {(100*r['won']/settled if settled else 0):.0f}% | {be} | {beat} | {r['lh']}/{r['lt']} | {'+' if pl>=0 else '-'}${abs(pl):.2f} | {(100*pl/r['staked'] if r['staked'] else 0):+.0f}% | ${PAY['pay_packets'].get(w,0):.2f} |")
 out+=["","## Calibration (are their hit estimates honest?)","","Expected leg hits (from their own est. %) vs actual. A Brier score under 0.20 is good, and lower is better. Over-confident analysts hit fewer legs than they expected.","","| Analyst | Legs | Expected hits | Actual hits | Brier |","|---|---|---|---|---|"]
 for w,r in rows.items():
     if r.get('brier'): out.append(f"| {name(w)} | {r['lt']} | {sum(r['exp']):.1f} | {r['lh']} | {sum(r['brier'])/len(r['brier']):.3f} |")

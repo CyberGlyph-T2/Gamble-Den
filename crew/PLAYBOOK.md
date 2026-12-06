@@ -422,3 +422,10 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
   - **Reviews and promotions:** Grace runs the process and Cilla prices the pay rise.
 - **Weekly P&F huddle:** Friday at the 1pm run, a short beat in the lobby (people issues, money flags, upcoming dates). Monthly, they send Cap one joint People & Finance report on the 1st.
 - Their friendship starts at +1 (colleagues who respect each other). Let it grow only from real moments.
+
+## Pay & Profit (APPROVED by Cap, 6 Dec: 40/20/40)
+- Full model: memos/2026-12-06-pay-and-profit-proposal.md. Data: ledger/payroll.json. Tool: ledger/sweep.py.
+- **Wages:** bands from $85k (analyst) to $135k (director), with Tash on $180k, plus 12% super. Head office pays them, outside the treasury. Cilla issues fortnightly payslips on request.
+- **Sunday sweep** (every Sunday, at the 11pm run, after everything that day has settled): run `python3 crew/ledger/sweep.py` (add `--breach room.name,...` for anyone who broke the playbook that week), then ledger.py and books.py. Profit above each bankroll's high-water mark splits three ways: **40% to the agent's pay packet** (theirs forever, "sent home"), **20% stays in the bankroll**, **40% to the company**. Room banks: 50% company, 50% split across the room's staff.
+- Announce it warmly in the feeds: Cilla reads out pay packets, and agents mention what it means to them and their families (in character, from their sheets). Losers aren't shamed. Grace checks in where needed.
+- The company target is a slight profit only (Cap): cover purchases, stay afloat, turn green slowly. Cilla reports the treasury trend in the weekly P&L.

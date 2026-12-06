@@ -1,3 +1,5 @@
+# Pay & Profit model: APPROVED by Cap, 6 Dec 2026 (40/20/40)
+
 # Pay & Profit proposal (People & Finance: Cilla + Grace, checked by Tash)
 *For Cap's approval. Pretend money only. Drafted 6 Dec 2026 after Cap asked for "a way for us to make money while keeping betting amounts for the agents... like they are gaining a wage and adding to their financial gain towards their families with each win, but we are a business."*
 
