@@ -2,7 +2,7 @@
  "room": "nfl",
  "session": 16,
  "title": "Session 5 · Week 14 slates",
- "when": "6:46pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "remy",
@@ -152,6 +152,18 @@
   {
    "who": "brett",
    "text": "Only his chair's the fancy one. I'm filing a request."
+  },
+  {
+   "who": "remy",
+   "text": "Six slips in for Monday. Niners-Giants, Bills-Pats, Cowboys-Seahawks, Lions-Falcons. Nobody touches them unless Earl finds an injury."
+  },
+  {
+   "who": "earl",
+   "text": "Weather sweep's at 8am. Foxborough's the one I'm watching."
+  },
+  {
+   "who": "theo",
+   "text": "Brett's still mad about the chair, by the way."
   }
  ],
  "card": [
@@ -235,6 +247,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-06T07:39:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 20
 }

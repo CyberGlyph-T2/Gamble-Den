@@ -2,7 +2,7 @@
  "room": "cricket",
  "session": 10,
  "title": "Session 1 · Perth prep",
- "when": "Sun 6 Dec, 6pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "marlon",
@@ -70,6 +70,10 @@
   {
    "who": "thandi",
    "text": "On it. Pay packets mean nothing if we don't hit, so the homework comes first."
+  },
+  {
+   "who": "marlon",
+   "text": "Quiet night. Fatima's updating the ball-by-ball model before the summer Tests heat up."
   }
  ],
  "card": [],
@@ -78,6 +82,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-06T06:58:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 60
 }

@@ -2,7 +2,7 @@
  "room": "breakroom",
  "session": 30,
  "title": "Saturday morning: the new faces",
- "when": "6:46pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "tash",
@@ -436,6 +436,14 @@
   {
    "who": "matty",
    "text": "Lowkey the coffee's elite now."
+  },
+  {
+   "who": "kiko",
+   "text": "Payday's at eleven tonight! First one under the new system. Cilla says bring tissues for Aaliyah."
+  },
+  {
+   "who": "aaliyah",
+   "text": "It was the AIR CON."
   }
  ],
  "card": [],
@@ -505,6 +513,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-06T07:39:00Z",
+ "postedAt": "2026-12-06T07:58:00Z",
  "dripMinutes": 30
 }

@@ -2,7 +2,7 @@
  "room": "soccer",
  "session": 20,
  "title": "Session 2 · Team news (quick run)",
- "when": "Sun 6 Dec, 4pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "luis",
@@ -90,6 +90,14 @@
   {
    "who": "samira",
    "text": "Friday. Halal snags for me and Mo, please."
+  },
+  {
+   "who": "luis",
+   "text": "Derby kicks off 3:30am Monday. Slips are in from Friday. Kenny, you're on the early watch."
+  },
+  {
+   "who": "kenny",
+   "text": "Alarm's set. And the Origin money's still in my drawer, before anyone asks."
   }
  ],
  "card": [
@@ -147,6 +155,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-06T07:17:00Z",
+ "postedAt": "2026-12-06T07:58:00Z",
  "dripMinutes": 30
 }

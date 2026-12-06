@@ -2,7 +2,7 @@
  "room": "racing",
  "session": 6,
  "title": "Session 1 · Saturday at the races (Tash's room)",
- "when": "Sun 6 Dec, 6pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "wazza",
@@ -148,6 +148,18 @@
   {
    "who": "lenny",
    "text": "Friday, mate."
+  },
+  {
+   "who": "wazza",
+   "text": "Sha Tin's done for the day. Ahmed's pulling the official HKJC dividends and we'll settle at the 11pm run, properly."
+  },
+  {
+   "who": "ahmed",
+   "text": "No guessing. Official dividend or nothing."
+  },
+  {
+   "who": "lenny",
+   "text": "I'm watching the dogs on my new TV while we wait. Best day of my working life."
   }
  ],
  "card": [],
@@ -156,6 +168,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
- "postedAt": "2026-12-06T07:17:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 20
 }

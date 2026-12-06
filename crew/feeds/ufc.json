@@ -2,7 +2,7 @@
  "room": "ufc",
  "session": 11,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "6:46pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "ray",
@@ -208,6 +208,18 @@
   {
    "who": "tank",
    "text": "Thank God."
+  },
+  {
+   "who": "ray",
+   "text": "Fight week starts Monday for UFC 335. Our slips are logged, but we'll re-check weigh-ins Friday."
+  },
+  {
+   "who": "tav",
+   "text": "I hit the new bag for twenty minutes. Feel like a new man."
+  },
+  {
+   "who": "hannah",
+   "text": "He hit it for six minutes. I timed it."
   }
  ],
  "card": [],
@@ -216,6 +228,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-06T07:39:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 20
 }

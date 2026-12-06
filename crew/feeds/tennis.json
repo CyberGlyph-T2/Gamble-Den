@@ -2,7 +2,7 @@
  "room": "tennis",
  "session": 8,
  "title": "Session 2 · Early birds (quick run)",
- "when": "Sun 6 Dec, 10am quick run",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "kwame",
@@ -76,6 +76,10 @@
   {
    "who": "kwame",
    "text": "Then we'll make the prep count."
+  },
+  {
+   "who": "kwame",
+   "text": "Off-season prep. United Cup starts 1 January. Jasper's building the Perth heat model."
   }
  ],
  "card": [],
@@ -84,6 +88,6 @@
  "comp": [],
  "record": "No picks until 1 Jan (off-season)",
  "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
- "postedAt": "2026-12-06T06:57:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 60
 }

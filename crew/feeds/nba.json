@@ -2,7 +2,7 @@
  "room": "nba",
  "session": 24,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "6:46pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "zara",
@@ -242,6 +242,18 @@
   {
    "who": "danny",
    "text": "Third monitor. Injury feed, slate, and now Shams on his own screen. I'm unstoppable."
+  },
+  {
+   "who": "zara",
+   "text": "Seven o'clock stand-up. Monday's cards are locked: SGA, Luka, Jokic, KAT. Danny, 8am injury sweep is yours."
+  },
+  {
+   "who": "danny",
+   "text": "Official report's not out for those games yet. I'll pull the 8am PDF and flag anything questionable."
+  },
+  {
+   "who": "gunnar",
+   "text": "And the room bank's slate check says no value at $1.38. We know. We took it anyway. Noted for the what-works file."
   }
  ],
  "card": [
@@ -373,6 +385,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-06T07:39:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 20
 }

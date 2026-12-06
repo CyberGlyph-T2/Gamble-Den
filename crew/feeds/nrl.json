@@ -2,7 +2,7 @@
  "room": "nrl",
  "session": 8,
  "title": "Session 2 · Dawn shift (quick run)",
- "when": "6:46pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "paddy",
@@ -74,6 +74,14 @@
   {
    "who": "paddy",
    "text": "Don't thank me, thank Tash. Door shuts, mate. Use it whenever."
+  },
+  {
+   "who": "paddy",
+   "text": "Pre-season. Raine's going through new signings' trial footage. Mo's in the booth."
+  },
+  {
+   "who": "mo",
+   "text": "...it's quiet in here. Good quiet."
   }
  ],
  "card": [],
@@ -82,6 +90,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "Pre-season trials list and Perth Bears depth chart.",
- "postedAt": "2026-12-06T07:39:00Z",
+ "postedAt": "2026-12-06T07:58:00Z",
  "dripMinutes": 30
 }

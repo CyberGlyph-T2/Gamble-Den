@@ -2,7 +2,7 @@
  "room": "mlb",
  "session": 7,
  "title": "Session 2 · Hot stove, 5am (quick run)",
- "when": "Sat 5 Dec, 4pm quick run",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "rafi",
@@ -104,6 +104,14 @@
   {
    "who": "tash",
    "text": "Good. Cap built this pairing on purpose. I'm studying why."
+  },
+  {
+   "who": "rafi",
+   "text": "Winter meetings this week. Free agent moves go in the database, and Cody's tracking every signing."
+  },
+  {
+   "who": "cody",
+   "text": "Director Bananas is on the case."
   }
  ],
  "card": [],
@@ -112,6 +120,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "More hot-stove moves. Spring training in Feb.",
- "postedAt": "2026-12-06T07:03:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 30
 }

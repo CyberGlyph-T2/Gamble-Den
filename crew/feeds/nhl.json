@@ -2,7 +2,7 @@
  "room": "nhl",
  "session": 12,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Sun 6 Dec, 6pm",
+ "when": "7:00pm",
  "speakers": [
   {
    "id": "matty",
@@ -98,6 +98,14 @@
   {
    "who": "sanna",
    "text": "Friday. And no towel rail jokes at the BBQ."
+  },
+  {
+   "who": "matty",
+   "text": "No card tonight. We're building the shots-on-goal database and working out our first slate for the week."
+  },
+  {
+   "who": "sanna",
+   "text": "Birthday cake's still in the fridge if anyone wants it."
   }
  ],
  "card": [],
@@ -106,6 +114,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-06T07:17:00Z",
+ "postedAt": "2026-12-06T07:58:00Z",
  "dripMinutes": 30
 }
