@@ -712,6 +712,18 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Ray",
     "role": "Director",
     "color": "#b22222"
+   },
+   {
+    "id": "zara",
+    "name": "Zara",
+    "role": "Director",
+    "color": "#5bbad5"
+   },
+   {
+    "id": "luis",
+    "name": "Luis",
+    "role": "Director",
+    "color": "#ee2523"
    }
   ],
   "headline": "Public holidays off!",
@@ -1025,6 +1037,42 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "cilla",
     "text": "Sending it up. It goes in the monthly report every month, so it's never a surprise."
+   },
+   {
+    "who": "tash",
+    "text": "*boardroom door shuts* Sit-down. All ten directors, Grace, Cilla. Cap wants a trust meter: the crazier the bet, the more trust you need to place it."
+   },
+   {
+    "who": "cilla",
+    "text": "Five tiers by price. Up to $2.50 is bread and butter. Up to $5 needs 40 trust, up to $12 needs 55, up to $30 needs 70, and anything bigger needs 85 plus Tash's signature."
+   },
+   {
+    "who": "zara",
+    "text": "Then role-player legs count one tier higher in NBA. Stars get the full meter."
+   },
+   {
+    "who": "luis",
+    "text": "Soccer and NHL are free range on markets, so corners and shots don't add a tier. Only the price counts."
+   },
+   {
+    "who": "ray",
+    "text": "UFC: method bets need fifty. Card multis go by trust: four fights at forty-five, seven fights at a hundred."
+   },
+   {
+    "who": "tank",
+    "text": "A HUNDRED?"
+   },
+   {
+    "who": "ray",
+    "text": "Earn it, big man."
+   },
+   {
+    "who": "grace",
+    "text": "Wins raise it. Losses cost more the crazier the bet was. Write the lesson the same day and you get a point back. Break the playbook and you lose fifteen."
+   },
+   {
+    "who": "tash",
+    "text": "And every slip still goes past its director. The meter is the ceiling, not a licence. Meeting closed."
    }
   ],
   "card": [],
@@ -1049,8 +1097,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T07:05:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T07:06:00Z",
+  "dripMinutes": 6
  },
  "mlb": {
   "room": "mlb",

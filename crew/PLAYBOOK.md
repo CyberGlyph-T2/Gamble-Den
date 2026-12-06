@@ -464,3 +464,11 @@ Exotic or niche angles are welcome as a garnish, never the main course.
 ## Tash's leadership (Cap, 6 Dec: "I want her learning at all times... flesh out her own leadership... success in her mind")
 - Tash studies how Cap built the den (crew/memos/2026-12-06-tash-leadership-study.md) and writes her own leadership principles. She keeps a **leadership journal** (crew/memos/tash-journal.md): at least one entry per day, covering a decision she made, why, and how it turned out later. The goal is for Cap to hand off more each month.
 - What she already owns: day-to-day running, requests, performance management with Grace, the replacement panel, and room design proposals. What stays Cap's: firing, promotions, transfers, real money, and new rooms.
+
+## Trust meter (Cap, 6 Dec: "the crazier the bet, the higher the trust it needs")
+- Rules: ledger/trust_rules.json (set at the 6 Dec sit-down: Tash, Grace, Cilla and all ten directors). Tool: `python3 crew/ledger/trust.py`, which writes ledger/trust.md. Run it after every settlement.
+- **Everyone starts at:** directors 60, deputies 55, analysts 45. Tank starts at 45 as deputy until he's proven himself (Cap's call). Cody starts at 35, since he's still in mentoring.
+- **Risk tiers by price:** T1 up to $2.50, T2 up to $5, T3 up to $12, T4 up to $30, T5 above that. Unlocks at T2 40, T3 55, T4 70 and T5 85 (plus Tash's sign-off). Max legs = 2 + trust ÷ 15. UFC card multis: max fights = 2 + trust ÷ 20, and method bets need 50+.
+- **Moves:** a win adds +2 + price/2 (capped at +6). A loss costs -2, plus -1 for each tier above T1. A written lesson after a loss adds +1. A playbook breach costs -15.
+- **Directors still sign every slip.** The meter is the ceiling, not a licence. "Nah, that's a bit crazy, Tank" is always allowed. Once a week per analyst, a director may approve one tier above the meter, with a written reason in hr/notes. If it loses, the director drops 2 trust too.
+- Each room's sport-specific notes and starting hit rates are in trust_rules.json "rooms". Rooms replace the estimates with their own players.json and ledger numbers at their next main run.
