@@ -1149,6 +1149,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tony",
     "text": "Managers too, by the way. Cap's paying us, but a quarter of it rides on our scores. Nobody coasts. Not even me."
+   },
+   {
+    "who": "tash",
+    "text": "Last one from Cap tonight. Research is open. Not just stats sites: beat reporters, pressers, podcasts, public socials, even the gossip pages. Build your own style."
+   },
+   {
+    "who": "margo",
+    "text": "Rules don't change. Public and free only. No logins, no snooping, nobody contacted. Gossip is a rumour until it's checked."
+   },
+   {
+    "who": "tony",
+    "text": "And everyone keeps a style file with a switch log. You lose, you write what you're changing. Same mistake twice and you'll see me."
+   },
+   {
+    "who": "kiko",
+    "text": "Finally! My TMZ habit is a professional skill!"
+   },
+   {
+    "who": "earl",
+    "text": "*from the NFL doorway* I've been reading injury reports for forty years. Now I get to read the gossip too. Lord help me."
    }
   ],
   "card": [],
@@ -1173,8 +1193,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T07:15:00Z",
-  "dripMinutes": 10
+  "postedAt": "2026-12-06T07:16:00Z",
+  "dripMinutes": 12
  },
  "mlb": {
   "room": "mlb",
