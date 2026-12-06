@@ -641,6 +641,14 @@
    "amount": 500.0,
    "gst": 0,
    "why": "Kiko's negotiated Christmas budget: $4k to $4.5k (photo wall)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "party",
+   "to": "xmas-party-2026",
+   "amount": 5500.0,
+   "gst": 0,
+   "why": "Cap: keep the big Christmas party this year, budget restored to $10k (one-off)"
   }
  ],
  "recurring": [

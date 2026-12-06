@@ -611,7 +611,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "7:08pm",
+  "when": "7:14pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1293,6 +1293,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "Kiko's plan. I like that. ...Tell El Presidente thank you for asking me."
+   },
+   {
+    "who": "cilla",
+    "text": "Kiko. Sit down. Cap says keep the big Christmas party this year. The full ten thousand's back. One-off."
+   },
+   {
+    "who": "kiko",
+    "text": "THE FULL TEN?! I'm— okay. Okay. Fairy lights AND a proper DJ. AND the photo wall."
+   },
+   {
+    "who": "tash",
+    "text": "This year, baby. Next year it's the budget you signed. Make it one they talk about."
+   },
+   {
+    "who": "kiko",
+    "text": "They'll be talking about it at Earl's retirement."
    }
   ],
   "card": [],
@@ -1317,8 +1333,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T08:00:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-06T08:03:00Z",
+  "dripMinutes": 15
  },
  "mlb": {
   "room": "mlb",

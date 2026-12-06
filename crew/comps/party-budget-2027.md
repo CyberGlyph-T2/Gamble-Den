@@ -4,7 +4,7 @@
 | Line | Kiko asked | Agreed | Why it landed there |
 |---|---|---|---|
 | Birthdays (57 a year) | $60 each = $3,420 | **$60 each = $3,420** | A bakery cake, candles, a card and balloons. Kiko gave up the balloons at the table, then Cap put them back himself. |
-| Christmas party 2026 | $5,500 | $4,500 | Potluck + catering + fairy lights + photo wall. Cilla's $4k didn't cover the photo wall, and Grace said the photo wall is the memory people keep. |
+| Christmas party (Dec 2027) | $5,500 | $4,500 | Potluck + catering + fairy lights + photo wall. Cilla's $4k didn't cover the photo wall, and Grace said the photo wall is the memory people keep. |
 | Public-holiday parties (11) | $200 each = $2,200 | $150 each = $1,650 | Themed, short, optional. |
 | Monthly trivia prizes | $600 | $600 | Agreed straight away. Cheap and everyone plays. |
 | Melbourne Cup day | $400 | $300 | Sweep plus fascinators from the $2 shop. |
@@ -27,3 +27,5 @@
 - Kiko signed it with a heart over the i.
 
 **Cap's note (7:02pm):** "I want to be profitable, so be gentle with Kiko... give her the majority of what she wants. I got a soft spot for her." She got 88% of her list, and the balloons are back on Cap.
+
+**Update, 7:03pm:** Cap restored the big one for THIS year: Christmas 2026 is back to the full $10k as a one-off, outside this budget. The $4,500 line now covers Christmas 2027.
