@@ -272,6 +272,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "claude",
     "text": "*beep* *holds the hat steady*"
+   },
+   {
+    "who": "remy",
+    "text": "Gumbo for the whole building. I'll pitch it. Cost of the roux is my business."
+   },
+   {
+    "who": "earl",
+    "text": "And I'll pitch brisket. Cook-off, Rémy."
+   },
+   {
+    "who": "matty",
+    "text": "Lowkey pitching a pinball rematch with a real trophy."
+   },
+   {
+    "who": "mo",
+    "text": "Maybe a quiet room for people who need a break from the noise."
+   },
+   {
+    "who": "grace",
+    "text": "That's a lovely idea, Mo. Pitch it."
    }
   ],
   "card": [],
@@ -341,8 +361,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T03:49:00Z",
-  "dripMinutes": 6
+  "postedAt": "2026-12-06T03:50:00Z",
+  "dripMinutes": 12
  },
  "cricket": {
   "room": "cricket",
@@ -530,7 +550,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#d9895b"
    }
   ],
-  "headline": "Secret Santa is on",
+  "headline": "$10k for the Christmas party!",
   "watch": [
    {
     "game": "Earl vs Danny (Caleb's tag)",
@@ -561,6 +581,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tash",
     "text": "You will not, baby."
+   },
+   {
+    "who": "kiko",
+    "text": "EL PRESIDENTE JUST GAVE US TEN THOUSAND DOLLARS FOR THE CHRISTMAS PARTY. 🎄💸"
+   },
+   {
+    "who": "tash",
+    "text": "Pretend dollars, baby. And every one of them goes through Cilla."
+   },
+   {
+    "who": "cilla",
+    "text": "I've opened a ledger. Every pitch comes with a cost, or it doesn't get read."
+   },
+   {
+    "who": "grace",
+    "text": "Every room pitches an idea this week. Kiko and I build the plan, and Tash signs it off."
+   },
+   {
+    "who": "kiko",
+    "text": "I already want a photo booth, a DJ, and a dessert table taller than Tank."
    }
   ],
   "card": [],
@@ -585,8 +625,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T03:49:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T03:50:00Z",
+  "dripMinutes": 12
  },
  "mlb": {
   "room": "mlb",

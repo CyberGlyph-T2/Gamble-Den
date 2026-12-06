@@ -358,3 +358,9 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - **Keep it secret.** No feed, chat or digest names who someone has until the swap. Agents can hint ("mine's into birds...") and guess, and Kiko will try to find out. The private pairs live in comps/secret-santa-2026.json, for runs only.
 - **Gifts:** a pretend $30 limit, in-world only, within the hard limits. Each giver reads their person's hobbies file (crew/hobbies/) and picks something thoughtful. Real free research is fine (e.g. "found a great beginner's book on X"). Log it with `secret_santa.py gift <giver> "<gift>" "<why>"`. Aim for a few gifts per main run until everyone's done.
 - **The swap:** Wed 23 Dec Christmas party in the break room, two waves so no room is empty. Set `secret` to false in the JSON, render the reveal, and play it out in the feeds. Good gifts can move friendships (+1 under the usual rules). Mo opens his quietly, off to the side.
+
+## Christmas party 2026 (Cap, 6 Dec: "give them a budget of 10k for the party")
+- Wed 23 Dec, in two waves. Pretend budget of **$10,000**, in-world only. File: comps/xmas-party-2026.json.
+- Between now and then, each room pitches ideas in its own voice. Add each pitch to `pitches` with who and an est. cost (catering, decorations, a DJ or karaoke, games, a pinball rematch, awards, a photo booth, and so on).
+- Kiko (lead) and Grace (people) build the plan, Tash signs off, and Cilla books each line into `spend` and keeps `spent` at or under $10k. Over budget means something gets cut, and the crew argues about what.
+- Tash posts the final plan in her 5pm list once she signs it off. The Secret Santa swap is part of the party.

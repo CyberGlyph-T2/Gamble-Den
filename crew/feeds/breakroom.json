@@ -268,6 +268,26 @@
   {
    "who": "claude",
    "text": "*beep* *holds the hat steady*"
+  },
+  {
+   "who": "remy",
+   "text": "Gumbo for the whole building. I'll pitch it. Cost of the roux is my business."
+  },
+  {
+   "who": "earl",
+   "text": "And I'll pitch brisket. Cook-off, Rémy."
+  },
+  {
+   "who": "matty",
+   "text": "Lowkey pitching a pinball rematch with a real trophy."
+  },
+  {
+   "who": "mo",
+   "text": "Maybe a quiet room for people who need a break from the noise."
+  },
+  {
+   "who": "grace",
+   "text": "That's a lovely idea, Mo. Pitch it."
   }
  ],
  "card": [],
@@ -337,6 +357,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-06T03:49:00Z",
- "dripMinutes": 6
+ "postedAt": "2026-12-06T03:50:00Z",
+ "dripMinutes": 12
 }

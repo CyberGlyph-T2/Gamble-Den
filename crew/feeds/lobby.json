@@ -113,7 +113,7 @@
    "color": "#d9895b"
   }
  ],
- "headline": "Secret Santa is on",
+ "headline": "$10k for the Christmas party!",
  "watch": [
   {
    "game": "Earl vs Danny (Caleb's tag)",
@@ -144,6 +144,26 @@
   {
    "who": "tash",
    "text": "You will not, baby."
+  },
+  {
+   "who": "kiko",
+   "text": "EL PRESIDENTE JUST GAVE US TEN THOUSAND DOLLARS FOR THE CHRISTMAS PARTY. 🎄💸"
+  },
+  {
+   "who": "tash",
+   "text": "Pretend dollars, baby. And every one of them goes through Cilla."
+  },
+  {
+   "who": "cilla",
+   "text": "I've opened a ledger. Every pitch comes with a cost, or it doesn't get read."
+  },
+  {
+   "who": "grace",
+   "text": "Every room pitches an idea this week. Kiko and I build the plan, and Tash signs it off."
+  },
+  {
+   "who": "kiko",
+   "text": "I already want a photo booth, a DJ, and a dessert table taller than Tank."
   }
  ],
  "card": [],
@@ -168,6 +188,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T03:49:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T03:50:00Z",
+ "dripMinutes": 12
 }
