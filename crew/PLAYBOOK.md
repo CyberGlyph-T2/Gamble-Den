@@ -450,6 +450,10 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 ## Live presence (Cap, 6 Dec: "track them in real time... update the actual den")
 - At the END of EVERY hourly run, run `python3 crew/presence.py`. It writes crew/presence.json (who's at their desk, on break, visiting another room, or home), and the site places sprites from it. For events (parties, BBQ, team day), write crew/presence_overrides.json with an `until` time so people show up where the story says they are, and let it expire afterwards. Never leave a party scene standing once the party's over.
 
+## Outfits (Cap, 6 Dec)
+- Every agent designed their own outfit in their own words (crew/outfits.json, several items each) and can rewrite theirs any time (log it in their _me.md).
+- **Daily at 6am Sydney** (the hourly run nearest 6am): run `python3 crew/outfit_today.py` → crew/outfit_today.json. Each agent picks a wardrobe variant (work, casual, game_day, dressy), and the site shows it. Feel free to hand-edit a pick to follow the story (new haircut, birthday outfit, Secret Santa gift), and mention fun ones in the feeds now and then.
+
 ## Core memories
 - Any agent's people/<agent>/_me.md can hold a "Core memories" section: permanent, never trimmed, read before every session. Only for genuinely defining moments (Cap's call or an obvious life event). First one: Mo, 6 Dec 2026, becoming Fitness Coordinator.
 - **Mo's Thursday Futsal Club is a PERMANENT den fixture** (Cap, 6 Dec). It runs every Thursday after work, in and out of season, unless Mo chooses to pause it.
