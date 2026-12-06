@@ -1,22 +1,107 @@
 {
  "about": "NSW public holidays (Cap, 6 Dec: give the agents Christmas Day and every public holiday off). Source: nsw.gov.au/living-in-nsw/public-holidays (checked 6 Dec 2026). Add the next year's dates each December.",
  "days": [
-  {"date":"2026-12-25","name":"Christmas Day"},
-  {"date":"2026-12-26","name":"Boxing Day"},
-  {"date":"2026-12-28","name":"Additional Day (Boxing Day)"},
-  {"date":"2027-01-01","name":"New Year's Day"},
-  {"date":"2027-01-26","name":"Australia Day"},
-  {"date":"2027-03-26","name":"Good Friday"},
-  {"date":"2027-03-27","name":"Easter Saturday"},
-  {"date":"2027-03-28","name":"Easter Sunday"},
-  {"date":"2027-03-29","name":"Easter Monday"},
-  {"date":"2027-04-25","name":"Anzac Day"},
-  {"date":"2027-04-26","name":"Additional Day (Anzac Day)"},
-  {"date":"2027-06-14","name":"King's Birthday"},
-  {"date":"2027-10-04","name":"Labour Day"},
-  {"date":"2027-12-25","name":"Christmas Day"},
-  {"date":"2027-12-26","name":"Boxing Day"},
-  {"date":"2027-12-27","name":"Additional Day (Christmas)"},
-  {"date":"2027-12-28","name":"Additional Day (Boxing Day)"}
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day",
+   "theme": "Christmas lunch",
+   "party": "Roast and prawns, pav and pudding, crackers with terrible jokes, Grace leads carols, backyard cricket in the car park. Host: Kiko."
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Boxing Day",
+   "theme": "Boxing Day Test",
+   "party": "The MCG Test on the big screen from the first ball, an esky, cricket whites optional. The cricket room hosts and runs a fun (no-money) 'who takes the first wicket' sweep with lollies. The Sydney to Hobart start on the small screen at 1pm. Hosts: Marlon and Immy."
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Additional Day (Boxing Day)",
+   "theme": "Leftovers and Test day three",
+   "party": "Christmas leftovers buffet, the Test on the TV, and a beach-cricket rules argument. Host: Lenny."
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day",
+   "theme": "Recovery brunch",
+   "party": "Bacon and egg rolls, the Sydney fireworks replay, and a New Year's resolutions board (one work resolution, one life one). Host: Grace."
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Australia Day",
+   "theme": "Long weekend summer BBQ",
+   "party": "Snags in bread, lamingtons and pavlova, a radio countdown, and backyard cricket. Grace makes room for different views on the day: nobody's made to celebrate, and the quiet corner's open. Host: Wazza."
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "theme": "Hot cross buns",
+   "party": "Hot cross bun taste test (traditional vs choc chip, the den splits) and a fish lunch. Host: Kiko."
+  },
+  {
+   "date": "2027-03-27",
+   "name": "Easter Saturday",
+   "theme": "Easter egg hunt",
+   "party": "Kiko hides eggs all over the building, and the egg-hunt leaderboard goes on the corkboard. Host: Kiko."
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Easter Sunday",
+   "theme": "Easter lunch",
+   "party": "Long-table lunch, everyone brings a dish from home. Host: Grace."
+  },
+  {
+   "date": "2027-03-29",
+   "name": "Easter Monday",
+   "theme": "Footy and chocolate",
+   "party": "Easter Monday NRL on the TV, the leftover chocolate, and a tipping banter session. Host: Paddy."
+  },
+  {
+   "date": "2027-04-25",
+   "name": "Anzac Day",
+   "theme": "Anzac Day",
+   "party": "Optional dawn service for anyone who wants it, then Anzac biscuits and the Anzac Day footy. Traditional two-up gets played for lollies only, never money. Host: Paddy."
+  },
+  {
+   "date": "2027-04-26",
+   "name": "Additional Day (Anzac Day)",
+   "theme": "Anzac biscuit bake-off",
+   "party": "Bake-off judged by Raine, with a quiet toast to family who served. Host: Raine."
+  },
+  {
+   "date": "2027-06-14",
+   "name": "King's Birthday",
+   "theme": "Royal tea party",
+   "party": "A posh high tea (the tennis room's dream), scones with jam first (Immy insists), and long-weekend footy. Hosts: Rosa and Immy."
+  },
+  {
+   "date": "2027-10-04",
+   "name": "Labour Day",
+   "theme": "Grand final hangover BBQ",
+   "party": "The weekend's NRL grand final replayed and argued about, plus a BBQ. The NRL room hosts, win or lose. Host: Paddy."
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day",
+   "theme": "Christmas lunch",
+   "party": "Roast and prawns, pav and pudding, crackers with terrible jokes, Grace leads carols, backyard cricket in the car park. Host: Kiko."
+  },
+  {
+   "date": "2027-12-26",
+   "name": "Boxing Day",
+   "theme": "Boxing Day Test",
+   "party": "The MCG Test on the big screen from the first ball, an esky, cricket whites optional. The cricket room hosts and runs a fun (no-money) 'who takes the first wicket' sweep with lollies. The Sydney to Hobart start on the small screen at 1pm. Hosts: Marlon and Immy."
+  },
+  {
+   "date": "2027-12-27",
+   "name": "Additional Day (Christmas)",
+   "theme": "Leftovers and Test",
+   "party": "Christmas leftovers and the Test on the TV. Host: Lenny."
+  },
+  {
+   "date": "2027-12-28",
+   "name": "Additional Day (Boxing Day)",
+   "theme": "Leftovers and Test day three",
+   "party": "Christmas leftovers buffet, the Test on the TV, and a beach-cricket rules argument. Host: Lenny."
+  }
  ]
 }

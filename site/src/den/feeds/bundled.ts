@@ -366,7 +366,7 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "cricket": {
   "room": "cricket",
-  "session": 9,
+  "session": 10,
   "title": "Session 1 · Perth prep",
   "when": "Sun 6 Dec, 1pm main run",
   "speakers": [
@@ -401,7 +401,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#007749"
    }
   ],
-  "headline": "Perth prep",
+  "headline": "Hosting the Boxing Day Test party",
   "watch": [
    {
     "game": "1st Test · Perth · 9–13 Dec",
@@ -418,12 +418,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "immy",
-    "text": "Perth pitch reports: pace and bounce early, cracks by day three."
+    "who": "marlon",
+    "text": "We host Boxing Day, man. The Test from the first ball, on the big screen."
    },
    {
-    "who": "marlon",
-    "text": "Day-three wickets, then. Good."
+    "who": "immy",
+    "text": "Lollies-only sweep on who takes the first wicket. And I'm doing proper cucumber sandwiches."
+   },
+   {
+    "who": "thandi",
+    "text": "I'll bring the weather report and sunscreen. It's Melbourne, so four seasons in one day."
    }
   ],
   "card": [],
@@ -432,8 +436,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-06T01:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T03:54:00Z",
+  "dripMinutes": 20
  },
  "lobby": {
   "room": "lobby",
