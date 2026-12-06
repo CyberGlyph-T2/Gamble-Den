@@ -1,0 +1,21 @@
+{
+ "about": "Cilla's compliance calendar for the den's pretend books. These are real Australian rules as of 2026, used for flavour only. It's not tax advice, and nothing here is ever lodged anywhere.",
+ "entity": {"name": "The Den Pty Ltd (pretend)", "abn": "pretend", "gst_registered": true, "base_rate_entity": true, "company_tax_rate": 0.25, "financial_year": "1 July to 30 June", "fbt_year": "1 April to 31 March"},
+ "payroll": {"wages_paid_by": "Head office (Cap). Wages sit outside the $750k treasury, so the treasury isn't drained by salaries.", "super_guarantee": 0.12, "payday_super_from": "2026-07-01", "notes": "Cilla still runs the pretend payroll admin: PAYG withholding, super on every payday (Payday Super started 1 July 2026), leave balances, and payslips for anyone who asks."},
+ "due": [
+  {"date": "2026-12-21", "what": "November IAS (monthly PAYG withholding)", "who": "Cilla"},
+  {"date": "2027-01-21", "what": "December IAS", "who": "Cilla"},
+  {"date": "2027-02-28", "what": "Q2 BAS (Oct to Dec): GST on the Christmas party is not claimable (FBT-exempt entertainment)", "who": "Cilla"},
+  {"date": "2027-03-31", "what": "FBT year ends. Review parties and perks against the minor benefits exemption (under $300 a head, occasional)", "who": "Cilla"},
+  {"date": "2027-04-28", "what": "Q3 BAS (Jan to Mar)", "who": "Cilla"},
+  {"date": "2027-06-30", "what": "End of financial year: stocktake of kit, depreciation (instant asset write-off check), STP finalisation by 14 July", "who": "Cilla"},
+  {"date": "2027-07-28", "what": "Q4 BAS (Apr to Jun)", "who": "Cilla"},
+  {"date": "2027-10-31", "what": "Company tax return (or later via a tax agent)", "who": "Cilla"}
+ ],
+ "rulings": [
+  "Christmas party: held on premises (break room) for staff, at about $10k for 56 people, roughly $179 a head. That's under the $300 minor-benefit line, so no FBT. The trade-off is no tax deduction and no GST credit.",
+  "Approved perks (espresso machine, Tav's heavy bag, lamps): business assets. Cilla claims the GST and depreciates or immediately writes them off.",
+  "Betting results: Cilla's running joke and real worry is whether the ATO would call the den a betting business (taxable) rather than hobby punters (not taxable). She keeps the paper results out of the tax books because they're pretend.",
+  "Bankroll top-ups are internal transfers, outside the GST system and not income."
+ ]
+}

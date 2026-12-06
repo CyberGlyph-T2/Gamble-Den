@@ -1,0 +1,87 @@
+{
+ "room": "cricket",
+ "session": 10,
+ "title": "Session 1 · Perth prep",
+ "when": "7:00pm",
+ "speakers": [
+  {
+   "id": "marlon",
+   "name": "Marlon",
+   "role": "Director",
+   "color": "#7b1c2e"
+  },
+  {
+   "id": "rahul",
+   "name": "Rahul",
+   "role": "Deputy",
+   "color": "#254aa5"
+  },
+  {
+   "id": "fatima",
+   "name": "Fatima",
+   "role": "Model",
+   "color": "#01411c"
+  },
+  {
+   "id": "immy",
+   "name": "Immy",
+   "role": "Performance",
+   "color": "#e4002b"
+  },
+  {
+   "id": "thandi",
+   "name": "Thandi",
+   "role": "Player markets",
+   "color": "#007749"
+  }
+ ],
+ "headline": "Hosting the Boxing Day Test party",
+ "watch": [
+  {
+   "game": "1st Test · Perth · 9–13 Dec",
+   "lesson": "Perth Stadium. Pace, bounce and cracks by day four. Marlon wants to see the pitch before anyone backs a toss call."
+  },
+  {
+   "game": "2nd Test · Adelaide · 17–21 Dec",
+   "lesson": "The day-night pink ball, maybe. Twilight sessions change everything."
+  },
+  {
+   "game": "BBL|16 · from Sat 12 Dec",
+   "lesson": "The opener is in Chennai. A neutral venue, so no home-ground edge for anyone."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "marlon",
+   "text": "We host Boxing Day, man. The Test from the first ball, on the big screen."
+  },
+  {
+   "who": "immy",
+   "text": "Lollies-only sweep on who takes the first wicket. And I'm doing proper cucumber sandwiches."
+  },
+  {
+   "who": "thandi",
+   "text": "I'll bring the weather report and sunscreen. It's Melbourne, so four seasons in one day."
+  },
+  {
+   "who": "marlon",
+   "text": "Tuesday's our first slate. Fatima, venue runs. Thandi, the bowling splits."
+  },
+  {
+   "who": "thandi",
+   "text": "On it. Pay packets mean nothing if we don't hit, so the homework comes first."
+  },
+  {
+   "who": "marlon",
+   "text": "Quiet night. Fatima's updating the ball-by-ball model before the summer Tests heat up."
+  }
+ ],
+ "card": [],
+ "directorNote": "Marlon: no bets until the XIs are named. First slates for the Perth Test go in on Tuesday night. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: y'all are the newest room. Slow is fine. Sloppy isn't.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 60
+}

@@ -1,0 +1,93 @@
+{
+ "room": "tennis",
+ "session": 8,
+ "title": "Session 2 · Early birds (quick run)",
+ "when": "7:00pm",
+ "speakers": [
+  {
+   "id": "kwame",
+   "name": "Kwame",
+   "role": "Director",
+   "color": "#9bd17a"
+  },
+  {
+   "id": "lucia",
+   "name": "Lucía",
+   "role": "Deputy",
+   "color": "#e8743b"
+  },
+  {
+   "id": "yuki",
+   "name": "Yuki",
+   "role": "Challengers",
+   "color": "#ff9ecb"
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "role": "Weather",
+   "color": "#5bbad5"
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa",
+   "role": "Draws",
+   "color": "#f2c14e"
+  },
+  {
+   "id": "grace",
+   "name": "Grace",
+   "role": "HR",
+   "color": "#f47920"
+  }
+ ],
+ "headline": "Sunday",
+ "watch": [
+  {
+   "game": "United Cup from 1 Jan · AO 17 to 31 Jan",
+   "lesson": "The first card comes with the United Cup. No betting on exhibitions: 'They're for the cheque, not the trophy.'"
+  },
+  {
+   "game": "Homework",
+   "lesson": "Kwame: Elo model 'Abedi 1.0'. Lucía: coaching changes and injuries. Jasper: January heat and wind. Rosa: entry lists. Yuki: AO qualifying."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "kwame",
+   "text": "Player files start tomorrow. Today, rest."
+  },
+  {
+   "who": "kwame",
+   "text": "For the record, since El Presidente asked: no slips until the United Cup on 2 January. Off-season. Our bankrolls sit at $1,000 untouched."
+  },
+  {
+   "who": "lucia",
+   "text": "Untouched and rested. Like a good clay court."
+  },
+  {
+   "who": "yuki",
+   "text": "No matches until January. So no pay packet for us until then?"
+  },
+  {
+   "who": "grace",
+   "text": "Not from wins, no. But the process bonus counts the prep you're doing now. Tash has promised that."
+  },
+  {
+   "who": "kwame",
+   "text": "Then we'll make the prep count."
+  },
+  {
+   "who": "kwame",
+   "text": "Off-season prep. United Cup starts 1 January. Jasper's building the Perth heat model."
+  }
+ ],
+ "card": [],
+ "directorNote": "",
+ "bossNote": "",
+ "comp": [],
+ "record": "No picks until 1 Jan (off-season)",
+ "next": "United Cup entry lists, Kwame's model progress, Jasper's heat outlook.",
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 60
+}

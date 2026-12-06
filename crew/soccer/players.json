@@ -1,0 +1,451 @@
+{
+ "players": {
+  "Erling Haaland": {
+   "league": "EPL",
+   "team": "Manchester City",
+   "apps": 11,
+   "g": 9,
+   "g_per_app": 0.82,
+   "ga_per_app": 0.82,
+   "anytime_est": 0.5
+  },
+  "Alexander Isak": {
+   "league": "EPL",
+   "team": "Liverpool",
+   "apps": 10,
+   "g": 7,
+   "g_per_app": 0.7,
+   "ga_per_app": 0.7,
+   "anytime_est": 0.44
+  },
+  "Evanilson": {
+   "league": "EPL",
+   "team": "AFC Bournemouth",
+   "apps": 11,
+   "g": 6,
+   "a": 4,
+   "g_per_app": 0.55,
+   "ga_per_app": 0.91,
+   "anytime_est": 0.38
+  },
+  "Thierno Barry": {
+   "league": "EPL",
+   "team": "Everton",
+   "apps": 11,
+   "g": 6,
+   "g_per_app": 0.55,
+   "ga_per_app": 0.55,
+   "anytime_est": 0.38
+  },
+  "Nicolas Jackson": {
+   "league": "EPL",
+   "team": "Aston Villa",
+   "apps": 10,
+   "g": 6,
+   "g_per_app": 0.6,
+   "ga_per_app": 0.6,
+   "anytime_est": 0.4
+  },
+  "Morgan Rogers": {
+   "league": "EPL",
+   "team": "Chelsea",
+   "apps": 12,
+   "g": 5,
+   "g_per_app": 0.42,
+   "ga_per_app": 0.42,
+   "anytime_est": 0.31
+  },
+  "Marcus Tavernier": {
+   "league": "EPL",
+   "team": "AFC Bournemouth",
+   "apps": 11,
+   "g": 5,
+   "g_per_app": 0.45,
+   "ga_per_app": 0.45,
+   "anytime_est": 0.33
+  },
+  "Rayan Cherki": {
+   "league": "EPL",
+   "team": "Manchester City",
+   "apps": 10,
+   "g": 5,
+   "g_per_app": 0.5,
+   "ga_per_app": 0.5,
+   "anytime_est": 0.35
+  },
+  "João Pedro": {
+   "league": "EPL",
+   "team": "Chelsea",
+   "apps": 6,
+   "g": 5,
+   "a": 3,
+   "g_per_app": 0.83,
+   "ga_per_app": 1.33,
+   "anytime_est": 0.46
+  },
+  "Oliver McBurnie": {
+   "league": "EPL",
+   "team": "Hull City",
+   "apps": 11,
+   "g": 4,
+   "g_per_app": 0.36,
+   "ga_per_app": 0.36,
+   "anytime_est": 0.28
+  },
+  "Pascal Gross": {
+   "league": "EPL",
+   "team": "Brighton & Hove Albion",
+   "apps": 11,
+   "g": 4,
+   "a": 4,
+   "g_per_app": 0.36,
+   "ga_per_app": 0.73,
+   "anytime_est": 0.28
+  },
+  "Dominic Calvert-Lewin": {
+   "league": "EPL",
+   "team": "Leeds United",
+   "apps": 11,
+   "g": 4,
+   "g_per_app": 0.36,
+   "ga_per_app": 0.36,
+   "anytime_est": 0.28
+  },
+  "Bryan Mbeumo": {
+   "league": "EPL",
+   "team": "Manchester United",
+   "apps": 11,
+   "g": 4,
+   "g_per_app": 0.36,
+   "ga_per_app": 0.36,
+   "anytime_est": 0.28
+  },
+  "Keane Lewis-Potter": {
+   "league": "EPL",
+   "team": "Brentford",
+   "apps": 11,
+   "g": 4,
+   "g_per_app": 0.36,
+   "ga_per_app": 0.36,
+   "anytime_est": 0.28
+  },
+  "Bruno Fernandes": {
+   "league": "EPL",
+   "team": "Manchester United",
+   "apps": 10,
+   "g": 4,
+   "g_per_app": 0.4,
+   "ga_per_app": 0.4,
+   "anytime_est": 0.3
+  },
+  "Noah Okafor": {
+   "league": "EPL",
+   "team": "Leeds United",
+   "apps": 10,
+   "g": 4,
+   "g_per_app": 0.4,
+   "ga_per_app": 0.4,
+   "anytime_est": 0.3
+  },
+  "Cole Palmer": {
+   "league": "EPL",
+   "team": "Chelsea",
+   "apps": 12,
+   "g": 3,
+   "a": 3,
+   "g_per_app": 0.25,
+   "ga_per_app": 0.5,
+   "anytime_est": 0.21
+  },
+  "Pedro Neto": {
+   "league": "EPL",
+   "team": "Chelsea",
+   "apps": 12,
+   "g": 3,
+   "g_per_app": 0.25,
+   "ga_per_app": 0.25,
+   "anytime_est": 0.21
+  },
+  "Morgan Gibbs-White": {
+   "league": "EPL",
+   "team": "Nottingham Forest",
+   "apps": 11,
+   "g": 3,
+   "a": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.55,
+   "anytime_est": 0.23
+  },
+  "Harvey Barnes": {
+   "league": "EPL",
+   "team": "Newcastle United",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Kiernan Dewsbury-Hall": {
+   "league": "EPL",
+   "team": "Everton",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Enzo Le Fée": {
+   "league": "EPL",
+   "team": "Sunderland",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Martin Ødegaard": {
+   "league": "EPL",
+   "team": "Arsenal",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Liam Delap": {
+   "league": "EPL",
+   "team": "Nottingham Forest",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Jack Rudoni": {
+   "league": "EPL",
+   "team": "Coventry City",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Kai Havertz": {
+   "league": "EPL",
+   "team": "Arsenal",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Kevin Schade": {
+   "league": "EPL",
+   "team": "Brentford",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Charalambos Kostoulas": {
+   "league": "EPL",
+   "team": "Brighton & Hove Albion",
+   "apps": 11,
+   "g": 3,
+   "g_per_app": 0.27,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.23
+  },
+  "Vitaly Janelt": {
+   "league": "EPL",
+   "team": "Brentford",
+   "apps": 10,
+   "g": 3,
+   "g_per_app": 0.3,
+   "ga_per_app": 0.3,
+   "anytime_est": 0.24
+  },
+  "Yasin Ayari": {
+   "league": "EPL",
+   "team": "Brighton & Hove Albion",
+   "apps": 10,
+   "g": 3,
+   "g_per_app": 0.3,
+   "ga_per_app": 0.3,
+   "anytime_est": 0.24
+  },
+  "Mohamed Belloumi": {
+   "league": "EPL",
+   "team": "Hull City",
+   "apps": 10,
+   "g": 3,
+   "a": 3,
+   "g_per_app": 0.3,
+   "ga_per_app": 0.6,
+   "anytime_est": 0.24
+  },
+  "Víctor Muñoz": {
+   "league": "EPL",
+   "team": "Liverpool",
+   "apps": 10,
+   "g": 3,
+   "g_per_app": 0.3,
+   "ga_per_app": 0.3,
+   "anytime_est": 0.24
+  },
+  "Brian Brobbey": {
+   "league": "EPL",
+   "team": "Sunderland",
+   "apps": 8,
+   "g": 3,
+   "g_per_app": 0.38,
+   "ga_per_app": 0.38,
+   "anytime_est": 0.28
+  },
+  "Bukayo Saka": {
+   "league": "EPL",
+   "team": "Arsenal",
+   "apps": 7,
+   "g": 3,
+   "g_per_app": 0.43,
+   "ga_per_app": 0.43,
+   "anytime_est": 0.3
+  },
+  "Jack Hinshelwood": {
+   "league": "EPL",
+   "team": "Brighton & Hove Albion",
+   "apps": 6,
+   "g": 3,
+   "g_per_app": 0.5,
+   "ga_per_app": 0.5,
+   "anytime_est": 0.33
+  },
+  "Emmanuel Emegha": {
+   "league": "EPL",
+   "team": "Chelsea",
+   "apps": 3,
+   "g": 3,
+   "g_per_app": 1.0,
+   "ga_per_app": 1.0,
+   "anytime_est": 0.45
+  },
+  "Declan Rice": {
+   "league": "EPL",
+   "team": "Arsenal",
+   "apps": 11,
+   "a": 5,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.45,
+   "anytime_est": 0.04
+  },
+  "Florian Wirtz": {
+   "league": "EPL",
+   "team": "Liverpool",
+   "apps": 11,
+   "a": 4,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.36,
+   "anytime_est": 0.04
+  },
+  "John McGinn": {
+   "league": "EPL",
+   "team": "Aston Villa",
+   "apps": 11,
+   "a": 4,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.36,
+   "anytime_est": 0.04
+  },
+  "Jaidon Anthony": {
+   "league": "EPL",
+   "team": "Brentford",
+   "apps": 10,
+   "a": 4,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.4,
+   "anytime_est": 0.05
+  },
+  "Bradley Barcola": {
+   "league": "EPL",
+   "team": "Liverpool",
+   "apps": 9,
+   "a": 4,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.44,
+   "anytime_est": 0.05
+  },
+  "Daichi Kamada": {
+   "league": "EPL",
+   "team": "Crystal Palace",
+   "apps": 11,
+   "a": 3,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.04
+  },
+  "Maxim De Cuyper": {
+   "league": "EPL",
+   "team": "Brighton & Hove Albion",
+   "apps": 11,
+   "a": 3,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.04
+  },
+  "Josko Gvardiol": {
+   "league": "EPL",
+   "team": "Manchester City",
+   "apps": 11,
+   "a": 3,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.27,
+   "anytime_est": 0.04
+  },
+  "Mohammed Kudus": {
+   "league": "EPL",
+   "team": "Tottenham Hotspur",
+   "apps": 10,
+   "a": 3,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.3,
+   "anytime_est": 0.05
+  },
+  "Cody Gakpo": {
+   "league": "EPL",
+   "team": "Liverpool",
+   "apps": 8,
+   "a": 3,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.38,
+   "anytime_est": 0.05
+  },
+  "Johan Manzambi": {
+   "league": "EPL",
+   "team": "Aston Villa",
+   "apps": 8,
+   "a": 3,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.38,
+   "anytime_est": 0.05
+  },
+  "Antoine Semenyo": {
+   "league": "EPL",
+   "team": "Manchester City",
+   "apps": 7,
+   "a": 3,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.43,
+   "anytime_est": 0.06
+  },
+  "Ben White": {
+   "league": "EPL",
+   "team": "Arsenal",
+   "apps": 7,
+   "a": 3,
+   "g_per_app": 0.0,
+   "ga_per_app": 0.43,
+   "anytime_est": 0.06
+  }
+ }
+}

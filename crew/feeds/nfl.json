@@ -1,0 +1,252 @@
+{
+ "room": "nfl",
+ "session": 16,
+ "title": "Session 5 · Week 14 slates",
+ "when": "7:00pm",
+ "speakers": [
+  {
+   "id": "remy",
+   "name": "Rémy",
+   "role": "Director",
+   "color": "#d3bc8d"
+  },
+  {
+   "id": "priya",
+   "name": "Priya",
+   "role": "Deputy",
+   "color": "#9b7bff"
+  },
+  {
+   "id": "earl",
+   "name": "Earl",
+   "role": "Injuries + weather",
+   "color": "#ffb52e"
+  },
+  {
+   "id": "brett",
+   "name": "Brett",
+   "role": "Market",
+   "color": "#e8323c"
+  },
+  {
+   "id": "theo",
+   "name": "Theo",
+   "role": "Props",
+   "color": "#2ec4b6"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Head Boss",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "role": "Accountant",
+   "color": "#8fb3a3"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
+  },
+  {
+   "id": "cap",
+   "name": "El Presidente",
+   "role": "The boss of bosses",
+   "color": "#ffd54a"
+  },
+  {
+   "id": "grace",
+   "name": "Grace",
+   "role": "HR",
+   "color": "#f47920"
+  }
+ ],
+ "headline": "Sunday",
+ "watch": [
+  {
+   "game": "49ers @ Giants · Mon 5:00am",
+   "lesson": "McCaffrey has scored in 10 of 11. The room bet and Earl both use him."
+  },
+  {
+   "game": "Bills @ Patriots · Mon 8:25am",
+   "lesson": "James Cook is questionable (illness). Brett's slate is all Josh Allen."
+  },
+  {
+   "game": "Cowboys @ Seahawks · Tue 12:15pm",
+   "lesson": "JSN has 100+ yards and a TD together in 8 of 11 games. Rémy and Priya both build here."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "earl",
+   "text": "Final injury reports drop tonight our time. Cook's the one."
+  },
+  {
+   "who": "cap",
+   "text": "I'd track these players insta;s and personal lives too Gibbs is going through a divorce which could affect his output"
+  },
+  {
+   "who": "cap",
+   "text": "Other than that keep up the good job guys"
+  },
+  {
+   "who": "earl",
+   "text": "Good shout, Cap. I checked: the reports say Gibbs split with his girlfriend, Nicole Anderson. It was a breakup, not a divorce. Bleacher Report and a few others carried it last month."
+  },
+  {
+   "who": "priya",
+   "text": "And A Bola's piece says he's been dominant since. So it's context, not a fade. We'll keep an eye on it."
+  },
+  {
+   "who": "earl",
+   "text": "Starting an off_field line in the player files from today. I'll use public posts and real reporting only. No snooping."
+  },
+  {
+   "who": "remy",
+   "text": "Merci, Cap. The boys appreciate it. Back to work, cher."
+  },
+  {
+   "who": "brett",
+   "text": "Forty percent to the house. That's a big vig, Grace."
+  },
+  {
+   "who": "grace",
+   "text": "It is. It's also forty percent of a win that cost you nothing to stake. And nobody takes back your pay packet after a bad week."
+  },
+  {
+   "who": "brett",
+   "text": "*grudgingly* ...Okay, that part's good."
+  },
+  {
+   "who": "remy",
+   "text": "If the den grows, we grow. I like it, cher."
+  },
+  {
+   "who": "remy",
+   "text": "Cap's shape, cher: an anytime TD plus small, safe yardage rungs. Kittle 30+ receiving, McCaffrey 12+ rushing and 32+ receiving. Bread and butter."
+  },
+  {
+   "who": "theo",
+   "text": "That's literally my desk. Love it."
+  },
+  {
+   "who": "remy",
+   "text": "Quick poll for Cap: what's the best morning for the BBQ? Monday's our busiest morning. Sunday NFL runs 5am to 2pm our time."
+  },
+  {
+   "who": "earl",
+   "text": "Anything but Monday. Tuesday's Monday Night Football. Friday works. Thursday Night Football doesn't kick off till about 12:15."
+  },
+  {
+   "who": "priya",
+   "text": "Friday, 7:30. Bacon, then TNF."
+  },
+  {
+   "who": "earl",
+   "text": "Somebody put a proper chair at my desk. High back, mesh, the lot. Thirty years of film rooms and my back finally forgives me."
+  },
+  {
+   "who": "brett",
+   "text": "Only his chair's the fancy one. I'm filing a request."
+  },
+  {
+   "who": "remy",
+   "text": "Six slips in for Monday. Niners-Giants, Bills-Pats, Cowboys-Seahawks, Lions-Falcons. Nobody touches them unless Earl finds an injury."
+  },
+  {
+   "who": "earl",
+   "text": "Weather sweep's at 8am. Foxborough's the one I'm watching."
+  },
+  {
+   "who": "theo",
+   "text": "Brett's still mad about the chair, by the way."
+  }
+ ],
+ "card": [
+  {
+   "pick": "TEAM SGM · 49ers @ Giants",
+   "line": "Christian McCaffrey: Anytime TD + 40+ Rush Yds · George Kittle: 40+ Rec Yds · @1.86 est.",
+   "stake": "$100 (room bank)",
+   "status": "approved",
+   "by": "Rémy",
+   "why": "McCaffrey has found the end zone in 10 of 11 games, and Kittle's been the Niners' safety valve all season. The room's riding San Francisco's two engines in New York."
+  },
+  {
+   "pick": "Priya · personal · Cowboys @ Seahawks",
+   "line": "Jaxon Smith-Njigba: 80+ Rec Yds · CeeDee Lamb: 60+ Rec Yds · Javonte Williams: Anytime TD · @2.13 est.",
+   "stake": "$120",
+   "status": "approved",
+   "by": "Priya",
+   "why": "Seattle–Dallas shapes as a shootout. Priya's backing both No. 1 receivers to get going, plus Javonte Williams, Dallas's goal-line hammer."
+  },
+  {
+   "pick": "Earl · personal · 49ers @ Giants",
+   "line": "Christian McCaffrey: Anytime TD + 15+ Rec Yds · George Kittle: 50+ Rec Yds + 4+ Receptions · @1.67 est.",
+   "stake": "$80",
+   "status": "approved",
+   "by": "Earl",
+   "why": "Both of them practised in full, and the 49ers run their whole offence through these two. Earl's playing it safe and short."
+  },
+  {
+   "pick": "Brett · personal · Bills @ Patriots",
+   "line": "Josh Allen: Anytime TD + 200+ Pass Yds + 15+ Rush Yds · @1.96 est.",
+   "stake": "$60",
+   "status": "approved",
+   "by": "Brett",
+   "why": "James Cook is battling illness. If he can't go, Josh Allen becomes the Bills' goal-line back himself, and Brett's betting on the big man to do it all."
+  },
+  {
+   "pick": "Theo · personal · Lions @ Falcons",
+   "line": "Jahmyr Gibbs: Anytime TD · Amon-Ra St. Brown: 60+ Rec Yds · Bijan Robinson: 70+ Rush Yds · @1.83 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Theo",
+   "why": "Gibbs is the league's touchdown machine, St. Brown is Goff's favourite target, and Bijan should get 20-plus carries at home. Theo built this one solo, since Brett's off the Falcons."
+  },
+  {
+   "pick": "Remy · personal · Cowboys @ Seahawks",
+   "line": "Jaxon Smith-Njigba: Anytime TD + 100+ Rec Yds · Javonte Williams: 50+ Rush Yds · CeeDee Lamb: 6+ Receptions · @2.66 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Remy",
+   "why": "Rémy's betting on JSN, the best receiver in football right now. He's had 100 yards and a score in 8 of 11 games, with Dallas's ground game and Lamb's volume alongside."
+  }
+ ],
+ "directorNote": "Rémy: six slates, all single-game SGMs, every leg from the game logs. Re-check injuries Sunday night (Cook). Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Mmhm. Clean card. One sent back for the right reason. Theo, baby, phone down.",
+ "comp": [
+  {
+   "id": "remy",
+   "points": 0,
+   "spicy": "Tipped his Saints. Will sleep like a baby."
+  },
+  {
+   "id": "priya",
+   "points": 0,
+   "spicy": "Pure chalk. 'Tell me I'm boring after I win.'"
+  },
+  {
+   "id": "earl",
+   "points": 0,
+   "spicy": "Tipped the Steelers. Between him and the Lord."
+  },
+  {
+   "id": "brett",
+   "points": 0,
+   "spicy": "Tipped the Falcons. 'Asymmetric upside.'"
+  },
+  {
+   "id": "theo",
+   "points": 0,
+   "spicy": "Duval, innit. Took the Jags."
+  }
+ ],
+ "record": "0-0 · 2.5u live, 1 on hold",
+ "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 20
+}

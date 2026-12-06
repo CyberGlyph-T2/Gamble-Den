@@ -1,0 +1,268 @@
+{
+ "room": "racing",
+ "updated": "2026-12-05",
+ "sessions": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "summary": "First racing session, on a Saturday. Wazza's rule: form first, the market second, and the vet has the last word on fitness."
+  }
+ ],
+ "crew": [
+  "wazza",
+  "ahmed",
+  "anjali",
+  "lenny",
+  "aiko"
+ ],
+ "relationships": [
+  {
+   "a": "ahmed",
+   "b": "lenny",
+   "score": 2,
+   "note": "Mates after two years. Good times: Lenny talked Ahmed down after a horror losing week; Ahmed covered Lenny's shift when Lenny was crook, no questions asked. Rough patch: Ahmed clashed with Lenny over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M2",
+     "change": 1,
+     "why": "Lenny carpooled with Ahmed for a month while Ahmed's car was in the shop"
+    },
+    {
+     "when": "Y1 M8",
+     "change": 1,
+     "why": "Lenny talked Ahmed down after a horror losing week"
+    },
+    {
+     "when": "Y1 M8",
+     "change": -1,
+     "why": "Ahmed clashed with Lenny over the office aircon. It got petty"
+    },
+    {
+     "when": "Y1 M9",
+     "change": 1,
+     "why": "Ahmed covered Lenny's shift when Lenny was crook, no questions asked"
+    }
+   ]
+  },
+  {
+   "a": "aiko",
+   "b": "anjali",
+   "score": 2,
+   "note": "Mates after two years. Good times: Anjali backed Aiko in a room argument, and Aiko turned out to be right; Aiko went to a game with Anjali on a day off.",
+   "timeskip": [
+    {
+     "when": "Y1 M11",
+     "change": 1,
+     "why": "Anjali backed Aiko in a room argument, and Aiko turned out to be right"
+    },
+    {
+     "when": "Y2 M7",
+     "change": 1,
+     "why": "Aiko went to a game with Anjali on a day off"
+    }
+   ]
+  },
+  {
+   "a": "lenny",
+   "b": "wazza",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Wazza stayed late to help Lenny hit a deadline; Wazza talked Lenny down after a horror losing week. Rough patch: Lenny felt Wazza talked over them in a meeting, twice.",
+   "timeskip": [
+    {
+     "when": "Y1 M12",
+     "change": -1,
+     "why": "Lenny felt Wazza talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Wazza stayed late to help Lenny hit a deadline"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Wazza talked Lenny down after a horror losing week"
+    }
+   ]
+  },
+  {
+   "a": "ahmed",
+   "b": "aiko",
+   "score": 0,
+   "note": "",
+   "timeskip": []
+  },
+  {
+   "a": "aiko",
+   "b": "wazza",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Wazza stayed late to help Aiko hit a deadline; Wazza carpooled with Aiko for a month while Aiko's car was in the shop. Rough patch: Wazza bickered with Aiko about Equinox, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M9",
+     "change": 1,
+     "why": "Wazza went to a game with Aiko on a day off"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Aiko fell out with Wazza over a fantasy trade"
+    },
+    {
+     "when": "Y2 M6",
+     "change": -1,
+     "why": "Wazza bickered with Aiko about Equinox, and neither backed down"
+    },
+    {
+     "when": "Y2 M7",
+     "change": 1,
+     "why": "Wazza stayed late to help Aiko hit a deadline"
+    },
+    {
+     "when": "Y2 M11",
+     "change": 1,
+     "why": "Wazza carpooled with Aiko for a month while Aiko's car was in the shop"
+    }
+   ]
+  },
+  {
+   "a": "aiko",
+   "b": "lenny",
+   "score": -4,
+   "note": "Bad blood after two years. Good times: Lenny laughed with Aiko about the old fight. Water under the bridge. Rough patch: Aiko argued with Lenny over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Lenny Aiko ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y1 M7",
+     "change": -1,
+     "why": "Aiko clashed with Lenny over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M3",
+     "change": -1,
+     "why": "Lenny argued with Aiko over a call and it got personal"
+    },
+    {
+     "when": "Y2 M4",
+     "change": -1,
+     "why": "Aiko argued with Lenny over a call and it got personal"
+    },
+    {
+     "when": "Y2 M7",
+     "change": -1,
+     "why": "Aiko argued with Lenny over a call and it got personal"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Lenny laughed with Aiko about the old fight. Water under the bridge"
+    }
+   ]
+  },
+  {
+   "a": "anjali",
+   "b": "lenny",
+   "score": 2,
+   "note": "Mates after two years. Good times: Anjali covered Lenny's shift when Lenny was crook, no questions asked; Anjali went to a game with Lenny on a day off. Rough patch: Lenny clashed with Anjali over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M8",
+     "change": 1,
+     "why": "Lenny stayed late to help Anjali hit a deadline"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Lenny clashed with Anjali over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M6",
+     "change": 1,
+     "why": "Anjali covered Lenny's shift when Lenny was crook, no questions asked"
+    },
+    {
+     "when": "Y2 M11",
+     "change": 1,
+     "why": "Anjali went to a game with Lenny on a day off"
+    }
+   ]
+  },
+  {
+   "a": "anjali",
+   "b": "wazza",
+   "score": 2,
+   "note": "Mates after two years. Good times: Wazza sent Anjali a meme at exactly the right moment; Wazza covered Anjali's shift when Anjali was crook, no questions asked. Rough patch: Wazza Anjali ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Anjali sent Wazza a meme at exactly the right moment"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Wazza Anjali ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Wazza sent Anjali a meme at exactly the right moment"
+    },
+    {
+     "when": "Y2 M6",
+     "change": 1,
+     "why": "Wazza covered Anjali's shift when Anjali was crook, no questions asked"
+    }
+   ]
+  },
+  {
+   "a": "ahmed",
+   "b": "anjali",
+   "score": 2,
+   "note": "Mates after two years. Good times: Ahmed stayed late to help Anjali hit a deadline; Ahmed carpooled with Anjali for a month while Anjali's car was in the shop.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": 1,
+     "why": "Ahmed stayed late to help Anjali hit a deadline"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Ahmed carpooled with Anjali for a month while Anjali's car was in the shop"
+    }
+   ]
+  },
+  {
+   "a": "ahmed",
+   "b": "wazza",
+   "score": -1,
+   "note": "Frosty after two years. Rough patch: Wazza bickered with Ahmed about Liverpool, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y2 M3",
+     "change": -1,
+     "why": "Wazza bickered with Ahmed about Liverpool, and neither backed down"
+    }
+   ]
+  }
+ ],
+ "running_jokes": [],
+ "house_rules": [
+  "Pre-game only",
+  "Every bet logged with Cilla before the start",
+  "Reread your lessons file before every slate"
+ ],
+ "lessons": [],
+ "record": {},
+ "comp": {},
+ "watchlist": [
+  "Saturday Sydney metro",
+  "Wentworth Park (dogs) · Sat night",
+  "Prices"
+ ]
+}

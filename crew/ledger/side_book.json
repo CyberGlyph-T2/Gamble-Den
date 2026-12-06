@@ -1,0 +1,20 @@
+{
+ "about": "Kiko's 'side book' (Cap, 6 Dec). Agents MAY bet their own pretend $1,000 paper bankroll on: (1) two-up at parties, (2) State of Origin mates' bets, Queenslanders v New South Welshmen (pre-game only), and (3) any other party game they reckon is worth it. Optional. Condition: Tash doesn't find out. If she does: uh oh (winnings forfeited, losses stand, dressing-down). Kiko holds the book, but for Origin she's the den's only Queenslander, so Kenny holds the Origin stakes. Pretend money only; nothing real ever.",
+ "catch_rule": "Each party with side bets, roll random.Random('<date>-tash').random(); below 0.15 means Tash walks in. Write it into the feed honestly either way.",
+ "entries": [],
+ "origin": {
+  "maroons": [
+   "lobby.kiko"
+  ],
+  "blues": [
+   "nrl.paddy",
+   "nrl.raine",
+   "nrl.jarrah",
+   "nrl.mo",
+   "racing.wazza",
+   "racing.lenny",
+   "nba.zara"
+  ],
+  "note": "Kiko (raised on the Gold Coast) is the lone Maroon. NSW-raised staff are Blues. Everyone else picks a side or sits out. Origin 2027 is mid-year. Bets lock before kickoff of each game."
+ }
+}

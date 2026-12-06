@@ -1,0 +1,1727 @@
+{
+ "cricket.fatima": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "cricket.immy": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "cricket.marlon": {
+  "trust": 60.0,
+  "band": 25.0,
+  "proven": 35.0,
+  "max_tier": 2,
+  "max_legs": 6,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 60,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 5.0,
+   "max_night_pct": 22.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "cricket.rahul": {
+  "trust": 55.0,
+  "band": 25.0,
+  "proven": 30.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 55,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "cricket.thandi": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "mlb.cody": {
+  "trust": 35.0,
+  "band": 25.0,
+  "proven": 10.0,
+  "max_tier": 1,
+  "max_legs": 4,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 35,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 3.8,
+   "max_night_pct": 17.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "mlb.dale": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "mlb.jake": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "mlb.naomi": {
+  "trust": 55.0,
+  "band": 25.0,
+  "proven": 30.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 55,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "mlb.rafi": {
+  "trust": 60.0,
+  "band": 25.0,
+  "proven": 35.0,
+  "max_tier": 2,
+  "max_legs": 6,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 60,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 5.0,
+   "max_night_pct": 22.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nba.aaliyah": {
+  "trust": 58.4,
+  "band": 21.1,
+  "proven": 37.2,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.07,
+  "parts": {
+   "start": 45,
+   "results": 5.8,
+   "edge": 5.6,
+   "calibration": 1.0,
+   "discipline": 1
+  },
+  "sample": {
+   "slips": 1,
+   "legs": 4,
+   "hits": 4,
+   "expected": 2.7,
+   "brier": 0.104
+  },
+  "guide": {
+   "max_stake_pct": 4.9,
+   "max_night_pct": 21.7
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NBA-20261207-aaliyah",
+    "craziness": 1.12,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "nba.danny": {
+  "trust": 47.3,
+  "band": 20.4,
+  "proven": 26.9,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 1,
+  "drawdown": 0.1,
+  "utilisation": 0.09,
+  "parts": {
+   "start": 45,
+   "results": -1.3,
+   "edge": 0.8,
+   "calibration": 0.8,
+   "discipline": 2
+  },
+  "sample": {
+   "slips": 1,
+   "legs": 5,
+   "hits": 4,
+   "expected": 3.8,
+   "brier": 0.152
+  },
+  "guide": {
+   "max_stake_pct": 4.4,
+   "max_night_pct": 19.5
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NBA-20261207-danny",
+    "craziness": 3.2,
+    "tier": 2,
+    "ok": true
+   }
+  ]
+ },
+ "nba.gunnar": {
+  "trust": 55.6,
+  "band": 21.1,
+  "proven": 34.4,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 1,
+  "drawdown": 0.06,
+  "utilisation": 0.11,
+  "parts": {
+   "start": 55,
+   "results": -0.8,
+   "edge": 0.2,
+   "calibration": 0.1,
+   "discipline": 1
+  },
+  "sample": {
+   "slips": 1,
+   "legs": 4,
+   "hits": 3,
+   "expected": 3.0,
+   "brier": 0.231
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.1
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NBA-20261207-gunnar",
+    "craziness": 1.86,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "nba.matej": {
+  "trust": 40.6,
+  "band": 21.1,
+  "proven": 19.4,
+  "max_tier": 2,
+  "max_legs": 4,
+  "cooling_off": false,
+  "streak_losses": 1,
+  "drawdown": 0.05,
+  "utilisation": 0.11,
+  "parts": {
+   "start": 45,
+   "results": -0.7,
+   "edge": -4.5,
+   "calibration": -0.2,
+   "discipline": 1
+  },
+  "sample": {
+   "slips": 1,
+   "legs": 4,
+   "hits": 2,
+   "expected": 3.0,
+   "brier": 0.283
+  },
+  "guide": {
+   "max_stake_pct": 4.0,
+   "max_night_pct": 18.1
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NBA-20261207-matej",
+    "craziness": 1.87,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "nba.zara": {
+  "trust": 61.5,
+  "band": 21.9,
+  "proven": 39.6,
+  "max_tier": 2,
+  "max_legs": 6,
+  "cooling_off": false,
+  "streak_losses": 1,
+  "drawdown": 0.15,
+  "utilisation": 0.14,
+  "parts": {
+   "start": 64,
+   "results": -1.9,
+   "edge": -1.5,
+   "calibration": -0.0,
+   "discipline": 1
+  },
+  "sample": {
+   "slips": 1,
+   "legs": 3,
+   "hits": 2,
+   "expected": 2.3,
+   "brier": 0.257
+  },
+  "guide": {
+   "max_stake_pct": 5.1,
+   "max_night_pct": 22.3
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NBA-20261207-zara",
+    "craziness": 2.39,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "nfl.brett": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.06,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NFL-20261207-brett",
+    "craziness": 1.46,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "nfl.earl": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.08,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NFL-20261207-earl",
+    "craziness": 1.51,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "nfl.priya": {
+  "trust": 55.0,
+  "band": 25.0,
+  "proven": 30.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.12,
+  "parts": {
+   "start": 55,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NFL-20261207-priya",
+    "craziness": 1.64,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "nfl.remy": {
+  "trust": 62.0,
+  "band": 25.0,
+  "proven": 37.0,
+  "max_tier": 2,
+  "max_legs": 6,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.1,
+  "parts": {
+   "start": 62,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 5.1,
+   "max_night_pct": 22.4
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NFL-20261207-remy",
+    "craziness": 2.52,
+    "tier": 2,
+    "ok": true
+   }
+  ]
+ },
+ "nfl.theo": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.1,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "NFL-20261207-theo",
+    "craziness": 1.31,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "nhl.darnell": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nhl.kayla": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nhl.marc": {
+  "trust": 55.0,
+  "band": 25.0,
+  "proven": 30.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 55,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nhl.matty": {
+  "trust": 54.0,
+  "band": 25.0,
+  "proven": 29.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 54,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.7,
+   "max_night_pct": 20.8
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nhl.sanna": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nrl.jarrah": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nrl.mo": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nrl.paddy": {
+  "trust": 62.0,
+  "band": 25.0,
+  "proven": 37.0,
+  "max_tier": 2,
+  "max_legs": 6,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 62,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 5.1,
+   "max_night_pct": 22.4
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nrl.raine": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nrl.wei": {
+  "trust": 55.0,
+  "band": 25.0,
+  "proven": 30.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 55,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "racing.ahmed": {
+  "trust": 55.0,
+  "band": 25.0,
+  "proven": 30.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.03,
+  "parts": {
+   "start": 55,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "RAC-20261206-ahmed",
+    "craziness": 4.4,
+    "tier": 3,
+    "ok": false
+   }
+  ]
+ },
+ "racing.aiko": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.04,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "RAC-20261206-aiko",
+    "craziness": 3.39,
+    "tier": 2,
+    "ok": true
+   }
+  ]
+ },
+ "racing.anjali": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.06,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "RAC-20261206-anjali",
+    "craziness": 2.61,
+    "tier": 2,
+    "ok": true
+   }
+  ]
+ },
+ "racing.lenny": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.04,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "RAC-20261206-lenny",
+    "craziness": 2.91,
+    "tier": 2,
+    "ok": true
+   }
+  ]
+ },
+ "racing.wazza": {
+  "trust": 60.0,
+  "band": 25.0,
+  "proven": 35.0,
+  "max_tier": 2,
+  "max_legs": 6,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.05,
+  "parts": {
+   "start": 60,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 5.0,
+   "max_night_pct": 22.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "RAC-20261206-wazza",
+    "craziness": 3.2,
+    "tier": 2,
+    "ok": true
+   }
+  ]
+ },
+ "soccer.callum": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.1,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "SOC-20261205-callum",
+    "craziness": 3.2,
+    "tier": 2,
+    "ok": true
+   }
+  ]
+ },
+ "soccer.jiwoo": {
+  "trust": 55.0,
+  "band": 25.0,
+  "proven": 30.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.1,
+  "parts": {
+   "start": 55,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "SOC-20261205-jiwoo",
+    "craziness": 2.77,
+    "tier": 2,
+    "ok": true
+   }
+  ]
+ },
+ "soccer.kenny": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.1,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "SOC-20261205-kenny",
+    "craziness": 1.98,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "soccer.luis": {
+  "trust": 61.0,
+  "band": 25.0,
+  "proven": 36.0,
+  "max_tier": 2,
+  "max_legs": 6,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.1,
+  "parts": {
+   "start": 61,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 5.0,
+   "max_night_pct": 22.2
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "SOC-20261205-luis",
+    "craziness": 1.65,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "soccer.samira": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.1,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": [
+   {
+    "id": "SOC-20261205-samira",
+    "craziness": 2.24,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "tennis.jasper": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "tennis.kwame": {
+  "trust": 63.0,
+  "band": 25.0,
+  "proven": 38.0,
+  "max_tier": 2,
+  "max_legs": 6,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 63,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 5.2,
+   "max_night_pct": 22.6
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "tennis.lucia": {
+  "trust": 55.0,
+  "band": 25.0,
+  "proven": 30.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 55,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "tennis.rosa": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "tennis.yuki": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "ufc.carla": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.07,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": 3,
+  "pending": [
+   {
+    "id": "UFC-20261213-carla",
+    "craziness": 2.2,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "ufc.hannah": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.08,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": 3,
+  "pending": [
+   {
+    "id": "UFC-20261213-hannah",
+    "craziness": 1.43,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "ufc.ray": {
+  "trust": 58.0,
+  "band": 25.0,
+  "proven": 33.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.1,
+  "parts": {
+   "start": 58,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.9,
+   "max_night_pct": 21.6
+  },
+  "ufc_max_fights": 3,
+  "pending": [
+   {
+    "id": "UFC-20261213-ray",
+    "craziness": 1.94,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "ufc.tank": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.06,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": 3,
+  "pending": [
+   {
+    "id": "UFC-20261213-tank",
+    "craziness": 2.28,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ },
+ "ufc.tav": {
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.12,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": 3,
+  "pending": [
+   {
+    "id": "UFC-20261213-tav",
+    "craziness": 1.11,
+    "tier": 1,
+    "ok": true
+   }
+  ]
+ }
+}

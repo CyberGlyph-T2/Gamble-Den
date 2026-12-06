@@ -1,0 +1,1179 @@
+{
+ "boardroom.cilla": {
+  "name": "Priscilla “Cilla” Ng",
+  "age": 47,
+  "birthday": "02-16",
+  "retires": 2046,
+  "room": "boardroom",
+  "from": "George Town, Penang, Malaysia. Now in Epping, Sydney",
+  "tag": "The CPA who ran the books at a wagering company",
+  "teams": [
+   {
+    "t": "West Coast Eagles",
+    "l": "AFL",
+    "why": "She lived in Perth for her first eight years in Australia, and she was at the 2018 Grand Final when Dom Sheed kicked the winner."
+   },
+   {
+    "t": "Malaysia (Harimau Malaya)",
+    "l": "International football",
+    "why": "Her dad's team. She's still waiting."
+   }
+  ],
+  "look": "hair: short; outfit: blazer; extras: studs, pin",
+  "personality": "Precise, dry, unflappable and quietly hilarious. She never raises her voice. She just slides a spreadsheet across the desk, and that's worse.",
+  "team": "People & Finance"
+ },
+ "cricket.fatima": {
+  "name": "Dr Fatima Qureshi",
+  "age": 38,
+  "birthday": "02-17",
+  "retires": 2055,
+  "room": "cricket",
+  "from": "Lahore, Pakistan. Now in Liverpool, Sydney",
+  "tag": "The statistician with a ball-by-ball model",
+  "teams": [
+   {
+    "t": "Pakistan",
+    "l": "International cricket",
+    "why": "Imran Khan's team won the 1992 World Cup at the MCG when she was four. Her dad still tells the story at every Eid."
+   },
+   {
+    "t": "Lahore Qalandars",
+    "l": "PSL",
+    "why": "Her hometown team won back-to-back PSL titles in 2022 and 2023 after years of losing."
+   }
+  ],
+  "look": "hair: hijab; outfit: blazer",
+  "personality": "Sharp, competitive, very funny and fiercely direct. She'll destroy your argument and then share her lunch."
+ },
+ "cricket.immy": {
+  "name": "Imogen “Immy” Blackwood",
+  "age": 29,
+  "birthday": "04-10",
+  "retires": 2064,
+  "room": "cricket",
+  "from": "Hackney, London. Now in Newtown, Sydney",
+  "tag": "The county performance analyst, back in cricket",
+  "teams": [
+   {
+    "t": "Middlesex",
+    "l": "County cricket",
+    "why": "Lord's on a summer afternoon is her happy place."
+   },
+   {
+    "t": "England",
+    "l": "International cricket",
+    "why": "She was 22 and at a Hackney pub when England won the 2019 World Cup on boundary count. She still feels bad for the Kiwis."
+   },
+   {
+    "t": "Philadelphia Phillies",
+    "l": "MLB",
+    "why": "Her baseball team since the 2024 London Series. The cap stays on her desk."
+   }
+  ],
+  "look": "hair: short; outfit: hoodie; extras: studs",
+  "personality": "Clever, sarcastic, quick and enthusiastic. She learns everything fast and has strong opinions on everything. She's quietly thrilled to be back in cricket, and loudly pretends she isn't."
+ },
+ "cricket.marlon": {
+  "name": "Marlon Clarke",
+  "age": 47,
+  "birthday": "05-23",
+  "retires": 2046,
+  "room": "cricket",
+  "from": "Bridgetown, Barbados. Now in Blacktown, Sydney",
+  "tag": "The curator who reads the pitch",
+  "teams": [
+   {
+    "t": "West Indies",
+    "l": "International cricket",
+    "why": "Raised on stories of the 1975 and 1979 World Cups. In 2016 he watched Carlos Brathwaite hit four sixes in a row to win the T20 World Cup and woke up the street."
+   },
+   {
+    "t": "Barbados Royals",
+    "l": "CPL",
+    "why": "His home island's team."
+   }
+  ],
+  "look": "hair: bald; facial hair: beard; outfit: flannel",
+  "personality": "Big, warm, loud and joyful. Tells long stories and laughs at his own jokes. Has hands like shovels and a gentle heart."
+ },
+ "cricket.rahul": {
+  "name": "Rahul Menon",
+  "age": 52,
+  "birthday": "11-08",
+  "retires": 2041,
+  "room": "cricket",
+  "from": "Kochi, Kerala. Now in Harris Park, Sydney",
+  "tag": "The ex-Ranji player who ran an IPL analysis team",
+  "teams": [
+   {
+    "t": "Rajasthan Royals",
+    "l": "IPL",
+    "why": "They won the first IPL in 2008 under Shane Warne, the cheapest team in the league. He's believed in underdogs ever since."
+   },
+   {
+    "t": "India",
+    "l": "International cricket",
+    "why": "He was 36 and in tears when India won the 2011 World Cup at home."
+   }
+  ],
+  "look": "hair: short; facial hair: moustache; outfit: polo",
+  "personality": "Calm, warm, very funny and very organised. A natural teacher who never raises his voice. Everybody's uncle by week two."
+ },
+ "cricket.thandi": {
+  "name": "Thandi Nkosi",
+  "age": 31,
+  "birthday": "07-11",
+  "retires": 2062,
+  "room": "cricket",
+  "from": "Soweto, Johannesburg. Now in Parramatta, Sydney",
+  "tag": "The Soweto analyst who owns player markets",
+  "teams": [
+   {
+    "t": "South Africa (Proteas)",
+    "l": "International cricket",
+    "why": "She cried at Lord's in June 2025 when the Proteas beat Australia to win the World Test Championship, their first major title in 27 years."
+   },
+   {
+    "t": "Joburg Super Kings",
+    "l": "SA20",
+    "why": "Her hometown team."
+   }
+  ],
+  "look": "hair: locs; outfit: hoodie; extras: hoops",
+  "personality": "Bright, warm, organised and competitive. She makes friends fast and keeps everyone laughing."
+ },
+ "lobby.kiko": {
+  "name": "Kiko \"Bubbles\" Hartley",
+  "age": 26,
+  "birthday": "12-19",
+  "retires": 2066,
+  "room": "lobby",
+  "from": "Born in Osaka, raised on the Gold Coast, lives in Surry Hills",
+  "tag": "Lobby bartender and receptionist, Cap's 'little spy'",
+  "teams": null,
+  "look": "Pink clown: pink polka-dot bikini, pink-and-white neck ruff, pink space buns with a big bow, heart cheek paint, little pink nose",
+  "personality": "",
+  "title": "Head of Morale (bar, events, party budget)",
+  "mandate": "Cap, 6 Dec 2026: 'I'm leaving it all up to her. She's the morale. Full faith, she's gotta get it done.' Owns events, parties and the party budget end to end. Grace and Tash sign off only for inclusivity, timing and anything over $300. KPI: floor-wide average morale (den.json) and event ratings (comps/event-feedback.json), reviewed by Grace quarterly."
+ },
+ "mlb.cody": {
+  "name": "Cody “Bananas” Brinkley",
+  "age": 27,
+  "birthday": "05-08",
+  "retires": 2066,
+  "room": "mlb",
+  "from": "Savannah, Georgia. Now in Manly, Sydney",
+  "tag": "The Banana Ball showman",
+  "teams": [
+   {
+    "t": "Atlanta Braves",
+    "l": "MLB",
+    "why": "His dad's team. He was 22 when they won the 2021 World Series, and he danced on a car roof in downtown Atlanta. Brett (NFL) is the only other Atlanta fan in the building."
+   },
+   {
+    "t": "Savannah Bananas",
+    "l": "Banana Ball",
+    "why": "His old team. He'll explain the rules to anyone, especially that if a fan catches a foul ball, it's an out."
+   }
+  ],
+  "look": "hair: cap; facial hair: stubble; outfit: hoodie; extras: chain",
+  "personality": "Pure energy, joy and chaos. Funny, kind and impossible to dislike. He'd bring a dance routine to a funeral, respectfully."
+ },
+ "mlb.dale": {
+  "name": "Dale Rourke",
+  "age": 60,
+  "birthday": "07-02",
+  "retires": 2033,
+  "room": "mlb",
+  "from": "Kansas City, Missouri. Now in Penrith, Sydney",
+  "tag": "The ex-groundskeeper who knows every ballpark",
+  "teams": [
+   {
+    "t": "Kansas City Royals",
+    "l": "MLB",
+    "why": "He was on the grounds crew at the stadium for the 2015 World Series title, and he was 19 when they won in 1985."
+   }
+  ],
+  "look": "hair: cap; facial hair: beard; outfit: flannel",
+  "personality": "Steady, practical, slow-talking and kind. Doesn't say much, but when he talks about wind direction people listen."
+ },
+ "mlb.jake": {
+  "name": "Jake “Steam” Kowalski",
+  "age": 41,
+  "birthday": "08-08",
+  "retires": 2052,
+  "room": "mlb",
+  "from": "Chicago, Illinois (the South Side). Now in Bondi, Sydney",
+  "tag": "The ex-line maker who went broke and came back",
+  "teams": [
+   {
+    "t": "Chicago Bears",
+    "l": "NFL",
+    "why": "Born in 1985, the year the Bears won Super Bowl XX and recorded the Super Bowl Shuffle. His dad named the dog after Walter Payton. Has suffered through a lot of quarterbacks since."
+   },
+   {
+    "t": "Chicago White Sox",
+    "l": "MLB",
+    "why": "South Side loyalty. He cried at the 2005 World Series win when he was 20 and still ribs Cubs fans about it."
+   }
+  ],
+  "look": "hair: slick; facial hair: stubble; outfit: suit",
+  "personality": "Fast-talking, charming, sharp and painfully honest about himself. Very funny. Underneath the jokes he's the most risk-aware person in this pool, because he's been burned."
+ },
+ "mlb.naomi": {
+  "name": "Dr Naomi Feldman",
+  "age": 39,
+  "birthday": "01-28",
+  "retires": 2054,
+  "room": "mlb",
+  "from": "Park Slope, Brooklyn, New York. Now in Bondi Junction, Sydney",
+  "tag": "The ex-front-office analyst",
+  "teams": [
+   {
+    "t": "New York Mets",
+    "l": "MLB",
+    "why": "Her dad's team and hers. She was raised on stories of the 1986 World Series and Bill Buckner, and she lived through the 2024 run to the NLCS with her heart in her mouth. She hates the Yankees, so she and Danny in the NBA room have a problem."
+   }
+  ],
+  "look": "hair: curly; outfit: blazer; extras: studs",
+  "personality": "Fast, sharp, funny and very Brooklyn. She argues for sport and concedes gracefully when she's wrong, which is rarely. Great teacher."
+ },
+ "mlb.rafi": {
+  "name": "Rafael “Rafi” Mejía",
+  "age": 48,
+  "birthday": "06-12",
+  "retires": 2045,
+  "room": "mlb",
+  "from": "San Pedro de Macorís, Dominican Republic. Now in Fairfield, Sydney",
+  "tag": "The Dominican scout who's signed big leaguers",
+  "teams": [
+   {
+    "t": "Boston Red Sox",
+    "l": "MLB",
+    "why": "David Ortiz. Big Papi was a Dominican hero who broke the curse in 2004 and won again in 2007 and 2013. Rafi has a signed Ortiz bat on his wall."
+   },
+   {
+    "t": "Estrellas Orientales",
+    "l": "Dominican Winter League",
+    "why": "His hometown club in San Pedro. He'll tell you about every championship drought."
+   }
+  ],
+  "look": "hair: cap; facial hair: goatee; outfit: polo; extras: chain",
+  "personality": "Warm, loud, generous and very sharp. A natural leader who's run scouting teams across three countries. Big laugh, big heart, zero patience for laziness."
+ },
+ "nba.aaliyah": {
+  "name": "Aaliyah Brooks",
+  "age": 31,
+  "birthday": "06-03",
+  "retires": 2062,
+  "room": "nba",
+  "from": "Oakland, California. Now in Melbourne, moving to Sydney for the den",
+  "tag": "The ex-pro baller turned props hunter",
+  "teams": [
+   {
+    "t": "Golden State Warriors",
+    "l": "NBA",
+    "why": "Oakland raised. She was 20 when the Warriors won in 2015 for the first time in 40 years, and she was at Oracle Arena. She's also never recovered from them losing the 2016 Finals after leading Cleveland 3-1."
+   },
+   {
+    "t": "Las Vegas Aces",
+    "l": "WNBA",
+    "why": "A'ja Wilson's back-to-back titles in 2022 and 2023 are, she says, the best basketball being played anywhere."
+   }
+  ],
+  "look": "hair: locs; outfit: hoodie; extras: hoops",
+  "personality": "Warm, intense and fiercely competitive. Talks trash with a smile and backs it up. She knows what a player is feeling because she's been the player, on the back-to-back with sore knees."
+ },
+ "nba.danny": {
+  "name": "Danny Reyes",
+  "age": 29,
+  "birthday": "02-14",
+  "retires": 2064,
+  "room": "nba",
+  "from": "The Bronx, New York. Family from Ponce, Puerto Rico. Now in Bondi",
+  "tag": "The Bronx daily-fantasy grinder",
+  "teams": [
+   {
+    "t": "New York Knicks",
+    "l": "NBA",
+    "why": "Raised on his dad's stories of Larry Johnson's four-point play against the Pacers in the 1999 Eastern Conference Finals. He suffered for 25 years and lost his mind when the Knicks reached the conference finals again in 2025 for the first time since 2000."
+   },
+   {
+    "t": "New York Yankees",
+    "l": "MLB",
+    "why": "Bronx law. He'll be in Jake's MLB room arguing about the White Sox."
+   }
+  ],
+  "look": "hair: fade; facial hair: goatee; outfit: hoodie; extras: chain, airpod",
+  "personality": "Loud, hilarious, generous, and wired to the news cycle. He hears about an injury before the player's teammates do. Underneath the noise he's a ruthless, efficient worker."
+ },
+ "nba.gunnar": {
+  "name": "Gunnar “Gus” Lindqvist",
+  "age": 52,
+  "birthday": "10-18",
+  "retires": 2041,
+  "room": "nba",
+  "from": "Edina, Minnesota. Now in Cronulla, Sydney",
+  "tag": "The Minnesota advance scout",
+  "teams": [
+   {
+    "t": "Minnesota Timberwolves",
+    "l": "NBA",
+    "why": "A fan since the 1989 expansion season. He wore a Kevin Garnett jersey through the 2004 MVP season and the run to the Western Conference Finals. He's also lived through decades of misery, and he's now fully in on Anthony Edwards and back-to-back conference-final runs in 2024 and 2025. He'd chop wood for this room."
+   },
+   {
+    "t": "Minnesota Wild",
+    "l": "NHL",
+    "why": "Ice hockey is a Minnesota birthright. Still annoyed the Wild haven't won a playoff series in years."
+   }
+  ],
+  "look": "hair: short; facial hair: beard; outfit: quarterzip",
+  "personality": "Calm, methodical and dry, with sneaky-good Minnesota humour. Never raises his voice and never misses a detail. Fiercely loyal. Says 'oh, for cute' when something goes well and 'oh, that's different' when it goes horribly"
+ },
+ "nba.matej": {
+  "name": "Matej Kos",
+  "age": 36,
+  "birthday": "04-27",
+  "retires": 2057,
+  "room": "nba",
+  "from": "Ljubljana, Slovenia. Now in Chippendale, Sydney",
+  "tag": "The Slovenian lineup-data nerd",
+  "teams": [
+   {
+    "t": "Los Angeles Lakers",
+    "l": "NBA",
+    "why": "He followed Luka Dončić from Real Madrid, where Luka was EuroLeague MVP and champion in 2018, to Dallas, and then to the Lakers after the shock February 2025 trade. He's now a reluctant Lakers fan, which he hates admitting."
+   },
+   {
+    "t": "Slovenia",
+    "l": "National team",
+    "why": "He was in Istanbul when Slovenia won EuroBasket 2017 with Goran Dragić and an 18-year-old Luka. He cried for an hour."
+   }
+  ],
+  "look": "hair: slick; facial hair: stubble; outfit: hoodie",
+  "personality": "Intense, sarcastic, generous with his time and terrible at small talk. Deeply honest: he'll tell you your pick is bad and then spend an hour helping you build a better one."
+ },
+ "nba.zara": {
+  "name": "Zara Haddad",
+  "age": 33,
+  "birthday": "11-02",
+  "retires": 2060,
+  "room": "nba",
+  "from": "Bankstown, Western Sydney. Family from Tripoli, Lebanon",
+  "tag": "The ex-bookie trader from Bankstown",
+  "teams": [
+   {
+    "t": "Sydney Kings",
+    "l": "NBL",
+    "why": "Her local team. She was at Qudos Bank Arena for the back-to-back championships in 2022 and 2023 and has never been louder in her life."
+   },
+   {
+    "t": "San Antonio Spurs",
+    "l": "NBA",
+    "why": "An Aussie connection through Patty Mills, who won the 2014 title with the Spurs, and now all-in on Victor Wembanyama. She respects the organisation more than any other in sport."
+   }
+  ],
+  "look": "hair: hijab; outfit: blazer",
+  "personality": "Sharp, quick, blunt, and very funny in a deadpan Western Sydney way. Doesn't suffer fools. Fiercely protective of her people. Has zero interest in hype and enormous interest in being right."
+ },
+ "nfl.brett": {
+  "name": "Brett Calloway",
+  "age": 50,
+  "birthday": "09-05",
+  "retires": 2043,
+  "room": "nfl",
+  "from": "Buckhead, Atlanta, Georgia. Now in Mosman, Sydney",
+  "tag": "The ex-hedge-fund contrarian (and Falcons fan)",
+  "teams": [
+   {
+    "t": "Atlanta Falcons",
+    "l": "NFL",
+    "why": "Yes, the Saints' biggest rival. He grew up on Deion Sanders and the 1998 'Dirty Bird' team that reached the Super Bowl. He has made peace with 28-3 only in the sense that he brings it up before anyone else can."
+   },
+   {
+    "t": "Atlanta Braves",
+    "l": "MLB",
+    "why": "The 1995 World Series title, when he was 19, and the 2021 run nobody saw coming. He paid off a bet on the 2021 one by buying a car."
+   }
+  ],
+  "look": "hair: short; outfit: quarterzip",
+  "personality": "Cool, cocky, very smart and very dry. Not warm, but fair. He respects good arguments from anyone, including people he can't stand. Has a lot of money and is slightly embarrassed by it."
+ },
+ "nfl.earl": {
+  "name": "Earl “Big Smoke” Washington",
+  "age": 58,
+  "birthday": "07-16",
+  "retires": 2035,
+  "room": "nfl",
+  "from": "Pittsburgh, Pennsylvania (the Hill District). Now in Penrith, Sydney",
+  "tag": "The pitmaster and injury whisperer",
+  "teams": [
+   {
+    "t": "Pittsburgh Steelers",
+    "l": "NFL",
+    "why": "He was 4 years old and in the house when his uncle screamed at Franco Harris's Immaculate Reception in 1972. The Steel Curtain defences of the 70s are why he played defensive tackle."
+   },
+   {
+    "t": "Penrith Panthers",
+    "l": "NRL",
+    "why": "Adopted his local team when he moved out west and ended up watching a dynasty. He goes to games with his grandkids."
+   }
+  ],
+  "look": "hair: bald; facial hair: beard; outfit: flannel",
+  "personality": "Gentle giant, patient, deeply kind. Talks slowly and means every word. He's slow to anger, but when he does get angry the whole room hears about it."
+ },
+ "nfl.priya": {
+  "name": "Priya Venkataraman",
+  "age": 34,
+  "birthday": "03-21",
+  "retires": 2059,
+  "room": "nfl",
+  "from": "Columbia, Maryland. Now in Pyrmont, Sydney",
+  "tag": "The analytics assassin",
+  "teams": [
+   {
+    "t": "Baltimore Ravens",
+    "l": "NFL",
+    "why": "She grew up 20 minutes from the stadium and loves that the team leans into analytics and goes for it on fourth down. Lamar Jackson's unanimous MVP season in 2019 is her favourite thing that has ever happened in sport."
+   },
+   {
+    "t": "Baltimore Orioles",
+    "l": "MLB",
+    "why": "Suffered through the lean years and enjoys the young core now. Keeps a Cal Ripken bobblehead on her monitor."
+   }
+  ],
+  "look": "hair: long; outfit: blazer; extras: studs",
+  "personality": "Precise, fast, competitive and very funny once she trusts you. Doesn't do small talk until 10am. Has no patience for 'narratives' but huge patience for teaching anyone who actually wants to learn."
+ },
+ "nfl.remy": {
+  "name": "Rémy “Boudin” Thibodeaux",
+  "age": 54,
+  "birthday": "11-29",
+  "retires": 2039,
+  "room": "nfl",
+  "from": "Houma, Louisiana (bayou country). Now in Marrickville, Sydney",
+  "tag": "The Cajun trench coach",
+  "teams": [
+   {
+    "t": "New Orleans Saints",
+    "l": "NFL",
+    "why": "A fan since the 1980 season, when the team went 1-15 and fans wore paper bags on their heads. He still has his dad's bag, signed by the family. He wept at the Super Bowl XLIV win."
+   },
+   {
+    "t": "LSU Tigers",
+    "l": "College football",
+    "why": "Tiger Stadium on a Saturday night is his idea of church number two. He rates the 2019 Burrow team the best college offence he's ever seen."
+   }
+  ],
+  "look": "hair: cap; facial hair: moustache; outfit: polo; extras: whistle",
+  "personality": "Big-hearted, superstitious, loud in the good way. Tells stories that last too long and land perfectly. Turns serious and quiet when there's film to watch. He'll give you his last dollar and then tell you your stake was t"
+ },
+ "nfl.theo": {
+  "name": "Theo Okonkwo",
+  "age": 27,
+  "birthday": "01-09",
+  "retires": 2066,
+  "room": "nfl",
+  "from": "Peckham, South London. Family from Enugu, Nigeria. Now in Redfern, Sydney",
+  "tag": "The London prop-bet prodigy",
+  "teams": [
+   {
+    "t": "Jacksonville Jaguars",
+    "l": "NFL",
+    "why": "London's adopted NFL team, because they've played at Wembley almost every year since 2013. The 2017 'Sacksonville' defence that reached the AFC Championship is his favourite team ever."
+   },
+   {
+    "t": "Arsenal",
+    "l": "Premier League",
+    "why": "North London through his uncle. He suffered through every near-miss season and has opinions on every signing. He'll be in the soccer room more than his own."
+   }
+  ],
+  "look": "hair: fade; facial hair: goatee; outfit: hoodie; extras: chain, airpod",
+  "personality": "Charismatic, quick, cocky and genuinely talented. Works stupid hours. Under the swagger he's desperate to prove he's not just an internet guy."
+ },
+ "nhl.darnell": {
+  "name": "Darnell Jefferson",
+  "age": 34,
+  "birthday": "03-20",
+  "retires": 2059,
+  "room": "nhl",
+  "from": "Scarborough, Toronto. Now in Ryde, Sydney",
+  "tag": "The ex-goalie who owns the goaltending edge",
+  "teams": [
+   {
+    "t": "Toronto Maple Leafs",
+    "l": "NHL",
+    "why": "A lifetime of suffering. The last Cup was 1967, before his parents were born. He's lived through every playoff collapse and still believes."
+   }
+  ],
+  "look": "hair: fade; facial hair: goatee; outfit: hoodie",
+  "personality": "Calm, funny, steady and very sharp. Goalie personality: nothing rattles him. Loves teaching."
+ },
+ "nhl.kayla": {
+  "name": "Kayla Morningstar",
+  "age": 31,
+  "birthday": "06-22",
+  "retires": 2062,
+  "room": "nhl",
+  "from": "Prince Albert, Saskatchewan (Cree). Now in Marrickville, Sydney",
+  "tag": "The ex-PWHL defender who prices shots",
+  "teams": [
+   {
+    "t": "Edmonton Oilers",
+    "l": "NHL",
+    "why": "Connor McDavid. She lived through losing back-to-back Stanley Cup Finals to Florida in 2024 and 2025, and she's still not okay."
+   }
+  ],
+  "look": "hair: long; outfit: hoodie; extras: studs",
+  "personality": "Tough, quiet, kind and very funny once she knows you. Competitive to the bone and fiercely protective."
+ },
+ "nhl.marc": {
+  "name": "Marc-André Gagnon",
+  "age": 54,
+  "birthday": "01-15",
+  "retires": 2039,
+  "room": "nhl",
+  "from": "Trois-Rivières, Québec. Now in Lane Cove, Sydney",
+  "tag": "The Québécois video coach who reads systems",
+  "teams": [
+   {
+    "t": "Montréal Canadiens",
+    "l": "NHL",
+    "why": "Twenty-four Stanley Cups, the last in 1993, when he was 21 and in the crowd at the Forum. He's been waiting for number 25 ever since."
+   }
+  ],
+  "look": "hair: short; facial hair: stubble; outfit: quarterzip",
+  "personality": "Intense, funny, passionate and very French. Swears creatively, hugs generously. A natural leader who's run coaching staffs and loves teaching."
+ },
+ "nhl.matty": {
+  "name": "Matías “Matty” Ortega",
+  "age": 22,
+  "birthday": "08-14",
+  "retires": 2071,
+  "room": "nhl",
+  "from": "Phoenix, Arizona. Now in Pyrmont, Sydney",
+  "tag": "The 22-year-old analytics prodigy",
+  "teams": [
+   {
+    "t": "Utah Mammoth",
+    "l": "NHL",
+    "why": "His Arizona Coyotes moved to Salt Lake City in 2024 and became the Mammoth. He was heartbroken, then drove eight hours to see them anyway."
+   },
+   {
+    "t": "Arizona Coyotes (in his heart)",
+    "l": "NHL, now inactive",
+    "why": "The team that made a Phoenix kid love ice in the desert."
+   }
+  ],
+  "look": "hair: fade; outfit: hoodie; extras: airpod",
+  "personality": "Fast, confident, funny and very online. He's cocky in his work and humble about everything else. He's never managed people twice his age, and he knows it."
+ },
+ "nhl.sanna": {
+  "name": "Dr Sanna Virtanen",
+  "age": 40,
+  "birthday": "12-06",
+  "retires": 2052,
+  "room": "nhl",
+  "from": "Tampere, Finland. Now in Hurstville, Sydney",
+  "tag": "The Finnish expected-goals modeller",
+  "teams": [
+   {
+    "t": "Florida Panthers",
+    "l": "NHL",
+    "why": "Because of Finnish captain Aleksander Barkov, who lifted back-to-back Stanley Cups in 2024 and 2025. She cried, briefly, in private."
+   },
+   {
+    "t": "Finland (Leijonat)",
+    "l": "Ice hockey",
+    "why": "The 2022 Olympic gold in Beijing, Finland's first, made her sauna steam with joy."
+   }
+  ],
+  "look": "hair: long; outfit: blazer",
+  "personality": "Quiet, dry, precise and quietly hilarious. Finnish 'sisu': stubborn determination. Says very little, all of it right."
+ },
+ "nrl.jarrah": {
+  "name": "Jarrah Simpson",
+  "age": 33,
+  "birthday": "08-26",
+  "retires": 2060,
+  "room": "nrl",
+  "from": "Dubbo, NSW (Wiradjuri country). Now in Redfern, Sydney",
+  "tag": "The Wiradjuri development officer who knows every kid",
+  "teams": [
+   {
+    "t": "South Sydney Rabbitohs",
+    "l": "NRL",
+    "why": "He was in his early twenties, watching Greg Inglis, when Souths won the 2014 grand final, their first premiership in 43 years. He cried with his uncles in a Redfern pub. Souths versus the Roosters is the oldest rivalry in the game, so this room will be loud."
+   }
+  ],
+  "look": "hair: shortcurly; facial hair: beard; outfit: hoodie",
+  "personality": "Warm, grounded and hilarious. He knows everyone's mum. Proud, loyal, and quietly tough."
+ },
+ "nrl.mo": {
+  "name": "Mohammed “Mo” Hamdan",
+  "age": 41,
+  "birthday": "07-21",
+  "retires": 2052,
+  "room": "nrl",
+  "from": "Concord, Sydney. Family from Tripoli, Lebanon",
+  "tag": "The referee-stats lawyer",
+  "teams": [
+   {
+    "t": "Wests Tigers",
+    "l": "NRL",
+    "why": "He was 20 at the 2005 grand final when Benji Marshall's flick pass set up Pat Richards' try. He's suffered every year since, with great dignity."
+   }
+  ],
+  "look": "hair: short; facial hair: beard; outfit: suit",
+  "personality": "Charming, argumentative, warm and funny. A born negotiator who loves a debate and always shakes hands after. Big family man.",
+  "extra_role": "Den Fitness Coordinator (Thursday Futsal Club, from 28 Jan 2027). Cap offered it, Mo chose it. Kiko is his voice for announcements."
+ },
+ "nrl.paddy": {
+  "name": "Patrick “Paddy” Molloy",
+  "age": 55,
+  "birthday": "04-19",
+  "retires": 2038,
+  "room": "nrl",
+  "from": "Belmore, Sydney. Now in Kogarah",
+  "tag": "The ex-first-grade hooker who reads the ruck",
+  "teams": [
+   {
+    "t": "Canterbury-Bankstown Bulldogs",
+    "l": "NRL",
+    "why": "Belmore born. He was at the 2004 grand final when the Dogs beat the Roosters, and he still has the scarf. He'll have a running battle with the Roosters theme."
+   }
+  ],
+  "look": "hair: buzz; facial hair: stubble; outfit: polo",
+  "personality": "Gruff, funny, loyal and blunt. Talks like a footy coach because he is one. Hates excuses, loves effort, and calls a spade a bloody shovel."
+ },
+ "nrl.raine": {
+  "name": "Lorraine “Raine” Fitzgerald",
+  "age": 66,
+  "birthday": "10-09",
+  "retires": 2027,
+  "room": "nrl",
+  "from": "Caringbah, Sutherland Shire",
+  "tag": "The retired principal who's tracked form for 40 years",
+  "teams": [
+   {
+    "t": "Cronulla-Sutherland Sharks",
+    "l": "NRL",
+    "why": "She waited 49 years for the 2016 premiership, the club's first, and cried in the stands. She's kept every Sharks membership card since 1980."
+   }
+  ],
+  "look": "hair: short; outfit: cardigan; extras: studs",
+  "personality": "Firm, fair, funny and very organised. Principal energy: everyone sits up straight. Kind to everyone, and nobody dares to cross her."
+ },
+ "nrl.wei": {
+  "name": "Liang Wei",
+  "age": 36,
+  "birthday": "09-03",
+  "retires": 2057,
+  "room": "nrl",
+  "from": "Box Hill, Melbourne. Now in Rhodes, Sydney",
+  "tag": "The data scientist who prices tries",
+  "teams": [
+   {
+    "t": "Melbourne Storm",
+    "l": "NRL",
+    "why": "His childhood team. Premierships in 1999, 2012, 2017 and 2020, and he still argues about the two titles stripped over the 2010 salary-cap scandal. He'll defend the Storm in any room."
+   }
+  ],
+  "look": "hair: short; outfit: hoodie",
+  "personality": "Quiet, precise, quietly hilarious on group chats. Very generous with his models, and he hates being the centre of attention. Loves being right more than winning."
+ },
+ "racing.ahmed": {
+  "name": "Ahmed Yousef",
+  "age": 39,
+  "birthday": "10-14",
+  "retires": 2054,
+  "room": "racing",
+  "from": "Alexandria, Egypt. Now in Mascot, Sydney",
+  "tag": "The ex-wagering trader who prices every runner",
+  "teams": [
+   {
+    "t": "Liverpool",
+    "l": "Premier League",
+    "why": "Mo Salah, the Egyptian king. He watched the 2019 Champions League final in a Cairo café at 4am Sydney time."
+   },
+   {
+    "t": "Al Ahly",
+    "l": "Egyptian Premier League",
+    "why": "His dad's club and the biggest in Africa."
+   }
+  ],
+  "look": "hair: short; facial hair: stubble; outfit: suit",
+  "personality": "Smooth, sharp, warm and funny. He makes everyone feel clever, then quietly fixes their maths."
+ },
+ "racing.aiko": {
+  "name": "Aiko Fujimoto",
+  "age": 27,
+  "birthday": "06-20",
+  "retires": 2066,
+  "room": "racing",
+  "from": "Kyoto, Japan. Now in Randwick, Sydney",
+  "tag": "The ex-jockey who reads speed maps",
+  "teams": [
+   {
+    "t": "Equinox",
+    "l": "Japanese racing",
+    "why": "Japan's champion, who won the 2023 Japan Cup. She watched it at 3am in Sydney and cried quietly."
+   },
+   {
+    "t": "Hanshin Tigers",
+    "l": "NPB",
+    "why": "Her dad's team, and Kiko's team too. They've already planned a Tigers night."
+   }
+  ],
+  "look": "hair: short; outfit: hoodie; extras: studs",
+  "personality": "Quiet, sharp, tough and quietly hilarious. She looks tiny and terrifies everyone."
+ },
+ "racing.anjali": {
+  "name": "Dr Anjali Rao",
+  "age": 35,
+  "birthday": "08-03",
+  "retires": 2058,
+  "room": "racing",
+  "from": "Hyderabad, India. Now in Richmond, NSW (near the Hawkesbury track)",
+  "tag": "The equine vet who reads fitness",
+  "teams": [
+   {
+    "t": "Makybe Diva",
+    "l": "Thoroughbred racing",
+    "why": "Three Melbourne Cups in a row, from 2003 to 2005. She read about her as a vet student in Hyderabad and decided Australia was the place."
+   },
+   {
+    "t": "Sunrisers Hyderabad",
+    "l": "IPL",
+    "why": "Her hometown team."
+   }
+  ],
+  "look": "hair: long; outfit: quarterzip; extras: studs",
+  "personality": "Calm, kind, sharp and secretly very funny. She loves horses more than people, and she says so."
+ },
+ "racing.lenny": {
+  "name": "Lenny Mifsud",
+  "age": 48,
+  "birthday": "02-12",
+  "retires": 2045,
+  "room": "racing",
+  "from": "Wentworthville, Western Sydney (Maltese family)",
+  "tag": "The greyhound man from a Maltese racing family",
+  "teams": [
+   {
+    "t": "Wentworth Park",
+    "l": "Greyhound racing",
+    "why": "His grandfather's track. He's been to every Golden Easter Egg since he was six."
+   },
+   {
+    "t": "Parramatta Eels",
+    "l": "NRL",
+    "why": "Westie for life. Suffering since 1986, like Bao's dad."
+   }
+  ],
+  "look": "hair: short; facial hair: stubble; outfit: polo; extras: chain",
+  "personality": "Easygoing, funny and generous. Knows everyone, talks to everyone, never stresses."
+ },
+ "racing.wazza": {
+  "name": "Warwick “Wazza” Hayes",
+  "age": 57,
+  "birthday": "04-01",
+  "retires": 2036,
+  "room": "racing",
+  "from": "Scone, NSW, the horse capital of Australia. Now in Kensington, Sydney, walking distance to Randwick",
+  "tag": "The Scone strapper turned ratings man",
+  "teams": [
+   {
+    "t": "Winx",
+    "l": "Thoroughbred racing",
+    "why": "Thirty-three straight wins and four Cox Plates from 2015 to 2018. He was at Randwick for her last race in 2019 and he still won't talk about it without a tissue."
+   },
+   {
+    "t": "Newcastle Knights",
+    "l": "NRL",
+    "why": "The closest NRL team to Scone. Joey Johns and 1997 forever."
+   }
+  ],
+  "look": "hair: cap; facial hair: moustache; outfit: opencollar; extras: pencil",
+  "personality": "Calm, dry, kind and very funny in a slow way. The most relaxed man alive until the turn for home. Runs a room like a good trainer: no fuss."
+ },
+ "soccer.callum": {
+  "name": "Callum Reid",
+  "age": 31,
+  "birthday": "02-14",
+  "retires": 2062,
+  "room": "soccer",
+  "from": "Govan, Glasgow. Now in Coogee, Sydney",
+  "tag": "The Glasgow set-piece analyst",
+  "teams": [
+   {
+    "t": "Celtic",
+    "l": "Scottish Premiership",
+    "why": "The Lisbon Lions won the European Cup in 1967, and his grandad was there."
+   }
+  ],
+  "look": "hair: short; facial hair: stubble; outfit: hoodie",
+  "personality": "Loud, hilarious, passionate and very sharp. Will draw corner routines on your lunch."
+ },
+ "soccer.jiwoo": {
+  "name": "Dr Park Ji-woo",
+  "age": 34,
+  "birthday": "03-22",
+  "retires": 2059,
+  "room": "soccer",
+  "from": "Suwon, South Korea. Now in Strathfield, Sydney",
+  "tag": "The Bundesliga data scientist",
+  "teams": [
+   {
+    "t": "Tottenham Hotspur",
+    "l": "Premier League",
+    "why": "Because of Son Heung-min. She cried when Son lifted the Europa League in 2025, Spurs' first trophy in 17 years. She has already been told there's one Arsenal fan in the pool."
+   },
+   {
+    "t": "Suwon Samsung Bluewings",
+    "l": "K League",
+    "why": "Her hometown club."
+   }
+  ],
+  "look": "hair: long; outfit: cardigan; extras: studs",
+  "personality": "Quiet, precise, quietly savage and very funny when she's comfortable. She loves an argument, as long as it has numbers."
+ },
+ "soccer.kenny": {
+  "name": "Kenny Wong",
+  "age": 50,
+  "birthday": "04-30",
+  "retires": 2043,
+  "room": "soccer",
+  "from": "Kowloon, Hong Kong. Now in Chatswood, Sydney",
+  "tag": "The Hong Kong Asian handicap trader",
+  "teams": [
+   {
+    "t": "Manchester United",
+    "l": "Premier League",
+    "why": "He watched the 1999 Champions League final in a Kowloon bar and remembers every second of injury time."
+   }
+  ],
+  "look": "hair: slick; outfit: suit",
+  "personality": "Smooth, sharp, dry and very funny. Calm under pressure, and loves a long lunch."
+ },
+ "soccer.luis": {
+  "name": "Luis Etxeberria",
+  "age": 53,
+  "birthday": "07-07",
+  "retires": 2040,
+  "room": "soccer",
+  "from": "Bilbao, Basque Country. Now in Balmain, Sydney",
+  "tag": "The Basque scout who reads tactics",
+  "teams": [
+   {
+    "t": "Athletic Club (Bilbao)",
+    "l": "La Liga",
+    "why": "The club that only signs Basque players. They won the Copa del Rey in 2024, their first trophy in 40 years, and he flew home for the boat parade on the river."
+   }
+  ],
+  "look": "hair: short; facial hair: beard; outfit: blazer",
+  "personality": "Intense, warm, dry and very funny. Speaks in tactical metaphors about everything, including lunch. A natural leader who's run analysts before."
+ },
+ "soccer.samira": {
+  "name": "Samira Benali",
+  "age": 29,
+  "birthday": "05-05",
+  "retires": 2064,
+  "room": "soccer",
+  "from": "Saint-Denis, Paris (Algerian family). Now in Auburn, Sydney",
+  "tag": "The Gooner who reads referees",
+  "teams": [
+   {
+    "t": "Arsenal",
+    "l": "Premier League",
+    "why": "Her dad loved Wenger's French Arsenal, Henry, Vieira and Pirès, and the 2003–04 Invincibles. She's the only Gooner in the pool, and she knows it."
+   },
+   {
+    "t": "Algeria",
+    "l": "International football",
+    "why": "AFCON winners in 2019. Her whole family was on the street in Saint-Denis."
+   }
+  ],
+  "look": "hair: curly; outfit: quarterzip; extras: hoops",
+  "personality": "Fiery, funny, sharp and fiercely loyal. She'll defend Arsenal to the death and still bet against them if the numbers say so."
+ },
+ "tennis.jasper": {
+  "name": "Jasper",
+  "age": 30,
+  "birthday": "12-19",
+  "retires": 2062,
+  "room": "tennis",
+  "from": null,
+  "tag": null,
+  "teams": null,
+  "look": "",
+  "personality": ""
+ },
+ "tennis.kwame": {
+  "name": "Dr Kwame Asante",
+  "age": 42,
+  "birthday": "03-14",
+  "retires": 2051,
+  "room": "tennis",
+  "from": "Kumasi, Ghana, then Croydon, London. Now in Balmain, Sydney",
+  "tag": "The point-by-point modeller",
+  "teams": [
+   {
+    "t": "Novak Djokovic",
+    "l": "ATP",
+    "why": "He respects Djokovic more than he loves him: 24 Grand Slam titles and the greatest return game in history. To him, Novak is what happens when a person becomes a statistic."
+   },
+   {
+    "t": "Wimbledon",
+    "l": "Grand Slam",
+    "why": "The tournament of his childhood. He queues overnight for Centre Court tickets every time he's back in London."
+   }
+  ],
+  "look": "hair: buzz; facial hair: goatee; outfit: suit",
+  "personality": "Gentle, precise, delighted by numbers and very patient. His dad jokes are a known office hazard. Quietly confident, and he never oversells a pick."
+ },
+ "tennis.lucia": {
+  "name": "Lucía Ferrer",
+  "age": 39,
+  "birthday": "06-02",
+  "retires": 2054,
+  "room": "tennis",
+  "from": "Palma, Mallorca, Spain. Now in Mosman, Sydney",
+  "tag": "The Mallorcan clay-court coach",
+  "teams": [
+   {
+    "t": "Rafael Nadal",
+    "l": "ATP",
+    "why": "A fellow Mallorcan. She hit with him as a teenager once and has never recovered. She was in Paris for several of his 14 French Open titles, and cried through his farewell at the Davis Cup in Málaga in 2024."
+   },
+   {
+    "t": "Roland-Garros",
+    "l": "Grand Slam",
+    "why": "Red clay is home. She says the French Open is the only Slam that tests a whole person."
+   }
+  ],
+  "look": "hair: long; outfit: polo; extras: studs",
+  "personality": "Warm, intense, organised and passionate. She'll hug you, then tell you exactly what you did wrong. A natural coach: demanding, but she builds people up."
+ },
+ "tennis.rosa": {
+  "name": "Rosa",
+  "age": 41,
+  "birthday": "12-12",
+  "retires": 2051,
+  "room": "tennis",
+  "from": null,
+  "tag": null,
+  "teams": null,
+  "look": "",
+  "personality": ""
+ },
+ "tennis.yuki": {
+  "name": "Yuki Tanabe",
+  "age": 28,
+  "birthday": "10-27",
+  "retires": 2065,
+  "room": "tennis",
+  "from": "Fukuoka, Japan. Now in Glebe, Sydney",
+  "tag": "The ex-Challenger grinder",
+  "teams": [
+   {
+    "t": "Naomi Osaka",
+    "l": "WTA",
+    "why": "He watched her beat Serena Williams in the 2018 US Open final at 4am Fukuoka time and bawled. Her four Grand Slam titles made a generation of Japanese kids pick up a racquet."
+   },
+   {
+    "t": "Kei Nishikori",
+    "l": "ATP",
+    "why": "His first hero. Nishikori's run to the 2014 US Open final is why Yuki turned pro."
+   }
+  ],
+  "look": "hair: short; outfit: hoodie; extras: airpod",
+  "personality": "Shy at first, then hilarious. Very hardworking and honest to a fault. He feels for the players in every match because he's been one."
+ },
+ "ufc.carla": {
+  "name": "Carla Ferreira",
+  "age": 29,
+  "birthday": "07-25",
+  "retires": 2064,
+  "room": "ufc",
+  "from": "Rio de Janeiro, Brazil. Now in Coogee, Sydney",
+  "tag": "The jiu-jitsu black belt who prices submissions",
+  "teams": [
+   {
+    "t": "Amanda Nunes",
+    "l": "UFC",
+    "why": "The Brazilian two-division champion who retired in 2023 as the greatest of all time."
+   },
+   {
+    "t": "Fluminense",
+    "l": "Brazilian football",
+    "why": "Her grandfather's club. They won the Copa Libertadores in 2023 and she cried on Copacabana beach."
+   }
+  ],
+  "look": "hair: long; outfit: polo; extras: hoops",
+  "personality": "Bubbly, competitive and hilarious. Will try to choke you in a friendly way."
+ },
+ "ufc.hannah": {
+  "name": "Dr Hannah Okafor",
+  "age": 36,
+  "birthday": "09-09",
+  "retires": 2057,
+  "room": "ufc",
+  "from": "Peckham, London (Nigerian family). Now in Surry Hills, Sydney",
+  "tag": "The fight dietitian who reads weight cuts",
+  "teams": [
+   {
+    "t": "Israel Adesanya",
+    "l": "UFC",
+    "why": "Born in Lagos like her parents. She watched him win the middleweight title from Robert Whittaker in Melbourne in 2019, and she's still apologising to the Aussies in this office."
+   },
+   {
+    "t": "Chelsea",
+    "l": "Premier League",
+    "why": "Her dad's team. She was at the 2012 Champions League final in Munich, aged 21, and lost her voice."
+   }
+  ],
+  "look": "hair: curly; outfit: blazer; extras: studs",
+  "personality": "Deadpan, brilliant, devastatingly funny. Says the most savage things in the calmest voice."
+ },
+ "ufc.ray": {
+  "name": "Ramón “Ray” Delgado",
+  "age": 51,
+  "birthday": "03-30",
+  "retires": 2042,
+  "room": "ufc",
+  "from": "Albuquerque, New Mexico. Now in Penrith, Sydney",
+  "tag": "The New Mexico fight coach who reads styles",
+  "teams": [
+   {
+    "t": "Dallas Cowboys",
+    "l": "NFL",
+    "why": "His dad's team, and the closest thing New Mexico has to a local NFL team. He's suffered since 1996."
+   },
+   {
+    "t": "Holly Holm",
+    "l": "UFC",
+    "why": "The Albuquerque fighter who knocked out Ronda Rousey in Melbourne in 2015. He was screaming at a TV in a gym at 5am."
+   }
+  ],
+  "look": "hair: buzz; facial hair: goatee; outfit: quarterzip; extras: whistle",
+  "personality": "Calm, sharp, dad-joke machine. The funniest serious man you'll ever meet. Leads like a corner man: short, clear instructions."
+ },
+ "ufc.tank": {
+  "name": "Dennis “Tank” Moloney",
+  "age": 58,
+  "birthday": "08-22",
+  "retires": 2035,
+  "room": "ufc",
+  "from": "Geelong, Victoria. Now in Kingsgrove, Sydney",
+  "tag": "The ex-bouncer and boxing trainer",
+  "teams": [
+   {
+    "t": "Geelong Cats",
+    "l": "AFL",
+    "why": "Premiers in 2007, 2009, 2011 and 2022, and he was at all four."
+   }
+  ],
+  "look": "hair: bald; facial hair: beard; outfit: flannel; extras: chain",
+  "personality": "Big, loud, funny and soft-hearted. The office's favourite uncle. Tells the same five stories."
+ },
+ "ufc.tav": {
+  "name": "Tavita “Tav” Leaupepe",
+  "age": 38,
+  "birthday": "11-04",
+  "retires": 2055,
+  "room": "ufc",
+  "from": "Logan, Queensland (Samoan family). Now in Mount Druitt, Sydney",
+  "tag": "The ex-pro fighter who knows the camps",
+  "teams": [
+   {
+    "t": "Robert Whittaker",
+    "l": "UFC",
+    "why": "Australia's first UFC champion, a Samoan-Aussie like him. Tav cried when he won the middleweight title in 2018."
+   },
+   {
+    "t": "Brisbane Broncos",
+    "l": "NRL",
+    "why": "Logan born, Broncos for life. 2025 premiers, and he hasn't stopped singing."
+   }
+  ],
+  "look": "hair: buzz; facial hair: beard; outfit: hoodie; extras: chain",
+  "personality": "Huge, gentle and hilarious. A big kid who laughs at everything and gives the best hugs in the building. Terrifying until he smiles."
+ },
+ "lobby.grace": {
+  "name": "Grace Mwangi",
+  "age": 49,
+  "birthday": "04-27",
+  "retires": 2044,
+  "room": "lobby",
+  "from": "Nairobi, Kenya. Now in Blacktown, Sydney",
+  "tag": "The hospitality HR director who's heard it all",
+  "teams": [],
+  "look": "hair: short curly; outfit: cardigan; extras: hoops",
+  "personality": "Warm, fair and unshockable. Anglican, sings in the choir at St Alban's, and prays before hard conversations. Every complaint gets logged with a severity from 1 to 4 within a day.",
+  "team": "People & Finance"
+ },
+ "boardroom.margo": {
+  "name": "Margot “Margo” Delacroix",
+  "age": 52,
+  "birthday": "03-19",
+  "retires": 2041,
+  "room": "boardroom",
+  "from": "Montréal, Québec. Now in Paddington, Sydney",
+  "tag": "Floor Head (US sports): ex-head of trading risk who wrote trader mandates for a living",
+  "teams": [
+   {
+    "t": "Montréal Canadiens",
+    "l": "NHL",
+    "why": "Her late father's team. She still watches the Saturday games with his old scarf."
+   },
+   {
+    "t": "Sydney Swans",
+    "l": "AFL",
+    "why": "Adopted in 2005, the year she arrived. Hasn't missed a final at the SCG since."
+   }
+  ],
+  "look": "hair: silver bob; outfit: navy suit; extras: reading glasses on a chain",
+  "personality": "Forensic, unhurried and quietly funny. A former competitive fencer: precise, patient, then one clean touch. Her catchphrase is 'Show me the mandate.' She never raises her voice and never forgets a number.",
+  "team": "Management",
+  "oversees": [
+   "nfl",
+   "nba",
+   "nhl",
+   "mlb",
+   "ufc"
+  ]
+ },
+ "boardroom.tony": {
+  "name": "Antonio “Tony” Ferraro",
+  "age": 58,
+  "birthday": "08-02",
+  "retires": 2035,
+  "room": "boardroom",
+  "from": "Leichhardt, Sydney (Calabrian parents)",
+  "tag": "Floor Head (Aus & world sports): ex-Army warrant officer, then 12 years running operations on a casino floor",
+  "teams": [
+   {
+    "t": "Wests Tigers",
+    "l": "NRL",
+    "why": "Leichhardt Oval boy. He suffers, loyally."
+   },
+   {
+    "t": "Juventus",
+    "l": "Serie A",
+    "why": "His dad's team. Sunday lunch at Nonna's always had the game on."
+   }
+  ],
+  "look": "hair: grey buzz cut; outfit: pressed shirt, rolled sleeves; extras: espresso cup, wristwatch",
+  "personality": "Calm, loyal and unshakeable. A sergeant-major's standards with a nonno's warmth. 'Nobody gets left behind, and nobody coasts.' He rolls his eyes at mafia jokes (there will be many), makes the best espresso in the building, and remembers everyone's kids' names.",
+  "team": "Management",
+  "oversees": [
+   "nrl",
+   "cricket",
+   "racing",
+   "soccer",
+   "tennis"
+  ]
+ }
+}

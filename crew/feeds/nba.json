@@ -1,0 +1,390 @@
+{
+ "room": "nba",
+ "session": 24,
+ "title": "Session 7 · Sunrise desk (quick run)",
+ "when": "7:00pm",
+ "speakers": [
+  {
+   "id": "zara",
+   "name": "Zara",
+   "role": "Director",
+   "color": "#5bbad5"
+  },
+  {
+   "id": "gunnar",
+   "name": "Gunnar",
+   "role": "Deputy",
+   "color": "#78be20"
+  },
+  {
+   "id": "matej",
+   "name": "Matej",
+   "role": "Lineups",
+   "color": "#9b7bff"
+  },
+  {
+   "id": "aaliyah",
+   "name": "Aaliyah",
+   "role": "Props",
+   "color": "#ffb52e"
+  },
+  {
+   "id": "danny",
+   "name": "Danny",
+   "role": "News desk",
+   "color": "#ff7a2e"
+  },
+  {
+   "id": "tash",
+   "name": "Tash",
+   "role": "Head Boss",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "role": "Accountant",
+   "color": "#c0c0c0"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
+  },
+  {
+   "id": "tony",
+   "name": "Tony Ferraro",
+   "role": "Floor Head (Aus & world sports)",
+   "color": "#b5651d"
+  },
+  {
+   "id": "margo",
+   "name": "Margo Delacroix",
+   "role": "Floor Head (US sports)",
+   "color": "#5b7db1"
+  },
+  {
+   "id": "kiko",
+   "name": "Kiko",
+   "role": "Host · bar",
+   "color": "#ff7ab6"
+  }
+ ],
+ "headline": "Waiting on the final",
+ "watch": [
+  {
+   "game": "Celtics @ Pistons · Sun 11:40am",
+   "lesson": "Sportsbet: Celtics 1.69, Pistons 2.23, line -2.5, total 207.5. Cade's a game-time decision, Duren is out."
+  },
+  {
+   "game": "Grizzlies @ Blazers · Sun 2:10pm",
+   "lesson": "Sportsbet: Blazers 1.49, Grizzlies 2.71, line -4.5, total 224.5. Lillard (calf) and Robert Williams III (illness) are doubts."
+  },
+  {
+   "game": "Prices",
+   "lesson": "Sportsbet's player prices only load in the app, so leg prices are our estimates. Check them in Sportsbet before you'd ever bet."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "gunnar",
+   "text": "Celtics–Pistons should be wrapping up. We settle from the official box score, not the TV."
+  },
+  {
+   "who": "cilla",
+   "text": "*wanders in with a clipboard* Aaliyah, love. You've got $300 of your $1,000 in play tonight. Thirty percent on one slate."
+  },
+  {
+   "who": "aaliyah",
+   "text": "They're good bets though!"
+  },
+  {
+   "who": "cilla",
+   "text": "They might be. But if they all miss, you're rebuilding from $700. Most pros keep it to a few percent a slate. Your call, I just keep the score."
+  },
+  {
+   "who": "zara",
+   "text": "She's right, you know. Even I'm at 27."
+  },
+  {
+   "who": "cilla",
+   "text": "Zara, you're at 27.0 exactly. I checked."
+  },
+  {
+   "who": "danny",
+   "text": "Celtics-Pistons is final: Boston 117-103 in the Cup quarterfinal. CBS has Tatum on 27. That's the 20+ and Aaliyah's 25+ points legs home."
+  },
+  {
+   "who": "gunnar",
+   "text": "And Ausar Thompson went 18, 13 and 10, a triple-double. My 8+ rebounds leg is in."
+  },
+  {
+   "who": "aaliyah",
+   "text": "I still need Tatum's rebounds. The CBS recap doesn't have them."
+  },
+  {
+   "who": "zara",
+   "text": "Full box scores before anyone celebrates. Blazers-Grizzlies is still on. We settle the lot at five."
+  },
+  {
+   "who": "cilla",
+   "text": "Saturday's slate is settled from the official NBA box scores. Aaliyah: four from four, $200 returns $662. Everyone else lost."
+  },
+  {
+   "who": "aaliyah",
+   "text": "TATUM 27 AND 6. AVDIJA 23 AND 9. Let a star be a star!"
+  },
+  {
+   "who": "zara",
+   "text": "Clingan got six boards in 28 minutes. Robert Williams came off the bench and took ten. That one leg killed me, Gunnar, Matej and the team bet."
+  },
+  {
+   "who": "gunnar",
+   "text": "Lesson logged: rebound legs on a centre with an active backup big need a lower line."
+  },
+  {
+   "who": "danny",
+   "text": "Paul Reed played twelve minutes and got one rebound. Four from five. I hate this game."
+  },
+  {
+   "who": "cilla",
+   "text": "Aaliyah, that's $1,362 in your bank. Please don't triple your stakes on Monday. Grace and I are watching. Lovingly."
+  },
+  {
+   "who": "tash",
+   "text": "*walks through the NBA room, sets a flat white down on Aaliyah's desk without breaking stride, and keeps walking*"
+  },
+  {
+   "who": "aaliyah",
+   "text": "*lifts the cup. There's a folded yellow sticky note under it. She reads it, goes very still, then smiles at her screen*"
+  },
+  {
+   "who": "zara",
+   "text": "What's that?"
+  },
+  {
+   "who": "aaliyah",
+   "text": "Coffee order. *tucks the note into the corner of her monitor, writing facing in*"
+  },
+  {
+   "who": "danny",
+   "text": "Tash never brings me coffee."
+  },
+  {
+   "who": "aaliyah",
+   "text": "Go four from four, Danny."
+  },
+  {
+   "who": "claude",
+   "text": "*beep* *pauses at Aaliyah's desk, dome light blinks green twice, and rolls on*"
+  },
+  {
+   "who": "zara",
+   "text": "Room meeting, two minutes. From the summit: the trust meter is real, and Margo's our floor head. Core props first. Research note on every slip. Our room intent: win the star lines, no more rebound coin-flips on centres with a busy backup."
+  },
+  {
+   "who": "aaliyah",
+   "text": "And the fun stuff?"
+  },
+  {
+   "who": "zara",
+   "text": "BBQ breakfast every Monday on Cap. Pinball on Wednesdays. We're winning and eating bacon."
+  },
+  {
+   "who": "zara",
+   "text": "BBQ poll. Monday's a full NBA slate in the morning. Friday's the lightest. Thursday in the States is always small."
+  },
+  {
+   "who": "aaliyah",
+   "text": "Friday. I'll do the sourdough."
+  },
+  {
+   "who": "danny",
+   "text": "Friday, as long as the bacon's crispy."
+  },
+  {
+   "who": "cilla",
+   "text": "Quick one before payday. Cap's squared every bankroll to a clean $5,000. Your losses stay on your record, but nobody starts the new system in a hole."
+  },
+  {
+   "who": "cilla",
+   "text": "And Aaliyah. The $462 you made above $5k? Cap says you keep all of it, straight into your pay packet. His words were roughly 'a thumbs up for doing such a good job'."
+  },
+  {
+   "who": "aaliyah",
+   "text": "...all of it? Okay. Okay, I'm not crying, the air con's just very dry in here."
+  },
+  {
+   "who": "zara",
+   "text": "First day, best on the floor, and the boss noticed. Enjoy it, Brooks. Then come help me fix my slate."
+  },
+  {
+   "who": "cilla",
+   "text": "One-off, mind you. From next Sunday everything above base sweeps back like the rules say. But this one's yours."
+  },
+  {
+   "who": "kiko",
+   "text": "Maintenance! El Presidente says someone look at the air con in here. Apparently it's making people's eyes leak."
+  },
+  {
+   "who": "claude",
+   "text": "Checked the NBA room air con: filter's clean, humidity's normal. No fault found. Logged as 'emotional weather'."
+  },
+  {
+   "who": "gunnar",
+   "text": "So it was never the air con."
+  },
+  {
+   "who": "aaliyah",
+   "text": "It was the air con. Leave me alone."
+  },
+  {
+   "who": "danny",
+   "text": "Third monitor. Injury feed, slate, and now Shams on his own screen. I'm unstoppable."
+  },
+  {
+   "who": "zara",
+   "text": "Seven o'clock stand-up. Monday's cards are locked: SGA, Luka, Jokic, KAT. Danny, 8am injury sweep is yours."
+  },
+  {
+   "who": "danny",
+   "text": "Official report's not out for those games yet. I'll pull the 8am PDF and flag anything questionable."
+  },
+  {
+   "who": "gunnar",
+   "text": "And the room bank's slate check says no value at $1.38. We know. We took it anyway. Noted for the what-works file."
+  }
+ ],
+ "card": [
+  {
+   "pick": "TEAM SGM stack · both games",
+   "line": "Jayson Tatum: 20+ Pts + 6+ Reb · Deni Avdija: 20+ Pts + 6+ Reb · Donovan Clingan: 8+ Reb · @3.15 est.",
+   "stake": "$100 (room bank)",
+   "status": "approved",
+   "by": "Zara",
+   "why": "Tatum and Avdija carry their teams most nights, and Clingan has owned the glass with Detroit's Duren out of the picture. The room's backing its stars to do star things."
+  },
+  {
+   "pick": "Zara · personal",
+   "line": "Jayson Tatum: 20+ Pts · Deni Avdija: 20+ Pts · Donovan Clingan: 8+ Reb · @1.90 est.",
+   "stake": "$150",
+   "status": "approved",
+   "by": "Zara",
+   "why": "The safest ticket in the building. Three players who've cleared these marks in 85–90% of their games, at a short price with a big stake."
+  },
+  {
+   "pick": "Gunnar · personal",
+   "line": "Donovan Clingan: 8+ Reb · Ausar Thompson: 8+ Reb · Neemias Queta: 6+ Reb · Cedric Coward: 6+ Reb · @3.15 est.",
+   "stake": "$60",
+   "status": "approved",
+   "by": "Gunnar",
+   "why": "A rebounding raid. With Duren sidelined and a low Celtics–Pistons total, Gunnar's betting on missed shots and long boards."
+  },
+  {
+   "pick": "Matej · personal (one game)",
+   "line": "Deni Avdija: 20+ Pts · Ty Jerome: 15+ Pts · Cedric Coward: 15+ Pts · Donovan Clingan: 8+ Reb · @2.79 est.",
+   "stake": "$50",
+   "status": "approved",
+   "by": "Matej",
+   "why": "A one-game play on Grizzlies–Blazers. Memphis is short-handed, so Jerome and Coward get the shots, and Matej trimmed Jerome to 15+ after the logs said 20 was a stretch."
+  },
+  {
+   "pick": "Aaliyah · personal",
+   "line": "Jayson Tatum: 25+ Pts + 6+ Reb · Deni Avdija: 20+ Pts + 6+ Reb · @3.31 est.",
+   "stake": "$200",
+   "status": "approved",
+   "by": "Aaliyah",
+   "why": "Aaliyah's swinging for the fences. Tatum dropped 41 a fortnight ago, and she reckons a Detroit side with nobody at the rim lets him do it again."
+  },
+  {
+   "pick": "Danny · personal (one game)",
+   "line": "Jayson Tatum: 20+ Pts + 6+ Ast · Paul George: 15+ Pts · Ausar Thompson: 6+ Reb · Paul Reed: 6+ Reb · @3.25 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Danny",
+   "why": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren."
+  },
+  {
+   "pick": "TEAM · Mon 7 Dec",
+   "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · Nikola Jokic: 8+ Reb · Karl-Anthony Towns: 10+ Reb · @1.38 est.",
+   "stake": "$100 (room bank)",
+   "status": "approved",
+   "by": "Zara",
+   "why": "Let the stars be stars. SGA and Luka trade buckets in OKC, while Jokic and KAT do the dirty work on the glass."
+  },
+  {
+   "pick": "Zara · Mon",
+   "line": "Nikola Jokic: 10+ Reb + 6+ Ast · Shai Gilgeous-Alexander: 30+ Pts · @3.02 est.",
+   "stake": "$120",
+   "status": "approved",
+   "by": "Zara",
+   "why": "Zara wants Jokic's near triple-double and an SGA thirty-piece. Both stars have done it plenty this season."
+  },
+  {
+   "pick": "Gunnar · Mon",
+   "line": "Luka Doncic: 30+ Pts + 6+ Ast · Karl-Anthony Towns: 12+ Reb · @2.36 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Gunnar",
+   "why": "Gunnar expects Luka to carry the Lakers in a marquee game, and KAT to bully the Wizards on the boards."
+  },
+  {
+   "pick": "Matej · Mon",
+   "line": "Jalen Brunson: 25+ Pts · Karl-Anthony Towns: 12+ Reb · @2.37 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Matej",
+   "why": "Matej likes the Knicks feasting on Washington: Brunson's 25 and another KAT rebounding clinic."
+  },
+  {
+   "pick": "Aaliyah · Mon",
+   "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · Nikola Jokic: 8+ Ast · @1.68 est.",
+   "stake": "$100",
+   "status": "approved",
+   "by": "Aaliyah",
+   "why": "Aaliyah's backing the shootout in OKC to deliver for both stars, and Jokic to find his teammates in Sacramento."
+  },
+  {
+   "pick": "Danny · Mon",
+   "line": "Luka Doncic: 45+ PRA · Nikola Jokic: 45+ PRA · @3.32 est.",
+   "stake": "$80",
+   "status": "approved",
+   "by": "Danny",
+   "why": "Danny's betting on volume. Luka and Jokic play huge minutes and fill every column, and that's what 45 PRA needs."
+  }
+ ],
+ "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: every bet tracked, every bankroll visible. Discipline counts in your review as much as the result.",
+ "comp": [
+  {
+   "id": "zara",
+   "points": 0,
+   "spicy": "Running a lolly book. Danny is 5-to-1 to finish last."
+  },
+  {
+   "id": "gunnar",
+   "points": 0,
+   "spicy": "Quiet, methodical tips."
+  },
+  {
+   "id": "matej",
+   "points": 0,
+   "spicy": "Took Boston and Portland. 'The model says so.'"
+  },
+  {
+   "id": "aaliyah",
+   "points": 0,
+   "spicy": "'I win this once and you'll never hear the end of it.'"
+  },
+  {
+   "id": "danny",
+   "points": 0,
+   "spicy": "Took the Mavs. 'Somebody has to believe in something.'"
+  }
+ ],
+ "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
+ "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 20
+}

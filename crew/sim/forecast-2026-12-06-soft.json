@@ -1,0 +1,2628 @@
+{
+ "made": "2026-12-06 19:05 Sydney",
+ "policy": "soft (Tash/Grace HR rethink)",
+ "scenarios": {
+  "typical": {
+   "W_med": 271908.1275202988,
+   "W_p10": 246717.486844635,
+   "W_p90": 298284.67740687286,
+   "mean_edge": -0.06,
+   "runs": 300,
+   "T_med": 160817.4727841672,
+   "T_p10": 132499.0644626595,
+   "T_p90": 185933.78567670527,
+   "broke_pct": 0.0,
+   "reserve_pct": 1.0,
+   "fires": 3.9433333333333334,
+   "hires": 7.43,
+   "promos": 1.0166666666666666,
+   "newrooms": 0,
+   "monthly": [
+    {
+     "month": "2026-12",
+     "T_p10": 494270,
+     "T_med": 496685,
+     "T_p90": 498774,
+     "W_p10": 735300,
+     "W_med": 739102,
+     "W_p90": 742155,
+     "heads_med": 50.0,
+     "floor_cum_med": -1298,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-01",
+     "T_p10": 429129,
+     "T_med": 435121,
+     "T_p90": 441583,
+     "W_p10": 699225,
+     "W_med": 708008,
+     "W_p90": 716169,
+     "heads_med": 50.0,
+     "floor_cum_med": -7876,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-02",
+     "T_p10": 423541,
+     "T_med": 443187,
+     "T_p90": 461111,
+     "W_p10": 676820,
+     "W_med": 686949,
+     "W_p90": 698410,
+     "heads_med": 50.0,
+     "floor_cum_med": -14646,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-03",
+     "T_p10": 435242,
+     "T_med": 448656,
+     "T_p90": 461076,
+     "W_p10": 654831,
+     "W_med": 666896,
+     "W_p90": 681860,
+     "heads_med": 50.0,
+     "floor_cum_med": -20534,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-04",
+     "T_p10": 426846,
+     "T_med": 438284,
+     "T_p90": 450196,
+     "W_p10": 627544,
+     "W_med": 641886,
+     "W_p90": 658252,
+     "heads_med": 50.0,
+     "floor_cum_med": -27470,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-05",
+     "T_p10": 410226,
+     "T_med": 424222,
+     "T_p90": 436307,
+     "W_p10": 605510,
+     "W_med": 621484,
+     "W_p90": 638525,
+     "heads_med": 50.0,
+     "floor_cum_med": -33446,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-06",
+     "T_p10": 396216,
+     "T_med": 408758,
+     "T_p90": 421381,
+     "W_p10": 580501,
+     "W_med": 596362,
+     "W_p90": 615926,
+     "heads_med": 50.0,
+     "floor_cum_med": -40290,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-07",
+     "T_p10": 372092,
+     "T_med": 384282,
+     "T_p90": 395827,
+     "W_p10": 562957,
+     "W_med": 578249,
+     "W_p90": 599096,
+     "heads_med": 50.0,
+     "floor_cum_med": -44194,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-08",
+     "T_p10": 338893,
+     "T_med": 355040,
+     "T_p90": 370475,
+     "W_p10": 546420,
+     "W_med": 561449,
+     "W_p90": 581704,
+     "heads_med": 50.0,
+     "floor_cum_med": -47080,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-09",
+     "T_p10": 313653,
+     "T_med": 332670,
+     "T_p90": 350657,
+     "W_p10": 522906,
+     "W_med": 540448,
+     "W_p90": 561353,
+     "heads_med": 51.0,
+     "floor_cum_med": -50610,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-10",
+     "T_p10": 292902,
+     "T_med": 309858,
+     "T_p90": 327928,
+     "W_p10": 501884,
+     "W_med": 520467,
+     "W_p90": 540604,
+     "heads_med": 51.0,
+     "floor_cum_med": -55277,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-11",
+     "T_p10": 283216,
+     "T_med": 299808,
+     "T_p90": 319145,
+     "W_p10": 480291,
+     "W_med": 500094,
+     "W_p90": 520087,
+     "heads_med": 50.0,
+     "floor_cum_med": -60312,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-12",
+     "T_p10": 259748,
+     "T_med": 278598,
+     "T_p90": 296377,
+     "W_p10": 455574,
+     "W_med": 477668,
+     "W_p90": 498933,
+     "heads_med": 51.0,
+     "floor_cum_med": -64600,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-01",
+     "T_p10": 232812,
+     "T_med": 249126,
+     "T_p90": 269646,
+     "W_p10": 429065,
+     "W_med": 451840,
+     "W_p90": 474662,
+     "heads_med": 51.0,
+     "floor_cum_med": -68788,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-02",
+     "T_p10": 240260,
+     "T_med": 301339,
+     "T_p90": 331070,
+     "W_p10": 409115,
+     "W_med": 430783,
+     "W_p90": 452752,
+     "heads_med": 51.0,
+     "floor_cum_med": -73876,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-03",
+     "T_p10": 236890,
+     "T_med": 293997,
+     "T_p90": 317044,
+     "W_p10": 391262,
+     "W_med": 415025,
+     "W_p90": 437848,
+     "heads_med": 50.0,
+     "floor_cum_med": -76901,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-04",
+     "T_p10": 261078,
+     "T_med": 284430,
+     "T_p90": 306066,
+     "W_p10": 376215,
+     "W_med": 399862,
+     "W_p90": 423273,
+     "heads_med": 50.0,
+     "floor_cum_med": -80164,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-05",
+     "T_p10": 247494,
+     "T_med": 271016,
+     "T_p90": 291902,
+     "W_p10": 360726,
+     "W_med": 383685,
+     "W_p90": 408024,
+     "heads_med": 50.0,
+     "floor_cum_med": -83216,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-06",
+     "T_p10": 227023,
+     "T_med": 252252,
+     "T_p90": 274185,
+     "W_p10": 340137,
+     "W_med": 364222,
+     "W_p90": 387285,
+     "heads_med": 50.0,
+     "floor_cum_med": -87180,
+     "fires_med": 1.0,
+     "n": 300
+    },
+    {
+     "month": "2028-07",
+     "T_p10": 210229,
+     "T_med": 233726,
+     "T_p90": 256550,
+     "W_p10": 324666,
+     "W_med": 348976,
+     "W_p90": 373099,
+     "heads_med": 50.0,
+     "floor_cum_med": -88800,
+     "fires_med": 1.0,
+     "n": 300
+    },
+    {
+     "month": "2028-08",
+     "T_p10": 193610,
+     "T_med": 215880,
+     "T_p90": 238827,
+     "W_p10": 307361,
+     "W_med": 332322,
+     "W_p90": 356433,
+     "heads_med": 50.0,
+     "floor_cum_med": -90852,
+     "fires_med": 1.0,
+     "n": 300
+    },
+    {
+     "month": "2028-09",
+     "T_p10": 177053,
+     "T_med": 202412,
+     "T_p90": 226376,
+     "W_p10": 292071,
+     "W_med": 318232,
+     "W_p90": 341310,
+     "heads_med": 48.0,
+     "floor_cum_med": -91953,
+     "fires_med": 3.0,
+     "n": 300
+    },
+    {
+     "month": "2028-10",
+     "T_p10": 165240,
+     "T_med": 189604,
+     "T_p90": 213169,
+     "W_p10": 276593,
+     "W_med": 302644,
+     "W_p90": 327874,
+     "heads_med": 48.0,
+     "floor_cum_med": -95201,
+     "fires_med": 3.0,
+     "n": 300
+    },
+    {
+     "month": "2028-11",
+     "T_p10": 153165,
+     "T_med": 178981,
+     "T_p90": 201968,
+     "W_p10": 258639,
+     "W_med": 283776,
+     "W_p90": 308565,
+     "heads_med": 48.0,
+     "floor_cum_med": -98620,
+     "fires_med": 3.0,
+     "n": 300
+    }
+   ],
+   "survival": {
+    "cricket.fatima": 0.81,
+    "cricket.immy": 0.82,
+    "cricket.marlon": 0.89,
+    "cricket.thandi": 0.8,
+    "mlb.cody": 0.8,
+    "mlb.dale": 0.84,
+    "mlb.jake": 0.83,
+    "mlb.naomi": 0.84,
+    "mlb.rafi": 0.81,
+    "nba.aaliyah": 0.86,
+    "nba.danny": 0.82,
+    "nba.gunnar": 0.85,
+    "nba.matej": 0.8,
+    "nba.zara": 0.92,
+    "nfl.brett": 0.93,
+    "nfl.earl": 0.9,
+    "nfl.priya": 0.93,
+    "nfl.remy": 0.91,
+    "nfl.theo": 0.89,
+    "nhl.kayla": 0.82,
+    "nhl.marc": 0.86,
+    "nhl.matty": 0.92,
+    "nhl.sanna": 0.81,
+    "nrl.mo": 0.84,
+    "nrl.paddy": 0.9,
+    "racing.ahmed": 0.83,
+    "racing.aiko": 0.81,
+    "racing.anjali": 0.77,
+    "racing.lenny": 0.82,
+    "racing.wazza": 0.94,
+    "soccer.callum": 0.82,
+    "soccer.kenny": 0.84,
+    "soccer.luis": 0.91,
+    "tennis.jasper": 0.78,
+    "tennis.kwame": 0.93,
+    "tennis.lucia": 0.84,
+    "tennis.rosa": 0.76,
+    "ufc.hannah": 0.85,
+    "ufc.ray": 0.85,
+    "ufc.tank": 0.8,
+    "ufc.tav": 0.83,
+    "nhl.darnell": 0.82,
+    "nrl.jarrah": 0.86,
+    "soccer.jiwoo": 0.82,
+    "soccer.samira": 0.82,
+    "cricket.rahul": 0.82,
+    "nrl.wei": 0.85,
+    "tennis.yuki": 0.83,
+    "ufc.carla": 0.84
+   },
+   "story": {
+    "seed": 184,
+    "T": 160863.12170688083,
+    "broke": null,
+    "ev": [
+     [
+      12,
+      "HIRED Bodhi Park (NFL analyst) — headcount request approved (room +$9,838 over 8 wks)"
+     ],
+     [
+      12,
+      "HIRED Ravi Jensen (NHL analyst) — headcount request approved (room +$6,501 over 8 wks)"
+     ],
+     [
+      12,
+      "HIRED Femi Costa (UFC analyst) — headcount request approved (room +$5,384 over 8 wks)"
+     ],
+     [
+      38,
+      "RESIGNED Samira Benali (SOCCER), life moved on"
+     ],
+     [
+      38,
+      "HIRED Amara Tupou (SOCCER analyst) — replaces a resignation"
+     ],
+     [
+      43,
+      "Raine Fitzgerald retires at 67. Farewell party in the break room."
+     ],
+     [
+      43,
+      "HIRED Mira Mercer (NRL analyst) — replaces Raine (Tash's shortlist)"
+     ],
+     [
+      51,
+      "RESIGNED Dale Rourke (MLB), life moved on"
+     ],
+     [
+      51,
+      "HIRED Ravi Kahananui (MLB analyst) — replaces a resignation"
+     ],
+     [
+      51,
+      "RESIGNED Brett Calloway (NFL), life moved on"
+     ],
+     [
+      51,
+      "HIRED Nia Farah (NFL analyst) — replaces a resignation"
+     ],
+     [
+      51,
+      "PLAN: Sanna Virtanen (NHL) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      51,
+      "PLAN: Lenny Mifsud (RACING) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      51,
+      "PLAN: Rosa (TENNIS) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      51,
+      "PLAN: Yuki Tanabe (TENNIS) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      51,
+      "HIRED Uma Dube (NFL analyst) — headcount request approved (room +$5,971 over 8 wks)"
+     ],
+     [
+      51,
+      "HIRED Finn Brandt (SOCCER analyst) — headcount request approved (room +$6,228 over 8 wks)"
+     ],
+     [
+      54,
+      "⚠️ Treasury under the $250k reserve: Cilla declares austerity (bases capped at $3k, BBQ halved, hiring frozen)"
+     ],
+     [
+      64,
+      "PLAN: Imogen “Immy” Blackwood (CRICKET) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      64,
+      "PLAN: Thandi Nkosi (CRICKET) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      64,
+      "PLAN: Jake “Steam” Kowalski (MLB) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      77,
+      "PLAN: Fatima Qureshi (CRICKET) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      77,
+      "PLAN: Kenny Wong (SOCCER) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      77,
+      "PLAN: Tavita “Tav” Leaupepe (UFC) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      90,
+      "FIRED Thandi Nkosi (CRICKET analyst), 26-wk ROI -39% (panel recommended, Cap signed)"
+     ],
+     [
+      90,
+      "PLAN: Naomi Feldman (MLB) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      90,
+      "PLAN: Danny Reyes (NBA) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      90,
+      "PLAN: Aiko Fujimoto (RACING) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      90,
+      "RESIGNED Tavita “Tav” Leaupepe (UFC), life moved on"
+     ],
+     [
+      90,
+      "HIRED Sol Gill (UFC analyst) — replaces a resignation"
+     ],
+     [
+      103,
+      "FIRED Jake “Steam” Kowalski (MLB analyst), 26-wk ROI -3% (panel recommended, Cap signed)"
+     ],
+     [
+      103,
+      "RESIGNED Jasper (TENNIS), life moved on"
+     ],
+     [
+      103,
+      "HIRED Nia Kahananui (TENNIS analyst) — replaces a resignation"
+     ]
+    ],
+    "q": [
+     [
+      12,
+      "2027-03-01",
+      416771,
+      53,
+      8299
+     ],
+     [
+      25,
+      "2027-05-31",
+      392294,
+      53,
+      -34275
+     ],
+     [
+      38,
+      "2027-08-30",
+      316587,
+      53,
+      -4428
+     ],
+     [
+      51,
+      "2027-11-29",
+      262848,
+      55,
+      -19170
+     ],
+     [
+      64,
+      "2028-02-28",
+      310733,
+      55,
+      -3586
+     ],
+     [
+      77,
+      "2028-05-29",
+      255713,
+      55,
+      -17243
+     ],
+     [
+      90,
+      "2028-08-28",
+      201705,
+      54,
+      -2184
+     ],
+     [
+      103,
+      "2028-11-27",
+      160863,
+      53,
+      6382
+     ]
+    ],
+    "roster": {
+     "cricket.fatima": {
+      "name": "Fatima Qureshi",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": true
+     },
+     "cricket.immy": {
+      "name": "Imogen “Immy” Blackwood",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": true
+     },
+     "cricket.marlon": {
+      "name": "Marlon Clarke",
+      "room": "cricket",
+      "role": "director",
+      "orig": true
+     },
+     "cricket.rahul": {
+      "name": "Rahul Menon",
+      "room": "cricket",
+      "role": "deputy",
+      "orig": true
+     },
+     "mlb.cody": {
+      "name": "Cody “Bananas” Brinkley",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.naomi": {
+      "name": "Naomi Feldman",
+      "room": "mlb",
+      "role": "deputy",
+      "orig": true
+     },
+     "mlb.rafi": {
+      "name": "Rafael “Rafi” Mejía",
+      "room": "mlb",
+      "role": "director",
+      "orig": true
+     },
+     "nba.aaliyah": {
+      "name": "Aaliyah Brooks",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.danny": {
+      "name": "Danny Reyes",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.gunnar": {
+      "name": "Gunnar “Gus” Lindqvist",
+      "room": "nba",
+      "role": "deputy",
+      "orig": true
+     },
+     "nba.matej": {
+      "name": "Matej Kos",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.zara": {
+      "name": "Zara Haddad",
+      "room": "nba",
+      "role": "director",
+      "orig": true
+     },
+     "nfl.earl": {
+      "name": "Earl “Big Smoke” Washington",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nfl.priya": {
+      "name": "Priya Venkataraman",
+      "room": "nfl",
+      "role": "deputy",
+      "orig": true
+     },
+     "nfl.remy": {
+      "name": "Rémy “Boudin” Thibodeaux",
+      "room": "nfl",
+      "role": "director",
+      "orig": true
+     },
+     "nfl.theo": {
+      "name": "Theo Okonkwo",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.darnell": {
+      "name": "Darnell Jefferson",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.kayla": {
+      "name": "Kayla Morningstar",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.marc": {
+      "name": "Marc-André Gagnon",
+      "room": "nhl",
+      "role": "deputy",
+      "orig": true
+     },
+     "nhl.matty": {
+      "name": "Matías “Matty” Ortega",
+      "room": "nhl",
+      "role": "director",
+      "orig": true
+     },
+     "nhl.sanna": {
+      "name": "Sanna Virtanen",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.jarrah": {
+      "name": "Jarrah Simpson",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.mo": {
+      "name": "Mohammed “Mo” Hamdan",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.paddy": {
+      "name": "Patrick “Paddy” Molloy",
+      "room": "nrl",
+      "role": "director",
+      "orig": true
+     },
+     "nrl.wei": {
+      "name": "Liang Wei",
+      "room": "nrl",
+      "role": "deputy",
+      "orig": true
+     },
+     "racing.ahmed": {
+      "name": "Ahmed Yousef",
+      "room": "racing",
+      "role": "deputy",
+      "orig": true
+     },
+     "racing.aiko": {
+      "name": "Aiko Fujimoto",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.anjali": {
+      "name": "Anjali Rao",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.lenny": {
+      "name": "Lenny Mifsud",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.wazza": {
+      "name": "Warwick “Wazza” Hayes",
+      "room": "racing",
+      "role": "director",
+      "orig": true
+     },
+     "soccer.callum": {
+      "name": "Callum Reid",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": true
+     },
+     "soccer.jiwoo": {
+      "name": "Park Ji-woo",
+      "room": "soccer",
+      "role": "deputy",
+      "orig": true
+     },
+     "soccer.kenny": {
+      "name": "Kenny Wong",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": true
+     },
+     "soccer.luis": {
+      "name": "Luis Etxeberria",
+      "room": "soccer",
+      "role": "director",
+      "orig": true
+     },
+     "tennis.kwame": {
+      "name": "Kwame Asante",
+      "room": "tennis",
+      "role": "director",
+      "orig": true
+     },
+     "tennis.lucia": {
+      "name": "Lucía Ferrer",
+      "room": "tennis",
+      "role": "deputy",
+      "orig": true
+     },
+     "tennis.rosa": {
+      "name": "Rosa",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": true
+     },
+     "tennis.yuki": {
+      "name": "Yuki Tanabe",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.carla": {
+      "name": "Carla Ferreira",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.hannah": {
+      "name": "Hannah Okafor",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.ray": {
+      "name": "Ramón “Ray” Delgado",
+      "room": "ufc",
+      "role": "director",
+      "orig": true
+     },
+     "ufc.tank": {
+      "name": "Dennis “Tank” Moloney",
+      "room": "ufc",
+      "role": "deputy",
+      "orig": true
+     },
+     "nfl.new50": {
+      "name": "Bodhi Park",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": false
+     },
+     "nhl.new51": {
+      "name": "Ravi Jensen",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": false
+     },
+     "ufc.new52": {
+      "name": "Femi Costa",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": false
+     },
+     "soccer.new52": {
+      "name": "Amara Tupou",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": false
+     },
+     "nrl.new52": {
+      "name": "Mira Mercer",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": false
+     },
+     "mlb.new52": {
+      "name": "Ravi Kahananui",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": false
+     },
+     "nfl.new52": {
+      "name": "Nia Farah",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": false
+     },
+     "nfl.new53": {
+      "name": "Uma Dube",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": false
+     },
+     "soccer.new54": {
+      "name": "Finn Brandt",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": false
+     },
+     "ufc.new53": {
+      "name": "Sol Gill",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": false
+     },
+     "tennis.new52": {
+      "name": "Nia Kahananui",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": false
+     }
+    }
+   }
+  },
+  "trained": {
+   "W_med": 309765.8189536657,
+   "W_p10": 279444.7642730083,
+   "W_p90": 339097.48921741825,
+   "mean_edge": -0.03,
+   "runs": 300,
+   "T_med": 170859.08129977324,
+   "T_p10": 61604.46881660684,
+   "T_p90": 204079.56040351844,
+   "broke_pct": 0.0,
+   "reserve_pct": 1.0,
+   "fires": 1.1633333333333333,
+   "hires": 7.44,
+   "promos": 0.3433333333333333,
+   "newrooms": 0,
+   "monthly": [
+    {
+     "month": "2026-12",
+     "T_p10": 494450,
+     "T_med": 497058,
+     "T_p90": 499062,
+     "W_p10": 736185,
+     "W_med": 739762,
+     "W_p90": 742762,
+     "heads_med": 50.0,
+     "floor_cum_med": -638,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-01",
+     "T_p10": 431152,
+     "T_med": 437541,
+     "T_p90": 443528,
+     "W_p10": 703458,
+     "W_med": 712546,
+     "W_p90": 720403,
+     "heads_med": 50.0,
+     "floor_cum_med": -3165,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-02",
+     "T_p10": 420798,
+     "T_med": 439138,
+     "T_p90": 456552,
+     "W_p10": 682568,
+     "W_med": 693973,
+     "W_p90": 706860,
+     "heads_med": 50.0,
+     "floor_cum_med": -7066,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-03",
+     "T_p10": 429815,
+     "T_med": 445540,
+     "T_p90": 459979,
+     "W_p10": 663315,
+     "W_med": 676376,
+     "W_p90": 691935,
+     "heads_med": 50.0,
+     "floor_cum_med": -10048,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-04",
+     "T_p10": 422097,
+     "T_med": 434778,
+     "T_p90": 446905,
+     "W_p10": 639146,
+     "W_med": 655090,
+     "W_p90": 672848,
+     "heads_med": 50.0,
+     "floor_cum_med": -12634,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-05",
+     "T_p10": 404251,
+     "T_med": 420512,
+     "T_p90": 433529,
+     "W_p10": 619849,
+     "W_med": 637431,
+     "W_p90": 657730,
+     "heads_med": 50.0,
+     "floor_cum_med": -15473,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-06",
+     "T_p10": 391485,
+     "T_med": 404795,
+     "T_p90": 418328,
+     "W_p10": 597573,
+     "W_med": 614726,
+     "W_p90": 637624,
+     "heads_med": 51.0,
+     "floor_cum_med": -19469,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-07",
+     "T_p10": 367435,
+     "T_med": 381359,
+     "T_p90": 394844,
+     "W_p10": 579851,
+     "W_med": 597900,
+     "W_p90": 622975,
+     "heads_med": 51.0,
+     "floor_cum_med": -21450,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-08",
+     "T_p10": 334789,
+     "T_med": 352636,
+     "T_p90": 368956,
+     "W_p10": 564459,
+     "W_med": 582616,
+     "W_p90": 607076,
+     "heads_med": 51.0,
+     "floor_cum_med": -22074,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-09",
+     "T_p10": 312567,
+     "T_med": 332075,
+     "T_p90": 351199,
+     "W_p10": 543773,
+     "W_med": 562017,
+     "W_p90": 588632,
+     "heads_med": 51.0,
+     "floor_cum_med": -23998,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-10",
+     "T_p10": 295572,
+     "T_med": 312356,
+     "T_p90": 330032,
+     "W_p10": 524424,
+     "W_med": 546172,
+     "W_p90": 569823,
+     "heads_med": 51.0,
+     "floor_cum_med": -25398,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-11",
+     "T_p10": 283592,
+     "T_med": 302501,
+     "T_p90": 322564,
+     "W_p10": 506209,
+     "W_med": 528258,
+     "W_p90": 552969,
+     "heads_med": 51.0,
+     "floor_cum_med": -27498,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-12",
+     "T_p10": 260666,
+     "T_med": 279630,
+     "T_p90": 302362,
+     "W_p10": 482991,
+     "W_med": 507246,
+     "W_p90": 533337,
+     "heads_med": 51.0,
+     "floor_cum_med": -28051,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-01",
+     "T_p10": 237391,
+     "T_med": 253995,
+     "T_p90": 278340,
+     "W_p10": 458324,
+     "W_med": 485180,
+     "W_p90": 510682,
+     "heads_med": 51.0,
+     "floor_cum_med": -28764,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-02",
+     "T_p10": 235750,
+     "T_med": 284887,
+     "T_p90": 355648,
+     "W_p10": 438887,
+     "W_med": 464640,
+     "W_p90": 492430,
+     "heads_med": 51.0,
+     "floor_cum_med": -32478,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-03",
+     "T_p10": 207486,
+     "T_med": 300121,
+     "T_p90": 335943,
+     "W_p10": 421479,
+     "W_med": 448272,
+     "W_p90": 480129,
+     "heads_med": 51.0,
+     "floor_cum_med": -34264,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-04",
+     "T_p10": 195642,
+     "T_med": 292086,
+     "T_p90": 320508,
+     "W_p10": 406563,
+     "W_med": 433300,
+     "W_p90": 465660,
+     "heads_med": 51.0,
+     "floor_cum_med": -34429,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-05",
+     "T_p10": 185752,
+     "T_med": 279882,
+     "T_p90": 307677,
+     "W_p10": 392135,
+     "W_med": 418664,
+     "W_p90": 450199,
+     "heads_med": 51.0,
+     "floor_cum_med": -36592,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-06",
+     "T_p10": 168101,
+     "T_med": 261630,
+     "T_p90": 291475,
+     "W_p10": 374612,
+     "W_med": 398410,
+     "W_p90": 429193,
+     "heads_med": 51.0,
+     "floor_cum_med": -39628,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-07",
+     "T_p10": 143063,
+     "T_med": 244352,
+     "T_p90": 272995,
+     "W_p10": 359544,
+     "W_med": 383793,
+     "W_p90": 413766,
+     "heads_med": 51.0,
+     "floor_cum_med": -39724,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-08",
+     "T_p10": 126245,
+     "T_med": 227940,
+     "T_p90": 257255,
+     "W_p10": 342001,
+     "W_med": 366679,
+     "W_p90": 396420,
+     "heads_med": 51.0,
+     "floor_cum_med": -41895,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-09",
+     "T_p10": 108483,
+     "T_med": 213356,
+     "T_p90": 243265,
+     "W_p10": 326500,
+     "W_med": 352995,
+     "W_p90": 382416,
+     "heads_med": 51.0,
+     "floor_cum_med": -40464,
+     "fires_med": 1.0,
+     "n": 300
+    },
+    {
+     "month": "2028-10",
+     "T_p10": 94419,
+     "T_med": 200227,
+     "T_p90": 230900,
+     "W_p10": 309234,
+     "W_med": 337525,
+     "W_p90": 367030,
+     "heads_med": 51.0,
+     "floor_cum_med": -43968,
+     "fires_med": 1.0,
+     "n": 300
+    },
+    {
+     "month": "2028-11",
+     "T_p10": 84970,
+     "T_med": 189456,
+     "T_p90": 221619,
+     "W_p10": 291684,
+     "W_med": 320932,
+     "W_p90": 351016,
+     "heads_med": 51.0,
+     "floor_cum_med": -44451,
+     "fires_med": 1.0,
+     "n": 300
+    }
+   ],
+   "survival": {
+    "cricket.fatima": 0.9,
+    "cricket.marlon": 0.96,
+    "cricket.rahul": 0.89,
+    "cricket.thandi": 0.85,
+    "mlb.cody": 0.84,
+    "mlb.dale": 0.88,
+    "mlb.jake": 0.9,
+    "mlb.naomi": 0.87,
+    "mlb.rafi": 0.92,
+    "nba.aaliyah": 0.92,
+    "nba.danny": 0.91,
+    "nba.gunnar": 0.9,
+    "nba.matej": 0.87,
+    "nba.zara": 0.98,
+    "nfl.brett": 0.92,
+    "nfl.earl": 0.91,
+    "nfl.priya": 0.93,
+    "nfl.remy": 0.97,
+    "nfl.theo": 0.9,
+    "nhl.darnell": 0.86,
+    "nhl.kayla": 0.92,
+    "nhl.marc": 0.89,
+    "nhl.sanna": 0.87,
+    "nrl.jarrah": 0.91,
+    "nrl.mo": 0.91,
+    "racing.aiko": 0.88,
+    "racing.anjali": 0.88,
+    "racing.lenny": 0.88,
+    "racing.wazza": 0.99,
+    "soccer.callum": 0.89,
+    "soccer.jiwoo": 0.85,
+    "soccer.kenny": 0.89,
+    "soccer.luis": 0.97,
+    "soccer.samira": 0.86,
+    "tennis.jasper": 0.88,
+    "tennis.kwame": 0.97,
+    "tennis.lucia": 0.89,
+    "tennis.rosa": 0.87,
+    "tennis.yuki": 0.89,
+    "ufc.hannah": 0.89,
+    "ufc.ray": 0.95,
+    "ufc.tank": 0.91,
+    "ufc.tav": 0.89,
+    "cricket.immy": 0.92,
+    "nhl.matty": 0.98,
+    "nrl.paddy": 0.96,
+    "nrl.wei": 0.9,
+    "racing.ahmed": 0.9,
+    "ufc.carla": 0.91
+   },
+   "story": {
+    "seed": 47,
+    "T": 170918.86341684323,
+    "broke": null,
+    "ev": [
+     [
+      12,
+      "RESIGNED Tavita “Tav” Leaupepe (UFC), life moved on"
+     ],
+     [
+      12,
+      "HIRED Dima Eze (UFC analyst) — replaces a resignation"
+     ],
+     [
+      38,
+      "HIRED Gia Zhou (UFC analyst) — headcount request approved (room +$5,754 over 8 wks)"
+     ],
+     [
+      43,
+      "Raine Fitzgerald retires at 67. Farewell party in the break room."
+     ],
+     [
+      43,
+      "HIRED Ravi Jensen (NRL analyst) — replaces Raine (Tash's shortlist)"
+     ],
+     [
+      51,
+      "PLAN: Anjali Rao (RACING) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      51,
+      "PLAN: Samira Benali (SOCCER) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      51,
+      "PLAN: Rosa (TENNIS) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      51,
+      "HIRED Petra Delgado (NHL analyst) — headcount request approved (room +$9,687 over 8 wks)"
+     ],
+     [
+      51,
+      "HIRED Eli Rossi (RACING analyst) — headcount request approved (room +$5,550 over 8 wks)"
+     ],
+     [
+      54,
+      "⚠️ Treasury under the $250k reserve: Cilla declares austerity (bases capped at $3k, BBQ halved, hiring frozen)"
+     ],
+     [
+      64,
+      "PLAN: Liang Wei (NRL) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      64,
+      "PLAN: Carla Ferreira (UFC) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      64,
+      "FIRED director Rafael “Rafi” Mejía (MLB), room 26-wk ROI -21%"
+     ],
+     [
+      64,
+      "PROMOTED Eli Rossi from RACING to MLB director (cross-room)"
+     ],
+     [
+      64,
+      "HIRED Hana Delgado (RACING analyst) — backfills the transfer"
+     ],
+     [
+      90,
+      "RESIGNED Brett Calloway (NFL), life moved on"
+     ],
+     [
+      90,
+      "HIRED Xavi Rossi (NFL analyst) — replaces a resignation"
+     ],
+     [
+      103,
+      "FIRED director Patrick “Paddy” Molloy (NRL), room 26-wk ROI -15%"
+     ],
+     [
+      103,
+      "PROMOTED Ravi Jensen to NRL director (internal scan)"
+     ],
+     [
+      103,
+      "HIRED Mateus Costa (NRL analyst) — backfills the promoted desk"
+     ]
+    ],
+    "q": [
+     [
+      12,
+      "2027-03-01",
+      430924,
+      50,
+      -13274
+     ],
+     [
+      25,
+      "2027-05-31",
+      413375,
+      50,
+      -25584
+     ],
+     [
+      38,
+      "2027-08-30",
+      330449,
+      51,
+      -12052
+     ],
+     [
+      51,
+      "2027-11-29",
+      264255,
+      53,
+      6223
+     ],
+     [
+      64,
+      "2028-02-28",
+      319862,
+      52,
+      5195
+     ],
+     [
+      77,
+      "2028-05-29",
+      272392,
+      52,
+      -18039
+     ],
+     [
+      90,
+      "2028-08-28",
+      212285,
+      52,
+      -7566
+     ],
+     [
+      103,
+      "2028-11-27",
+      170919,
+      52,
+      -4107
+     ]
+    ],
+    "roster": {
+     "cricket.fatima": {
+      "name": "Fatima Qureshi",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": true
+     },
+     "cricket.immy": {
+      "name": "Imogen “Immy” Blackwood",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": true
+     },
+     "cricket.marlon": {
+      "name": "Marlon Clarke",
+      "room": "cricket",
+      "role": "director",
+      "orig": true
+     },
+     "cricket.rahul": {
+      "name": "Rahul Menon",
+      "room": "cricket",
+      "role": "deputy",
+      "orig": true
+     },
+     "cricket.thandi": {
+      "name": "Thandi Nkosi",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.cody": {
+      "name": "Cody “Bananas” Brinkley",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.dale": {
+      "name": "Dale Rourke",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.jake": {
+      "name": "Jake “Steam” Kowalski",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.naomi": {
+      "name": "Naomi Feldman",
+      "room": "mlb",
+      "role": "deputy",
+      "orig": true
+     },
+     "nba.aaliyah": {
+      "name": "Aaliyah Brooks",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.danny": {
+      "name": "Danny Reyes",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.gunnar": {
+      "name": "Gunnar “Gus” Lindqvist",
+      "room": "nba",
+      "role": "deputy",
+      "orig": true
+     },
+     "nba.matej": {
+      "name": "Matej Kos",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.zara": {
+      "name": "Zara Haddad",
+      "room": "nba",
+      "role": "director",
+      "orig": true
+     },
+     "nfl.earl": {
+      "name": "Earl “Big Smoke” Washington",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nfl.priya": {
+      "name": "Priya Venkataraman",
+      "room": "nfl",
+      "role": "deputy",
+      "orig": true
+     },
+     "nfl.remy": {
+      "name": "Rémy “Boudin” Thibodeaux",
+      "room": "nfl",
+      "role": "director",
+      "orig": true
+     },
+     "nfl.theo": {
+      "name": "Theo Okonkwo",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.darnell": {
+      "name": "Darnell Jefferson",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.kayla": {
+      "name": "Kayla Morningstar",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.marc": {
+      "name": "Marc-André Gagnon",
+      "room": "nhl",
+      "role": "deputy",
+      "orig": true
+     },
+     "nhl.matty": {
+      "name": "Matías “Matty” Ortega",
+      "room": "nhl",
+      "role": "director",
+      "orig": true
+     },
+     "nhl.sanna": {
+      "name": "Sanna Virtanen",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.jarrah": {
+      "name": "Jarrah Simpson",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.mo": {
+      "name": "Mohammed “Mo” Hamdan",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.wei": {
+      "name": "Liang Wei",
+      "room": "nrl",
+      "role": "deputy",
+      "orig": true
+     },
+     "racing.ahmed": {
+      "name": "Ahmed Yousef",
+      "room": "racing",
+      "role": "deputy",
+      "orig": true
+     },
+     "racing.aiko": {
+      "name": "Aiko Fujimoto",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.anjali": {
+      "name": "Anjali Rao",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.lenny": {
+      "name": "Lenny Mifsud",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.wazza": {
+      "name": "Warwick “Wazza” Hayes",
+      "room": "racing",
+      "role": "director",
+      "orig": true
+     },
+     "soccer.callum": {
+      "name": "Callum Reid",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": true
+     },
+     "soccer.jiwoo": {
+      "name": "Park Ji-woo",
+      "room": "soccer",
+      "role": "deputy",
+      "orig": true
+     },
+     "soccer.kenny": {
+      "name": "Kenny Wong",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": true
+     },
+     "soccer.luis": {
+      "name": "Luis Etxeberria",
+      "room": "soccer",
+      "role": "director",
+      "orig": true
+     },
+     "soccer.samira": {
+      "name": "Samira Benali",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": true
+     },
+     "tennis.jasper": {
+      "name": "Jasper",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": true
+     },
+     "tennis.kwame": {
+      "name": "Kwame Asante",
+      "room": "tennis",
+      "role": "director",
+      "orig": true
+     },
+     "tennis.lucia": {
+      "name": "Lucía Ferrer",
+      "room": "tennis",
+      "role": "deputy",
+      "orig": true
+     },
+     "tennis.rosa": {
+      "name": "Rosa",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": true
+     },
+     "tennis.yuki": {
+      "name": "Yuki Tanabe",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.carla": {
+      "name": "Carla Ferreira",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.hannah": {
+      "name": "Hannah Okafor",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.ray": {
+      "name": "Ramón “Ray” Delgado",
+      "room": "ufc",
+      "role": "director",
+      "orig": true
+     },
+     "ufc.tank": {
+      "name": "Dennis “Tank” Moloney",
+      "room": "ufc",
+      "role": "deputy",
+      "orig": true
+     },
+     "ufc.new49": {
+      "name": "Dima Eze",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": false
+     },
+     "ufc.new50": {
+      "name": "Gia Zhou",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": false
+     },
+     "nrl.new50": {
+      "name": "Ravi Jensen",
+      "room": "nrl",
+      "role": "director",
+      "orig": false
+     },
+     "nhl.new51": {
+      "name": "Petra Delgado",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": false
+     },
+     "racing.new52": {
+      "name": "Hana Delgado",
+      "room": "racing",
+      "role": "analyst",
+      "orig": false
+     },
+     "nfl.new51": {
+      "name": "Xavi Rossi",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": false
+     },
+     "nrl.new51": {
+      "name": "Mateus Costa",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": false
+     }
+    }
+   }
+  },
+  "sharp": {
+   "W_med": 361529.7918695811,
+   "W_p10": 324276.29481017403,
+   "W_p90": 400027.28514188307,
+   "mean_edge": 0.0,
+   "runs": 300,
+   "T_med": 107895.97558679465,
+   "T_p10": 70206.68001583693,
+   "T_p90": 218636.89565437482,
+   "broke_pct": 0.0,
+   "reserve_pct": 1.0,
+   "fires": 0.25666666666666665,
+   "hires": 8.543333333333333,
+   "promos": 0.10666666666666667,
+   "newrooms": 0,
+   "monthly": [
+    {
+     "month": "2026-12",
+     "T_p10": 494960,
+     "T_med": 497322,
+     "T_p90": 499310,
+     "W_p10": 736740,
+     "W_med": 740552,
+     "W_p90": 743404,
+     "heads_med": 50.0,
+     "floor_cum_med": 202,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-01",
+     "T_p10": 433137,
+     "T_med": 439836,
+     "T_p90": 445697,
+     "W_p10": 706795,
+     "W_med": 716487,
+     "W_p90": 724403,
+     "heads_med": 50.0,
+     "floor_cum_med": 1356,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-02",
+     "T_p10": 417167,
+     "T_med": 435086,
+     "T_p90": 452536,
+     "W_p10": 689265,
+     "W_med": 701129,
+     "W_p90": 714554,
+     "heads_med": 50.0,
+     "floor_cum_med": 1228,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-03",
+     "T_p10": 425570,
+     "T_med": 440578,
+     "T_p90": 455790,
+     "W_p10": 672203,
+     "W_med": 686395,
+     "W_p90": 702202,
+     "heads_med": 50.0,
+     "floor_cum_med": 1288,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-04",
+     "T_p10": 416985,
+     "T_med": 430332,
+     "T_p90": 443648,
+     "W_p10": 651888,
+     "W_med": 668316,
+     "W_p90": 688226,
+     "heads_med": 51.0,
+     "floor_cum_med": 2652,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-05",
+     "T_p10": 399129,
+     "T_med": 416562,
+     "T_p90": 429836,
+     "W_p10": 634098,
+     "W_med": 652632,
+     "W_p90": 675323,
+     "heads_med": 51.0,
+     "floor_cum_med": 2318,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-06",
+     "T_p10": 383533,
+     "T_med": 399643,
+     "T_p90": 414704,
+     "W_p10": 614644,
+     "W_med": 634620,
+     "W_p90": 660545,
+     "heads_med": 51.0,
+     "floor_cum_med": 4524,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-07",
+     "T_p10": 360699,
+     "T_med": 375554,
+     "T_p90": 391752,
+     "W_p10": 599981,
+     "W_med": 621582,
+     "W_p90": 647012,
+     "heads_med": 51.0,
+     "floor_cum_med": 7178,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-08",
+     "T_p10": 328374,
+     "T_med": 347706,
+     "T_p90": 366982,
+     "W_p10": 585384,
+     "W_med": 607377,
+     "W_p90": 631285,
+     "heads_med": 51.0,
+     "floor_cum_med": 7899,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-09",
+     "T_p10": 309811,
+     "T_med": 330765,
+     "T_p90": 352156,
+     "W_p10": 565471,
+     "W_med": 589349,
+     "W_p90": 612461,
+     "heads_med": 52.0,
+     "floor_cum_med": 9028,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-10",
+     "T_p10": 297056,
+     "T_med": 313720,
+     "T_p90": 335228,
+     "W_p10": 549359,
+     "W_med": 574196,
+     "W_p90": 599032,
+     "heads_med": 52.0,
+     "floor_cum_med": 8965,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-11",
+     "T_p10": 287054,
+     "T_med": 305888,
+     "T_p90": 329339,
+     "W_p10": 535208,
+     "W_med": 560316,
+     "W_p90": 588022,
+     "heads_med": 52.0,
+     "floor_cum_med": 10694,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2027-12",
+     "T_p10": 263394,
+     "T_med": 285426,
+     "T_p90": 308749,
+     "W_p10": 516211,
+     "W_med": 543224,
+     "W_p90": 571766,
+     "heads_med": 53.0,
+     "floor_cum_med": 15933,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-01",
+     "T_p10": 240726,
+     "T_med": 257145,
+     "T_p90": 281978,
+     "W_p10": 493497,
+     "W_med": 522184,
+     "W_p90": 550713,
+     "heads_med": 53.0,
+     "floor_cum_med": 16434,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-02",
+     "T_p10": 242798,
+     "T_med": 272962,
+     "T_p90": 386748,
+     "W_p10": 474731,
+     "W_med": 504052,
+     "W_p90": 534201,
+     "heads_med": 53.0,
+     "floor_cum_med": 16934,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-03",
+     "T_p10": 208213,
+     "T_med": 248434,
+     "T_p90": 365073,
+     "W_p10": 458851,
+     "W_med": 491104,
+     "W_p90": 522552,
+     "heads_med": 53.0,
+     "floor_cum_med": 18129,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-04",
+     "T_p10": 192461,
+     "T_med": 223395,
+     "T_p90": 347127,
+     "W_p10": 445383,
+     "W_med": 477314,
+     "W_p90": 511375,
+     "heads_med": 53.0,
+     "floor_cum_med": 20524,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-05",
+     "T_p10": 183346,
+     "T_med": 213406,
+     "T_p90": 321535,
+     "W_p10": 433138,
+     "W_med": 463224,
+     "W_p90": 498800,
+     "heads_med": 53.0,
+     "floor_cum_med": 23282,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-06",
+     "T_p10": 167774,
+     "T_med": 198073,
+     "T_p90": 301416,
+     "W_p10": 412890,
+     "W_med": 445322,
+     "W_p90": 482101,
+     "heads_med": 53.0,
+     "floor_cum_med": 23604,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-07",
+     "T_p10": 147076,
+     "T_med": 175760,
+     "T_p90": 284611,
+     "W_p10": 399949,
+     "W_med": 431036,
+     "W_p90": 471623,
+     "heads_med": 53.0,
+     "floor_cum_med": 26012,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-08",
+     "T_p10": 125586,
+     "T_med": 156858,
+     "T_p90": 269738,
+     "W_p10": 380324,
+     "W_med": 414218,
+     "W_p90": 452575,
+     "heads_med": 53.0,
+     "floor_cum_med": 27346,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-09",
+     "T_p10": 112869,
+     "T_med": 145888,
+     "T_p90": 255365,
+     "W_p10": 366233,
+     "W_med": 399222,
+     "W_p90": 438778,
+     "heads_med": 52.0,
+     "floor_cum_med": 29144,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-10",
+     "T_p10": 100143,
+     "T_med": 132605,
+     "T_p90": 243915,
+     "W_p10": 353099,
+     "W_med": 385396,
+     "W_p90": 426726,
+     "heads_med": 52.0,
+     "floor_cum_med": 30646,
+     "fires_med": 0.0,
+     "n": 300
+    },
+    {
+     "month": "2028-11",
+     "T_p10": 92967,
+     "T_med": 130717,
+     "T_p90": 235979,
+     "W_p10": 333852,
+     "W_med": 370876,
+     "W_p90": 410553,
+     "heads_med": 52.0,
+     "floor_cum_med": 33064,
+     "fires_med": 0.0,
+     "n": 300
+    }
+   ],
+   "survival": {
+    "cricket.fatima": 0.91,
+    "cricket.immy": 0.89,
+    "cricket.marlon": 0.98,
+    "cricket.rahul": 0.92,
+    "cricket.thandi": 0.92,
+    "mlb.cody": 0.92,
+    "mlb.dale": 0.89,
+    "mlb.jake": 0.88,
+    "mlb.naomi": 0.92,
+    "mlb.rafi": 0.97,
+    "nba.aaliyah": 0.92,
+    "nba.danny": 0.91,
+    "nba.gunnar": 0.9,
+    "nba.matej": 0.9,
+    "nba.zara": 1.0,
+    "nfl.brett": 0.93,
+    "nfl.earl": 0.93,
+    "nfl.priya": 0.9,
+    "nfl.remy": 0.99,
+    "nfl.theo": 0.91,
+    "nhl.darnell": 0.87,
+    "nhl.kayla": 0.92,
+    "nhl.marc": 0.89,
+    "nhl.matty": 1.0,
+    "nhl.sanna": 0.91,
+    "nrl.jarrah": 0.9,
+    "nrl.mo": 0.93,
+    "nrl.paddy": 0.98,
+    "racing.ahmed": 0.91,
+    "racing.aiko": 0.91,
+    "racing.anjali": 0.9,
+    "racing.lenny": 0.9,
+    "racing.wazza": 1.0,
+    "soccer.callum": 0.91,
+    "soccer.jiwoo": 0.91,
+    "soccer.kenny": 0.91,
+    "soccer.luis": 0.99,
+    "tennis.jasper": 0.89,
+    "tennis.kwame": 1.0,
+    "tennis.lucia": 0.88,
+    "tennis.rosa": 0.9,
+    "tennis.yuki": 0.91,
+    "ufc.hannah": 0.92,
+    "ufc.ray": 0.98,
+    "ufc.tank": 0.9,
+    "ufc.tav": 0.87,
+    "nrl.wei": 0.92,
+    "soccer.samira": 0.86,
+    "ufc.carla": 0.92
+   },
+   "story": {
+    "seed": 18,
+    "T": 107647.7210182801,
+    "broke": null,
+    "ev": [
+     [
+      12,
+      "RESIGNED Imogen “Immy” Blackwood (CRICKET), life moved on"
+     ],
+     [
+      12,
+      "HIRED Jada Walsh (CRICKET analyst) — replaces a resignation"
+     ],
+     [
+      12,
+      "RESIGNED Marc-André Gagnon (NHL), life moved on"
+     ],
+     [
+      12,
+      "HIRED Pita Ekström (NHL deputy) — replaces a resignation"
+     ],
+     [
+      12,
+      "HIRED Jun Delgado (CRICKET analyst) — headcount request approved (room +$6,095 over 8 wks)"
+     ],
+     [
+      12,
+      "HIRED Femi Mercer (UFC analyst) — headcount request approved (room +$9,650 over 8 wks)"
+     ],
+     [
+      25,
+      "HIRED Hamish Ivanova (NBA analyst) — headcount request approved (room +$5,483 over 8 wks)"
+     ],
+     [
+      25,
+      "HIRED Mateus Fonoti (NRL analyst) — headcount request approved (room +$12,797 over 8 wks)"
+     ],
+     [
+      25,
+      "HIRED Hana Hoang (MLB analyst) — headcount request approved (room +$12,932 over 8 wks)"
+     ],
+     [
+      25,
+      "HIRED Ines Tupou (NHL analyst) — headcount request approved (room +$5,651 over 8 wks)"
+     ],
+     [
+      38,
+      "RESIGNED Dennis “Tank” Moloney (UFC), life moved on"
+     ],
+     [
+      38,
+      "HIRED Jada Clarke (UFC deputy) — replaces a resignation"
+     ],
+     [
+      38,
+      "HIRED Tobi Tupou (UFC analyst) — headcount request approved (room +$6,971 over 8 wks)"
+     ],
+     [
+      43,
+      "Raine Fitzgerald retires at 67. Farewell party in the break room."
+     ],
+     [
+      43,
+      "HIRED Ravi Lopez (NRL analyst) — replaces Raine (Tash's shortlist)"
+     ],
+     [
+      51,
+      "HIRED Eli Hoang (NFL analyst) — headcount request approved (room +$7,046 over 8 wks)"
+     ],
+     [
+      54,
+      "⚠️ Treasury under the $250k reserve: Cilla declares austerity (bases capped at $3k, BBQ halved, hiring frozen)"
+     ],
+     [
+      56,
+      "Treasury back above $350k: austerity lifted"
+     ],
+     [
+      77,
+      "PLAN: Dale Rourke (MLB) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      77,
+      "PLAN: Matej Kos (NBA) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ],
+     [
+      90,
+      "PLAN: Anjali Rao (RACING) moved to a smaller bankroll + coach for 2 quarters instead of the panel"
+     ]
+    ],
+    "q": [
+     [
+      12,
+      "2027-03-01",
+      433258,
+      52,
+      6681
+     ],
+     [
+      25,
+      "2027-05-31",
+      409213,
+      56,
+      50250
+     ],
+     [
+      38,
+      "2027-08-30",
+      317846,
+      57,
+      -3230
+     ],
+     [
+      51,
+      "2027-11-29",
+      287313,
+      58,
+      17432
+     ],
+     [
+      64,
+      "2028-02-28",
+      224344,
+      58,
+      -9626
+     ],
+     [
+      77,
+      "2028-05-29",
+      186984,
+      58,
+      1350
+     ],
+     [
+      90,
+      "2028-08-28",
+      123152,
+      58,
+      -10486
+     ],
+     [
+      103,
+      "2028-11-27",
+      107648,
+      58,
+      37490
+     ]
+    ],
+    "roster": {
+     "cricket.fatima": {
+      "name": "Fatima Qureshi",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": true
+     },
+     "cricket.marlon": {
+      "name": "Marlon Clarke",
+      "room": "cricket",
+      "role": "director",
+      "orig": true
+     },
+     "cricket.rahul": {
+      "name": "Rahul Menon",
+      "room": "cricket",
+      "role": "deputy",
+      "orig": true
+     },
+     "cricket.thandi": {
+      "name": "Thandi Nkosi",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.cody": {
+      "name": "Cody “Bananas” Brinkley",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.dale": {
+      "name": "Dale Rourke",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.jake": {
+      "name": "Jake “Steam” Kowalski",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": true
+     },
+     "mlb.naomi": {
+      "name": "Naomi Feldman",
+      "room": "mlb",
+      "role": "deputy",
+      "orig": true
+     },
+     "mlb.rafi": {
+      "name": "Rafael “Rafi” Mejía",
+      "room": "mlb",
+      "role": "director",
+      "orig": true
+     },
+     "nba.aaliyah": {
+      "name": "Aaliyah Brooks",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.danny": {
+      "name": "Danny Reyes",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.gunnar": {
+      "name": "Gunnar “Gus” Lindqvist",
+      "room": "nba",
+      "role": "deputy",
+      "orig": true
+     },
+     "nba.matej": {
+      "name": "Matej Kos",
+      "room": "nba",
+      "role": "analyst",
+      "orig": true
+     },
+     "nba.zara": {
+      "name": "Zara Haddad",
+      "room": "nba",
+      "role": "director",
+      "orig": true
+     },
+     "nfl.brett": {
+      "name": "Brett Calloway",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nfl.earl": {
+      "name": "Earl “Big Smoke” Washington",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nfl.priya": {
+      "name": "Priya Venkataraman",
+      "room": "nfl",
+      "role": "deputy",
+      "orig": true
+     },
+     "nfl.remy": {
+      "name": "Rémy “Boudin” Thibodeaux",
+      "room": "nfl",
+      "role": "director",
+      "orig": true
+     },
+     "nfl.theo": {
+      "name": "Theo Okonkwo",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.darnell": {
+      "name": "Darnell Jefferson",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.kayla": {
+      "name": "Kayla Morningstar",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nhl.matty": {
+      "name": "Matías “Matty” Ortega",
+      "room": "nhl",
+      "role": "director",
+      "orig": true
+     },
+     "nhl.sanna": {
+      "name": "Sanna Virtanen",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.jarrah": {
+      "name": "Jarrah Simpson",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.mo": {
+      "name": "Mohammed “Mo” Hamdan",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": true
+     },
+     "nrl.paddy": {
+      "name": "Patrick “Paddy” Molloy",
+      "room": "nrl",
+      "role": "director",
+      "orig": true
+     },
+     "nrl.wei": {
+      "name": "Liang Wei",
+      "room": "nrl",
+      "role": "deputy",
+      "orig": true
+     },
+     "racing.ahmed": {
+      "name": "Ahmed Yousef",
+      "room": "racing",
+      "role": "deputy",
+      "orig": true
+     },
+     "racing.aiko": {
+      "name": "Aiko Fujimoto",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.anjali": {
+      "name": "Anjali Rao",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.lenny": {
+      "name": "Lenny Mifsud",
+      "room": "racing",
+      "role": "analyst",
+      "orig": true
+     },
+     "racing.wazza": {
+      "name": "Warwick “Wazza” Hayes",
+      "room": "racing",
+      "role": "director",
+      "orig": true
+     },
+     "soccer.callum": {
+      "name": "Callum Reid",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": true
+     },
+     "soccer.jiwoo": {
+      "name": "Park Ji-woo",
+      "room": "soccer",
+      "role": "deputy",
+      "orig": true
+     },
+     "soccer.kenny": {
+      "name": "Kenny Wong",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": true
+     },
+     "soccer.luis": {
+      "name": "Luis Etxeberria",
+      "room": "soccer",
+      "role": "director",
+      "orig": true
+     },
+     "soccer.samira": {
+      "name": "Samira Benali",
+      "room": "soccer",
+      "role": "analyst",
+      "orig": true
+     },
+     "tennis.jasper": {
+      "name": "Jasper",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": true
+     },
+     "tennis.kwame": {
+      "name": "Kwame Asante",
+      "room": "tennis",
+      "role": "director",
+      "orig": true
+     },
+     "tennis.lucia": {
+      "name": "Lucía Ferrer",
+      "room": "tennis",
+      "role": "deputy",
+      "orig": true
+     },
+     "tennis.rosa": {
+      "name": "Rosa",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": true
+     },
+     "tennis.yuki": {
+      "name": "Yuki Tanabe",
+      "room": "tennis",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.carla": {
+      "name": "Carla Ferreira",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.hannah": {
+      "name": "Hannah Okafor",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": true
+     },
+     "ufc.ray": {
+      "name": "Ramón “Ray” Delgado",
+      "room": "ufc",
+      "role": "director",
+      "orig": true
+     },
+     "ufc.tav": {
+      "name": "Tavita “Tav” Leaupepe",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": true
+     },
+     "cricket.new49": {
+      "name": "Jada Walsh",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": false
+     },
+     "nhl.new49": {
+      "name": "Pita Ekström",
+      "room": "nhl",
+      "role": "deputy",
+      "orig": false
+     },
+     "cricket.new50": {
+      "name": "Jun Delgado",
+      "room": "cricket",
+      "role": "analyst",
+      "orig": false
+     },
+     "ufc.new51": {
+      "name": "Femi Mercer",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": false
+     },
+     "nba.new52": {
+      "name": "Hamish Ivanova",
+      "room": "nba",
+      "role": "analyst",
+      "orig": false
+     },
+     "nrl.new53": {
+      "name": "Mateus Fonoti",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": false
+     },
+     "mlb.new54": {
+      "name": "Hana Hoang",
+      "room": "mlb",
+      "role": "analyst",
+      "orig": false
+     },
+     "nhl.new55": {
+      "name": "Ines Tupou",
+      "room": "nhl",
+      "role": "analyst",
+      "orig": false
+     },
+     "ufc.new55": {
+      "name": "Jada Clarke",
+      "room": "ufc",
+      "role": "deputy",
+      "orig": false
+     },
+     "ufc.new56": {
+      "name": "Tobi Tupou",
+      "room": "ufc",
+      "role": "analyst",
+      "orig": false
+     },
+     "nrl.new56": {
+      "name": "Ravi Lopez",
+      "room": "nrl",
+      "role": "analyst",
+      "orig": false
+     },
+     "nfl.new57": {
+      "name": "Eli Hoang",
+      "room": "nfl",
+      "role": "analyst",
+      "orig": false
+     }
+    }
+   }
+  }
+ }
+}

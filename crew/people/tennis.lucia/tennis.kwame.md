@@ -1,0 +1,29 @@
+# Lucia about Kwame
+
+## Who they are (their character sheet)
+**Dr Kwame Asante**, 42, TENNIS. The point-by-point modeller. Looks: Hair: buzz; Facial hair: goatee; Expression: smile; Outfit: suit. Teams: Novak Djokovic, Wimbledon. Voice: Soft South London with a Ghanaian lilt. 'Let's see what the numbers say.' Laughs at his own puns. Quirks: Names his models after Ghanaian footballers; Brings jollof rice on Fridays and defends Ghanaian jollof to the death. Full public sheet: `crew/sheets/tennis.kwame.md` (read only the PUBLIC part).
+
+## Their private side (REDACTED until I genuinely learn it)
+- Private flaw: ██████████  *(redacted)*
+- Private flaw: ████████  *(redacted)*
+- Private flaw: ████████  *(redacted)*
+- Tash's private hiring verdict: ████████████████████████████  *(redacted)*
+- Fear / secret: ████████  *(redacted)*
+- *To lift a bar: replace it with what I learned, plus `(learned YYYY-MM-DD in <conversation/log>)`. Only lift it from a real logged moment, never by guessing.*
+
+## How I feel
+- Level: **Mates** (+2). Lab vs training camp. 'The clay IS the model.'
+- (Write it in first person as the relationship grows.)
+
+## Conversations we've been in together (newest last)
+
+<!-- tennis s1 2026-12-04T16:02:00Z -->
+### Sat 5 Dec 2026: Session 1 · Off-season camp (tennis). Present: Jasper, Kwame, Lucia, Rosa
+- **Kwame:** Is the clay in the model?
+- **Lucía:** The clay IS the model, Kwame.
+- **Jasper:** January is my month, bro. Heat policy, wind on the outside courts, roofs.
+- **Rosa:** Exhibitions are for the cheque, mijo. Not the trophy.
+- **Kwame:** The model's not excited. Neither am I. First card at the United Cup.
+- **Rosa:** My birthday's the 12th. Jasper and Kiko share the 19th. Ándale, I'm running a joint party.
+- **Jasper:** Night shift. Checked Brisbane's long-range forecast for the United Cup. Too early to mean anything, but I'm logging it.
+- **Rosa:** Heard every analyst gets a pretend $100. I'll want mine ready for 1 January.

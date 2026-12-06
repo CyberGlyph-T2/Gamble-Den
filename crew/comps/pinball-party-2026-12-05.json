@@ -1,0 +1,452 @@
+{
+ "title": "The Den Pinball Cup",
+ "date": "2026-12-05",
+ "host": "lobby.kiko",
+ "referee": "boss.tash",
+ "waves": 1,
+ "attendees": [
+  "boardroom.cilla",
+  "cricket.fatima",
+  "cricket.immy",
+  "cricket.marlon",
+  "cricket.rahul",
+  "cricket.thandi",
+  "lobby.grace",
+  "lobby.kiko",
+  "mlb.cody",
+  "mlb.dale",
+  "mlb.jake",
+  "mlb.naomi",
+  "mlb.rafi",
+  "nba.aaliyah",
+  "nba.danny",
+  "nba.gunnar",
+  "nba.matej",
+  "nba.zara",
+  "nfl.brett",
+  "nfl.earl",
+  "nfl.priya",
+  "nfl.remy",
+  "nfl.theo",
+  "nhl.darnell",
+  "nhl.kayla",
+  "nhl.marc",
+  "nhl.matty",
+  "nhl.sanna",
+  "nrl.jarrah",
+  "nrl.mo",
+  "nrl.paddy",
+  "nrl.raine",
+  "nrl.wei",
+  "racing.ahmed",
+  "racing.aiko",
+  "racing.anjali",
+  "racing.lenny",
+  "racing.wazza",
+  "soccer.callum",
+  "soccer.jiwoo",
+  "soccer.kenny",
+  "soccer.luis",
+  "soccer.samira",
+  "tennis.jasper",
+  "tennis.kwame",
+  "tennis.lucia",
+  "tennis.rosa",
+  "tennis.yuki",
+  "ufc.carla",
+  "ufc.hannah",
+  "ufc.ray",
+  "ufc.tank",
+  "ufc.tav"
+ ],
+ "champion": "nfl.earl",
+ "board": [
+  {
+   "who": "tennis.kwame",
+   "score": 9977720
+  },
+  {
+   "who": "nba.gunnar",
+   "score": 6789480
+  },
+  {
+   "who": "soccer.samira",
+   "score": 6257930
+  },
+  {
+   "who": "soccer.luis",
+   "score": 5607630
+  },
+  {
+   "who": "racing.wazza",
+   "score": 4373830
+  },
+  {
+   "who": "nrl.wei",
+   "score": 3373310
+  },
+  {
+   "who": "cricket.immy",
+   "score": 3061270
+  },
+  {
+   "who": "nrl.raine",
+   "score": 3016440
+  },
+  {
+   "who": "cricket.marlon",
+   "score": 2953660
+  },
+  {
+   "who": "tennis.jasper",
+   "score": 2746770
+  },
+  {
+   "who": "nba.zara",
+   "score": 2290360
+  },
+  {
+   "who": "ufc.ray",
+   "score": 2234250
+  },
+  {
+   "who": "nfl.earl",
+   "score": 2195470
+  },
+  {
+   "who": "racing.aiko",
+   "score": 2183780
+  },
+  {
+   "who": "ufc.hannah",
+   "score": 2086690
+  },
+  {
+   "who": "soccer.jiwoo",
+   "score": 2006210
+  },
+  {
+   "who": "racing.lenny",
+   "score": 1990580
+  },
+  {
+   "who": "ufc.tav",
+   "score": 1945290
+  },
+  {
+   "who": "soccer.kenny",
+   "score": 1754180
+  },
+  {
+   "who": "nfl.brett",
+   "score": 1458070
+  },
+  {
+   "who": "nrl.mo",
+   "score": 1450610
+  },
+  {
+   "who": "racing.ahmed",
+   "score": 1420400
+  },
+  {
+   "who": "cricket.rahul",
+   "score": 1412840
+  },
+  {
+   "who": "mlb.naomi",
+   "score": 1382690
+  },
+  {
+   "who": "lobby.grace",
+   "score": 1247440
+  },
+  {
+   "who": "nba.matej",
+   "score": 1239120
+  },
+  {
+   "who": "nhl.sanna",
+   "score": 1185620
+  },
+  {
+   "who": "nhl.matty",
+   "score": 1169750
+  },
+  {
+   "who": "nhl.darnell",
+   "score": 1113190
+  },
+  {
+   "who": "nrl.paddy",
+   "score": 1013540
+  },
+  {
+   "who": "tennis.lucia",
+   "score": 962280
+  },
+  {
+   "who": "ufc.tank",
+   "score": 941250
+  },
+  {
+   "who": "boardroom.cilla",
+   "score": 923530
+  },
+  {
+   "who": "nba.aaliyah",
+   "score": 916750
+  },
+  {
+   "who": "nrl.jarrah",
+   "score": 910550
+  },
+  {
+   "who": "nba.danny",
+   "score": 898830
+  },
+  {
+   "who": "mlb.dale",
+   "score": 891590
+  },
+  {
+   "who": "racing.anjali",
+   "score": 865930
+  },
+  {
+   "who": "soccer.callum",
+   "score": 844320
+  },
+  {
+   "who": "cricket.thandi",
+   "score": 819820
+  },
+  {
+   "who": "nfl.theo",
+   "score": 819430
+  },
+  {
+   "who": "cricket.fatima",
+   "score": 788270
+  },
+  {
+   "who": "tennis.rosa",
+   "score": 780440
+  },
+  {
+   "who": "lobby.kiko",
+   "score": 701200
+  },
+  {
+   "who": "ufc.carla",
+   "score": 666920
+  },
+  {
+   "who": "tennis.yuki",
+   "score": 660580
+  },
+  {
+   "who": "mlb.jake",
+   "score": 627700
+  },
+  {
+   "who": "mlb.rafi",
+   "score": 470080
+  },
+  {
+   "who": "nfl.priya",
+   "score": 388500
+  },
+  {
+   "who": "nhl.marc",
+   "score": 342320
+  },
+  {
+   "who": "nhl.kayla",
+   "score": 254000
+  },
+  {
+   "who": "nfl.remy",
+   "score": 249600
+  },
+  {
+   "who": "mlb.cody",
+   "score": 223200
+  }
+ ],
+ "bracket": [
+  {
+   "round": "Round of 16",
+   "matches": [
+    {
+     "a": "tennis.kwame",
+     "a_score": 1978840,
+     "b": "soccer.jiwoo",
+     "b_score": 668030,
+     "winner": "tennis.kwame"
+    },
+    {
+     "a": "nba.gunnar",
+     "a_score": 463880,
+     "b": "ufc.hannah",
+     "b_score": 1472480,
+     "winner": "ufc.hannah"
+    },
+    {
+     "a": "soccer.samira",
+     "a_score": 3825980,
+     "b": "racing.aiko",
+     "b_score": 1189280,
+     "winner": "soccer.samira"
+    },
+    {
+     "a": "soccer.luis",
+     "a_score": 901320,
+     "b": "nfl.earl",
+     "b_score": 1163680,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "racing.wazza",
+     "a_score": 465370,
+     "b": "ufc.ray",
+     "b_score": 589680,
+     "winner": "ufc.ray"
+    },
+    {
+     "a": "nrl.wei",
+     "a_score": 1532810,
+     "b": "nba.zara",
+     "b_score": 926250,
+     "winner": "nrl.wei"
+    },
+    {
+     "a": "cricket.immy",
+     "a_score": 1463430,
+     "b": "tennis.jasper",
+     "b_score": 2324690,
+     "winner": "tennis.jasper"
+    },
+    {
+     "a": "nrl.raine",
+     "a_score": 445160,
+     "b": "cricket.marlon",
+     "b_score": 1779230,
+     "winner": "cricket.marlon"
+    }
+   ]
+  },
+  {
+   "round": "Quarter-finals",
+   "matches": [
+    {
+     "a": "tennis.kwame",
+     "a_score": 894700,
+     "b": "cricket.marlon",
+     "b_score": 1654950,
+     "winner": "cricket.marlon"
+    },
+    {
+     "a": "ufc.hannah",
+     "a_score": 563460,
+     "b": "tennis.jasper",
+     "b_score": 791780,
+     "winner": "tennis.jasper"
+    },
+    {
+     "a": "soccer.samira",
+     "a_score": 3623350,
+     "b": "nrl.wei",
+     "b_score": 1445360,
+     "winner": "soccer.samira"
+    },
+    {
+     "a": "nfl.earl",
+     "a_score": 585220,
+     "b": "ufc.ray",
+     "b_score": 543450,
+     "winner": "nfl.earl"
+    }
+   ]
+  },
+  {
+   "round": "Semi-finals",
+   "matches": [
+    {
+     "a": "cricket.marlon",
+     "a_score": 284610,
+     "b": "nfl.earl",
+     "b_score": 2233720,
+     "winner": "nfl.earl"
+    },
+    {
+     "a": "tennis.jasper",
+     "a_score": 1058910,
+     "b": "soccer.samira",
+     "b_score": 740460,
+     "winner": "tennis.jasper"
+    }
+   ]
+  },
+  {
+   "round": "Final",
+   "matches": [
+    {
+     "a": "nfl.earl",
+     "a_score": 1215540,
+     "b": "tennis.jasper",
+     "b_score": 1204240,
+     "winner": "nfl.earl"
+    }
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "who": [
+    "nfl.earl",
+    "tennis.jasper"
+   ],
+   "text": "Final: Earl 1,215,540 v Jasper 1,204,240. Earl wins by 11,300 at 58 years young. Jasper wants a rematch."
+  },
+  {
+   "who": [
+    "cricket.marlon",
+    "tennis.kwame"
+   ],
+   "text": "Upset: Marlon knocks out top qualifier Kwame (9.98M in qualifying). Kwame buys the ginger beer."
+  },
+  {
+   "who": [
+    "nfl.brett",
+    "lobby.kiko"
+   ],
+   "text": "Brett (20th) gloats at host Kiko (44th). She gives him a second Ice Queen sticker."
+  },
+  {
+   "who": [
+    "lobby.kiko",
+    "ufc.tank"
+   ],
+   "text": "Kiko and Tank's doubles side-game, 'Team Staredown Bubblegum'. Lost by a million, best ten minutes of the day."
+  },
+  {
+   "who": [
+    "nhl.matty",
+    "mlb.cody"
+   ],
+   "text": "'Lowkey undefeated' Matty (28th) and Cody (last) are crowned the Undefeated Club."
+  },
+  {
+   "who": [
+    "soccer.samira"
+   ],
+   "text": "3.8M in the round of 16, out in the semis. 'C'est fou.'"
+  }
+ ],
+ "mo_moments": [
+  "Lenny found Mo at the end of the bar and they talked Western Sydney footy (Eels v Tigers, 2005).",
+  "Raine pulled him into a doubles game nobody was watching. 800,000. 'The ref-stats man has hands.'",
+  "Grace sat with him on the quiet couch with the lolly bowl. 'A courtroom has rules. A party doesn't.'"
+ ]
+}

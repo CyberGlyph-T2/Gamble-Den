@@ -1,0 +1,297 @@
+{
+ "room": "tennis",
+ "updated": "2026-12-05",
+ "sessions": 1,
+ "crew": {
+  "kwame": {
+   "name": "Dr Kwame Asante",
+   "job": "Director",
+   "lane": "Surface-adjusted Elo, serve and return model, point-by-point sims",
+   "fav": "Djokovic, Wimbledon",
+   "mood": "Calm. Building 'Abedi 1.0'.",
+   "arc": "Dad jokes with a logged hit rate (currently 0%)."
+  },
+  "lucia": {
+   "name": "Lucía Ferrer",
+   "job": "Deputy director + analyst",
+   "lane": "Tour knowledge, surfaces, conditions, injuries, coaching changes",
+   "fav": "Nadal, Roland-Garros",
+   "mood": "Passionate. Clay jar installed.",
+   "arc": "Wants to meet Rémy (two coaches who cook)."
+  },
+  "yuki": {
+   "name": "Yuki Tanabe",
+   "job": "Analyst",
+   "lane": "Challenger/ITF markets, qualifying, travel fatigue, integrity",
+   "fav": "Naomi Osaka, Kei Nishikori",
+   "mood": "Shy, eager. Volunteered for 3am.",
+   "arc": "Bonded with Kiko over Japan."
+  },
+  "jasper": {
+   "name": "Jasper Nguyen",
+   "job": "Analyst",
+   "lane": "Weather and conditions: wind, heat, humidity, roofs",
+   "fav": "Alex de Minaur, Western Sydney Wanderers",
+   "mood": "Hyped for the Australian summer.",
+   "arc": "Western Sydney bro bond with Danny (NBA)."
+  },
+  "rosa": {
+   "name": "Rosa Villanueva",
+   "job": "Analyst",
+   "lane": "Draws, order of play, turnarounds, appearance-fee motivation",
+   "fav": "Agassi, Chivas",
+   "mood": "Running the room's logistics already.",
+   "arc": "Planning a joint birthday party (Dec 12 hers, Dec 19 Jasper and Kiko)."
+  }
+ },
+ "relationships": [
+  {
+   "a": "kwame",
+   "b": "lucia",
+   "score": 2,
+   "note": "Lab vs training camp. 'The clay IS the model.'",
+   "timeskip": []
+  },
+  {
+   "a": "kwame",
+   "b": "jasper",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Jasper remembered Kwame's mum's name and asked after her; Kwame helped Jasper rebuild a model that broke the night before a big slate. Rough patch: Jasper felt Kwame talked over them in a meeting, twice.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Kwame covered Jasper's shift when Jasper was crook, no questions asked"
+    },
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Jasper bickered with Kwame about Novak Djokovic, and neither backed down"
+    },
+    {
+     "when": "Y1 M6",
+     "change": -1,
+     "why": "Kwame felt Jasper talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y1 M10",
+     "change": 1,
+     "why": "Jasper remembered Kwame's mum's name and asked after her"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Jasper felt Kwame talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Kwame helped Jasper rebuild a model that broke the night before a big slate"
+    }
+   ]
+  },
+  {
+   "a": "yuki",
+   "b": "jasper",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Jasper stayed late to help Yuki hit a deadline. Rough patch: Yuki bickered with Jasper about Alex de Minaur, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M1",
+     "change": 1,
+     "why": "Jasper stayed late to help Yuki hit a deadline"
+    },
+    {
+     "when": "Y1 M11",
+     "change": -1,
+     "why": "Jasper felt Yuki took credit for their research"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Yuki bickered with Jasper about Alex de Minaur, and neither backed down"
+    }
+   ]
+  },
+  {
+   "a": "rosa",
+   "b": "lucia",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Lucía went to a game with Rosa on a day off. Rough patch: Rosa felt Lucía took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Lucía bickered with Rosa about Andre Agassi, and neither backed down"
+    },
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Lucía went to a game with Rosa on a day off"
+    },
+    {
+     "when": "Y2 M3",
+     "change": -1,
+     "why": "Rosa felt Lucía took credit for their research"
+    }
+   ]
+  },
+  {
+   "a": "rosa",
+   "b": "kwame",
+   "score": 0,
+   "note": "Colleagues after two years. Rough patch: Rosa bickered with Kwame about Novak Djokovic, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Rosa bickered with Kwame about Novak Djokovic, and neither backed down"
+    }
+   ]
+  },
+  {
+   "a": "rosa",
+   "b": "yuki",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Rosa sent Yuki a meme at exactly the right moment; Yuki apologised to Rosa, properly. Rough patch: Rosa argued with Yuki over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M8",
+     "change": 1,
+     "why": "Rosa sent Yuki a meme at exactly the right moment"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Rosa clashed with Yuki over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M8",
+     "change": -1,
+     "why": "Rosa argued with Yuki over a call and it got personal"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Yuki apologised to Rosa, properly"
+    }
+   ]
+  },
+  {
+   "a": "lucia",
+   "b": "yuki",
+   "score": 2,
+   "note": "Mates after two years. Good times: Lucía stayed late to help Yuki hit a deadline; Yuki carpooled with Lucía for a month while Lucía's car was in the shop. Rough patch: Lucía bickered with Yuki about Naomi Osaka, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Lucía bickered with Yuki about Naomi Osaka, and neither backed down"
+    },
+    {
+     "when": "Y1 M10",
+     "change": 1,
+     "why": "Lucía covered Yuki's shift when Yuki was crook, no questions asked"
+    },
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Lucía stayed late to help Yuki hit a deadline"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Yuki carpooled with Lucía for a month while Lucía's car was in the shop"
+    }
+   ]
+  },
+  {
+   "a": "jasper",
+   "b": "rosa",
+   "score": -3,
+   "note": "Rivals after two years. Rough patch: Jasper Rosa ate their clearly labelled lunch from the fridge.",
+   "timeskip": [
+    {
+     "when": "Y1 M5",
+     "change": -1,
+     "why": "Jasper bickered with Rosa about Andre Agassi, and neither backed down"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Rosa Jasper ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M12",
+     "change": -1,
+     "why": "Jasper Rosa ate their clearly labelled lunch from the fridge"
+    }
+   ]
+  },
+  {
+   "a": "jasper",
+   "b": "lucia",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Lucía covered Jasper's shift when Jasper was crook, no questions asked. Rough patch: Lucía fell out with Jasper over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M6",
+     "change": 1,
+     "why": "Lucía covered Jasper's shift when Jasper was crook, no questions asked"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Lucía fell out with Jasper over a fantasy trade"
+    }
+   ]
+  },
+  {
+   "a": "kwame",
+   "b": "yuki",
+   "score": 0,
+   "note": "",
+   "timeskip": []
+  }
+ ],
+ "running_jokes": [
+  "Kwame's dad-joke hit rate spreadsheet",
+  "Lucía's clay jar is non-negotiable",
+  "Rosa's walkie-talkie (no one else has one)",
+  "Yuki bows to the screen"
+ ],
+ "house_rules": [
+  "Model price first, no edge no bet (Kwame)",
+  "Conditions check: heat, wind, roof, ball (Jasper)",
+  "Schedule and motivation check (Rosa)",
+  "Integrity first: pass on odd low-tier line moves (Yuki)",
+  "Pre-match only",
+  "No exhibitions",
+  "Weekly cap 5u, paper units, no chasing"
+ ],
+ "lessons": [],
+ "record": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "units": 0.0,
+  "pending": []
+ },
+ "comp": {
+  "standings": {
+   "kwame": 0,
+   "lucia": 0,
+   "yuki": 0,
+   "jasper": 0,
+   "rosa": 0
+  }
+ },
+ "watchlist": [
+  "United Cup from 1 Jan 2027",
+  "AO 17-31 Jan 2027",
+  "Abedi 1.0 model",
+  "January heat outlook",
+  "Off-season coaching changes and injuries",
+  "AO qualifying entries"
+ ]
+}

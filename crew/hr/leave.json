@@ -1,0 +1,363 @@
+{
+ "about": "Leave and payroll (Cap, 6 Dec: 'do it like a real business'). Grace (HR) approves and logs, and Cilla (finance) pays and tracks balances. Based on Australia's National Employment Standards, plus two 'doona days'. Balances are in days per year, accruing from 6 Dec 2026, with a full year's entitlement shown up front for simplicity.",
+ "entitlements": {
+  "annual": 20,
+  "personal_carers": 10,
+  "doona_days": 2,
+  "compassionate": "2 per occasion",
+  "family_domestic_violence": 10,
+  "long_service": "After 10 years (NSW: 2 months, then 1 month for every further 5 years)",
+  "public_holidays": "All NSW public holidays off (crew/holidays.json)",
+  "parental": "Up to 12 months unpaid, with the right to request 12 more (NES), plus Government Paid Parental Leave"
+ },
+ "rules": [
+  "Annual leave: request through your director at least a week ahead. At most one person per room away at a time (the shift rule). In-season rooms avoid big game days unless the director agrees.",
+  "Sick or carer's leave: tell your director before the run. No certificate for 1-2 days. Grace checks in kindly after 3+ days.",
+  "Doona days (Cap's 'bullshit days'): 2 a year, no questions asked. Mental health counts.",
+  "Leave is paid at the normal weekly wage. Commission keeps accruing on bets placed before the leave.",
+  "Leave never counts against the trust meter or the motivation list. Off is off."
+ ],
+ "balances": {
+  "boardroom.cilla": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "cricket.fatima": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "cricket.immy": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "cricket.marlon": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "cricket.rahul": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "cricket.thandi": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "lobby.kiko": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "mlb.cody": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "mlb.dale": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "mlb.jake": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "mlb.naomi": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "mlb.rafi": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nba.aaliyah": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nba.danny": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nba.gunnar": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nba.matej": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nba.zara": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nfl.brett": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nfl.earl": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nfl.priya": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nfl.remy": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nfl.theo": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nhl.darnell": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nhl.kayla": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nhl.marc": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nhl.matty": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nhl.sanna": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nrl.jarrah": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nrl.mo": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nrl.paddy": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nrl.raine": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "nrl.wei": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "racing.ahmed": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "racing.aiko": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "racing.anjali": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "racing.lenny": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "racing.wazza": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "soccer.callum": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "soccer.jiwoo": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "soccer.kenny": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "soccer.luis": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "soccer.samira": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "tennis.jasper": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "tennis.kwame": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "tennis.lucia": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "tennis.rosa": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "tennis.yuki": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "ufc.carla": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "ufc.hannah": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "ufc.ray": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "ufc.tank": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "ufc.tav": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "lobby.grace": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "boardroom.margo": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "boardroom.tony": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  },
+  "tash": {
+   "annual": 20,
+   "personal_carers": 10,
+   "doona_days": 2,
+   "used": []
+  }
+ },
+ "health_benefits": {
+  "status": "NOT ACTIVE. It's conditional, not a guarantee (Cap: 'if we start making money')",
+  "trigger": "Cilla switches it on when (1) the treasury has grown 3 months in a row, (2) the treasury is above its $750k opening, and (3) the company profit covers the cost for 12 months forward. Then: private hospital and extras cover for every staff member and their families (pretend), announced by Tash.",
+  "review": "Checked in every monthly finance report."
+ }
+}

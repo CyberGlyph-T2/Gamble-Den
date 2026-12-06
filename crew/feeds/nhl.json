@@ -1,0 +1,119 @@
+{
+ "room": "nhl",
+ "session": 12,
+ "title": "Session 2 · Watch list for tonight (quick run)",
+ "when": "7:00pm",
+ "speakers": [
+  {
+   "id": "matty",
+   "name": "Matty",
+   "role": "Director",
+   "color": "#e0a040"
+  },
+  {
+   "id": "marc",
+   "name": "Marc-André",
+   "role": "Deputy",
+   "color": "#c8102e"
+  },
+  {
+   "id": "darnell",
+   "name": "Darnell",
+   "role": "Goalies",
+   "color": "#00205b"
+  },
+  {
+   "id": "kayla",
+   "name": "Kayla",
+   "role": "Shots",
+   "color": "#ff4c00"
+  },
+  {
+   "id": "sanna",
+   "name": "Sanna",
+   "role": "xG model",
+   "color": "#c8a24a"
+  },
+  {
+   "id": "tony",
+   "name": "Tony Ferraro",
+   "role": "Floor Head (Aus & world sports)",
+   "color": "#b5651d"
+  },
+  {
+   "id": "margo",
+   "name": "Margo Delacroix",
+   "role": "Floor Head (US sports)",
+   "color": "#5b7db1"
+  }
+ ],
+ "headline": "Covering the room",
+ "watch": [
+  {
+   "game": "WPG @ VGK · Sun 11am Sydney",
+   "lesson": "Cap's Golden Knights. Fan rules: nobody in the room is a Vegas fan, but Matty keeps the Vegas card extra honest."
+  },
+  {
+   "game": "COL @ NYR · Sun 11am",
+   "lesson": "MacKinnon is at 1.5 points a game. 78% for 1+ point on Poisson."
+  },
+  {
+   "game": "Prop map",
+   "lesson": "crew/nhl/prop-map.md: McDavid 90% for 1+ point, Draisaitl 74% for 3+ shots on goal."
+  }
+ ],
+ "chatter": [
+  {
+   "who": "darnell",
+   "text": "I've got the room till wave two. Bring me cake, Kayla."
+  },
+  {
+   "who": "matty",
+   "text": "First NHL slips are on Tuesday. Kayla, shots-on-goal logs for the Golden Knights by tomorrow night?"
+  },
+  {
+   "who": "kayla",
+   "text": "Already pulling them. And with the pay packets now, nobody's padding stakes. Ray's line in UFC was right: it's on profit, not on betting more."
+  },
+  {
+   "who": "matty",
+   "text": "Same for us from Cap: free range. Shots on goal, saves, power-play points. Anything the data backs."
+  },
+  {
+   "who": "darnell",
+   "text": "Goalie saves overs on a busy night. Say less."
+  },
+  {
+   "who": "matty",
+   "text": "I asked if starting at 54 was fair. Tash said hit for a month and I'll pass half the table. So we hit."
+  },
+  {
+   "who": "marc",
+   "text": "That's the spirit, kid. I'll handle the people. You handle the numbers."
+  },
+  {
+   "who": "matty",
+   "text": "NHL is every morning. Fridays are lighter because Thursday nights in the States are smaller."
+  },
+  {
+   "who": "sanna",
+   "text": "Friday. And no towel rail jokes at the BBQ."
+  },
+  {
+   "who": "matty",
+   "text": "No card tonight. We're building the shots-on-goal database and working out our first slate for the week."
+  },
+  {
+   "who": "sanna",
+   "text": "Birthday cake's still in the fridge if anyone wants it."
+  }
+ ],
+ "card": [],
+ "directorNote": "Matty: first shift is research only. Personal slates start Tuesday once Darnell has confirmed goalies. Research, not guarantees. Pretend money. Gambling Help Online 1800 858 858.",
+ "bossNote": "Tash: a twenty-two-year-old running a room. Prove me right, baby.",
+ "comp": [],
+ "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
+ "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
+ "postedAt": "2026-12-06T07:58:00Z",
+ "dripMinutes": 30
+}

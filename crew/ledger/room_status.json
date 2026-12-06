@@ -1,0 +1,46 @@
+{
+ "about": "Per-room betting status for the site's slips and money panels (crew thread keeps it current).",
+ "updated": "2026-12-06",
+ "rooms": {
+  "nfl": {
+   "state": "in_season",
+   "note": "Week 14 slips in. Settle Mon-Tue."
+  },
+  "nba": {
+   "state": "in_season",
+   "note": "Slates every game day."
+  },
+  "soccer": {
+   "state": "in_season",
+   "note": "EPL Matchweek 15 slips in."
+  },
+  "racing": {
+   "state": "in_season",
+   "note": "First slips: Sha Tin (Hong Kong) today, races from 4:15pm Sydney. Australian meetings from next main run."
+  },
+  "ufc": {
+   "state": "fight_week_next",
+   "note": "UFC 335 slips locked in for Sun 13 Dec. They missed Riyadh (5 Dec) because their first session came after it."
+  },
+  "nhl": {
+   "state": "in_season",
+   "note": "First slips on Tue 8 Dec."
+  },
+  "cricket": {
+   "state": "in_season",
+   "note": "First slips on Tue 8 Dec."
+  },
+  "tennis": {
+   "state": "off_season",
+   "note": "Off-season. Back for the United Cup from 2 Jan 2027. Bankrolls sit at $1,000 until then."
+  },
+  "nrl": {
+   "state": "off_season",
+   "note": "Off-season. Round 1 is in March 2027. Bankrolls sit at $1,000 until then."
+  },
+  "mlb": {
+   "state": "off_season",
+   "note": "Off-season. Opening Day is late March 2027. Bankrolls sit at $1,000 until then."
+  }
+ }
+}

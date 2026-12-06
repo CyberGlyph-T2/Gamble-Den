@@ -1,0 +1,231 @@
+{
+ "updated": "2026-12-06T19:15+11:00",
+ "sydney_hour": 19,
+ "holiday": false,
+ "people": {
+  "nfl.theo": {
+   "room": "breakroom",
+   "spot": "break"
+  },
+  "nfl.priya": {
+   "room": "nfl",
+   "spot": "desk"
+  },
+  "nfl.brett": {
+   "room": "nfl",
+   "spot": "desk"
+  },
+  "nfl.earl": {
+   "room": "nfl",
+   "spot": "desk"
+  },
+  "nfl.remy": {
+   "room": "nfl",
+   "spot": "desk"
+  },
+  "nba.aaliyah": {
+   "room": "nba",
+   "spot": "desk"
+  },
+  "nba.zara": {
+   "room": "nba",
+   "spot": "home"
+  },
+  "nba.danny": {
+   "room": "nba",
+   "spot": "home"
+  },
+  "nba.matej": {
+   "room": "nba",
+   "spot": "home"
+  },
+  "nba.gunnar": {
+   "room": "nba",
+   "spot": "home"
+  },
+  "tennis.rosa": {
+   "room": "breakroom",
+   "spot": "break"
+  },
+  "tennis.jasper": {
+   "room": "tennis",
+   "spot": "desk"
+  },
+  "tennis.yuki": {
+   "room": "tennis",
+   "spot": "desk"
+  },
+  "tennis.lucia": {
+   "room": "tennis",
+   "spot": "desk"
+  },
+  "tennis.kwame": {
+   "room": "tennis",
+   "spot": "desk"
+  },
+  "nrl.paddy": {
+   "room": "nrl",
+   "spot": "desk"
+  },
+  "nrl.mo": {
+   "room": "nrl",
+   "spot": "home"
+  },
+  "nrl.jarrah": {
+   "room": "nrl",
+   "spot": "home"
+  },
+  "nrl.wei": {
+   "room": "nrl",
+   "spot": "home"
+  },
+  "nrl.raine": {
+   "room": "nrl",
+   "spot": "home"
+  },
+  "mlb.rafi": {
+   "room": "mlb",
+   "spot": "desk"
+  },
+  "mlb.naomi": {
+   "room": "mlb",
+   "spot": "home"
+  },
+  "mlb.dale": {
+   "room": "mlb",
+   "spot": "home"
+  },
+  "mlb.cody": {
+   "room": "mlb",
+   "spot": "home"
+  },
+  "mlb.jake": {
+   "room": "mlb",
+   "spot": "home"
+  },
+  "cricket.immy": {
+   "room": "cricket",
+   "spot": "desk"
+  },
+  "cricket.thandi": {
+   "room": "cricket",
+   "spot": "desk"
+  },
+  "cricket.rahul": {
+   "room": "cricket",
+   "spot": "desk"
+  },
+  "cricket.fatima": {
+   "room": "cricket",
+   "spot": "desk"
+  },
+  "cricket.marlon": {
+   "room": "cricket",
+   "spot": "desk"
+  },
+  "nhl.matty": {
+   "room": "nhl",
+   "spot": "desk"
+  },
+  "nhl.sanna": {
+   "room": "nhl",
+   "spot": "home"
+  },
+  "nhl.darnell": {
+   "room": "nhl",
+   "spot": "home"
+  },
+  "nhl.marc": {
+   "room": "nhl",
+   "spot": "home"
+  },
+  "nhl.kayla": {
+   "room": "nhl",
+   "spot": "home"
+  },
+  "racing.ahmed": {
+   "room": "breakroom",
+   "spot": "break"
+  },
+  "racing.wazza": {
+   "room": "racing",
+   "spot": "desk"
+  },
+  "racing.anjali": {
+   "room": "racing",
+   "spot": "desk"
+  },
+  "racing.lenny": {
+   "room": "racing",
+   "spot": "desk"
+  },
+  "racing.aiko": {
+   "room": "racing",
+   "spot": "desk"
+  },
+  "ufc.tank": {
+   "room": "breakroom",
+   "spot": "break"
+  },
+  "ufc.hannah": {
+   "room": "ufc",
+   "spot": "desk"
+  },
+  "ufc.tav": {
+   "room": "ufc",
+   "spot": "desk"
+  },
+  "ufc.ray": {
+   "room": "ufc",
+   "spot": "desk"
+  },
+  "ufc.carla": {
+   "room": "ufc",
+   "spot": "desk"
+  },
+  "soccer.samira": {
+   "room": "breakroom",
+   "spot": "break"
+  },
+  "soccer.jiwoo": {
+   "room": "soccer",
+   "spot": "desk"
+  },
+  "soccer.kenny": {
+   "room": "soccer",
+   "spot": "desk"
+  },
+  "soccer.callum": {
+   "room": "soccer",
+   "spot": "desk"
+  },
+  "soccer.luis": {
+   "room": "soccer",
+   "spot": "desk"
+  },
+  "lobby.kiko": {
+   "room": "lobby",
+   "spot": "desk"
+  },
+  "lobby.grace": {
+   "room": "pf",
+   "spot": "home"
+  },
+  "boardroom.cilla": {
+   "room": "pf",
+   "spot": "home"
+  },
+  "boardroom.margo": {
+   "room": "boardroom",
+   "spot": "desk"
+  },
+  "boardroom.tony": {
+   "room": "boardroom",
+   "spot": "desk"
+  },
+  "tash": {
+   "room": "boardroom",
+   "spot": "desk"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Den Christmas Party 2026",
+ "date": "Wed 23 Dec 2026, break room and lobby, two waves so no room is empty",
+ "budget": 10000,
+ "currency": "AUD (pretend, in-world only, no real money)",
+ "set_by": "Cap, 6 Dec",
+ "committee": {
+  "lead": "lobby.kiko",
+  "people": "lobby.grace",
+  "sign_off": "boss.tash",
+  "books": "boardroom.cilla"
+ },
+ "rules": "Every room can pitch ideas. Kiko and Grace build the plan, Tash signs off, and Cilla tracks every dollar against the $10k. Nothing outside the hard limits. Secret Santa swap happens at the party.",
+ "pitches": [],
+ "spend": [],
+ "spent": 0,
+ "budget_note": "Back to the full $10k for 2026 (Cap, 6 Dec 7:02pm: 'allow them to keep the big Christmas party this year'). One-off, outside Kiko's annual budget. From 2027 the Christmas line is $4,500 in comps/party-budget-2027.md.",
+ "locked_in": [
+  "Photo wall (Cap: \"just give her the photo wall\")",
+  "Fairy lights",
+  "DJ",
+  "Catering + potluck",
+  "Secret Santa swap"
+ ]
+}

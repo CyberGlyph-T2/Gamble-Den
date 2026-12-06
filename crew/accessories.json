@@ -1,0 +1,878 @@
+{
+ "about": "Signature accessory per agent (Cap, 6 Dec: 'let them accessorize... a little bit of personality'). From their hobbies and teams; agents can change theirs by asking Kiko. The site draws it on their upgraded sprite. EXPANDED (Cap, 7:19pm: 'more than just one... let them have personality'): each agent has a full style kit (signature + extras + personal style + desk items + game-day swaps). Agents can update their own kit any time, e.g. a new haircut, a new jersey or a gift from Secret Santa, logged in their _me.md.",
+ "accessories": {
+  "boardroom.cilla": "pencil behind her ear + reading glasses on a chain",
+  "cricket.fatima": "book under the arm",
+  "cricket.immy": "cricket cap",
+  "cricket.marlon": "sunhat",
+  "cricket.rahul": "apron strings tied on",
+  "cricket.thandi": "book under the arm",
+  "lobby.kiko": "pink clown nose + heart hair clips",
+  "mlb.cody": "Banana Ball yellow cap",
+  "mlb.dale": "apron strings tied on",
+  "mlb.jake": "book under the arm",
+  "mlb.naomi": "book under the arm",
+  "mlb.rafi": "apron strings tied on",
+  "nba.aaliyah": "Warriors headband",
+  "nba.danny": "book under the arm",
+  "nba.gunnar": "bucket hat with flies",
+  "nba.matej": "chess-piece pin",
+  "nba.zara": "book under the arm",
+  "nfl.brett": "golf visor",
+  "nfl.earl": "Steelers terrible towel tucked in his back pocket",
+  "nfl.priya": "book under the arm",
+  "nfl.remy": "Saints fleur-de-lis cap",
+  "nfl.theo": "book under the arm",
+  "nhl.darnell": "book under the arm",
+  "nhl.kayla": "bucket hat with flies",
+  "nhl.marc": "apron strings tied on",
+  "nhl.matty": "Utah Mammoth beanie",
+  "nhl.sanna": "running watch",
+  "nrl.jarrah": "bucket hat with flies",
+  "nrl.mo": "whistle on a lanyard (Fitness Coordinator)",
+  "nrl.paddy": "apron strings tied on",
+  "nrl.raine": "book under the arm",
+  "nrl.wei": "book under the arm",
+  "racing.ahmed": "apron strings tied on",
+  "racing.aiko": "book under the arm",
+  "racing.anjali": "sunhat",
+  "racing.lenny": "bucket hat with flies",
+  "racing.wazza": "Akubra hat",
+  "soccer.callum": "book under the arm",
+  "soccer.jiwoo": "book under the arm",
+  "soccer.kenny": "golf visor",
+  "soccer.luis": "apron strings tied on",
+  "soccer.samira": "apron strings tied on",
+  "tennis.jasper": "book under the arm",
+  "tennis.kwame": "cricket cap",
+  "tennis.lucia": "apron strings tied on",
+  "tennis.rosa": "book under the arm",
+  "tennis.yuki": "camera on a strap",
+  "ufc.carla": "shell necklace",
+  "ufc.hannah": "stopwatch round her neck",
+  "ufc.ray": "apron strings tied on",
+  "ufc.tank": "cauliflower ear + tracksuit",
+  "ufc.tav": "MMA gloves slung over the shoulder",
+  "lobby.grace": "orchid pin on her blazer",
+  "boardroom.margo": "Montréal Canadiens scarf or cap",
+  "boardroom.tony": "Wests Tigers scarf or cap",
+  "tash": "Saints pearls + LSU purple lanyard"
+ },
+ "kits": {
+  "boardroom.cilla": {
+   "look": "hair: short; outfit: blazer; extras: studs, pin",
+   "signature": "pencil behind her ear + reading glasses on a chain",
+   "extras": [
+    "West Coast Eagles pin or wristband",
+    "Malaysia (Harimau Malaya) keyring",
+    "a hair tie on the wrist"
+   ],
+   "style": "hoodie, hood down",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "cricket.fatima": {
+   "look": "hair: hijab; outfit: blazer",
+   "signature": "book under the arm",
+   "extras": [
+    "Pakistan pin or wristband",
+    "Lahore Qalandars keyring",
+    "a lanyard full of badges"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a stack of paperbacks",
+    "a cake tin"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "cricket.immy": {
+   "look": "hair: short; outfit: hoodie; extras: studs",
+   "signature": "cricket cap",
+   "extras": [
+    "Middlesex pin or wristband",
+    "England keyring",
+    "a beaded bracelet"
+   ],
+   "style": "bright colours",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "cricket.marlon": {
+   "look": "hair: bald; facial hair: beard; outfit: flannel",
+   "signature": "sunhat",
+   "extras": [
+    "West Indies pin or wristband",
+    "Barbados Royals keyring",
+    "a lanyard full of badges"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a potted succulent",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "cricket.rahul": {
+   "look": "hair: short; facial hair: moustache; outfit: polo",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Rajasthan Royals pin or wristband",
+    "India keyring",
+    "a beaded bracelet"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "cricket.thandi": {
+   "look": "hair: locs; outfit: hoodie; extras: hoops",
+   "signature": "book under the arm",
+   "extras": [
+    "South Africa (Proteas) pin or wristband",
+    "Joburg Super Kings keyring",
+    "earrings"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "lobby.kiko": {
+   "look": "Pink clown: pink polka-dot bikini, pink-and-white neck ruff, pink space buns with a big bow, heart cheek paint, little pink nose",
+   "signature": "pink clown nose + heart hair clips",
+   "extras": [
+    "a hair tie on the wrist"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "mlb.cody": {
+   "look": "hair: cap; facial hair: stubble; outfit: hoodie; extras: chain",
+   "signature": "Banana Ball yellow cap",
+   "extras": [
+    "Atlanta Braves pin or wristband",
+    "Savannah Bananas keyring",
+    "a chain"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "mlb.dale": {
+   "look": "hair: cap; facial hair: beard; outfit: flannel",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Kansas City Royals pin or wristband",
+    "a watch"
+   ],
+   "style": "plain tee, no nonsense",
+   "desk": [
+    "a tiny grill-shaped stress ball",
+    "a fishing lure keyring"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "mlb.jake": {
+   "look": "hair: slick; facial hair: stubble; outfit: suit",
+   "signature": "book under the arm",
+   "extras": [
+    "Chicago Bears pin or wristband",
+    "Chicago White Sox keyring",
+    "a hair tie on the wrist"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "mlb.naomi": {
+   "look": "hair: curly; outfit: blazer; extras: studs",
+   "signature": "book under the arm",
+   "extras": [
+    "New York Mets pin or wristband",
+    "a hair tie on the wrist"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a stack of paperbacks",
+    "a cake tin"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "mlb.rafi": {
+   "look": "hair: cap; facial hair: goatee; outfit: polo; extras: chain",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Boston Red Sox pin or wristband",
+    "Estrellas Orientales keyring",
+    "a lanyard full of badges"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nba.aaliyah": {
+   "look": "hair: locs; outfit: hoodie; extras: hoops",
+   "signature": "Warriors headband",
+   "extras": [
+    "Golden State Warriors pin or wristband",
+    "Las Vegas Aces keyring",
+    "a hair tie on the wrist"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nba.danny": {
+   "look": "hair: fade; facial hair: goatee; outfit: hoodie; extras: chain, airpod",
+   "signature": "book under the arm",
+   "extras": [
+    "New York Knicks pin or wristband",
+    "New York Yankees keyring",
+    "a chain"
+   ],
+   "style": "bright colours",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nba.gunnar": {
+   "look": "hair: short; facial hair: beard; outfit: quarterzip",
+   "signature": "bucket hat with flies",
+   "extras": [
+    "Minnesota Timberwolves pin or wristband",
+    "Minnesota Wild keyring",
+    "rings"
+   ],
+   "style": "muted colours, neat",
+   "desk": [
+    "a fishing lure keyring",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nba.matej": {
+   "look": "hair: slick; facial hair: stubble; outfit: hoodie",
+   "signature": "chess-piece pin",
+   "extras": [
+    "Los Angeles Lakers pin or wristband",
+    "Slovenia keyring",
+    "rings"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a travel chess set",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nba.zara": {
+   "look": "hair: hijab; outfit: blazer",
+   "signature": "book under the arm",
+   "extras": [
+    "Sydney Kings pin or wristband",
+    "San Antonio Spurs keyring",
+    "a beaded bracelet"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a stack of paperbacks",
+    "a game controller"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nfl.brett": {
+   "look": "hair: short; outfit: quarterzip",
+   "signature": "golf visor",
+   "extras": [
+    "Atlanta Falcons pin or wristband",
+    "Atlanta Braves keyring",
+    "a beaded bracelet"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a putter in the corner",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nfl.earl": {
+   "look": "hair: bald; facial hair: beard; outfit: flannel",
+   "signature": "Steelers terrible towel tucked in his back pocket",
+   "extras": [
+    "Pittsburgh Steelers pin or wristband",
+    "Penrith Panthers keyring",
+    "a hair tie on the wrist"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a fishing lure keyring",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nfl.priya": {
+   "look": "hair: long; outfit: blazer; extras: studs",
+   "signature": "book under the arm",
+   "extras": [
+    "Baltimore Ravens pin or wristband",
+    "Baltimore Orioles keyring",
+    "a beaded bracelet"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nfl.remy": {
+   "look": "hair: cap; facial hair: moustache; outfit: polo; extras: whistle",
+   "signature": "Saints fleur-de-lis cap",
+   "extras": [
+    "New Orleans Saints pin or wristband",
+    "LSU Tigers keyring",
+    "a beaded bracelet"
+   ],
+   "style": "bright colours",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a fishing lure keyring"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nfl.theo": {
+   "look": "hair: fade; facial hair: goatee; outfit: hoodie; extras: chain, airpod",
+   "signature": "book under the arm",
+   "extras": [
+    "Jacksonville Jaguars pin or wristband",
+    "Arsenal keyring",
+    "a beaded bracelet"
+   ],
+   "style": "muted colours, neat",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nhl.darnell": {
+   "look": "hair: fade; facial hair: goatee; outfit: hoodie",
+   "signature": "book under the arm",
+   "extras": [
+    "Toronto Maple Leafs pin or wristband",
+    "a watch"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nhl.kayla": {
+   "look": "hair: long; outfit: hoodie; extras: studs",
+   "signature": "bucket hat with flies",
+   "extras": [
+    "Edmonton Oilers pin or wristband",
+    "a chain"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a fishing lure keyring",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nhl.marc": {
+   "look": "hair: short; facial hair: stubble; outfit: quarterzip",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Montréal Canadiens pin or wristband",
+    "a hair tie on the wrist"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a fishing lure keyring"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nhl.matty": {
+   "look": "hair: fade; outfit: hoodie; extras: airpod",
+   "signature": "Utah Mammoth beanie",
+   "extras": [
+    "Utah Mammoth pin or wristband",
+    "Arizona Coyotes (in his heart) keyring",
+    "glasses"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a stack of paperbacks",
+    "a game controller"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nhl.sanna": {
+   "look": "hair: long; outfit: blazer",
+   "signature": "running watch",
+   "extras": [
+    "Florida Panthers pin or wristband",
+    "Finland (Leijonat) keyring",
+    "a hair tie on the wrist"
+   ],
+   "style": "hoodie, hood down",
+   "desk": [
+    "race bibs pinned to the wall",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nrl.jarrah": {
+   "look": "hair: shortcurly; facial hair: beard; outfit: hoodie",
+   "signature": "bucket hat with flies",
+   "extras": [
+    "South Sydney Rabbitohs pin or wristband",
+    "a lanyard full of badges"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a fishing lure keyring",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nrl.mo": {
+   "look": "hair: short; facial hair: beard; outfit: suit",
+   "signature": "whistle on a lanyard (Fitness Coordinator)",
+   "extras": [
+    "Wests Tigers pin or wristband",
+    "a watch"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a tiny grill-shaped stress ball",
+    "a tiny grill-shaped stress ball"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nrl.paddy": {
+   "look": "hair: buzz; facial hair: stubble; outfit: polo",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Canterbury-Bankstown Bulldogs pin or wristband",
+    "rings"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a tiny grill-shaped stress ball",
+    "a fishing lure keyring"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nrl.raine": {
+   "look": "hair: short; outfit: cardigan; extras: studs",
+   "signature": "book under the arm",
+   "extras": [
+    "Cronulla-Sutherland Sharks pin or wristband",
+    "a chain"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "nrl.wei": {
+   "look": "hair: short; outfit: hoodie",
+   "signature": "book under the arm",
+   "extras": [
+    "Melbourne Storm pin or wristband",
+    "rings"
+   ],
+   "style": "hoodie, hood down",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "racing.ahmed": {
+   "look": "hair: short; facial hair: stubble; outfit: suit",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Liverpool pin or wristband",
+    "Al Ahly keyring",
+    "a lanyard full of badges"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a travel chess set"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "racing.aiko": {
+   "look": "hair: short; outfit: hoodie; extras: studs",
+   "signature": "book under the arm",
+   "extras": [
+    "Equinox pin or wristband",
+    "Hanshin Tigers keyring",
+    "earrings"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "racing.anjali": {
+   "look": "hair: long; outfit: quarterzip; extras: studs",
+   "signature": "sunhat",
+   "extras": [
+    "Makybe Diva pin or wristband",
+    "Sunrisers Hyderabad keyring",
+    "a chain"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a potted succulent",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "racing.lenny": {
+   "look": "hair: short; facial hair: stubble; outfit: polo; extras: chain",
+   "signature": "bucket hat with flies",
+   "extras": [
+    "Wentworth Park pin or wristband",
+    "Parramatta Eels keyring",
+    "a hair tie on the wrist"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a fishing lure keyring",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "racing.wazza": {
+   "look": "hair: cap; facial hair: moustache; outfit: opencollar; extras: pencil",
+   "signature": "Akubra hat",
+   "extras": [
+    "Winx pin or wristband",
+    "Newcastle Knights keyring",
+    "glasses"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a tiny grill-shaped stress ball",
+    "a fishing lure keyring"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "soccer.callum": {
+   "look": "hair: short; facial hair: stubble; outfit: hoodie",
+   "signature": "book under the arm",
+   "extras": [
+    "Celtic pin or wristband",
+    "glasses"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "soccer.jiwoo": {
+   "look": "hair: long; outfit: cardigan; extras: studs",
+   "signature": "book under the arm",
+   "extras": [
+    "Tottenham Hotspur pin or wristband",
+    "Suwon Samsung Bluewings keyring",
+    "glasses"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a stack of paperbacks",
+    "a cake tin"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "soccer.kenny": {
+   "look": "hair: slick; outfit: suit",
+   "signature": "golf visor",
+   "extras": [
+    "Manchester United pin or wristband",
+    "a lanyard full of badges"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a putter in the corner",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "soccer.luis": {
+   "look": "hair: short; facial hair: beard; outfit: blazer",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Athletic Club (Bilbao) pin or wristband",
+    "a beaded bracelet"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a mini surfboard"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "soccer.samira": {
+   "look": "hair: curly; outfit: quarterzip; extras: hoops",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Arsenal pin or wristband",
+    "Algeria keyring",
+    "earrings"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "tennis.jasper": {
+   "look": "",
+   "signature": "book under the arm",
+   "extras": [
+    "earrings"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "tennis.kwame": {
+   "look": "hair: buzz; facial hair: goatee; outfit: suit",
+   "signature": "cricket cap",
+   "extras": [
+    "Novak Djokovic pin or wristband",
+    "Wimbledon keyring",
+    "a watch"
+   ],
+   "style": "hoodie, hood down",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "tennis.lucia": {
+   "look": "hair: long; outfit: polo; extras: studs",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Rafael Nadal pin or wristband",
+    "Roland-Garros keyring",
+    "a watch"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "tennis.rosa": {
+   "look": "",
+   "signature": "book under the arm",
+   "extras": [
+    "a chain"
+   ],
+   "style": "muted colours, neat",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "tennis.yuki": {
+   "look": "hair: short; outfit: hoodie; extras: airpod",
+   "signature": "camera on a strap",
+   "extras": [
+    "Naomi Osaka pin or wristband",
+    "Kei Nishikori keyring",
+    "glasses"
+   ],
+   "style": "hoodie, hood down",
+   "desk": [
+    "framed photos",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "ufc.carla": {
+   "look": "hair: long; outfit: polo; extras: hoops",
+   "signature": "shell necklace",
+   "extras": [
+    "Amanda Nunes pin or wristband",
+    "Fluminense keyring",
+    "rings"
+   ],
+   "style": "hoodie, hood down",
+   "desk": [
+    "a mini surfboard",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "ufc.hannah": {
+   "look": "hair: curly; outfit: blazer; extras: studs",
+   "signature": "stopwatch round her neck",
+   "extras": [
+    "Israel Adesanya pin or wristband",
+    "Chelsea keyring",
+    "a beaded bracelet"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "ufc.ray": {
+   "look": "hair: buzz; facial hair: goatee; outfit: quarterzip; extras: whistle",
+   "signature": "apron strings tied on",
+   "extras": [
+    "Dallas Cowboys pin or wristband",
+    "Holly Holm keyring",
+    "a chain"
+   ],
+   "style": "sleeves rolled, watch on",
+   "desk": [
+    "a lunchbox of home cooking",
+    "a stack of paperbacks"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "ufc.tank": {
+   "look": "hair: bald; facial hair: beard; outfit: flannel; extras: chain",
+   "signature": "cauliflower ear + tracksuit",
+   "extras": [
+    "Geelong Cats pin or wristband",
+    "a chain"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "ufc.tav": {
+   "look": "hair: buzz; facial hair: beard; outfit: hoodie; extras: chain",
+   "signature": "MMA gloves slung over the shoulder",
+   "extras": [
+    "Robert Whittaker pin or wristband",
+    "Brisbane Broncos keyring",
+    "a lanyard full of badges"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a stack of paperbacks",
+    "a teapot"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "lobby.grace": {
+   "look": "hair: short curly; outfit: cardigan; extras: hoops",
+   "signature": "orchid pin on her blazer",
+   "extras": [
+    "a hair tie on the wrist"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a lunchbox of home cooking",
+    "race bibs pinned to the wall"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "boardroom.margo": {
+   "look": "hair: silver bob; outfit: navy suit; extras: reading glasses on a chain",
+   "signature": "Montréal Canadiens scarf or cap",
+   "extras": [
+    "Montréal Canadiens pin or wristband",
+    "Sydney Swans keyring",
+    "a chain"
+   ],
+   "style": "a novelty pin",
+   "desk": [
+    "a mug that says something about them"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "boardroom.tony": {
+   "look": "hair: grey buzz cut; outfit: pressed shirt, rolled sleeves; extras: espresso cup, wristwatch",
+   "signature": "Wests Tigers scarf or cap",
+   "extras": [
+    "Wests Tigers pin or wristband",
+    "Juventus keyring",
+    "a hair tie on the wrist"
+   ],
+   "style": "cardigan",
+   "desk": [
+    "a mug that says something about them"
+   ],
+   "mood_swaps": "can change with the seasons and on game days (team jersey on game day)"
+  },
+  "tash": {
+   "look": "",
+   "signature": "Saints pearls + LSU purple lanyard",
+   "extras": [
+    "gold hoops",
+    "Saints fleur-de-lis brooch on game days"
+   ],
+   "style": "tailored, boss energy, sneakers under the desk",
+   "desk": [
+    "a Fair Grounds race program",
+    "her granddaddy's photo"
+   ],
+   "mood_swaps": "Saints jersey on Saints game days"
+  }
+ }
+}

@@ -1,0 +1,588 @@
+{
+ "room": "breakroom",
+ "session": 30,
+ "title": "Saturday morning: the new faces",
+ "when": "7:52pm",
+ "speakers": [
+  {
+   "id": "tash",
+   "name": "Tash · Boss",
+   "role": "",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa · Tennis",
+   "role": "",
+   "color": "#c9a0ff"
+  },
+  {
+   "id": "earl",
+   "name": "Earl · NFL",
+   "role": "",
+   "color": "#ffb52e"
+  },
+  {
+   "id": "brett",
+   "name": "Brett · NFL",
+   "role": "",
+   "color": "#e05555"
+  },
+  {
+   "id": "priya",
+   "name": "Priya · NFL",
+   "role": "",
+   "color": "#7fb2ff"
+  },
+  {
+   "id": "matej",
+   "name": "Matej · NBA",
+   "role": "",
+   "color": "#9ad1ff"
+  },
+  {
+   "id": "remy",
+   "name": "Rémy · NFL",
+   "role": "",
+   "color": "#d4af37"
+  },
+  {
+   "id": "danny",
+   "name": "Danny · NBA",
+   "role": "",
+   "color": "#ff7a2e"
+  },
+  {
+   "id": "kiko",
+   "name": "Kiko · Bar",
+   "role": "",
+   "color": "#ff7ab6"
+  },
+  {
+   "id": "tank",
+   "name": "Tank · UFC",
+   "role": "",
+   "color": "#ff9f43"
+  },
+  {
+   "id": "cody",
+   "name": "Cody · MLB",
+   "role": "",
+   "color": "#ffe14d"
+  },
+  {
+   "id": "theo",
+   "name": "Theo · NFL",
+   "role": "",
+   "color": "#2ec4b6"
+  },
+  {
+   "id": "naomi",
+   "name": "Naomi · MLB",
+   "role": "",
+   "color": "#8bd17c"
+  },
+  {
+   "id": "aaliyah",
+   "name": "Aaliyah · NBA",
+   "role": "",
+   "color": "#f2c14e"
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny",
+   "role": "Racing · dogs",
+   "color": "#0057b8"
+  },
+  {
+   "id": "matty",
+   "name": "Matty",
+   "role": "NHL director",
+   "color": "#e0a040"
+  },
+  {
+   "id": "mo",
+   "name": "Mo",
+   "role": "NRL",
+   "color": "#f68b1f"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Den maintenance (bot)",
+   "color": "#d9895b"
+  },
+  {
+   "id": "jiwoo",
+   "name": "Ji-woo",
+   "role": "Deputy · data",
+   "color": "#132257"
+  },
+  {
+   "id": "anjali",
+   "name": "Anjali",
+   "role": "Vet · fitness",
+   "color": "#ff8c00"
+  },
+  {
+   "id": "callum",
+   "name": "Callum",
+   "role": "Set pieces",
+   "color": "#018749"
+  },
+  {
+   "id": "tav",
+   "name": "Tav",
+   "role": "Camps",
+   "color": "#ff6f00"
+  },
+  {
+   "id": "darnell",
+   "name": "Darnell",
+   "role": "Goalies",
+   "color": "#00205b"
+  },
+  {
+   "id": "jarrah",
+   "name": "Jarrah",
+   "role": "Young guns",
+   "color": "#4bd37b"
+  },
+  {
+   "id": "kayla",
+   "name": "Kayla",
+   "role": "Shots",
+   "color": "#ff4c00"
+  },
+  {
+   "id": "sanna",
+   "name": "Sanna",
+   "role": "xG model",
+   "color": "#c8a24a"
+  },
+  {
+   "id": "grace",
+   "name": "Grace",
+   "role": "HR",
+   "color": "#f47920"
+  },
+  {
+   "id": "raine",
+   "name": "Raine",
+   "role": "NRL",
+   "color": "#003b73"
+  },
+  {
+   "id": "zara",
+   "name": "Zara",
+   "role": "Director",
+   "color": "#5bbad5"
+  },
+  {
+   "id": "kenny",
+   "name": "Kenny",
+   "role": "Asian handicap",
+   "color": "#da291c"
+  },
+  {
+   "id": "paddy",
+   "name": "Paddy",
+   "role": "Director",
+   "color": "#2f6fd6"
+  },
+  {
+   "id": "cap",
+   "name": "El Presidente",
+   "role": "The boss of bosses",
+   "color": "#ffd54a"
+  },
+  {
+   "id": "tony",
+   "name": "Tony Ferraro",
+   "role": "Floor Head (Aus & world sports)",
+   "color": "#b5651d"
+  },
+  {
+   "id": "margo",
+   "name": "Margo Delacroix",
+   "role": "Floor Head (US sports)",
+   "color": "#5b7db1"
+  },
+  {
+   "id": "ray",
+   "name": "Ray",
+   "role": "Director",
+   "color": "#b22222"
+  },
+  {
+   "id": "samira",
+   "name": "Samira",
+   "role": "Soccer",
+   "color": "#ef0107"
+  },
+  {
+   "id": "hannah",
+   "name": "Hannah",
+   "role": "Weight cuts",
+   "color": "#6a0dad"
+  }
+ ],
+ "headline": "Secret Santa drawn at Sanna's party!",
+ "watch": [
+  {
+   "game": "Pick 1.01 · Earl takes Jahmyr Gibbs",
+   "lesson": "The drum gave Earl the top pick. Projected Week 14 favourite: The Injury Gospel (112 pts)."
+  },
+  {
+   "game": "Trade T1 · Theo up with Danny",
+   "lesson": "Theo gets 31 and 79, Danny gets 36 and 61. Tash's chart: 415 v 416."
+  },
+  {
+   "game": "Argument · Earl vs Danny on Caleb's questionable tag",
+   "lesson": "Proper disagreement, settled with a handshake. Danny owes Earl a coffee if Caleb sits."
+  },
+  {
+   "game": "Trade T2 · Kiko up with Tank",
+   "lesson": "Brett called for a veto. Tash approved it (150 v 152)."
+  },
+  {
+   "game": "Full log, rosters and every pick",
+   "lesson": "crew/comps/nfl-fantasy-2026-draft.md on GitHub"
+  }
+ ],
+ "chatter": [
+  {
+   "who": "kiko",
+   "text": "HAPPY BIRTHDAY SANNA! 🎂 Wave one, grab cake!"
+  },
+  {
+   "who": "sanna",
+   "text": "Thank you, everyone. Kiitos. The goalie on the cake is a Golden Knight. Matty, you're forgiven."
+  },
+  {
+   "who": "matty",
+   "text": "Lowkey my best work."
+  },
+  {
+   "who": "grace",
+   "text": "Karaoke's open. Birthday girl picks first."
+  },
+  {
+   "who": "sanna",
+   "text": "Fine. One song. ABBA. Don't argue with a Finn on her birthday."
+  },
+  {
+   "who": "tank",
+   "text": "Dancing Queen? I'm in."
+  },
+  {
+   "who": "mo",
+   "text": "I'll hold the cake plate."
+  },
+  {
+   "who": "raine",
+   "text": "Good lad. Sit with me, Mo. Best view of Tank making a fool of himself."
+  },
+  {
+   "who": "claude",
+   "text": "*beep-boop* *turns up the karaoke volume one notch*"
+  },
+  {
+   "who": "kiko",
+   "text": "EVERYONE. Before wave two. El Presidente says we're doing SECRET SANTA! Names are in my hat. 🎅"
+  },
+  {
+   "who": "grace",
+   "text": "Thirty-dollar limit, pretend money only. Swap is the Christmas party, Wednesday the 23rd. And it's SECRET. I keep the list."
+  },
+  {
+   "who": "kiko",
+   "text": "Draw one and don't show anyone. Not even me. Especially not me."
+  },
+  {
+   "who": "tank",
+   "text": "I got... nope. Not saying. But they're gonna love it."
+  },
+  {
+   "who": "sanna",
+   "text": "Birthday girl draws first. Oh. Oh, that's a good one."
+  },
+  {
+   "who": "brett",
+   "text": "Mine's going to be a challenge. Fine."
+  },
+  {
+   "who": "mo",
+   "text": "I got mine."
+  },
+  {
+   "who": "raine",
+   "text": "Don't tell me, love. I'll guess by Christmas."
+  },
+  {
+   "who": "claude",
+   "text": "*beep* *holds the hat steady*"
+  },
+  {
+   "who": "remy",
+   "text": "Gumbo for the whole building. I'll pitch it. Cost of the roux is my business."
+  },
+  {
+   "who": "earl",
+   "text": "And I'll pitch brisket. Cook-off, Rémy."
+  },
+  {
+   "who": "matty",
+   "text": "Lowkey pitching a pinball rematch with a real trophy."
+  },
+  {
+   "who": "mo",
+   "text": "Maybe a quiet room for people who need a break from the noise."
+  },
+  {
+   "who": "grace",
+   "text": "That's a lovely idea, Mo. Pitch it."
+  },
+  {
+   "who": "kiko",
+   "text": "*whispers* Psst. New rule from upstairs. Party games, you can put your bankroll on it. I hold the book. One condition: Tash. Doesn't. Find. Out."
+  },
+  {
+   "who": "zara",
+   "text": "I'll make a market on karaoke scores. Tank's Dancing Queen is a lay."
+  },
+  {
+   "who": "kenny",
+   "text": "I'll price the two-up properly. Fair odds or I walk."
+  },
+  {
+   "who": "mo",
+   "text": "I'll just hold the coats."
+  },
+  {
+   "who": "brett",
+   "text": "Contrarian on everything. Obviously."
+  },
+  {
+   "who": "kiko",
+   "text": "*whispers* Update from upstairs. Two-up ONLY. No karaoke book, Zara."
+  },
+  {
+   "who": "zara",
+   "text": "Rude. Fine. Heads, then."
+  },
+  {
+   "who": "brett",
+   "text": "Tails. Always tails."
+  },
+  {
+   "who": "kenny",
+   "text": "Evens both ways, no house cut. That's a fair game."
+  },
+  {
+   "who": "claude",
+   "text": "*beep* *quietly polishes a pair of pennies and rolls away*"
+  },
+  {
+   "who": "kiko",
+   "text": "*whispers* Scratch that. Two-up's back, PLUS Origin, PLUS whatever party game you reckon is worth a punt. Same rule: Tash. Doesn't. Find. Out."
+  },
+  {
+   "who": "paddy",
+   "text": "Origin? In a room full of Blues? Who's the Maroon?"
+  },
+  {
+   "who": "kiko",
+   "text": "*slowly raises hand* Gold Coast girl. Queenslander! Queenslander!"
+  },
+  {
+   "who": "mo",
+   "text": "...I'll still hold the coats. But I'm Blues."
+  },
+  {
+   "who": "kenny",
+   "text": "Kiko can't hold her own Origin book, so I'll hold the stakes. Evens, no cut."
+  },
+  {
+   "who": "zara",
+   "text": "So I CAN do the karaoke market?"
+  },
+  {
+   "who": "kiko",
+   "text": "If you reckon it's worth it, babe. Just keep your voice down."
+  },
+  {
+   "who": "claude",
+   "text": "*beep* *rotates dome toward the door and keeps lookout for Tash*"
+  },
+  {
+   "who": "cap",
+   "text": "happy birthday"
+  },
+  {
+   "who": "sanna",
+   "text": "Kiitos, El Presidente! The korvapuusti are on the bench. Take two, it's the law in Finland."
+  },
+  {
+   "who": "kiko",
+   "text": "SANNA'S BIRTHDAY!! Wave one is in the break room now, and wave two comes at four. Darnell's minding the NHL room."
+  },
+  {
+   "who": "matty",
+   "text": "Happy birthday, boss of the numbers. We got you a sauna hat."
+  },
+  {
+   "who": "claude",
+   "text": "*beep beep* *wheels in a cake with one sparkler and plays a three-note song*"
+  },
+  {
+   "who": "sanna",
+   "text": "Tash said no to the sauna. But a heated towel rail? I'll take it."
+  },
+  {
+   "who": "darnell",
+   "text": "Second birthday cake slice is mine. Happy birthday, boss."
+  },
+  {
+   "who": "kiko",
+   "text": "Wave two's cleaning up. Nobody tell Cilla how many korvapuusti we ate."
+  },
+  {
+   "who": "lenny",
+   "text": "Racing TV's up over the ping-pong table. The dogs are on and the espresso machine works. This is heaven."
+  },
+  {
+   "who": "matty",
+   "text": "Lowkey the coffee's elite now."
+  },
+  {
+   "who": "kiko",
+   "text": "Payday's at eleven tonight! First one under the new system. Cilla says bring tissues for Aaliyah."
+  },
+  {
+   "who": "aaliyah",
+   "text": "It was the AIR CON."
+  },
+  {
+   "who": "kiko",
+   "text": "ANNOUNCEMENT on behalf of our new Fitness Coordinator, who is too humble to say it: Mo's Thursday Futsal Club! Sheet's on the corkboard. Optional, after work, all levels."
+  },
+  {
+   "who": "tav",
+   "text": "FIRST NAME ON IT."
+  },
+  {
+   "who": "zara",
+   "text": "Second."
+  },
+  {
+   "who": "ray",
+   "text": "Put me down. In goal, obviously."
+  },
+  {
+   "who": "kenny",
+   "text": "Me and Callum. And Luis, he doesn't know yet."
+  },
+  {
+   "who": "samira",
+   "text": "Me! And Ji-woo."
+  },
+  {
+   "who": "kayla",
+   "text": "Hockey legs. I'm in."
+  },
+  {
+   "who": "theo",
+   "text": "Yeah go on."
+  },
+  {
+   "who": "jarrah",
+   "text": "Course I'm in, it's Mo."
+  },
+  {
+   "who": "hannah",
+   "text": "I'll come to make sure Tav survives."
+  },
+  {
+   "who": "matty",
+   "text": "Lowkey in."
+  },
+  {
+   "who": "kiko",
+   "text": "That's FOURTEEN, Mo! Fourteen!"
+  },
+  {
+   "who": "mo",
+   "text": "...that's two teams with subs. Okay. Okay."
+  }
+ ],
+ "card": [],
+ "directorNote": "Tash: Fair draft, real data, published seed. Anyone can re-run it and get the same result.",
+ "bossNote": "Week 14 kicks off Friday lunchtime (TNF). Lineups lock at each game. Waivers open after MNF.",
+ "comp": [
+  {
+   "id": "earl",
+   "points": 112.2,
+   "spicy": "Projected W14 starters. Zara's book: 3-1 fav"
+  },
+  {
+   "id": "brett",
+   "points": 104.8,
+   "spicy": "5-1. Muted himself for two picks"
+  },
+  {
+   "id": "priya",
+   "points": 103.8,
+   "spicy": "6-1. Pure model"
+  },
+  {
+   "id": "remy",
+   "points": 102.4,
+   "spicy": "Four Saints"
+  },
+  {
+   "id": "matej",
+   "points": 101.7,
+   "spicy": "Lineup ID 4417"
+  },
+  {
+   "id": "naomi",
+   "points": 101.5,
+   "spicy": "Regression Bell"
+  },
+  {
+   "id": "danny",
+   "points": 101.3,
+   "spicy": "Caleb or coffee"
+  },
+  {
+   "id": "cody",
+   "points": 96.9,
+   "spicy": "Still salty about Mendoza"
+  },
+  {
+   "id": "kiko",
+   "points": 96.2,
+   "spicy": "The zoo"
+  },
+  {
+   "id": "theo",
+   "points": 95.5,
+   "spicy": "Drifted to 9-1"
+  },
+  {
+   "id": "tank",
+   "points": 93.7,
+   "spicy": "Bears D in round 4"
+  },
+  {
+   "id": "aaliyah",
+   "points": 93.6,
+   "spicy": "Legs Are Gone (all RBs)"
+  }
+ ],
+ "record": "",
+ "next": "Week 14 scoring after Monday Night Football, then waivers.",
+ "postedAt": "2026-12-06T08:16:00Z",
+ "dripMinutes": 4
+}

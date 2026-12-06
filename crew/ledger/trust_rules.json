@@ -1,0 +1,125 @@
+{
+ "about": "Trust meter (Cap, 6 Dec: 'a trust meter that goes up with wins and down with losses... the crazier the bet, the higher the trust it needs'). Set at the sit-down on 6 Dec with Tash, Grace, Cilla and all ten directors. Every slip still needs its director's sign-off (directors' own slips need Tash's). The meter sets the CEILING; the director can still say no.",
+ "start": {
+  "director": 60,
+  "deputy": 55,
+  "analyst": 45,
+  "overrides": {
+   "ufc.tank": 45,
+   "mlb.cody": 35
+  },
+  "directors": {
+   "nba.zara": 64,
+   "tennis.kwame": 63,
+   "nfl.remy": 62,
+   "nrl.paddy": 62,
+   "racing.wazza": 60,
+   "soccer.luis": 61,
+   "mlb.rafi": 60,
+   "cricket.marlon": 60,
+   "ufc.ray": 58,
+   "nhl.matty": 54
+  },
+  "director_reasons": {
+   "nba.zara": "Ex-bookie pricing. She's the only director who has actually set prices for a living. Highest start.",
+   "tennis.kwame": "Modeller, and Tash ranked him first. Strong process, off-season, so his band stays wide until January.",
+   "nfl.remy": "Tash's first pick for NFL. Twenty years in the trenches. His Saints homer streak is checked by Priya on Saints games.",
+   "nrl.paddy": "Long NRL coaching and video background. Cap's own sport.",
+   "soccer.luis": "Tash's dream director for soccer. Proven but new to this den.",
+   "racing.wazza": "Form expert. Starts on the full 60 but already has a Notice (no slips on day one). His trust is earned back through process.",
+   "mlb.rafi": "Off-season, solid CV. Standard start.",
+   "cricket.marlon": "First director's chair for cricket. Standard start.",
+   "ufc.ray": "Strong fight IQ, but missed the Riyadh card. Starts 2 under the standard 60.",
+   "nhl.matty": "Brilliant but 22, and the youngest director. Cap's bet on youth comes with a net: Marc-André covers the people side. Starts at 54 and climbs fast if he hits."
+  },
+  "floor_heads": 65
+ },
+ "update": {
+  "see": "crew/TRUST-METER.md and the docstring in ledger/trust.py"
+ },
+ "tiers": [
+  {
+   "tier": 1,
+   "label": "Bread and butter",
+   "craziness_below": 2.5,
+   "min_trust": 0
+  },
+  {
+   "tier": 2,
+   "label": "Solid SGM",
+   "craziness_below": 4,
+   "min_trust": 40
+  },
+  {
+   "tier": 3,
+   "label": "Spicy",
+   "craziness_below": 5.5,
+   "min_trust": 55,
+   "uses": "proven"
+  },
+  {
+   "tier": 4,
+   "label": "Crazy",
+   "craziness_below": 7,
+   "min_trust": 70,
+   "uses": "proven"
+  },
+  {
+   "tier": 5,
+   "label": "Moonshot (Tash signs too)",
+   "craziness_below": 99,
+   "min_trust": 85,
+   "uses": "proven"
+  }
+ ],
+ "max_legs": "2 + trust // 15",
+ "director_override": "A director may approve ONE tier above the meter, once per week per analyst, with a written reason in hr/notes. If it loses, the director loses 2 trust too.",
+ "rooms": {
+  "nfl": {
+   "core_hit_rates": "Main RB anytime TD ~45-55%; WR1 anytime TD ~30-40%; low yardage rungs (RB 12+ rush, TE 30+ rec) ~75-85%",
+   "notes": "Cap's shape (anytime TD plus low rungs) usually prices tier 2-3.",
+   "measured_hit_rates": "From our own crew/nfl/players.json game logs (98 tracked players, mostly the top options, so these run HIGH vs the league): RB anytime TD 80% (55 games), RB 30+ rush 98%, 50+ 85%, 70+ 58%; RB 20+ rec 53%; WR anytime TD 46%, WR 30+ rec 91%, 50+ 81%, 70+ 65%; TE anytime TD 50%, TE 30+ rec 80%, 50+ 70%; QB 200+ pass 82%, 250+ 45%."
+  },
+  "nba": {
+   "core_hit_rates": "Star 20+ pts ~70-85%; big 8+ reb ~55-70%; role player 15+ pts ~35-50%",
+   "notes": "Star-only stacks get the full meter. Every role-player leg counts the slip one tier higher. Our own logs show star 25+ points only hits 43%. That's a coin-flip leg, and it adds craziness.",
+   "measured_hit_rates": "From crew/nba/players.json logs (22 tracked players): stars (24+ ppg) 20+ pts 77%, 25+ 43%, 6+ ast 86%, 8+ reb 26%; bigs (9+ rpg) 8+ reb 90%, 10+ reb 76%; everyone else 20+ pts 59%, 8+ reb 44%."
+  },
+  "nhl": {
+   "core_hit_rates": "Top-line forward 3+ SOG ~50-60%; anytime goal (top scorer) ~35-45%; goalie 25+ saves ~55-65%",
+   "notes": "Free range on markets (Cap). Exotic markets don't add a tier."
+  },
+  "soccer": {
+   "core_hit_rates": "Striker anytime goal ~35-50%; 1+ shot on target (striker) ~65-75%; team corners lines ~50%",
+   "notes": "Free range (Cap): corners, cards and shots don't add a tier."
+  },
+  "ufc": {
+   "core_hit_rates": "Fav ML hits roughly at implied odds; method bets ~20-45%; fights go the distance ~40-50% of the time",
+   "notes": "Method bets need trust 50+. Card multis: max fights = 2 + trust // 20 (45 trust = 4 fights, 75 = 5, 100 = 7). Tank's 7-fight multi needs 100 trust."
+  },
+  "nrl": {
+   "core_hit_rates": "Winger/fullback anytime try ~35-50%; forward run metres lines ~55%",
+   "notes": "Off-season. The meter applies from Round 1."
+  },
+  "cricket": {
+   "core_hit_rates": "Top-order batter 20+ runs ~55-65%; opening bowler 1+ wkt ~70-80%",
+   "notes": "Weather and pitch reports are required on any tier 3+ slip."
+  },
+  "racing": {
+   "core_hit_rates": "Favourites win ~30-35%; win at $10+ ~5-8%",
+   "notes": "Each-way and place bets count as tier 1. A win at $12+ is tier 4."
+  },
+  "mlb": {
+   "core_hit_rates": "Leadoff 1+ hit ~65-70%; HR anytime ~10-15%",
+   "notes": "Off-season. An anytime HR leg always counts as tier 3+."
+  },
+  "tennis": {
+   "core_hit_rates": "Top-10 player vs outside top 50 wins ~80-85%",
+   "notes": "Off-season until 2 Jan."
+  }
+ },
+ "rates_note": "The hit rates are the sit-down's starting estimates. Each room replaces them with its own numbers from crew/<room>/players.json and the ledger's leg history, at its next main run.",
+ "volatile_list": [
+  "Klay Thompson"
+ ]
+}

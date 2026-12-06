@@ -1,0 +1,278 @@
+{
+ "room": "nhl",
+ "updated": "2026-12-05",
+ "sessions": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "summary": "First NHL session. Twelve games tonight (Sunday morning our time). The room built its prop map from the season leaders: anytime goal, points and shots."
+  }
+ ],
+ "crew": [
+  "matty",
+  "marc",
+  "darnell",
+  "kayla",
+  "sanna"
+ ],
+ "relationships": [
+  {
+   "a": "darnell",
+   "b": "matty",
+   "score": -4,
+   "note": "Bad blood after two years. Rough patch: Matty argued with Darnell over a call and it got personal.",
+   "timeskip": [
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Matty clashed with Darnell over the office aircon. It got petty"
+    },
+    {
+     "when": "Y1 M3",
+     "change": -1,
+     "why": "Matty felt Darnell talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Matty fell out with Darnell over a fantasy trade"
+    },
+    {
+     "when": "Y2 M11",
+     "change": -1,
+     "why": "Matty argued with Darnell over a call and it got personal"
+    }
+   ]
+  },
+  {
+   "a": "darnell",
+   "b": "kayla",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Kayla went to a game with Darnell on a day off; Darnell backed Kayla in a room argument, and Kayla turned out to be right. Rough patch: Kayla felt Darnell talked over them in a meeting, twice.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": 1,
+     "why": "Kayla went to a game with Darnell on a day off"
+    },
+    {
+     "when": "Y1 M9",
+     "change": -1,
+     "why": "Darnell argued with Kayla over a call and it got personal"
+    },
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Kayla felt Darnell talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M10",
+     "change": 1,
+     "why": "Darnell backed Kayla in a room argument, and Kayla turned out to be right"
+    }
+   ]
+  },
+  {
+   "a": "kayla",
+   "b": "matty",
+   "score": 1,
+   "note": "Friendly after two years. Good times: Kayla carpooled with Matty for a month while Matty's car was in the shop; Kayla shared a 2am pizza with Matty on the night desk. Rough patch: Kayla bickered with Matty about Utah Mammoth, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Kayla argued with Matty over a call and it got personal"
+    },
+    {
+     "when": "Y1 M11",
+     "change": 1,
+     "why": "Kayla laughed with Matty about the old fight. Water under the bridge"
+    },
+    {
+     "when": "Y2 M2",
+     "change": 1,
+     "why": "Kayla carpooled with Matty for a month while Matty's car was in the shop"
+    },
+    {
+     "when": "Y2 M2",
+     "change": -1,
+     "why": "Kayla bickered with Matty about Utah Mammoth, and neither backed down"
+    },
+    {
+     "when": "Y2 M10",
+     "change": 1,
+     "why": "Kayla shared a 2am pizza with Matty on the night desk"
+    }
+   ]
+  },
+  {
+   "a": "kayla",
+   "b": "marc",
+   "score": 0,
+   "note": "",
+   "timeskip": []
+  },
+  {
+   "a": "marc",
+   "b": "matty",
+   "score": -2,
+   "note": "Prickly after two years. Good times: Marc-André went to a game with Matty on a day off. Rough patch: Marc-André felt Matty took credit for their research.",
+   "timeskip": [
+    {
+     "when": "Y2 M1",
+     "change": 1,
+     "why": "Marc-André went to a game with Matty on a day off"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Matty Marc-André ate their clearly labelled lunch from the fridge"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Matty fell out with Marc-André over a fantasy trade"
+    },
+    {
+     "when": "Y2 M8",
+     "change": -1,
+     "why": "Marc-André felt Matty took credit for their research"
+    }
+   ]
+  },
+  {
+   "a": "darnell",
+   "b": "marc",
+   "score": -2,
+   "note": "Prickly after two years. Rough patch: Marc-André clashed with Darnell over the office aircon. It got petty.",
+   "timeskip": [
+    {
+     "when": "Y1 M10",
+     "change": -1,
+     "why": "Darnell felt Marc-André talked over them in a meeting, twice"
+    },
+    {
+     "when": "Y2 M4",
+     "change": -1,
+     "why": "Marc-André clashed with Darnell over the office aircon. It got petty"
+    }
+   ]
+  },
+  {
+   "a": "kayla",
+   "b": "sanna",
+   "score": -1,
+   "note": "Frosty after two years. Good times: Sanna went to a game with Kayla on a day off; Kayla carpooled with Sanna for a month while Sanna's car was in the shop. Rough patch: Sanna fell out with Kayla over a fantasy trade.",
+   "timeskip": [
+    {
+     "when": "Y1 M4",
+     "change": -1,
+     "why": "Kayla clashed with Sanna over the office aircon. It got petty"
+    },
+    {
+     "when": "Y2 M5",
+     "change": -1,
+     "why": "Kayla bickered with Sanna about Florida Panthers, and neither backed down"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Sanna went to a game with Kayla on a day off"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Kayla carpooled with Sanna for a month while Sanna's car was in the shop"
+    },
+    {
+     "when": "Y2 M10",
+     "change": -1,
+     "why": "Sanna fell out with Kayla over a fantasy trade"
+    }
+   ]
+  },
+  {
+   "a": "darnell",
+   "b": "sanna",
+   "score": 0,
+   "note": "Colleagues after two years. Good times: Darnell remembered Sanna's mum's name and asked after her; Sanna talked Darnell down after a horror losing week. Rough patch: Sanna bickered with Darnell about Toronto Maple Leafs, and neither backed down.",
+   "timeskip": [
+    {
+     "when": "Y1 M12",
+     "change": -1,
+     "why": "Sanna argued with Darnell over a call and it got personal"
+    },
+    {
+     "when": "Y2 M3",
+     "change": 1,
+     "why": "Darnell remembered Sanna's mum's name and asked after her"
+    },
+    {
+     "when": "Y2 M4",
+     "change": 1,
+     "why": "Sanna talked Darnell down after a horror losing week"
+    },
+    {
+     "when": "Y2 M9",
+     "change": -1,
+     "why": "Sanna bickered with Darnell about Toronto Maple Leafs, and neither backed down"
+    }
+   ]
+  },
+  {
+   "a": "matty",
+   "b": "sanna",
+   "score": 3,
+   "note": "Good mates after two years. Good times: Sanna helped Matty rebuild a model that broke the night before a big slate; Sanna helped Matty rebuild a model that broke the night before a big slate.",
+   "timeskip": [
+    {
+     "when": "Y1 M9",
+     "change": 1,
+     "why": "Sanna carpooled with Matty for a month while Matty's car was in the shop"
+    },
+    {
+     "when": "Y2 M8",
+     "change": 1,
+     "why": "Sanna helped Matty rebuild a model that broke the night before a big slate"
+    },
+    {
+     "when": "Y2 M12",
+     "change": 1,
+     "why": "Sanna helped Matty rebuild a model that broke the night before a big slate"
+    }
+   ]
+  },
+  {
+   "a": "marc",
+   "b": "sanna",
+   "score": 2,
+   "note": "Mates after two years. Good times: Sanna backed Marc-André in a room argument, and Marc-André turned out to be right; Marc-André carpooled with Sanna for a month while Sanna's car was in the shop.",
+   "timeskip": [
+    {
+     "when": "Y1 M7",
+     "change": 1,
+     "why": "Sanna backed Marc-André in a room argument, and Marc-André turned out to be right"
+    },
+    {
+     "when": "Y2 M3",
+     "change": 1,
+     "why": "Marc-André carpooled with Sanna for a month while Sanna's car was in the shop"
+    }
+   ]
+  }
+ ],
+ "running_jokes": [],
+ "house_rules": [
+  "Pre-game only",
+  "Every bet logged with Cilla before the start",
+  "Reread your lessons file before every slate"
+ ],
+ "lessons": [],
+ "record": {},
+ "comp": {},
+ "watchlist": [
+  "WPG @ VGK · Sun 11am Sydney",
+  "COL @ NYR · Sun 11am",
+  "Prop map"
+ ]
+}
