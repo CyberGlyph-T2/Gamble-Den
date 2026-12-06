@@ -43,3 +43,5 @@
 
 
 **Budget note (Cap, 6 Dec 7pm):** parties are toned down. There's a $10k/yr party & culture cap (BBQ separate), Christmas is $4k, birthdays are a cake + card (~$40), holiday parties are $150 max. See the PLAYBOOK "Party & culture budget".
+
+**Kiko's plan (6 Dec, consulted on Cap's ask):** Christmas = potluck + catering, fairy lights and a photo wall. Birthdays = a cake from the Lebanese bakery + a card. Friday karaoke is free on her own machine. Kiko runs the party budget with Cilla tracking.

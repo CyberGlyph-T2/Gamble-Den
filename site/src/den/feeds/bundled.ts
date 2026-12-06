@@ -611,7 +611,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "7:05pm",
+  "when": "7:08pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1265,6 +1265,34 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tash",
     "text": "That's the spirit, baby. Reasonable, not miserable."
+   },
+   {
+    "who": "grace",
+    "text": "Kiko, got a minute? Cap asked us to check in with you about the party cuts. Properly, not in passing."
+   },
+   {
+    "who": "kiko",
+    "text": "...I'm fine. Mostly. Parties are kind of my whole thing, you know? It's how I look after everyone."
+   },
+   {
+    "who": "tash",
+    "text": "Baby, nobody's cutting you. We're cutting the bill. Cap wants your ideas on how to do it right, so you're running the budget, not just the party."
+   },
+   {
+    "who": "kiko",
+    "text": "Okay. Then here's my pitch. Christmas is potluck plus catering, and I do fairy lights and a photo wall. Birthdays get a cake from the Lebanese bakery, a hundred per cent cheaper than a party and a hundred per cent tastier."
+   },
+   {
+    "who": "kiko",
+    "text": "And karaoke's free now that I have the machine! Friday karaoke costs nothing. That's my secret weapon."
+   },
+   {
+    "who": "cilla",
+    "text": "That's under budget. I'm impressed. I'll write it in as 'Kiko's plan'."
+   },
+   {
+    "who": "kiko",
+    "text": "Kiko's plan. I like that. ...Tell El Presidente thank you for asking me."
    }
   ],
   "card": [],
@@ -1290,7 +1318,7 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
   "postedAt": "2026-12-06T08:00:00Z",
-  "dripMinutes": 30
+  "dripMinutes": 8
  },
  "mlb": {
   "room": "mlb",
