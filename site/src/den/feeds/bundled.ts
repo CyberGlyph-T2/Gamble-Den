@@ -1809,7 +1809,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 24,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "7:00pm",
+  "when": "5:00am",
   "speakers": [
    {
     "id": "zara",
@@ -2061,6 +2061,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "gunnar",
     "text": "And the room bank's slate check says no value at $1.38. We know. We took it anyway. Noted for the what-works file."
+   },
+   {
+    "who": "danny",
+    "text": "Early start. Pulling the overnight injury report before the 8am check."
    }
   ],
   "card": [
@@ -2192,8 +2196,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T07:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T17:57:00Z",
+  "dripMinutes": 60
  },
  "nfl": {
   "room": "nfl",
@@ -3176,7 +3180,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "soccer",
   "session": 20,
   "title": "Session 2 · Team news (quick run)",
-  "when": "2:00am",
+  "when": "5:00am",
   "speakers": [
    {
     "id": "luis",
@@ -3280,6 +3284,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "callum",
     "text": "I'm awake. Mostly. Kenny rang me three times."
+   },
+   {
+    "who": "kenny",
+    "text": "Derby's into the second half. Pre-game slips are locked, so we just watch. No touching anything."
+   },
+   {
+    "who": "samira",
+    "text": "Ji-woo's asleep on the beanbag. I'm not waking her."
    }
   ],
   "card": [
@@ -3337,7 +3349,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-06T14:57:00Z",
+  "postedAt": "2026-12-06T17:57:00Z",
   "dripMinutes": 30
  },
  "tennis": {

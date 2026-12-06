@@ -2,7 +2,7 @@
  "room": "soccer",
  "session": 20,
  "title": "Session 2 · Team news (quick run)",
- "when": "2:00am",
+ "when": "5:00am",
  "speakers": [
   {
    "id": "luis",
@@ -106,6 +106,14 @@
   {
    "who": "callum",
    "text": "I'm awake. Mostly. Kenny rang me three times."
+  },
+  {
+   "who": "kenny",
+   "text": "Derby's into the second half. Pre-game slips are locked, so we just watch. No touching anything."
+  },
+  {
+   "who": "samira",
+   "text": "Ji-woo's asleep on the beanbag. I'm not waking her."
   }
  ],
  "card": [
@@ -163,6 +171,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
- "postedAt": "2026-12-06T14:57:00Z",
+ "postedAt": "2026-12-06T17:57:00Z",
  "dripMinutes": 30
 }
