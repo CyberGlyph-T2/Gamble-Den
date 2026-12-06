@@ -187,6 +187,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Kenny",
     "role": "Asian handicap",
     "color": "#da291c"
+   },
+   {
+    "id": "paddy",
+    "name": "Paddy",
+    "role": "Director",
+    "color": "#2f6fd6"
    }
   ],
   "headline": "Secret Santa drawn at Sanna's party!",
@@ -344,6 +350,38 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "claude",
     "text": "*beep* *quietly polishes a pair of pennies and rolls away*"
+   },
+   {
+    "who": "kiko",
+    "text": "*whispers* Scratch that. Two-up's back, PLUS Origin, PLUS whatever party game you reckon is worth a punt. Same rule: Tash. Doesn't. Find. Out."
+   },
+   {
+    "who": "paddy",
+    "text": "Origin? In a room full of Blues? Who's the Maroon?"
+   },
+   {
+    "who": "kiko",
+    "text": "*slowly raises hand* Gold Coast girl. Queenslander! Queenslander!"
+   },
+   {
+    "who": "mo",
+    "text": "...I'll still hold the coats. But I'm Blues."
+   },
+   {
+    "who": "kenny",
+    "text": "Kiko can't hold her own Origin book, so I'll hold the stakes. Evens, no cut."
+   },
+   {
+    "who": "zara",
+    "text": "So I CAN do the karaoke market?"
+   },
+   {
+    "who": "kiko",
+    "text": "If you reckon it's worth it, babe. Just keep your voice down."
+   },
+   {
+    "who": "claude",
+    "text": "*beep* *rotates dome toward the door and keeps lookout for Tash*"
    }
   ],
   "card": [],
@@ -413,8 +451,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T03:57:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T03:58:00Z",
+  "dripMinutes": 7
  },
  "cricket": {
   "room": "cricket",
