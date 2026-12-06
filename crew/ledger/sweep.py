@@ -1,55 +1,71 @@
-"""Cilla's Sunday-night sweep (Pay & Profit model, Cap-approved 6 Dec).
-  python3 crew/ledger/sweep.py [--breach room.name,room.name] [--dry]
-For each bankroll: realised = 1000 + top-ups + settled P/L - already swept (the side book is excluded).
-Base = high-water mark (starts at 1000, plus top-ups). Excess above base: 40% to the pay packet, 40% to the company, 20% stays (the new HWM = base + 20%).
-Room banks (room.team): 50% to the company, 50% split evenly across that room's staff pay packets. The whole excess is swept and the HWM stays.
-Breach = no pay-packet share for that agent this week (their 40% goes to the company instead)."""
+"""Cilla's Sunday sweep, pay model v3 profit-first (Cap-approved 6 Dec 2026).
+  python3 crew/ledger/sweep.py [--breach room.name,...] [--dry]
+Run at the Sunday 11pm run AFTER all settlements and after trust.py + mgmt.py. Then run ledger.py and books.py.
+(1) Wages into pay packets (managers' 25% at risk: management score 55+; support staff: KPI not in kpi_missed). Paid from the treasury.
+(2) Every bankroll's realised balance above its capital base is swept back to the treasury.
+(3) Floor net P/L since the last sweep > 0: 20% is shared among bettors with a positive sweep (pro rata), and 5% among managers by (score - 55). Paid from the treasury.
+Losing week: no commission. Bankrolls below base stay below until the monthly capital reset (People & Finance)."""
 import json,os,sys,datetime
 H=os.path.dirname(os.path.abspath(__file__)); C=os.path.dirname(H)
-P=os.path.join(H,"payroll.json"); pr=json.load(open(P)); S=pr["split"]
-bets=json.load(open(os.path.join(H,"bets.json")))["bets"]
-tr=json.load(open(os.path.join(H,"treasury.json")))
-staff=json.load(open(os.path.join(C,"staff.json")))
+P=os.path.join(H,"payroll.json"); pr=json.load(open(P))
+B=json.load(open(os.path.join(H,"bets.json")))["bets"]; TP=os.path.join(H,"treasury.json"); tr=json.load(open(TP))
+MG=json.load(open(os.path.join(H,"mgmt.json"))) if os.path.exists(os.path.join(H,"mgmt.json")) else {"directors":{},"floor_heads":{},"tash":{}}
+dry="--dry" in sys.argv; breach=set(sys.argv[sys.argv.index("--breach")+1].split(",")) if "--breach" in sys.argv else set()
+sus=set(pr.get("suspended",[])); today=datetime.date.today().isoformat()
 TOP={}
 for t in tr["transactions"]:
     if t["kind"]=="topup": TOP[t["to"]]=TOP.get(t["to"],0)+t["amount"]
 PL={}
-for b in bets:
+for b in B:
     if b["status"] in("won","lost","void"): PL[b["who"]]=PL.get(b["who"],0)+(b.get("returned") or 0)-b["stake"]
-breach=set(); dry="--dry" in sys.argv
-if "--breach" in sys.argv: breach=set(sys.argv[sys.argv.index("--breach")+1].split(","))
-today=datetime.date.today().isoformat(); lines=[]; comp_total=0
-for w,pl in sorted(PL.items()):
-    real=1000+TOP.get(w,0)+pl-pr["swept"].get(w,0)
-    base=pr["hwm"].get(w,1000)+TOP.get(w,0)
+def score(w):
+    if w in MG["directors"]: return MG["directors"][w]["score"]
+    if w in MG["floor_heads"]: return MG["floor_heads"][w]["score"]
+    if w=="tash": return MG["tash"].get("score",60)
+    return None
+lines=[]; wages_total=0
+# (1) wages
+for w,v in pr["wages"].items():
+    if w in sus: continue
+    pay=v["wage"]
+    if v["at_risk"]:
+        sc=score(w); ok=(sc is None and w not in pr.get("kpi_missed",[])) or (sc is not None and sc>=55)
+        if not ok: pay=round(v["wage"]*(1-v["at_risk"]),2)
+    pr["pay_packets"][w]=round(pr["pay_packets"].get(w,0)+pay,2); wages_total+=pay
+# (2) sweep excess above base
+floor_net=0; pos={}
+for w,base in pr["base"].items():
+    real=1000+TOP.get(w,0)+PL.get(w,0)-pr["swept"].get(w,0)
+    net_since=PL.get(w,0)-pr["last_sweep_pl"].get(w,0); floor_net+=net_since
+    pr["last_sweep_pl"][w]=PL.get(w,0)
     ex=round(real-base,2)
-    if ex<=0: lines.append((w,0,0,0)); continue
-    if w.endswith(".team"):
-        room=w.split(".")[0]; mates=[k for k in staff if k.startswith(room+".")]
-        comp=round(ex*S["room_company"],2); share=round((ex-comp)/max(1,len(mates)),2)
-        for m in mates: pr["pay_packets"][m]=round(pr["pay_packets"].get(m,0)+share,2)
-        pr["swept"][w]=round(pr["swept"].get(w,0)+ex,2); lines.append((w,ex-comp,0,comp))
-    else:
-        pay=round(ex*S["pay"],2); keep=round(ex*S["keep"],2); comp=round(ex-pay-keep,2)
-        if w in breach or w in set(pr.get('suspended',[])): comp+=pay; pay=0
-        pr["pay_packets"][w]=round(pr["pay_packets"].get(w,0)+pay,2)
-        pr["swept"][w]=round(pr["swept"].get(w,0)+pay+comp,2)
-        pr["hwm"][w]=round(pr["hwm"].get(w,1000)+keep,2); lines.append((w,pay,keep,comp))
-    comp_total+=comp
-fl=pr.get("floor_weekly",0); sus=set(pr.get("suspended",[]))
-nfloor=0
-for k in staff:
-    if k in sus: continue
-    pr["pay_packets"][k]=round(pr["pay_packets"].get(k,0)+fl,2); nfloor+=1
-print(f"family floor: ${fl} x {nfloor} staff (head office)")
-lines=[l for l in lines if l[1] or l[3]]
-for w in sus:
-    if w in pr["pay_packets"]: pass
-for w,p,k,c in lines: print(f"{w}: pay ${p:.2f} · stays ${k:.2f} · company ${c:.2f}")
-print(f"company total ${comp_total:.2f}")
+    if ex>0:
+        pr["swept"][w]=round(pr["swept"].get(w,0)+ex,2)
+        if not w.endswith(".team") and w not in breach and w not in sus: pos[w]=ex
+        lines.append((w,ex))
+swept_total=sum(e for _,e in lines)
+# (3) commission
+comm={}; mgr={}
+if floor_net>0:
+    pool_b=pr["pool"]["bettors"]*floor_net; tot=sum(pos.values())
+    for w,e in pos.items(): comm[w]=round(pool_b*e/tot,2)
+    pool_m=pr["pool"]["managers"]*floor_net
+    wts={w:max(0,(score(w) or 0)-55) for w in pr["wages"] if score(w) is not None and w not in sus}
+    tw=sum(wts.values())
+    if tw>0:
+        for w,x in wts.items():
+            if x>0: mgr[w]=round(pool_m*x/tw,2)
+for d in (comm,mgr):
+    for w,a in d.items(): pr["pay_packets"][w]=round(pr["pay_packets"].get(w,0)+a,2)
+paid_comm=sum(comm.values())+sum(mgr.values())
+print(f"wages ${wages_total:,.2f} | swept to treasury ${swept_total:,.2f} | floor net this week ${floor_net:,.2f} | commission ${sum(comm.values()):,.2f} + managers ${sum(mgr.values()):,.2f}")
+for w,e in lines: print(f"  swept {w}: ${e:,.2f}" + (f" → commission ${comm[w]:,.2f}" if w in comm else ""))
+for w,a in mgr.items(): print(f"  manager pool {w}: ${a:,.2f}")
+print(f"company net this sweep: ${swept_total-wages_total-paid_comm:,.2f}")
 if not dry:
-    pr["sweeps"].append({"date":today,"lines":[{"who":w,"pay":p,"keep":k,"company":c} for w,p,k,c in lines],"company":round(comp_total,2),"breach":sorted(breach)})
+    pr["sweeps"].append({"date":today,"model":"v3","wages":round(wages_total,2),"swept":round(swept_total,2),"floor_net":round(floor_net,2),"commission":comm,"manager_pool":mgr,"breach":sorted(breach)})
     json.dump(pr,open(P,"w"),indent=1,ensure_ascii=False)
-    if comp_total>0:
-        tr["transactions"].append({"date":today,"kind":"winshare","to":"treasury","amount":-round(comp_total,2),"gst":0,"why":"Sunday sweep: company's 40% of profits (50% of room banks)"})
-        json.dump(tr,open(os.path.join(H,"treasury.json"),"w"),indent=1,ensure_ascii=False)
+    tr["transactions"].append({"date":today,"kind":"wages","to":"payroll","amount":round(wages_total,2),"gst":0,"why":"Weekly wages (v3)"})
+    if swept_total: tr["transactions"].append({"date":today,"kind":"sweep","to":"treasury","amount":-round(swept_total,2),"gst":0,"why":"Bankroll profits above base swept back"})
+    if paid_comm: tr["transactions"].append({"date":today,"kind":"commission","to":"payroll","amount":round(paid_comm,2),"gst":0,"why":"Commission pool (20% bettors, 5% managers) from floor net profit"})
+    json.dump(tr,open(TP,"w"),indent=1,ensure_ascii=False)

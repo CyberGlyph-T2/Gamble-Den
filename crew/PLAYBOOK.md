@@ -423,7 +423,19 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - **Weekly P&F huddle:** Friday at the 1pm run, a short beat in the lobby (people issues, money flags, upcoming dates). Monthly, they send Cap one joint People & Finance report on the 1st.
 - Their friendship starts at +1 (colleagues who respect each other). Let it grow only from real moments.
 
-## Pay & Profit (APPROVED by Cap, 6 Dec: 40/20/40)
+## Pay v3 profit-first (APPROVED by Cap, 6 Dec 6:18pm; SUPERSEDES 40/20/40 and the $50 family floor below)
+- Memo: memos/2026-12-06-profit-first-pay-model.md. Data: ledger/payroll.json. Tool: ledger/sweep.py (v3). Run every Sunday at the 11pm run, after settlements and trust.py + mgmt.py: `python3 crew/ledger/sweep.py [--breach room.name,...]` (use `--dry` to preview), then ledger.py and books.py.
+- **Wages are a real cost on the books**, paid weekly from the treasury: analysts $40, directors $60, support (Kiko, Grace, Cilla) $50, floor heads $80, Tash $100 = $2,610/wk. Managers have 25% at risk: paid in full only with a management score of 55+. Support staff lose their 25% if listed in kpi_missed.
+- **Bankrolls are $5,000 company capital.** Each Sunday, anything above the base is swept back to the treasury. Below base stays below until the monthly reset on the 1st (base = 2000 + 80 x trust, $2k-$10k, after Grace's check).
+- **Commission pool** only when the whole floor made money that week: 20% of floor net profit goes to winning bettors (pro rata on what they swept), 5% to managers scoring above 55. Losing week = wages only. Breached or suspended = no commission.
+- Be honest in the feeds: early weeks will pay small commission. Cilla shows the company's net each Sunday.
+
+## Directors own every slip they sign (Cap, 6 Dec)
+- Directors are the final thumbs-up, so they're graded on every bet they allow, not just their own. Room results (every signed slip, plus the room bank) are 40% of the director's management score, and that score decides their at-risk pay and their place on the ladder.
+- So a director must know every leg on every slip they sign: the player's recent log, the line, the injury news and why it's in. If they can't explain a leg, they don't sign it. Floor heads spot-check this in their audits (hr/audits.json), and "signed a leg they couldn't explain" counts as a discipline miss.
+- Directors should be the most knowledgeable people in the room. They read every analyst's slate and research each run, not just their own picks.
+
+## Pay & Profit (SUPERSEDED by v3 above; APPROVED by Cap, 6 Dec: 40/20/40)
 - Full model: memos/2026-12-06-pay-and-profit-proposal.md. Data: ledger/payroll.json. Tool: ledger/sweep.py.
 - **Wages:** bands from $85k (analyst) to $135k (director), with Tash on $180k, plus 12% super. Head office pays them, outside the treasury. Cilla issues fortnightly payslips on request.
 - **Sunday sweep** (every Sunday, at the 11pm run, after everything that day has settled): run `python3 crew/ledger/sweep.py` (add `--breach room.name,...` for anyone who broke the playbook that week), then ledger.py and books.py. Profit above each bankroll's high-water mark splits three ways: **40% to the agent's pay packet** (theirs forever, "sent home"), **20% stays in the bankroll**, **40% to the company**. Room banks: 50% company, 50% split across the room's staff.

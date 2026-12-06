@@ -1,4 +1,4 @@
-# Profit-first pay model (People & Finance v3, for Cap)
+# Profit-first pay model (People & Finance v3) — APPROVED by Cap, 6 Dec 2026 6:18pm
 *Cilla and Grace, checked by Tash, 6 Dec 2026. Cap: "We are a business... find me a good profit margin, please." Pretend money, but it's modelled like a real business: **wages are now a real cost on the den's books.** No more free money from head office.*
 
 ## Why v2 didn't work as a business

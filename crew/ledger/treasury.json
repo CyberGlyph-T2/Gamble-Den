@@ -32,6 +32,546 @@
    "amount": 1200.0,
    "gst": 109.09,
    "why": "REQ-013 second TV, racing room"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "cricket.fatima",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "cricket.immy",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "cricket.marlon",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "cricket.rahul",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "cricket.thandi",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "mlb.cody",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "mlb.dale",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "mlb.jake",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "mlb.naomi",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "mlb.rafi",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nba.aaliyah",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nba.danny",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nba.gunnar",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nba.matej",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nba.zara",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nfl.brett",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nfl.earl",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nfl.priya",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nfl.remy",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nfl.theo",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nhl.darnell",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nhl.kayla",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nhl.marc",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nhl.matty",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nhl.sanna",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nrl.jarrah",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nrl.mo",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nrl.paddy",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nrl.raine",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nrl.wei",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "racing.ahmed",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "racing.aiko",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "racing.anjali",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "racing.lenny",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "racing.wazza",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "soccer.callum",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "soccer.jiwoo",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "soccer.kenny",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "soccer.luis",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "soccer.samira",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "tennis.jasper",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "tennis.kwame",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "tennis.lucia",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "tennis.rosa",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "tennis.yuki",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "ufc.carla",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "ufc.hannah",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "ufc.ray",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "ufc.tank",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "ufc.tav",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nfl.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nba.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "tennis.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nrl.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "mlb.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "nhl.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "cricket.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "racing.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "ufc.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "topup",
+   "capital": true,
+   "to": "soccer.team",
+   "amount": 4000,
+   "gst": 0,
+   "why": "Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense)"
   }
  ],
  "recurring": [
