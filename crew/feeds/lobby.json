@@ -280,6 +280,30 @@
   {
    "who": "kiko",
    "text": "And Aaliyah's buying the drinks. Pretend drinks. Cilla's watching."
+  },
+  {
+   "who": "cilla",
+   "text": "*spreads three spreadsheets across the bar* Grace. Cap wants agents to feel paid when they win, and the company still has to make money."
+  },
+  {
+   "who": "grace",
+   "text": "Then they need something that's theirs. Something that never gets taken back after a bad week."
+  },
+  {
+   "who": "cilla",
+   "text": "A pay packet. Twenty percent of each week's profit goes in it. Ten stays in the bankroll, and seventy comes to the company. High-water mark, so we never pay twice."
+  },
+  {
+   "who": "grace",
+   "text": "And a process bonus, so the careful ones who don't hit a hot streak still get rewarded. Never on volume."
+  },
+  {
+   "who": "tash",
+   "text": "*reading over their shoulders* Fair, simple, and the house keeps the lion's share. Put the pay-packet total on the board where they can see it grow. Send it up to Cap."
+  },
+  {
+   "who": "kiko",
+   "text": "Aaliyah would have $92.40 in her pocket this week. That's like eleven pretend cocktails."
   }
  ],
  "card": [],
@@ -304,6 +328,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T05:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T06:56:00Z",
+ "dripMinutes": 10
 }
