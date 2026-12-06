@@ -2,12 +2,14 @@
 
 *The Den Pty Ltd (pretend) · FY 1 July to 30 June · GST registered · company tax 25% (base rate entity). Pretend money. Real rules, for flavour only.*
 
-**Treasury:** $733,700.00 of $750,000
+**Treasury:** $493,700.00 of $750,000
 
 | Category | Spent |
 |---|---|
+| Capital_In | $-460.00 |
 | Party | $10,000.00 |
 | Spend | $6,300.00 |
+| Topup | $240,460.00 |
 
 **GST credits to claim on the next BAS:** $572.72
 
@@ -41,3 +43,69 @@
 | 2026-12-06 | spend |  | $4,800.00 | $436.36 | REQ-011 People & Finance office partition and desks |
 | 2026-12-06 | spend |  | $300.00 | $27.27 | REQ-012 heated towel rail for the break room (Sanna) |
 | 2026-12-06 | spend |  | $1,200.00 | $109.09 | REQ-013 second TV, racing room |
+| 2026-12-06 | topup | cricket.fatima | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | cricket.immy | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | cricket.marlon | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | cricket.rahul | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | cricket.thandi | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | mlb.cody | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | mlb.dale | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | mlb.jake | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | mlb.naomi | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | mlb.rafi | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nba.aaliyah | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nba.danny | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nba.gunnar | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nba.matej | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nba.zara | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nfl.brett | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nfl.earl | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nfl.priya | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nfl.remy | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nfl.theo | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nhl.darnell | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nhl.kayla | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nhl.marc | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nhl.matty | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nhl.sanna | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nrl.jarrah | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nrl.mo | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nrl.paddy | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nrl.raine | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nrl.wei | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | racing.ahmed | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | racing.aiko | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | racing.anjali | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | racing.lenny | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | racing.wazza | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | soccer.callum | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | soccer.jiwoo | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | soccer.kenny | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | soccer.luis | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | soccer.samira | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | tennis.jasper | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | tennis.kwame | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | tennis.lucia | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | tennis.rosa | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | tennis.yuki | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | ufc.carla | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | ufc.hannah | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | ufc.ray | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | ufc.tank | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | ufc.tav | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nfl.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nba.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | tennis.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nrl.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | mlb.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nhl.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | cricket.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | racing.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | ufc.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | soccer.team | $4,000.00 | $0.00 | Pay v3: capital raised from $1,000 to $5,000 (company capital deployed, not an expense) |
+| 2026-12-06 | topup | nba.danny | $100.00 | $0.00 | Cap: square every bankroll up to $5,000 at the switch; losses stay on the record |
+| 2026-12-06 | topup | nba.gunnar | $60.00 | $0.00 | Cap: square every bankroll up to $5,000 at the switch; losses stay on the record |
+| 2026-12-06 | topup | nba.matej | $50.00 | $0.00 | Cap: square every bankroll up to $5,000 at the switch; losses stay on the record |
+| 2026-12-06 | topup | nba.zara | $150.00 | $0.00 | Cap: square every bankroll up to $5,000 at the switch; losses stay on the record |
+| 2026-12-06 | topup | nba.team | $100.00 | $0.00 | Cap: square every bankroll up to $5,000 at the switch; losses stay on the record |
+| 2026-12-06 | capital_in | treasury | $-460.00 | $0.00 | Cap's top-up from head office to cover squaring bankrolls to $5k (keeps treasury at $493,700) |

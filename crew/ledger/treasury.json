@@ -617,6 +617,14 @@
    "gst": 0,
    "capital": true,
    "why": "Cap: square every bankroll up to $5,000 at the switch; losses stay on the record"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "capital_in",
+   "to": "treasury",
+   "amount": -460.0,
+   "gst": 0,
+   "why": "Cap's top-up from head office to cover squaring bankrolls to $5k (keeps treasury at $493,700)"
   }
  ],
  "recurring": [
