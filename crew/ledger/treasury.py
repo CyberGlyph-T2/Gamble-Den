@@ -15,5 +15,7 @@ if cmd=="party":
     cp=os.path.join(os.path.dirname(H),"comps",sys.argv[2]+".json"); c=json.load(open(cp)); c["budget"]=c.get("budget",0)+amt; json.dump(c,open(cp,"w"),indent=1,ensure_ascii=False)
     d["transactions"].append({"date":today,"kind":"party","to":sys.argv[2],"amount":amt,"why":sys.argv[4]})
 elif cmd=="topup": d["transactions"].append({"date":today,"kind":"topup","to":sys.argv[2],"amount":amt,"why":sys.argv[4]})
-elif cmd=="spend": d["transactions"].append({"date":today,"kind":"spend","to":"","amount":amt,"why":sys.argv[3]})
+elif cmd=="spend":  # GST-inclusive; Cilla claims 1/11 back on the BAS unless gst-free (add 'nogst' as 4th arg)
+    gst=0 if len(sys.argv)>4 and sys.argv[4]=="nogst" else round(amt/11,2)
+    d["transactions"].append({"date":today,"kind":"spend","to":"","amount":amt,"gst":gst,"why":sys.argv[3]})
 json.dump(d,open(P,"w"),indent=1,ensure_ascii=False); print(f"done, treasury ${bal():,.2f}")

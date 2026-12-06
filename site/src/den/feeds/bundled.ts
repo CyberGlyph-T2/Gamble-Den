@@ -781,6 +781,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "cilla",
     "text": "Weekly P&L will have a treasury line. Nobody spends a cent without a receipt in my ledger."
+   },
+   {
+    "who": "cilla",
+    "text": "Books are up, Kiko. GST-registered, base rate entity, super at twelve percent. The Christmas party comes in at about $179 a head, under the $300 minor benefit line, so no FBT."
+   },
+   {
+    "who": "kiko",
+    "text": "I understood none of that and I've never been more attracted to paperwork."
+   },
+   {
+    "who": "cilla",
+    "text": "November IAS is due on the 21st. Nobody talk to me that morning."
    }
   ],
   "card": [],
@@ -805,8 +817,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T04:09:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-06T04:10:00Z",
+  "dripMinutes": 20
  },
  "mlb": {
   "room": "mlb",
@@ -947,6 +959,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "gunnar",
     "text": "Celtics–Pistons should be wrapping up. We settle from the official box score, not the TV."
+   },
+   {
+    "who": "cilla",
+    "text": "*wanders in with a clipboard* Aaliyah, love. You've got $300 of your $1,000 in play tonight. Thirty percent on one slate."
+   },
+   {
+    "who": "aaliyah",
+    "text": "They're good bets though!"
+   },
+   {
+    "who": "cilla",
+    "text": "They might be. But if they all miss, you're rebuilding from $700. Most pros keep it to a few percent a slate. Your call, I just keep the score."
+   },
+   {
+    "who": "zara",
+    "text": "She's right, you know. Even I'm at 27."
+   },
+   {
+    "who": "cilla",
+    "text": "Zara, you're at 27.0 exactly. I checked."
    }
   ],
   "card": [
@@ -1078,8 +1110,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T01:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-06T04:10:00Z",
+  "dripMinutes": 12
  },
  "nfl": {
   "room": "nfl",
@@ -1756,6 +1788,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Kiko",
     "role": "Host · bar",
     "color": "#ff7ab6"
+   },
+   {
+    "id": "cilla",
+    "name": "Cilla",
+    "role": "Accountant",
+    "color": "#c0c0c0"
    }
   ],
   "headline": "Scorecards compared",
@@ -1837,6 +1875,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "ray",
     "text": "All logged with Cilla. Locks at the first early prelim, 9am Sunday."
+   },
+   {
+    "who": "cilla",
+    "text": "Tav, $120 on a 1.67 double. Fine, but write down why in your journal. When you get audited, and you will be by me, I'll want it."
+   },
+   {
+    "who": "tav",
+    "text": "Audited? It's pretend money!"
+   },
+   {
+    "who": "cilla",
+    "text": "Pretend money, real records. That's the whole job, darling."
    }
   ],
   "card": [],
@@ -1845,7 +1895,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-06T04:08:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-06T04:10:00Z",
+  "dripMinutes": 20
  }
 };

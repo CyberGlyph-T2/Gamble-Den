@@ -45,6 +45,12 @@
    "name": "Kiko",
    "role": "Host · bar",
    "color": "#ff7ab6"
+  },
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "role": "Accountant",
+   "color": "#c0c0c0"
   }
  ],
  "headline": "Scorecards compared",
@@ -126,6 +132,18 @@
   {
    "who": "ray",
    "text": "All logged with Cilla. Locks at the first early prelim, 9am Sunday."
+  },
+  {
+   "who": "cilla",
+   "text": "Tav, $120 on a 1.67 double. Fine, but write down why in your journal. When you get audited, and you will be by me, I'll want it."
+  },
+  {
+   "who": "tav",
+   "text": "Audited? It's pretend money!"
+  },
+  {
+   "who": "cilla",
+   "text": "Pretend money, real records. That's the whole job, darling."
   }
  ],
  "card": [],
@@ -134,6 +152,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-06T04:08:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-06T04:10:00Z",
+ "dripMinutes": 20
 }

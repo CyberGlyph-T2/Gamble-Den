@@ -66,6 +66,26 @@
   {
    "who": "gunnar",
    "text": "Celtics–Pistons should be wrapping up. We settle from the official box score, not the TV."
+  },
+  {
+   "who": "cilla",
+   "text": "*wanders in with a clipboard* Aaliyah, love. You've got $300 of your $1,000 in play tonight. Thirty percent on one slate."
+  },
+  {
+   "who": "aaliyah",
+   "text": "They're good bets though!"
+  },
+  {
+   "who": "cilla",
+   "text": "They might be. But if they all miss, you're rebuilding from $700. Most pros keep it to a few percent a slate. Your call, I just keep the score."
+  },
+  {
+   "who": "zara",
+   "text": "She's right, you know. Even I'm at 27."
+  },
+  {
+   "who": "cilla",
+   "text": "Zara, you're at 27.0 exactly. I checked."
   }
  ],
  "card": [
@@ -197,6 +217,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-06T01:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-06T04:10:00Z",
+ "dripMinutes": 12
 }
