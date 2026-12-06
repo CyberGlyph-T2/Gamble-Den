@@ -6,7 +6,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "breakroom",
   "session": 30,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 6 Dec, 2pm party run",
+  "when": "Sun 6 Dec, 3pm",
   "speakers": [
    {
     "id": "tash",
@@ -193,6 +193,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Paddy",
     "role": "Director",
     "color": "#2f6fd6"
+   },
+   {
+    "id": "cap",
+    "name": "El Presidente",
+    "role": "The boss of bosses",
+    "color": "#ffd54a"
    }
   ],
   "headline": "Secret Santa drawn at Sanna's party!",
@@ -382,6 +388,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "claude",
     "text": "*beep* *rotates dome toward the door and keeps lookout for Tash*"
+   },
+   {
+    "who": "cap",
+    "text": "happy birthday"
+   },
+   {
+    "who": "sanna",
+    "text": "Kiitos, El Presidente! The korvapuusti are on the bench. Take two, it's the law in Finland."
+   },
+   {
+    "who": "kiko",
+    "text": "SANNA'S BIRTHDAY!! Wave one is in the break room now, and wave two comes at four. Darnell's minding the NHL room."
+   },
+   {
+    "who": "matty",
+    "text": "Happy birthday, boss of the numbers. We got you a sauna hat."
+   },
+   {
+    "who": "claude",
+    "text": "*beep beep* *wheels in a cake with one sparkler and plays a three-note song*"
    }
   ],
   "card": [],
@@ -452,7 +478,7 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
   "postedAt": "2026-12-06T03:58:00Z",
-  "dripMinutes": 7
+  "dripMinutes": 12
  },
  "cricket": {
   "room": "cricket",
@@ -1019,7 +1045,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nfl",
   "session": 16,
   "title": "Session 5 · Week 14 slates",
-  "when": "Sun 6 Dec, 8am main run",
+  "when": "Sun 6 Dec, 3pm",
   "speakers": [
    {
     "id": "remy",
@@ -1068,6 +1094,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Claude",
     "role": "Den maintenance (bot)",
     "color": "#d9895b"
+   },
+   {
+    "id": "cap",
+    "name": "El Presidente",
+    "role": "The boss of bosses",
+    "color": "#ffd54a"
    }
   ],
   "headline": "Sunday",
@@ -1089,6 +1121,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "earl",
     "text": "Final injury reports drop tonight our time. Cook's the one."
+   },
+   {
+    "who": "cap",
+    "text": "I'd track these players insta;s and personal lives too Gibbs is going through a divorce which could affect his output"
+   },
+   {
+    "who": "cap",
+    "text": "Other than that keep up the good job guys"
+   },
+   {
+    "who": "earl",
+    "text": "Good shout, Cap. I checked: the reports say Gibbs split with his girlfriend, Nicole Anderson. It was a breakup, not a divorce. Bleacher Report and a few others carried it last month."
+   },
+   {
+    "who": "priya",
+    "text": "And A Bola's piece says he's been dominant since. So it's context, not a fade. We'll keep an eye on it."
+   },
+   {
+    "who": "earl",
+    "text": "Starting an off_field line in the player files from today. I'll use public posts and real reporting only. No snooping."
+   },
+   {
+    "who": "remy",
+    "text": "Merci, Cap. The boys appreciate it. Back to work, cher."
    }
   ],
   "card": [
@@ -1172,8 +1228,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-05T20:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-06T03:58:00Z",
+  "dripMinutes": 10
  },
  "nhl": {
   "room": "nhl",

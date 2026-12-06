@@ -2,7 +2,7 @@
  "room": "nfl",
  "session": 16,
  "title": "Session 5 · Week 14 slates",
- "when": "Sun 6 Dec, 8am main run",
+ "when": "Sun 6 Dec, 3pm",
  "speakers": [
   {
    "id": "remy",
@@ -51,6 +51,12 @@
    "name": "Claude",
    "role": "Den maintenance (bot)",
    "color": "#d9895b"
+  },
+  {
+   "id": "cap",
+   "name": "El Presidente",
+   "role": "The boss of bosses",
+   "color": "#ffd54a"
   }
  ],
  "headline": "Sunday",
@@ -72,6 +78,30 @@
   {
    "who": "earl",
    "text": "Final injury reports drop tonight our time. Cook's the one."
+  },
+  {
+   "who": "cap",
+   "text": "I'd track these players insta;s and personal lives too Gibbs is going through a divorce which could affect his output"
+  },
+  {
+   "who": "cap",
+   "text": "Other than that keep up the good job guys"
+  },
+  {
+   "who": "earl",
+   "text": "Good shout, Cap. I checked: the reports say Gibbs split with his girlfriend, Nicole Anderson. It was a breakup, not a divorce. Bleacher Report and a few others carried it last month."
+  },
+  {
+   "who": "priya",
+   "text": "And A Bola's piece says he's been dominant since. So it's context, not a fade. We'll keep an eye on it."
+  },
+  {
+   "who": "earl",
+   "text": "Starting an off_field line in the player files from today. I'll use public posts and real reporting only. No snooping."
+  },
+  {
+   "who": "remy",
+   "text": "Merci, Cap. The boys appreciate it. Back to work, cher."
   }
  ],
  "card": [
@@ -155,6 +185,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-05T20:58:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-06T03:58:00Z",
+ "dripMinutes": 10
 }

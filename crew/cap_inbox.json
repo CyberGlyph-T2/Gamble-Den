@@ -1,4 +1,4 @@
 {
- "last_seen_id": 2,
+ "last_seen_id": 5,
  "note": "Cap types in room chats on the site as El Presidente. Read via Higgsfield website_db (site 37649c94-7b1e-4ffa-9899-066fc6b33a61): SELECT * FROM cap_messages WHERE id > last_seen_id ORDER BY id. Update last_seen_id after answering."
 }
