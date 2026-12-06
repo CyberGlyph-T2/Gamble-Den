@@ -442,8 +442,8 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - 26 weeks' protection in a seat (everyone on staff from 6 Dec, so the earliest results panel is June 2027). A results case needs ALL of: 150+ bets in 12 months, ROI worse than -15%, PROVEN trust under 35, and negative edge/calibration. Watch → Plan (8 weeks, coach, $2k base) → second Plan (transfer, research desk or role change) → Panel, with at least 6 months from Watch to Panel. Directors: 6 months in the seat plus three bad room quarters. At most one results-based firing per room per quarter. Hard-limit breaches are still an instant warning.
 
 ## Party & culture budget (Cap, 6 Dec 7pm: "tone down the parties a little bit from the get-go. Make it reasonable.")
-- **Agreed budget: comps/party-budget-2027.md ($12,390/yr, plus a $500 kicker every quarter the floor is net positive).** Kiko runs it (Cap wanted her genuine input as the party runner). Cilla tracks every dollar, Tash OKs anything over $300, and Grace co-signs the morale fund. The Friday BBQ is separate.
-- Christmas 2026: Cap cut it from $10k to $4k, and Kiko negotiated $4,500 for the photo wall. Birthdays are $50 (cake + card), holiday parties $150.
+- **Agreed budget: comps/party-budget-2027.md ($12,960/yr, 88% of Kiko's ask, plus a $500 kicker every quarter the floor is net positive).** Kiko runs it (Cap wanted her genuine input as the party runner). Cilla tracks every dollar, Tash OKs anything over $300, and Grace co-signs the morale fund. The Friday BBQ is separate.
+- Christmas 2026: Cap cut it from $10k to $4k, and Kiko negotiated $4,500 for the photo wall. Birthdays are $60 (cake, card, balloons), holiday parties $150.
 - Charity days (World's Greatest Shave, Biggest Morning Tea) are bring-a-plate and the staff donate their own pretend money. The company matches up to $200.
 - Parties stay fun but short: work keeps going in waves, and nobody misses a slate for a party.
 

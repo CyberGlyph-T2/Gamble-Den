@@ -3,7 +3,7 @@
 
 | Line | Kiko asked | Agreed | Why it landed there |
 |---|---|---|---|
-| Birthdays (57 a year) | $60 each = $3,420 | $50 each = $2,850 | A bakery cake, candles and a card. Kiko gave up the balloons. |
+| Birthdays (57 a year) | $60 each = $3,420 | **$60 each = $3,420** | A bakery cake, candles, a card and balloons. Kiko gave up the balloons at the table, then Cap put them back himself. |
 | Christmas party 2026 | $5,500 | $4,500 | Potluck + catering + fairy lights + photo wall. Cilla's $4k didn't cover the photo wall, and Grace said the photo wall is the memory people keep. |
 | Public-holiday parties (11) | $200 each = $2,200 | $150 each = $1,650 | Themed, short, optional. |
 | Monthly trivia prizes | $600 | $600 | Agreed straight away. Cheap and everyone plays. |
@@ -13,7 +13,7 @@
 | Farewells (Raine, Oct 2027) | $500 | $500 | Thirty years of form, she gets a proper send-off. |
 | New-hire welcome drinks | $240 | $240 | $40 each, about 6 hires a year. |
 | **Kiko's morale fund** | $1,200 | $1,000 | Pizza or a coffee run after a rough weekend. Grace co-signs each spend, so it doubles as an HR tool. |
-| **Total** | **$14,810** | **$12,390** | |
+| **Total** | **$14,810** | **$12,960** (88% of her ask) | |
 
 **Profit kicker (Cilla's idea, so the parties grow with the business):** any quarter the floor is net positive, Kiko's budget gets an extra $500.
 
@@ -25,3 +25,5 @@
 - **Grace** backed Kiko on the morale fund and the photo wall, with data: the two biggest friendship jumps on the board both came out of parties.
 - **Tash** split the difference and set the kicker: "You want a bigger party budget? Help them win. Profit buys cake."
 - Kiko signed it with a heart over the i.
+
+**Cap's note (7:02pm):** "I want to be profitable, so be gentle with Kiko... give her the majority of what she wants. I got a soft spot for her." She got 88% of her list, and the balloons are back on Cap.

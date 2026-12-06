@@ -2305,7 +2305,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "pf",
   "session": 1,
   "title": "🗂️ People & Finance · moving-in day",
-  "when": "7:10pm",
+  "when": "7:12pm",
   "speakers": [
    {
     "id": "cilla",
@@ -2406,6 +2406,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "I put a heart over the i. It's legally binding now."
+   },
+   {
+    "who": "cilla",
+    "text": "Kiko. Message from Cap. He wants us profitable, but he says be gentle with you. The balloons are back, on him."
+   },
+   {
+    "who": "kiko",
+    "text": "...the balloons are back?"
+   },
+   {
+    "who": "grace",
+    "text": "Eighty-eight per cent of your list, love. That's the best deal anyone's had out of Cilla all year."
+   },
+   {
+    "who": "kiko",
+    "text": "I'm going to make the best parties this building has ever seen. On budget. Pinky promise."
    }
   ],
   "card": [],
@@ -2415,7 +2431,7 @@ export const BUNDLED: Record<string, Feed> = {
   "record": "",
   "next": "First v3 payday at the Sunday 11pm run.",
   "postedAt": "2026-12-06T08:02:00Z",
-  "dripMinutes": 6
+  "dripMinutes": 15
  },
  "racing": {
   "room": "racing",
