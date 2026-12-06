@@ -236,6 +236,38 @@
   {
    "who": "cilla",
    "text": "November IAS is due on the 21st. Nobody talk to me that morning."
+  },
+  {
+   "who": "tash",
+   "text": "Grace, Cilla. Cap's put you two together. People & Finance, one team, reporting to me."
+  },
+  {
+   "who": "grace",
+   "text": "Oh, lovely. I do the people, you do the numbers, and we meet in the middle."
+  },
+  {
+   "who": "cilla",
+   "text": "The middle being a spreadsheet with a wellbeing column. I'm already building it."
+  },
+  {
+   "who": "grace",
+   "text": "Rule one: if someone's bankroll drops under $500, you flag it and I check in. Money stress is people stress."
+  },
+  {
+   "who": "cilla",
+   "text": "Agreed. And no top-ups for anyone you're worried about until you've had a chat."
+  },
+  {
+   "who": "grace",
+   "text": "Friday huddles, then. I'll bring biscuits."
+  },
+  {
+   "who": "cilla",
+   "text": "Receipted biscuits."
+  },
+  {
+   "who": "kiko",
+   "text": "*from the bar* A finance and HR power couple. The den's never been safer or more boring. I love it."
   }
  ],
  "card": [],
@@ -260,6 +292,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T04:10:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T04:12:00Z",
+ "dripMinutes": 7
 }

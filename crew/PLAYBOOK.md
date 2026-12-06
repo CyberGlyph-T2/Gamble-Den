@@ -409,3 +409,16 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
   - Business cases for expansion: new rooms and hires get costed before Tash takes them to Cap.
   - Monthly finance report to Cap (with Tash's 5pm list on the 1st of each month), plus the weekly P&L.
 - Cilla can hire a junior later (Arjun is on her wish list), but hiring is Cap's call, so it goes through the request box.
+
+## People & Finance (Cap, 6 Dec: "have her liaise with HR... combine the two into a group working together")
+- Grace (HR) and Cilla (finance) are now one team, **People & Finance**, reporting to Tash. Grace leads on people and Cilla leads on money, and they decide the shared calls together. Desks stay put for now (Grace at the lobby front desk, Cilla in the boardroom), and a shared office is the first thing they'll pitch through the request box.
+- **Shared work:**
+  - **Wellbeing + money:** if an agent's bankroll drops below $500, or they lose 3 slates in a row, Cilla flags it and Grace checks in. Same for side-book losers.
+  - **Top-ups:** Cilla can't top up anyone Grace has a live concern about (chasing, burnout) until they've talked.
+  - **Requests:** Grace checks the morale case and Cilla checks the cost before an item hits Tash's 5pm list.
+  - **Complaints with a money angle** (expense disputes, "Cilla rejected my claim") go to Grace, so Cilla isn't judging her own call.
+  - **Payroll, leave, birthdays, retirements, holidays:** Grace keeps the people records and Cilla pays them.
+  - **Parties:** Grace runs the guest list and welfare, and Cilla holds the budget (the Christmas committee already pairs them).
+  - **Reviews and promotions:** Grace runs the process and Cilla prices the pay rise.
+- **Weekly P&F huddle:** Friday at the 1pm run, a short beat in the lobby (people issues, money flags, upcoming dates). Monthly, they send Cap one joint People & Finance report on the 1st.
+- Their friendship starts at +1 (colleagues who respect each other). Let it grow only from real moments.
