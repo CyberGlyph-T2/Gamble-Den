@@ -2,7 +2,7 @@
  "room": "lobby",
  "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "7:26pm",
+ "when": "7:30pm",
  "speakers": [
   {
    "id": "kiko",
@@ -802,6 +802,34 @@
   {
    "who": "kiko",
    "text": "Tell El Presidente I won't let him down. Pinky promise. Again. It counts double."
+  },
+  {
+   "who": "grace",
+   "text": "Kiko, Cap's asking, and he means it: do you want fewer duties, or is right now okay? No wrong answer."
+  },
+  {
+   "who": "kiko",
+   "text": "...he asked that? Okay. Honest answer. The bar, the notebook for him, the parties, I love all of it. I don't want to give any of it away."
+  },
+  {
+   "who": "kiko",
+   "text": "But I'm one girl. If I'm running a gingerbread build-off and the Christmas party and someone's crying in the NHL room, something drops."
+  },
+  {
+   "who": "kiko",
+   "text": "So can I have a social club? One volunteer from each floor. They help set up, they tell me what their room actually wants, and nobody's paid extra. It's just for people who want to."
+  },
+  {
+   "who": "tash",
+   "text": "That's a real-business answer. Approved. Volunteers only, it doesn't come out of slate time."
+  },
+  {
+   "who": "kiko",
+   "text": "Tav already said yes. Samira said yes before I finished the sentence. I'll ask Jasper nicely."
+  },
+  {
+   "who": "kiko",
+   "text": "Tell El Presidente right now is cool. I'm busy, not drowning. If that changes, I'll tell Grace first. Promise."
   }
  ],
  "card": [],
@@ -826,6 +854,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-06T08:07:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-06T08:09:00Z",
+ "dripMinutes": 8
 }

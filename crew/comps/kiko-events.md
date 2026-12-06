@@ -32,3 +32,6 @@ Sources: Zoho "16 fun Friday ideas" (zoho.com/workplace/articles/fun-friday.html
 - **Who skips matters:** if someone keeps skipping, Kiko doesn't push. She asks what they'd actually enjoy and builds something small around it.
 
 **No fixed schedule (Cap, 7:06pm):** events don't have to be weekly. Kiko plans office events whenever she sees fit, as often or as rarely as makes sense. The only fixtures are ones Cap set himself (the Friday BBQ breakfast).
+
+## Social club (6 Dec, Kiko asked, Tash approved)
+Cap asked if Kiko wanted fewer duties. She kept everything (bar, Cap's notebook, events, parties) but asked for a volunteer social club: one person per floor who helps set up and tells her what their room wants. Unpaid, opt-in, never during slate time. First members: Tav (UFC), Samira (soccer), and Jasper (tennis, if he says yes). If she gets stretched, she tells Grace first.
