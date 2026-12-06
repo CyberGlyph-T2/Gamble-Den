@@ -470,7 +470,9 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 
 ## Two-year forecast check (Cap, 6 Dec)
 - sim/forecast-2026-12-06.md/json is a FROZEN speculative forecast (3 scenarios). Never re-run future_sim.py over it. The crew knows Cap saw a forecast that showed too many firings (Tash said so at the fair-go sit-down), but never the details or names: keep those out of the feeds.
-- On the 1st of every month, with Cilla's finance report, run `python3 crew/sim/compare.py` (it appends to sim/tracking.md) and give Cap a short "forecast vs reality" note: which scenario reality is tracking, and anything the forecast got wrong (firings, hires, new rooms).
+- NO MORE FORECASTS (Cap, 6 Dec 7:10pm): never run future_sim.py again. Only the reality check continues.
+- The check is TASH and GRACE's job together (Cap: "get Tash to check it... Tash and Grace do it together"). KIKO STAYS OUT OF IT: she sticks to the party stuff, and the runs never write her worrying about forecasts, jobs or firings ("leave Kiko's innocence").
+- On the 1st of every month, with Cilla's finance report, run `python3 crew/sim/compare.py` (it appends to sim/tracking.md) and give Cap a short "forecast vs reality" note in Tash's voice: which scenario reality is tracking, and anything the forecast got wrong (firings, hires, new rooms).
 
 ## Pay & Profit (SUPERSEDED by v3 above; APPROVED by Cap, 6 Dec: 40/20/40)
 - Full model: memos/2026-12-06-pay-and-profit-proposal.md. Data: ledger/payroll.json. Tool: ledger/sweep.py.

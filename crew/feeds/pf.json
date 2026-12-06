@@ -2,7 +2,7 @@
  "room": "pf",
  "session": 1,
  "title": "🗂️ People & Finance · moving-in day",
- "when": "7:12pm",
+ "when": "7:36pm",
  "speakers": [
   {
    "id": "cilla",
@@ -119,6 +119,22 @@
   {
    "who": "kiko",
    "text": "I'm going to make the best parties this building has ever seen. On budget. Pinky promise."
+  },
+  {
+   "who": "tash",
+   "text": "Grace, new job for us two. Once a month, we check how the business is tracking against Cap's forecast. Quietly, just us."
+  },
+  {
+   "who": "grace",
+   "text": "And Kiko?"
+  },
+  {
+   "who": "tash",
+   "text": "Kiko does parties. That's it. Cap wants her kept out of the worry. Let the girl be happy."
+  },
+  {
+   "who": "grace",
+   "text": "Agreed. Some people should get to just be the sunshine."
   }
  ],
  "card": [],
@@ -127,6 +143,6 @@
  "comp": [],
  "record": "",
  "next": "First v3 payday at the Sunday 11pm run.",
- "postedAt": "2026-12-06T08:02:00Z",
+ "postedAt": "2026-12-06T08:10:00Z",
  "dripMinutes": 15
 }
