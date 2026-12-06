@@ -55,3 +55,7 @@ Not just volunteers: **every room's director must supply one social club rep.** 
 | Racing | Aiko | volunteered |
 
 **Mo (NRL), 7:40pm, his own terms:** Cap asked that Mo be invited. Kiko asked him privately at his booth, and he said yes to helping Tony on the BBQ tongs on Fridays (his family grills every weekend on the Parramatta River: "you don't have to talk much on the tongs, people just come to you"). Maybe a futsal kickabout one day, when he's ready. Never push it. Let him come out of his shell at his own pace.
+
+## Mo's Futsal Day: Fri 22 Jan 2027, after work (Cap asked, Kiko planned, Mo chose)
+- Indoor court at Mo's old club in Granville (pretend court hire about $90 from the party budget). Mixed-room teams picked by Mo. No slide tackles (Tav). Mo chose to organise, and can play or ref on the day as he likes.
+- Kiko checks in with him quietly the week before. If he wants to postpone, it moves with no questions.

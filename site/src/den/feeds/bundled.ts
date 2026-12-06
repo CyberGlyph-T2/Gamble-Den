@@ -2440,7 +2440,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nrl",
   "session": 8,
   "title": "Session 2 · Dawn shift (quick run)",
-  "when": "7:40pm",
+  "when": "7:42pm",
   "speakers": [
    {
     "id": "paddy",
@@ -2562,6 +2562,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "mo",
     "text": "...okay. Thanks, Kiko."
+   },
+   {
+    "who": "kiko",
+    "text": "Mo, me again. Quick one, then I'll go. Cap wants you to have your futsal day. Not now. Whenever, but on the calendar so it's real."
+   },
+   {
+    "who": "mo",
+    "text": "...Cap said that?"
+   },
+   {
+    "who": "kiko",
+    "text": "He did. You pick the date, and you pick whether you play, ref, or just organise the teams. All three are allowed."
+   },
+   {
+    "who": "mo",
+    "text": "Late January. After the holidays, before NRL trials get busy. Friday the 22nd, after work. There's an indoor court in Granville, my old club."
+   },
+   {
+    "who": "mo",
+    "text": "I'll pick the teams. Mixed rooms, so it's not NFL against NBA. And Tav's not allowed to slide tackle."
+   },
+   {
+    "who": "kiko",
+    "text": "Friday 22 January, Granville, Mo's rules. It's in the book."
    }
   ],
   "card": [],
@@ -2570,8 +2594,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
-  "postedAt": "2026-12-06T08:11:00Z",
-  "dripMinutes": 6
+  "postedAt": "2026-12-06T08:12:00Z",
+  "dripMinutes": 10
  },
  "pf": {
   "room": "pf",

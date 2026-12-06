@@ -47,3 +47,5 @@
 **Kiko's plan (6 Dec, consulted on Cap's ask):** Christmas = potluck + catering, fairy lights and a photo wall. Birthdays = a cake from the Lebanese bakery + a card. Friday karaoke is free on her own machine. Kiko runs the party budget with Cilla tracking.
 
 **Kiko's events desk (6 Dec):** pinball is now a MONTHLY Cup (first Wednesday). The other Wednesdays are Wildcard Wednesday. Upcoming dated events are in comps/kiko-events.md.
+
+- **Fri 22 Jan 2027, after work:** Mo's Futsal Day, Granville indoor court, mixed-room teams picked by Mo (Kiko planning).
