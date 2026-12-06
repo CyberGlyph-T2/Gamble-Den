@@ -2,7 +2,7 @@
 *Cap, 6 Dec: "everything regular businesses do... give them all those type of things, and even ones I've missed." Everything here is opt-in fun, never compulsory, and never at the expense of a slate (one wave stays on desks, as with birthdays). Prizes and money are pretend (lollies, trophies, bragging rights). Cilla budgets anything that costs, and Grace makes sure nobody's left out. Dates marked TBC get confirmed from the official source a month ahead.*
 
 ## Every week
-- **Monday: Cap's BBQ breakfast** (on Cap: bacon, eggs, snags, toast, a veggie option and a halal option for Mo and anyone else). Break room, 8am, before the main run. Tony's on the tongs, and Cilla caps it at about $12 a head.
+- **Friday: Cap's BBQ breakfast** (on Cap: bacon, eggs, snags, toast, a veggie option and a halal option, cooked on its own hotplate). Break room, 7:30am, before the main run. Every room was polled on 6 Dec: Monday was out because of NFL Sunday games and a full NBA slate, and Friday won nine of ten. Tony's on the tongs, and Cilla caps it at about $12 a head.
 - **Wednesday: pinball comp** in the lobby. Weekly ladder, and a monthly champion gets their name on the machine's whiteboard. Cap can play.
 - **Friday: karaoke** (Kiko, per REQ-004), and meeting-free from 3pm.
 

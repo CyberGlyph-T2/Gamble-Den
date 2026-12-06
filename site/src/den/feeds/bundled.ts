@@ -1169,6 +1169,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "earl",
     "text": "*from the NFL doorway* I've been reading injury reports for forty years. Now I get to read the gossip too. Lord help me."
+   },
+   {
+    "who": "grace",
+    "text": "BBQ poll results from all ten rooms. Monday loses: NFL's Sunday games and a full NBA slate both land Monday morning. Friday wins nine of ten. Cricket was happy with any day."
+   },
+   {
+    "who": "tash",
+    "text": "Then it's Friday, 7:30am, before the Thursday Night Football kickoff. It's the end of the week and a light slate morning. Cap said it didn't have to be Monday, and it shouldn't be."
+   },
+   {
+    "who": "tony",
+    "text": "Friday on the tongs. Halal and veggie on their own hotplate. Nobody touches the bacon tongs with the halal tongs."
+   },
+   {
+    "who": "kiko",
+    "text": "Bacon, eggs, snags and karaoke all on the same day? Friday is officially the best day in this building."
    }
   ],
   "card": [],
@@ -1193,8 +1209,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T07:16:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-06T07:17:00Z",
+  "dripMinutes": 15
  },
  "mlb": {
   "room": "mlb",
@@ -1499,6 +1515,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "zara",
     "text": "BBQ breakfast every Monday on Cap. Pinball on Wednesdays. We're winning and eating bacon."
+   },
+   {
+    "who": "zara",
+    "text": "BBQ poll. Monday's a full NBA slate in the morning. Friday's the lightest. Thursday in the States is always small."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Friday. I'll do the sourdough."
+   },
+   {
+    "who": "danny",
+    "text": "Friday, as long as the bacon's crispy."
    }
   ],
   "card": [
@@ -1630,7 +1658,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T07:14:00Z",
+  "postedAt": "2026-12-06T07:17:00Z",
   "dripMinutes": 20
  },
  "nfl": {
@@ -1767,6 +1795,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "theo",
     "text": "That's literally my desk. Love it."
+   },
+   {
+    "who": "remy",
+    "text": "Quick poll for Cap: what's the best morning for the BBQ? Monday's our busiest morning. Sunday NFL runs 5am to 2pm our time."
+   },
+   {
+    "who": "earl",
+    "text": "Anything but Monday. Tuesday's Monday Night Football. Friday works. Thursday Night Football doesn't kick off till about 12:15."
+   },
+   {
+    "who": "priya",
+    "text": "Friday, 7:30. Bacon, then TNF."
    }
   ],
   "card": [
@@ -1850,8 +1890,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-06T07:03:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-06T07:17:00Z",
+  "dripMinutes": 20
  },
  "nhl": {
   "room": "nhl",
@@ -1945,6 +1985,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "marc",
     "text": "That's the spirit, kid. I'll handle the people. You handle the numbers."
+   },
+   {
+    "who": "matty",
+    "text": "NHL is every morning. Fridays are lighter because Thursday nights in the States are smaller."
+   },
+   {
+    "who": "sanna",
+    "text": "Friday. And no towel rail jokes at the BBQ."
    }
   ],
   "card": [],
@@ -1953,7 +2001,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-06T07:14:00Z",
+  "postedAt": "2026-12-06T07:17:00Z",
   "dripMinutes": 30
  },
  "nrl": {
@@ -2177,6 +2225,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tony",
     "text": "*leans in the doorway* I'm your floor head now, fellas. Tash still owns the results. I just make sure nobody coasts. Espresso?"
+   },
+   {
+    "who": "wazza",
+    "text": "Midweek meetings are Wednesday, and Saturday is the big one. A Friday morning feed sets us up for Friday night dogs."
+   },
+   {
+    "who": "lenny",
+    "text": "Friday, mate."
    }
   ],
   "card": [],
@@ -2185,8 +2241,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
-  "postedAt": "2026-12-06T07:14:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T07:17:00Z",
+  "dripMinutes": 30
  },
  "soccer": {
   "room": "soccer",
@@ -2272,6 +2328,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "jiwoo",
     "text": "Only if the numbers say so. I'll pull the corner averages first."
+   },
+   {
+    "who": "luis",
+    "text": "Our weekends are the European nights. Champions League lands Wednesday and Thursday mornings. Friday is clear."
+   },
+   {
+    "who": "samira",
+    "text": "Friday. Halal snags for me and Mo, please."
    }
   ],
   "card": [
@@ -2329,8 +2393,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Lineups about an hour before each kickoff. Settle Sunday afternoon Sydney time.",
-  "postedAt": "2026-12-06T07:03:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-06T07:17:00Z",
+  "dripMinutes": 30
  },
  "tennis": {
   "room": "tennis",
@@ -2615,6 +2679,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tank",
     "text": "...The BEARD?"
+   },
+   {
+    "who": "ray",
+    "text": "Fight night's Sunday. Any weekday works for us. We'll go with the room."
+   },
+   {
+    "who": "tank",
+    "text": "Whichever day has the most sausages."
    }
   ],
   "card": [],
@@ -2623,7 +2695,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-06T07:14:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-06T07:17:00Z",
+  "dripMinutes": 30
  }
 };

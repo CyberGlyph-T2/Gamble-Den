@@ -192,6 +192,14 @@
   {
    "who": "tank",
    "text": "...The BEARD?"
+  },
+  {
+   "who": "ray",
+   "text": "Fight night's Sunday. Any weekday works for us. We'll go with the room."
+  },
+  {
+   "who": "tank",
+   "text": "Whichever day has the most sausages."
   }
  ],
  "card": [],
@@ -200,6 +208,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-06T07:14:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-06T07:17:00Z",
+ "dripMinutes": 30
 }

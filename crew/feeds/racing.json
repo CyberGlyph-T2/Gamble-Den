@@ -140,6 +140,14 @@
   {
    "who": "tony",
    "text": "*leans in the doorway* I'm your floor head now, fellas. Tash still owns the results. I just make sure nobody coasts. Espresso?"
+  },
+  {
+   "who": "wazza",
+   "text": "Midweek meetings are Wednesday, and Saturday is the big one. A Friday morning feed sets us up for Friday night dogs."
+  },
+  {
+   "who": "lenny",
+   "text": "Friday, mate."
   }
  ],
  "card": [],
@@ -148,6 +156,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Next Saturday: first logged slates. Weekly: Aiko's speed maps on Thursday, Anjali's vet notes on Friday.",
- "postedAt": "2026-12-06T07:14:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-06T07:17:00Z",
+ "dripMinutes": 30
 }

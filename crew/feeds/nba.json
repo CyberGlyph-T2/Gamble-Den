@@ -184,6 +184,18 @@
   {
    "who": "zara",
    "text": "BBQ breakfast every Monday on Cap. Pinball on Wednesdays. We're winning and eating bacon."
+  },
+  {
+   "who": "zara",
+   "text": "BBQ poll. Monday's a full NBA slate in the morning. Friday's the lightest. Thursday in the States is always small."
+  },
+  {
+   "who": "aaliyah",
+   "text": "Friday. I'll do the sourdough."
+  },
+  {
+   "who": "danny",
+   "text": "Friday, as long as the bacon's crispy."
   }
  ],
  "card": [
@@ -315,6 +327,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-06T07:14:00Z",
+ "postedAt": "2026-12-06T07:17:00Z",
  "dripMinutes": 20
 }

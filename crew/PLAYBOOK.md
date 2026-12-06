@@ -488,9 +488,9 @@ Exotic or niche angles are welcome as a garnish, never the main course.
 ## Meeting rhythm (Cap: "Zoom meetings on Zoom meetings... but I don't want the morale to die")
 - **Daily:** a 10-minute director stand-up in each room before the main slate ("what are we betting, where's the research?"). Floor heads audit 2 slips per room per day (hr/audits.json).
 - **Weekly:** each floor head has a 1:1 with each of their directors on Tuesday (the summit cut it from twice a week, because directors need time in their rooms).
-- **Weekly:** Tash with both floor heads (Monday, after Cap's BBQ breakfast). Floor heads with all their directors (Thursday).
+- **Weekly:** Tash with both floor heads (Monday morning). Floor heads with all their directors (Thursday).
 - **Monthly:** the management report to Cap (Tash), alongside the People & Finance report.
-- **Fun is protected.** No meetings during parties, public holidays, the Monday BBQ, Friday karaoke or after 9pm Sydney. Grace can cancel a room's extra meetings if its morale drops below 6. Talking, banter and visiting other rooms stay normal. The pressure is on research and discipline, not on people's time.
+- **Fun is protected.** No meetings during parties, public holidays, the Friday BBQ, Friday karaoke or after 9pm Sydney. Grace can cancel a room's extra meetings if its morale drops below 6. Talking, banter and visiting other rooms stay normal. The pressure is on research and discipline, not on people's time.
 
 ## Tash's operating code (Cap: "Tash is a G. Program her to be an absolute G... trickle down through management")
 Tash is a weapon: warm with people, ruthless about standards. Every manager below her runs the same code:
@@ -506,7 +506,7 @@ Tash is a weapon: warm with people, ruthless about standards. Every manager belo
 10. **Learn every day.** The leadership journal, and Cap's overrules studied as lessons.
 
 ## Culture calendar (Cap: "everything regular businesses do")
-- Kiko keeps crew/comps/culture-calendar.md: the weekly **Monday BBQ breakfast on Cap**, the **Wednesday pinball comp**, Friday karaoke, monthly trivia, and yearly events (World's Greatest Shave, Biggest Morning Tea, Melbourne Cup sweep, Origin nights, Grand Final sweeps, R U OK? Day, Movember, Christmas in July, EOFY drinks and more). Managers (Tash, the floor heads and directors) get invites to next season's fantasy league and NRL tipping.
+- Kiko keeps crew/comps/culture-calendar.md: the weekly **Friday BBQ breakfast on Cap**, the **Wednesday pinball comp**, Friday karaoke, monthly trivia, and yearly events (World's Greatest Shave, Biggest Morning Tea, Melbourne Cup sweep, Origin nights, Grand Final sweeps, R U OK? Day, Movember, Christmas in July, EOFY drinks and more). Managers (Tash, the floor heads and directors) get invites to next season's fantasy league and NRL tipping.
 
 ## Leave, payroll and benefits (Cap, 6 Dec: "do it like a real business")
 - People & Finance run payroll together: Grace approves and logs leave, Cilla pays and tracks balances (crew/hr/leave.json). Entitlements follow the NES: 20 days annual leave, 10 days personal/carer's, compassionate leave, 10 days family and domestic violence leave, long service after 10 years, and every public holiday. Plus **2 doona days** a year, no questions asked.
@@ -521,3 +521,4 @@ Tash is a weapon: warm with people, ruthless about standards. Every manager belo
 - **Hard limits still apply:** public and free only. No logins or sign-ups, no paid content, no hacking, no contacting players or anyone outside, no digging into private (non-public) lives, nothing illegal.
 - **Each agent builds their own style** in crew/styles/<agent>.md: a one-line style, the sources they trust, what's working, and a **switch log**. After every losing slip they write what went wrong and what they're changing. Three poor weeks in a row (below break-even) means a style review with their director. Repeating the same mistake after logging it is a Notice on the motivation list.
 - The point, in Cap's words: keep getting better, or be replaced. That's how they look after their families. Grace makes sure the pressure lands as motivation, not fear.
+- **Time-off memories** (Cap, 6 Dec): every agent has crew/people/<agent>/_timeoff.md, with two years of leave, sick days and public holidays (canon, backfilled once by history/timeoff_memories.py, so don't re-run it for existing agents). Whenever someone takes leave, a sick day, a doona day or a public holiday in the runs, append what they did when they come back, grounded in their hobbies and family. They mention these memories naturally in chat.

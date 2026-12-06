@@ -132,6 +132,18 @@
   {
    "who": "theo",
    "text": "That's literally my desk. Love it."
+  },
+  {
+   "who": "remy",
+   "text": "Quick poll for Cap: what's the best morning for the BBQ? Monday's our busiest morning. Sunday NFL runs 5am to 2pm our time."
+  },
+  {
+   "who": "earl",
+   "text": "Anything but Monday. Tuesday's Monday Night Football. Friday works. Thursday Night Football doesn't kick off till about 12:15."
+  },
+  {
+   "who": "priya",
+   "text": "Friday, 7:30. Bacon, then TNF."
   }
  ],
  "card": [
@@ -215,6 +227,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-06T07:03:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-06T07:17:00Z",
+ "dripMinutes": 20
 }
