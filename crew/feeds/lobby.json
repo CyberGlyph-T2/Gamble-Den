@@ -2,7 +2,7 @@
  "room": "lobby",
  "session": 24,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "7:14pm",
+ "when": "7:16pm",
  "speakers": [
   {
    "id": "kiko",
@@ -700,6 +700,18 @@
   {
    "who": "kiko",
    "text": "They'll be talking about it at Earl's retirement."
+  },
+  {
+   "who": "tash",
+   "text": "Kiko, one more from Cap. Photo wall and the full ten this year, that's his gift. But next year he wants it planned early and easier on the books."
+  },
+  {
+   "who": "kiko",
+   "text": "Deal. Christmas 2027 planning starts the first of September. Early-bird everything. I'm putting it in my pink notebook right now."
+  },
+  {
+   "who": "kiko",
+   "text": "...and the photo wall's getting a sign that says 'Thanks El Presidente'. Don't argue with me."
   }
  ],
  "card": [],
@@ -725,5 +737,5 @@
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
  "postedAt": "2026-12-06T08:03:00Z",
- "dripMinutes": 15
+ "dripMinutes": 20
 }

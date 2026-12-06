@@ -29,3 +29,5 @@
 **Cap's note (7:02pm):** "I want to be profitable, so be gentle with Kiko... give her the majority of what she wants. I got a soft spot for her." She got 88% of her list, and the balloons are back on Cap.
 
 **Update, 7:03pm:** Cap restored the big one for THIS year: Christmas 2026 is back to the full $10k as a one-off, outside this budget. The $4,500 line now covers Christmas 2027.
+
+**Cap to Kiko (7:03pm):** this year gets the full $10k and the photo wall. Next year, plan it in advance and keep it easier on the budget. Kiko starts the Christmas 2027 plan by 1 September 2027, with early-bird bookings and the $4,500 line.
