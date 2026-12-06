@@ -47,7 +47,8 @@
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
    "blurb": "The safest ticket in the building. Three players who've cleared these marks in 85–90% of their games, at a short price with a big stake.",
-   "settled_price": 1.9
+   "settled_price": 1.9,
+   "settled_at": "2026-12-06T06:00:00Z"
   },
   {
    "id": "NBA-20261206-gunnar",
@@ -103,7 +104,8 @@
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
    "blurb": "A rebounding raid. With Duren sidelined and a low Celtics–Pistons total, Gunnar's betting on missed shots and long boards.",
-   "settled_price": 3.15
+   "settled_price": 3.15,
+   "settled_at": "2026-12-06T06:00:00Z"
   },
   {
    "id": "NBA-20261206-matej",
@@ -158,7 +160,8 @@
    "note": "v5 (Sat 4am): Jerome 20+ swapped to 15+ after slate_check flagged it (9/17 season, 4/10 L10). Logged before any game. v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
    "blurb": "A one-game play on Grizzlies–Blazers. Memphis is short-handed, so Jerome and Coward get the shots, and Matej trimmed Jerome to 15+ after the logs said 20 was a stretch.",
-   "settled_price": 2.79
+   "settled_price": 2.79,
+   "settled_at": "2026-12-06T06:00:00Z"
   },
   {
    "id": "NBA-20261206-aaliyah",
@@ -214,7 +217,8 @@
    "note": "v4 kept (Sat 4am): slate_check flagged Tatum 25+ (8/20 season). Aaliyah defended it in the room (Duren out, Pistons thin at the rim) and kept it. Her call. v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
    "blurb": "Aaliyah's swinging for the fences. Tatum dropped 41 a fortnight ago, and she reckons a Detroit side with nobody at the rim lets him do it again.",
-   "settled_price": 3.31
+   "settled_price": 3.31,
+   "settled_at": "2026-12-06T06:00:00Z"
   },
   {
    "id": "NBA-20261206-danny",
@@ -277,7 +281,8 @@
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
    "blurb": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren.",
-   "settled_price": 3.25
+   "settled_price": 3.25,
+   "settled_at": "2026-12-06T06:00:00Z"
   },
   {
    "id": "NBA-20261206-team",
@@ -341,7 +346,8 @@
    "note": "v4: rebuilt on Sportsbet's milestone markets (Cap: Sportsbet is the bookie) before any game started",
    "price_source": "Sportsbet milestone market (player prices load in-app only, so est. from our model). Game lines: Sportsbet, 5 Dec",
    "blurb": "Tatum and Avdija carry their teams most nights, and Clingan has owned the glass with Detroit's Duren out of the picture. The room's backing its stars to do star things.",
-   "settled_price": 3.15
+   "settled_price": 3.15,
+   "settled_at": "2026-12-06T06:00:00Z"
   },
   {
    "id": "NFL-20261207-team",

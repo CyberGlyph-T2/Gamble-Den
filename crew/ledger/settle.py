@@ -37,6 +37,6 @@ for b in d['bets']:
     if not live: b['status']='void'; b['returned']=b['stake']
     elif all(r=='hit' for r in live): b['status']='won'; b['returned']=round(b['stake']*max(1.0,price),2)
     else: b['status']='lost'; b['returned']=0
-    b['settled_price']=round(price,2); changed+=1
+    b['settled_price']=round(price,2); b['settled_at']=__import__('datetime').datetime.utcnow().strftime('%Y-%m-%dT%H:%M:00Z'); changed+=1
 json.dump(d,open(p,'w'),indent=1,ensure_ascii=False)
 print("settled",changed)
