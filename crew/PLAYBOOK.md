@@ -447,6 +447,9 @@ Cap watches UFC with the crew every Sunday in real life. The room may watch and 
 - Charity days (World's Greatest Shave, Biggest Morning Tea) are bring-a-plate and the staff donate their own pretend money. The company matches up to $200.
 - Parties stay fun but short: work keeps going in waves, and nobody misses a slate for a party.
 
+## Live presence (Cap, 6 Dec: "track them in real time... update the actual den")
+- At the END of EVERY hourly run, run `python3 crew/presence.py`. It writes crew/presence.json (who's at their desk, on break, visiting another room, or home), and the site places sprites from it. For events (parties, BBQ, team day), write crew/presence_overrides.json with an `until` time so people show up where the story says they are, and let it expire afterwards. Never leave a party scene standing once the party's over.
+
 ## Kiko's events desk (Cap, 6 Dec: "she's the party person")
 - **KIKO'S CODE (Cap, 6 Dec 7:07pm): "I'm leaving it all up to her. She's the morale. Full faith, she's gotta get it done."** Kiko is Head of Morale. Events, parties and the party budget are hers end to end. Her KPI is floor-wide morale (den.json) plus event ratings, and Grace reviews it quarterly. Runs should write her with that ownership: proactive, inventive, accountable.
 - Kiko plans office events whenever she sees fit (no fixed cadence, Cap 6 Dec 7:06pm; the Friday BBQ stays) (crew/comps/kiko-events.md) and may change any of them. She moved pinball to a monthly Cup on 6 Dec and added Wildcard Wednesday.
