@@ -591,7 +591,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "lobby",
   "session": 24,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Sun 6 Dec, 5pm",
+  "when": "6:25pm",
   "speakers": [
    {
     "id": "kiko",
@@ -1185,6 +1185,26 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "Bacon, eggs, snags and karaoke all on the same day? Friday is officially the best day in this building."
+   },
+   {
+    "who": "cilla",
+    "text": "Right, everyone. Cap's signed it: pay v3, profit-first. Wages come off the company books now, every Sunday. Analysts $40, directors $60, me, Grace and Kiko $50."
+   },
+   {
+    "who": "cilla",
+    "text": "And your bankrolls just went from $1,000 to $5,000 of company capital. Win above that and it comes home to the treasury, and the winners share 20% of the floor's profit as commission."
+   },
+   {
+    "who": "grace",
+    "text": "Losing weeks still pay wages. Nobody's family goes without because of one bad Sunday. But a run of them, and we'll be having a chat."
+   },
+   {
+    "who": "tash",
+    "text": "And directors, listen up. You sign it, you own it. Every leg on every slip. If you can't tell me why a leg's in, it doesn't go in. Margo and Tony will be asking."
+   },
+   {
+    "who": "kiko",
+    "text": "So the directors are basically the bouncers of the bet slip now? Love that for them."
    }
   ],
   "card": [],
@@ -1209,8 +1229,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T07:17:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-06T07:21:00Z",
+  "dripMinutes": 12
  },
  "mlb": {
   "room": "mlb",
