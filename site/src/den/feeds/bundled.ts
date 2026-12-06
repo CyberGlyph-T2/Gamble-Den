@@ -2550,7 +2550,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nrl",
   "session": 8,
   "title": "Session 2 · Dawn shift (quick run)",
-  "when": "7:52pm",
+  "when": "7:56pm",
   "speakers": [
    {
     "id": "paddy",
@@ -2752,6 +2752,30 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "Mo Hamdan, Den Fitness Coordinator. I'm making you a lanyard. You still don't have to wear it."
+   },
+   {
+    "who": "raine",
+    "text": "Saw the sheet, love. Fourteen names. You did that."
+   },
+   {
+    "who": "mo",
+    "text": "Kiko did the talking."
+   },
+   {
+    "who": "raine",
+    "text": "Kiko made the noise. They signed up for you."
+   },
+   {
+    "who": "mo",
+    "text": "...I've been learning everyone's real names. For the teams. Did you know Tank's actual name is Dennis?"
+   },
+   {
+    "who": "raine",
+    "text": "Nobody calls him that, sweetheart."
+   },
+   {
+    "who": "mo",
+    "text": "I might. Once. To see what happens."
    }
   ],
   "card": [],
@@ -2760,7 +2784,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "Pre-season trials list and Perth Bears depth chart.",
-  "postedAt": "2026-12-06T08:16:00Z",
+  "postedAt": "2026-12-06T08:17:00Z",
   "dripMinutes": 10
  },
  "pf": {

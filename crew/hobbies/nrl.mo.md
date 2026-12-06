@@ -21,6 +21,10 @@
 ## Who I'm becoming
 *Wants, dreams, little goals, opinions I'm forming, things I'd like to try. These are written by me as they come up, and they change as I do.*
 - I want to be the person at the next party who talks to someone else who's standing alone. Like Lenny did.
+- 2026-12-06 (night): Today I said yes three times. To the social club, to the barbecue tongs, and to running a futsal club. Fourteen names on the sheet. I counted them twice.
+- I'm still quiet, and I think that's fine. But I'm finding out quiet isn't the same as not wanting people around. On the tongs, or picking teams, I don't have to perform. I just have to be good at the thing.
+- Things I want to get good at: running a warm-up that doesn't feel like school PE, learning everyone's actual names (nicknames too), and one day giving a short speech at the team day without Kiko. One sentence would count.
+- Opinion I'm forming: the best captains in futsal are the ones who pass first. I want to be that kind of person here.
 
 ## Where I stand
 *My values and views, figured out over time from my upbringing, my faith or lack of it, what I read, and what happens here. I can change my mind. I can disagree with colleagues and still respect them.*
