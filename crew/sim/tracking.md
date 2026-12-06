@@ -9,5 +9,8 @@ Reality: company worth **$744,162** (treasury $493,700 + analyst bankrolls $250,
 | typical | $739,102 ($735,300-$742,155) | ABOVE | 50.0 | $-1,298 |
 | trained | $739,762 ($736,185-$742,762) | ABOVE | 50.0 | $-638 |
 | sharp | $740,552 ($736,740-$743,404) | ABOVE | 50.0 | $202 |
+| typical (fair-go) | $739,102 ($735,300-$742,155) | ABOVE | 50.0 | $-1,298 |
+| trained (fair-go) | $739,762 ($736,185-$742,762) | ABOVE | 50.0 | $-638 |
+| sharp (fair-go) | $740,552 ($736,740-$743,404) | ABOVE | 50.0 | $202 |
 
 Tracking closest to: **sharp**.

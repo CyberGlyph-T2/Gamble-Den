@@ -2,6 +2,9 @@
 import json,os,datetime
 H=os.path.dirname(os.path.abspath(__file__)); C=os.path.dirname(H)
 f=json.load(open(os.path.join(H,"forecast-2026-12-06.json")))
+sp=os.path.join(H,"forecast-2026-12-06-soft.json")
+if os.path.exists(sp):
+    for k,v in json.load(open(sp))["scenarios"].items(): f["scenarios"][k+" (fair-go)"]=v
 tr=json.load(open(os.path.join(C,"ledger/treasury.json"))); B=json.load(open(os.path.join(C,"ledger/bets.json")))["bets"]
 pr=json.load(open(os.path.join(C,"ledger/payroll.json"))); staff=json.load(open(os.path.join(C,"staff.json")))
 T=tr["opening_balance"]-sum(t["amount"] for t in tr["transactions"])
