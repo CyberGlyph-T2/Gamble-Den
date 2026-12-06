@@ -2,7 +2,7 @@
  "room": "nfl",
  "session": 16,
  "title": "Session 5 · Week 14 slates",
- "when": "2:00am",
+ "when": "10:15am",
  "speakers": [
   {
    "id": "remy",
@@ -168,6 +168,30 @@
   {
    "who": "brett",
    "text": "Late watch. Sunday's US games run through our morning. Slips are locked, I'm just watching the injury wires."
+  },
+  {
+   "who": "remy",
+   "text": "Room bet's in! McCaffrey scored, ninety-five on the ground, and Kittle went for fifty-eight. Hundred bucks returns one-eighty-six."
+  },
+  {
+   "who": "earl",
+   "text": "And mine dies on ONE catch. Kittle had fifty-eight yards on three receptions. I needed four. Three of four legs, and the fourth was the one I was surest of."
+  },
+  {
+   "who": "theo",
+   "text": "Gibbs scored, but Bijan ran for eighteen yards on fifteen carries. Eighteen. The Lions' front just ate him."
+  },
+  {
+   "who": "brett",
+   "text": "Bills-Pats is still going. Allen's my whole slip."
+  },
+  {
+   "who": "priya",
+   "text": "And Rémy and I are waiting on Monday night, Cowboys at Seattle."
+  },
+  {
+   "who": "earl",
+   "text": "Lesson goes in the file: catch-count legs on a tight end in a blowout script. He gets fewer targets once they're up."
   }
  ],
  "card": [
@@ -251,6 +275,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-06T14:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-06T23:00:00Z",
+ "dripMinutes": 10
 }

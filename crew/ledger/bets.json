@@ -368,7 +368,7 @@
      "threshold": 1,
      "log_hits": "10/11",
      "est_hit": 0.88,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Christian McCaffrey",
@@ -377,7 +377,7 @@
      "threshold": 40,
      "log_hits": "9/11",
      "est_hit": 0.79,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "George Kittle",
@@ -386,17 +386,20 @@
      "threshold": 40,
      "log_hits": "7/10",
      "est_hit": 0.68,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.86,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 186.0,
    "note": "Room bet. CMC has scored in 10 of 11; Kittle 40+ in 7 of 10.",
    "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
-   "blurb": "McCaffrey has found the end zone in 10 of 11 games, and Kittle's been the Niners' safety valve all season. The room's riding San Francisco's two engines in New York."
+   "blurb": "McCaffrey has found the end zone in 10 of 11 games, and Kittle's been the Niners' safety valve all season. The room's riding San Francisco's two engines in New York.",
+   "settled_price": 1.86,
+   "settled_at": "2026-12-06T23:00:14+00:00",
+   "result_note": "49ers 33-23 Giants: CMC 15-95 rush, 5-43 rec, 1 rec TD; Kittle 3-58, 1 TD (thebayareabrief + nerdsports). Lions 20-12 Falcons: Gibbs 3-yd TD, Bijan 15-18 (ESPN UK recap)."
   },
   {
    "id": "NFL-20261207-priya",
@@ -466,7 +469,7 @@
      "threshold": 1,
      "log_hits": "10/11",
      "est_hit": 0.88,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Christian McCaffrey",
@@ -475,7 +478,7 @@
      "threshold": 15,
      "log_hits": "10/11",
      "est_hit": 0.88,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "George Kittle",
@@ -484,7 +487,7 @@
      "threshold": 50,
      "log_hits": "7/10",
      "est_hit": 0.68,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "George Kittle",
@@ -493,17 +496,19 @@
      "threshold": 4,
      "log_hits": "8/10",
      "est_hit": 0.77,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 1.67,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 80,
-   "returned": null,
+   "returned": 0,
    "note": "Both healthy, both full practice. The 49ers run their offence through these two.",
    "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
-   "blurb": "Both of them practised in full, and the 49ers run their whole offence through these two. Earl's playing it safe and short."
+   "blurb": "Both of them practised in full, and the 49ers run their whole offence through these two. Earl's playing it safe and short.",
+   "settled_at": "2026-12-06T23:00:14+00:00",
+   "result_note": "49ers 33-23 Giants: CMC 15-95 rush, 5-43 rec, 1 rec TD; Kittle 3-58, 1 TD (thebayareabrief + nerdsports). Lions 20-12 Falcons: Gibbs 3-yd TD, Bijan 15-18 (ESPN UK recap)."
   },
   {
    "id": "NFL-20261207-brett",
@@ -573,7 +578,7 @@
      "threshold": 1,
      "log_hits": "10/11",
      "est_hit": 0.88,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Amon-Ra St. Brown",
@@ -582,7 +587,7 @@
      "threshold": 60,
      "log_hits": "8/11",
      "est_hit": 0.71,
-     "result": "pending"
+     "result": "unverified (slip already lost)"
     },
     {
      "player": "Bijan Robinson",
@@ -591,17 +596,19 @@
      "threshold": 70,
      "log_hits": "9/11",
      "est_hit": 0.79,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 1.83,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Gibbs scored in 10 of 11. Brett's recused from this game (Falcons), so Theo built it alone.",
    "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
-   "blurb": "Gibbs is the league's touchdown machine, St. Brown is Goff's favourite target, and Bijan should get 20-plus carries at home. Theo built this one solo, since Brett's off the Falcons."
+   "blurb": "Gibbs is the league's touchdown machine, St. Brown is Goff's favourite target, and Bijan should get 20-plus carries at home. Theo built this one solo, since Brett's off the Falcons.",
+   "settled_at": "2026-12-06T23:00:14+00:00",
+   "result_note": "49ers 33-23 Giants: CMC 15-95 rush, 5-43 rec, 1 rec TD; Kittle 3-58, 1 TD (thebayareabrief + nerdsports). Lions 20-12 Falcons: Gibbs 3-yd TD, Bijan 15-18 (ESPN UK recap)."
   },
   {
    "id": "NFL-20261207-remy",

@@ -33,8 +33,6 @@
 | Dale | MLB | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Jake | MLB | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Brett | NFL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
-| Earl | NFL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
-| Theo | NFL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Darnell | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Kayla | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Sanna | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
@@ -51,9 +49,11 @@
 | Hannah | UFC | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Tank | UFC | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Tav | UFC | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
+| Earl | NFL | **44** | 21 | 23 | T2 Solid SGM | 4 | -1.0 | -0.9 | +0.5 | +1 | 1/4 | ok |
 | Kenny | SOCCER | **43** | 23 | 21 | T2 Solid SGM | 4 | -1.3 | -0.2 | -0.1 | +0 | 1/2 | ok |
 | Samira | SOCCER | **41** | 24 | 17 | T2 Solid SGM | 4 | -1.3 | -2.7 | -0.1 | +0 | 1/1 | ok |
 | Matej | NBA | **41** | 21 | 19 | T2 Solid SGM | 4 | -0.7 | -4.5 | -0.2 | +1 | 1/4 | ok |
+| Theo | NFL | **40** | 23 | 18 | T2 Solid SGM | 4 | -1.3 | -3.1 | -0.3 | +0 | 1/2 | ok |
 | Callum | SOCCER | **39** | 23 | 17 | T1 Bread and butter | 4 | -1.3 | -4.4 | +0.1 | +0 | 1/2 | ok |
 | Cody | MLB | **35** | 25 | 10 | T1 Bread and butter | 4 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 
@@ -63,10 +63,10 @@
 |---|---|---|
 | NBA | 53 | T2 |
 | TENNIS | 51 | T2 |
-| NFL | 50 | T2 |
 | NRL | 50 | T2 |
 | CRICKET | 50 | T2 |
 | RACING | 50 | T2 |
+| NFL | 49 | T1 |
 | NHL | 49 | T1 |
 | MLB | 48 | T1 |
 | UFC | 48 | T1 |
@@ -82,10 +82,8 @@
 | NBA-20261207-matej | 1.87 | T1 | yes |
 | NBA-20261207-zara | 2.39 | T1 | yes |
 | NFL-20261207-brett | 1.46 | T1 | yes |
-| NFL-20261207-earl | 1.51 | T1 | yes |
 | NFL-20261207-priya | 1.64 | T1 | yes |
 | NFL-20261207-remy | 2.52 | T2 | yes |
-| NFL-20261207-theo | 1.31 | T1 | yes |
 | RAC-20261206-ahmed | 4.4 | T3 | above meter (logged before the meter existed: grandfathered) |
 | RAC-20261206-aiko | 3.39 | T2 | yes |
 | RAC-20261206-anjali | 2.61 | T2 | yes |
