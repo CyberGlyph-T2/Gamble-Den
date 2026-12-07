@@ -458,6 +458,32 @@
      "date": "2026-12-06"
     }
    ]
+  },
+  {
+   "id": "REQ-015",
+   "who": "nfl.brett",
+   "room": "nfl",
+   "what": "A chair like Earl's",
+   "why": "Earl's been floating on that ergonomic throne for two days. My back's 39 too, Tash.",
+   "status": "approved",
+   "trail": [
+    {
+     "status": "raised",
+     "by": "nfl.brett",
+     "note": "Earl's been floating on that ergonomic throne for two days. My back's 39 too, Tash.",
+     "date": "2026-12-07"
+    },
+    {
+     "status": "director_backed",
+     "note": "Rémy: 'He has whinged about it twice before lunch. Backed, so I get peace.'",
+     "date": "2026-12-07"
+    },
+    {
+     "status": "approved",
+     "note": "Tash: 'Money: a sore back makes lazy slips. Morale: he'll stop staring at Earl's chair. Approved, same model, and Cilla books it as kit.'",
+     "date": "2026-12-07"
+    }
+   ]
   }
  ]
 }

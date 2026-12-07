@@ -14,6 +14,9 @@ Staff → director → Tash. Tash approves day-to-day things after asking: does 
   - director backed: Rémy: 'Mon Dieu. Fine. Backed, but I will not look at it.'
   - questioned: Tash: 'Money: none. Morale: yours, sure. Mine? You know I'm a Saints woman, Brett. Why should I put up with a Falcons flag in my building?'
   - approved: Brett: 'Because Rémy's got a Saints mug, Priya has a Ravens cap, and if I'm the only one without my team out, I'm the outsider again.' Tash: 'Lord. That's a fair answer, and morale counts. Approved. Desk-sized, and it comes down during the Saints game.'
+- **REQ-015 · Brett (nfl)**: A chair like Earl's. *"Earl's been floating on that ergonomic throne for two days. My back's 39 too, Tash."*
+  - director backed: Rémy: 'He has whinged about it twice before lunch. Backed, so I get peace.'
+  - approved: Tash: 'Money: a sore back makes lazy slips. Morale: he'll stop staring at Earl's chair. Approved, same model, and Cilla books it as kit.'
 
 ## Built
 - **REQ-001 · Earl (nfl)**: A proper ergonomic office chair. *"Fifty-eight years and a dodgy lower back from thirty years of Sunday film sessions. I'm not asking for a recliner. Yet."*

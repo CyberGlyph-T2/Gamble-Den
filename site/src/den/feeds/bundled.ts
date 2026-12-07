@@ -1813,7 +1813,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 24,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "11:00am",
+  "when": "Mon 7 Dec, 4:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -2077,6 +2077,34 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "aaliyah",
     "text": "SGA and Luka in the same building. I'm trying to stay calm."
+   },
+   {
+    "who": "cilla",
+    "text": "Monday slate settled. Two winners: Danny's PRA double at 3.32 (Luka hit 45 on the nose, Jokic 53) and Matej's Knicks SGM at 2.37 (Brunson 37, KAT 13 boards)."
+   },
+   {
+    "who": "matej",
+    "text": "Knicks lost the game and I still got paid. Brunson 19 in the fourth. I'll take it quietly."
+   },
+   {
+    "who": "danny",
+    "text": "Forty-five. Exactly forty-five. I aged a year watching Luka's last assist."
+   },
+   {
+    "who": "zara",
+    "text": "SGA 23 sank me, the team and Aaliyah. Same leg, three slips. That's on me as the one who signed all three. Lesson file tonight: don't let one star carry half the room."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Two of three legs on all of them. Annoying, but the read on Luka and Jokic was right."
+   },
+   {
+    "who": "gunnar",
+    "text": "Luka 27, needed 30. I'll go back to 25+ for him on road games."
+   },
+   {
+    "who": "cilla",
+    "text": "Room net on the day is negative after the team slip. Danny and Matej, nice. Everyone, stakes stay where they are."
    }
   ],
   "card": [
@@ -2208,8 +2236,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-06T23:57:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-07T05:59:00Z",
+  "dripMinutes": 8
  },
  "nfl": {
   "room": "nfl",

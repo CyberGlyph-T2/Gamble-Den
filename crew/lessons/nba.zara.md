@@ -10,3 +10,7 @@
 
 ## 2026-12-06 (NBA Sat slate)
 - Clingan 8+ reb was the only miss (6 in 28 min). Robert Williams III came off the bench and took 10 boards. Check the backup big's minutes before a rebound leg on a starting centre.
+
+## 7 Dec 2026 · Monday slate (lost, plus team + Aaliyah lost on the same leg)
+- SGA 30+ missed (23 pts, 13 ast: Lakers made him a passer). Jokic 10 reb + 6 ast both hit.
+- Lesson: I signed three slips that all leaned on SGA scoring. One star sank half the room. As director, cap how many slips share one leg.

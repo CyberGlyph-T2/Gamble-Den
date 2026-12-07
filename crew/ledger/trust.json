@@ -310,194 +310,159 @@
   "pending": []
  },
  "nba.aaliyah": {
-  "trust": 58.4,
-  "band": 21.1,
-  "proven": 37.2,
-  "max_tier": 2,
-  "max_legs": 5,
-  "cooling_off": false,
-  "streak_losses": 0,
-  "drawdown": 0.0,
-  "utilisation": 0.07,
-  "parts": {
-   "start": 45,
-   "results": 5.8,
-   "edge": 5.6,
-   "calibration": 1.0,
-   "discipline": 1
-  },
-  "sample": {
-   "slips": 1,
-   "legs": 4,
-   "hits": 4,
-   "expected": 2.7,
-   "brier": 0.104
-  },
-  "guide": {
-   "max_stake_pct": 4.9,
-   "max_night_pct": 21.7
-  },
-  "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NBA-20261207-aaliyah",
-    "craziness": 1.12,
-    "tier": 1,
-    "ok": true
-   }
-  ]
- },
- "nba.danny": {
-  "trust": 47.3,
-  "band": 20.4,
-  "proven": 26.9,
+  "trust": 55.4,
+  "band": 19.2,
+  "proven": 36.3,
   "max_tier": 2,
   "max_legs": 5,
   "cooling_off": false,
   "streak_losses": 1,
-  "drawdown": 0.1,
-  "utilisation": 0.09,
+  "drawdown": 0.068,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
-   "results": -1.3,
-   "edge": 0.8,
-   "calibration": 0.8,
+   "results": 4.4,
+   "edge": 3.3,
+   "calibration": 0.7,
    "discipline": 2
   },
   "sample": {
-   "slips": 1,
-   "legs": 5,
-   "hits": 4,
-   "expected": 3.8,
-   "brier": 0.152
-  },
-  "guide": {
-   "max_stake_pct": 4.4,
-   "max_night_pct": 19.5
-  },
-  "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NBA-20261207-danny",
-    "craziness": 3.2,
-    "tier": 2,
-    "ok": true
-   }
-  ]
- },
- "nba.gunnar": {
-  "trust": 55.6,
-  "band": 21.1,
-  "proven": 34.4,
-  "max_tier": 2,
-  "max_legs": 5,
-  "cooling_off": false,
-  "streak_losses": 1,
-  "drawdown": 0.06,
-  "utilisation": 0.11,
-  "parts": {
-   "start": 55,
-   "results": -0.8,
-   "edge": 0.2,
-   "calibration": 0.1,
-   "discipline": 1
-  },
-  "sample": {
-   "slips": 1,
-   "legs": 4,
-   "hits": 3,
-   "expected": 3.0,
-   "brier": 0.231
+   "slips": 2,
+   "legs": 7,
+   "hits": 6,
+   "expected": 5.2,
+   "brier": 0.18
   },
   "guide": {
    "max_stake_pct": 4.8,
    "max_night_pct": 21.1
   },
   "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NBA-20261207-gunnar",
-    "craziness": 1.86,
-    "tier": 1,
-    "ok": true
-   }
-  ]
+  "pending": []
  },
- "nba.matej": {
-  "trust": 40.6,
-  "band": 21.1,
-  "proven": 19.4,
+ "nba.danny": {
+  "trust": 53.4,
+  "band": 19.2,
+  "proven": 34.3,
   "max_tier": 2,
-  "max_legs": 4,
+  "max_legs": 5,
   "cooling_off": false,
-  "streak_losses": 1,
-  "drawdown": 0.05,
-  "utilisation": 0.11,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
-   "results": -0.7,
-   "edge": -4.5,
-   "calibration": -0.2,
-   "discipline": 1
+   "results": 1.1,
+   "edge": 4.6,
+   "calibration": 0.8,
+   "discipline": 2
   },
   "sample": {
-   "slips": 1,
-   "legs": 4,
-   "hits": 2,
-   "expected": 3.0,
-   "brier": 0.283
+   "slips": 2,
+   "legs": 7,
+   "hits": 6,
+   "expected": 4.9,
+   "brier": 0.174
   },
   "guide": {
-   "max_stake_pct": 4.0,
-   "max_night_pct": 18.1
+   "max_stake_pct": 4.7,
+   "max_night_pct": 20.7
   },
   "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NBA-20261207-matej",
-    "craziness": 1.87,
-    "tier": 1,
-    "ok": true
-   }
-  ]
+  "pending": []
  },
- "nba.zara": {
-  "trust": 61.5,
-  "band": 21.9,
-  "proven": 39.6,
+ "nba.gunnar": {
+  "trust": 54.7,
+  "band": 19.2,
+  "proven": 35.5,
   "max_tier": 2,
-  "max_legs": 6,
+  "max_legs": 5,
   "cooling_off": false,
-  "streak_losses": 1,
-  "drawdown": 0.15,
-  "utilisation": 0.14,
+  "streak_losses": 2,
+  "drawdown": 0.16,
+  "utilisation": 0.0,
   "parts": {
-   "start": 64,
-   "results": -1.9,
-   "edge": -1.5,
-   "calibration": -0.0,
+   "start": 55,
+   "results": -2.0,
+   "edge": -0.6,
+   "calibration": 0.4,
+   "discipline": 2
+  },
+  "sample": {
+   "slips": 2,
+   "legs": 7,
+   "hits": 5,
+   "expected": 5.2,
+   "brier": 0.212
+  },
+  "guide": {
+   "max_stake_pct": 4.7,
+   "max_night_pct": 20.9
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nba.matej": {
+  "trust": 46.0,
+  "band": 19.8,
+  "proven": 26.3,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 1.1,
+   "edge": -1.2,
+   "calibration": 0.1,
    "discipline": 1
   },
   "sample": {
-   "slips": 1,
-   "legs": 3,
-   "hits": 2,
-   "expected": 2.3,
-   "brier": 0.257
+   "slips": 2,
+   "legs": 6,
+   "hits": 4,
+   "expected": 4.3,
+   "brier": 0.239
+  },
+  "guide": {
+   "max_stake_pct": 4.3,
+   "max_night_pct": 19.2
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nba.zara": {
+  "trust": 61.3,
+  "band": 19.8,
+  "proven": 41.6,
+  "max_tier": 1,
+  "max_legs": 6,
+  "cooling_off": true,
+  "streak_losses": 2,
+  "drawdown": 0.27,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 64,
+   "results": -3.3,
+   "edge": -1.4,
+   "calibration": 0.0,
+   "discipline": 2
+  },
+  "sample": {
+   "slips": 2,
+   "legs": 6,
+   "hits": 4,
+   "expected": 4.3,
+   "brier": 0.248
   },
   "guide": {
    "max_stake_pct": 5.1,
    "max_night_pct": 22.3
   },
   "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NBA-20261207-zara",
-    "craziness": 2.39,
-    "tier": 1,
-    "ok": true
-   }
-  ]
+  "pending": []
  },
  "nfl.brett": {
   "trust": 45.4,

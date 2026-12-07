@@ -944,7 +944,7 @@
      "threshold": 25,
      "log_hits": "18/20",
      "est_hit": 0.86,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Luka Doncic",
@@ -953,7 +953,7 @@
      "threshold": 25,
      "log_hits": "18/19",
      "est_hit": 0.9,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Nikola Jokic",
@@ -962,7 +962,7 @@
      "threshold": 8,
      "log_hits": "13/14",
      "est_hit": 0.88,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Karl-Anthony Towns",
@@ -971,17 +971,19 @@
      "threshold": 10,
      "log_hits": "20/20",
      "est_hit": 0.95,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.38,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Zara's room bet, Cap's way: four stars, four core lines from the star board, stacked across games.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
-   "blurb": "Let the stars be stars. SGA and Luka trade buckets in OKC, while Jokic and KAT do the dirty work on the glass."
+   "blurb": "Let the stars be stars. SGA and Luka trade buckets in OKC, while Jokic and KAT do the dirty work on the glass.",
+   "settled_at": "2026-12-07T06:00:00Z",
+   "result_note": "Gilgeous-Alexander pts 23 (miss); Doncic pts 27 (hit); Jokic reb 13 (hit); Towns reb 13 (hit). Sources: digestsports/gmanetwork box recaps (LAL 117-113 OKC, DEN 115-102 SAC), thescore1260 AP recap (WAS 115-112 NYK)."
   },
   {
    "id": "NBA-20261207-zara",
@@ -1003,7 +1005,7 @@
      "threshold": 10,
      "log_hits": "8/14",
      "est_hit": 0.56,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Nikola Jokic",
@@ -1012,7 +1014,7 @@
      "threshold": 6,
      "log_hits": "11/14",
      "est_hit": 0.75,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Shai Gilgeous-Alexander",
@@ -1021,17 +1023,19 @@
      "threshold": 30,
      "log_hits": "14/20",
      "est_hit": 0.68,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 3.02,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 120,
-   "returned": null,
+   "returned": 0,
    "note": "Zara steps up a rung on both: Jokic 10/6 together in 7 of 14, SGA 30+ in 14 of 20.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
-   "blurb": "Zara wants Jokic's near triple-double and an SGA thirty-piece. Both stars have done it plenty this season."
+   "blurb": "Zara wants Jokic's near triple-double and an SGA thirty-piece. Both stars have done it plenty this season.",
+   "settled_at": "2026-12-07T06:00:00Z",
+   "result_note": "Jokic reb 13 (hit); Jokic ast 10 (hit); Gilgeous-Alexander pts 23 (miss). Sources: digestsports/gmanetwork box recaps (LAL 117-113 OKC, DEN 115-102 SAC), thescore1260 AP recap (WAS 115-112 NYK)."
   },
   {
    "id": "NBA-20261207-gunnar",
@@ -1053,7 +1057,7 @@
      "threshold": 30,
      "log_hits": "13/19",
      "est_hit": 0.67,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Luka Doncic",
@@ -1062,7 +1066,7 @@
      "threshold": 6,
      "log_hits": "16/19",
      "est_hit": 0.81,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Karl-Anthony Towns",
@@ -1071,17 +1075,19 @@
      "threshold": 12,
      "log_hits": "15/20",
      "est_hit": 0.73,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.36,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Gunnar: Luka's big-game numbers against OKC, plus KAT's 12+ boards (15 of 20).",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
-   "blurb": "Gunnar expects Luka to carry the Lakers in a marquee game, and KAT to bully the Wizards on the boards."
+   "blurb": "Gunnar expects Luka to carry the Lakers in a marquee game, and KAT to bully the Wizards on the boards.",
+   "settled_at": "2026-12-07T06:00:00Z",
+   "result_note": "Doncic pts 27 (miss); Doncic ast 8 (hit); Towns reb 13 (hit). Sources: digestsports/gmanetwork box recaps (LAL 117-113 OKC, DEN 115-102 SAC), thescore1260 AP recap (WAS 115-112 NYK)."
   },
   {
    "id": "NBA-20261207-matej",
@@ -1102,7 +1108,7 @@
      "threshold": 25,
      "log_hits": "11/21",
      "est_hit": 0.52,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Karl-Anthony Towns",
@@ -1111,17 +1117,20 @@
      "threshold": 12,
      "log_hits": "15/20",
      "est_hit": 0.73,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.37,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 237.0,
    "note": "Matej sits out the Lakers game (his team). Knicks one-game SGM against a weak Wizards side.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
-   "blurb": "Matej likes the Knicks feasting on Washington: Brunson's 25 and another KAT rebounding clinic."
+   "blurb": "Matej likes the Knicks feasting on Washington: Brunson's 25 and another KAT rebounding clinic.",
+   "settled_price": 2.37,
+   "settled_at": "2026-12-07T06:00:00Z",
+   "result_note": "Brunson pts 37 (hit); Towns reb 13 (hit). Sources: digestsports/gmanetwork box recaps (LAL 117-113 OKC, DEN 115-102 SAC), thescore1260 AP recap (WAS 115-112 NYK)."
   },
   {
    "id": "NBA-20261207-aaliyah",
@@ -1143,7 +1152,7 @@
      "threshold": 25,
      "log_hits": "18/20",
      "est_hit": 0.86,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Luka Doncic",
@@ -1152,7 +1161,7 @@
      "threshold": 25,
      "log_hits": "18/19",
      "est_hit": 0.9,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Nikola Jokic",
@@ -1161,17 +1170,19 @@
      "threshold": 8,
      "log_hits": "10/14",
      "est_hit": 0.69,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.68,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Aaliyah: the two scorers' core lines plus Jokic's playmaking (8+ ast in 10 of 14).",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
-   "blurb": "Aaliyah's backing the shootout in OKC to deliver for both stars, and Jokic to find his teammates in Sacramento."
+   "blurb": "Aaliyah's backing the shootout in OKC to deliver for both stars, and Jokic to find his teammates in Sacramento.",
+   "settled_at": "2026-12-07T06:00:00Z",
+   "result_note": "Gilgeous-Alexander pts 23 (miss); Doncic pts 27 (hit); Jokic ast 10 (hit). Sources: digestsports/gmanetwork box recaps (LAL 117-113 OKC, DEN 115-102 SAC), thescore1260 AP recap (WAS 115-112 NYK)."
   },
   {
    "id": "NBA-20261207-danny",
@@ -1193,7 +1204,7 @@
      "threshold": 45,
      "log_hits": "12/19",
      "est_hit": 0.62,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Nikola Jokic",
@@ -1202,17 +1213,20 @@
      "threshold": 45,
      "log_hits": "6/14",
      "est_hit": 0.44,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 3.32,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 80,
-   "returned": null,
+   "returned": 265.6,
    "note": "Danny sits out the Knicks game (his team). Minutes play: two of the heaviest workloads in the league.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (Laplace-smoothed joint hit rates, 10% margin)",
-   "blurb": "Danny's betting on volume. Luka and Jokic play huge minutes and fill every column, and that's what 45 PRA needs."
+   "blurb": "Danny's betting on volume. Luka and Jokic play huge minutes and fill every column, and that's what 45 PRA needs.",
+   "settled_price": 3.32,
+   "settled_at": "2026-12-07T06:00:00Z",
+   "result_note": "Doncic pra 45 (hit); Jokic pra 53 (hit). Sources: digestsports/gmanetwork box recaps (LAL 117-113 OKC, DEN 115-102 SAC), thescore1260 AP recap (WAS 115-112 NYK)."
   },
   {
    "id": "RAC-20261206-wazza",

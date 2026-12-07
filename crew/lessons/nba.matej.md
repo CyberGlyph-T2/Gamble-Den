@@ -10,3 +10,7 @@
 
 ## 2026-12-06 (NBA Sat slate)
 - Coward 15+ pts missed (9) and Clingan 8+ reb missed. Two role-player legs is two coin flips. Cap's rule: let a star be a star.
+
+## 7 Dec 2026 · Knicks SGM (WON @2.37, $237)
+- Brunson 37 (19 in Q4), KAT 13 reb (20/13, 21st straight double-double). Knicks still lost 115-112 to the Wizards.
+- Lesson: player props don't need the team to win. KAT boards are the steadiest leg in the room.
