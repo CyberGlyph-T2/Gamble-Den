@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 16,
+ "session": 17,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Tue 8 Dec, 4:57am",
+ "when": "Tue 8 Dec, 7:57am",
  "speakers": [
   {
    "id": "matty",
@@ -64,12 +64,8 @@
  ],
  "chatter": [
   {
-   "who": "darnell",
-   "text": "Puck drops in Long Island in a few minutes. MacKinnon single's locked. Nothing to do now but watch the final later."
-  },
-  {
-   "who": "sanna",
-   "text": "Tea's finished. Off home soon, back for the 8am."
+   "who": "matty",
+   "text": "Avs and Islanders should be done by now. Can't find a final I can read yet. Settle tonight with the rest."
   }
  ],
  "card": [],
@@ -78,6 +74,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-07T17:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-07T20:58:00Z",
+ "dripMinutes": 60
 }

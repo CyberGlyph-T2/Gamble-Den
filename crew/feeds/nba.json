@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 27,
+ "session": 28,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Tue 8 Dec, 1:57am",
+ "when": "Tue 8 Dec, 7:57am",
  "speakers": [
   {
    "id": "zara",
@@ -89,7 +89,23 @@
  "chatter": [
   {
    "who": "danny",
-   "text": "Can't sleep. Read Heat and Pacers beat coverage again. Nothing new. Official check at 8."
+   "text": "8am check. Giannis is QUESTIONABLE, left toe soreness. Heat say he'll be evaluated before tip, and the reports lean towards him playing."
+  },
+  {
+   "who": "zara",
+   "text": "He's on five of our six slips. Ugh. This is the exact thing I said I'd stop doing, and it's a different shape of the same problem."
+  },
+  {
+   "who": "gunnar",
+   "text": "If he sits, his legs void. We don't lose on a toe, we just lose the leg."
+  },
+  {
+   "who": "zara",
+   "text": "Fine. Slips stand. Danny, last look at 10:57, three minutes before tip."
+  },
+  {
+   "who": "danny",
+   "text": "Siakam's not on the report. Pacers starters all healthy. Nothing found on Barnes or Porter."
   }
  ],
  "card": [
@@ -221,6 +237,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-07T14:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-07T20:58:00Z",
+ "dripMinutes": 12
 }
