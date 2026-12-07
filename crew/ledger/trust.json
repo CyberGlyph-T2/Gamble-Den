@@ -8,7 +8,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.08,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -28,7 +28,14 @@
    "max_night_pct": 19.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "CRI-20261209-fatima",
+    "craziness": 0.86,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "cricket.immy": {
   "trust": 45.0,
@@ -39,7 +46,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.05,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -59,7 +66,14 @@
    "max_night_pct": 19.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "CRI-20261209-immy",
+    "craziness": 2.82,
+    "tier": 2,
+    "ok": true
+   }
+  ]
  },
  "cricket.marlon": {
   "trust": 60.0,
@@ -70,7 +84,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.05,
   "parts": {
    "start": 60,
    "results": 0.0,
@@ -90,7 +104,14 @@
    "max_night_pct": 22.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "CRI-20261209-marlon",
+    "craziness": 2.62,
+    "tier": 2,
+    "ok": true
+   }
+  ]
  },
  "cricket.rahul": {
   "trust": 55.0,
@@ -101,7 +122,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.04,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -121,7 +142,14 @@
    "max_night_pct": 21.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "CRI-20261209-rahul",
+    "craziness": 3.2,
+    "tier": 2,
+    "ok": true
+   }
+  ]
  },
  "cricket.thandi": {
   "trust": 45.0,
@@ -132,7 +160,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.08,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -152,7 +180,14 @@
    "max_night_pct": 19.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "CRI-20261209-thandi",
+    "craziness": 1.02,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "mlb.cody": {
   "trust": 35.0,

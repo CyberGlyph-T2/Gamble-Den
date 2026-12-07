@@ -2170,6 +2170,192 @@
    "blurb": "Sanna backs Guentzel to score at home, with a light stake.",
    "price_source": "Sportsbet NHL player markets load in-app only, so est. from Poisson on season per-game rates (nhl/prop-map.md).",
    "signed_by": "nhl.matty"
+  },
+  {
+   "id": "CRI-20261209-team",
+   "room": "cricket",
+   "who": "cricket.team",
+   "type": "team",
+   "bet_label": "Single",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-07T12:20:00Z",
+   "lock": "first ball (Wed 9 Dec, Perth)",
+   "games": [
+    "Australia v New Zealand, 1st Test, Perth Stadium (from Wed 9 Dec)"
+   ],
+   "legs": [
+    {
+     "player": "Australia",
+     "milestone": "Match result: Australia",
+     "stat": "win",
+     "est_hit": 0.65,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.38,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Room bet, signed by Marlon. Home Test in Perth with Starc, Cummins, Hazlewood and Boland all named.",
+   "blurb": "Australia at home in Perth with the full pace quartet named: the room backs the hosts.",
+   "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
+   "signed_by": "cricket.marlon"
+  },
+  {
+   "id": "CRI-20261209-marlon",
+   "room": "cricket",
+   "who": "cricket.marlon",
+   "type": "personal",
+   "bet_label": "Single",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-07T12:20:00Z",
+   "lock": "first ball (Wed 9 Dec, Perth)",
+   "games": [
+    "Australia v New Zealand, 1st Test, Perth Stadium (from Wed 9 Dec)"
+   ],
+   "legs": [
+    {
+     "player": "Mitchell Starc",
+     "milestone": "Top Australia bowler, 1st innings",
+     "stat": "top_bowler",
+     "est_hit": 0.28,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.21,
+   "status": "pending",
+   "real_money": false,
+   "stake": 50,
+   "returned": null,
+   "note": "Marlon: Perth's bounce suits pace (cricket.com.au), and Starc takes the new ball.",
+   "blurb": "Marlon reads Perth's bounce and backs Starc with the new ball.",
+   "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
+   "signed_by": "cricket.marlon"
+  },
+  {
+   "id": "CRI-20261209-rahul",
+   "room": "cricket",
+   "who": "cricket.rahul",
+   "type": "personal",
+   "bet_label": "Single",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-07T12:20:00Z",
+   "lock": "first ball (Wed 9 Dec, Perth)",
+   "games": [
+    "Australia v New Zealand, 1st Test, Perth Stadium (from Wed 9 Dec)"
+   ],
+   "legs": [
+    {
+     "player": "Travis Head",
+     "milestone": "Top Australia batter, 1st innings",
+     "stat": "top_batter",
+     "est_hit": 0.2,
+     "result": "pending"
+    }
+   ],
+   "est_price": 4.5,
+   "status": "pending",
+   "real_money": false,
+   "stake": 40,
+   "returned": null,
+   "note": "Rahul: Head opens and scores fast. A longer price, small stake.",
+   "blurb": "Rahul takes a swing on Travis Head at the top of the order.",
+   "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
+   "signed_by": "cricket.marlon"
+  },
+  {
+   "id": "CRI-20261209-fatima",
+   "room": "cricket",
+   "who": "cricket.fatima",
+   "type": "personal",
+   "bet_label": "Single",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-07T12:20:00Z",
+   "lock": "first ball (Wed 9 Dec, Perth)",
+   "games": [
+    "Australia v New Zealand, 1st Test, Perth Stadium (from Wed 9 Dec)"
+   ],
+   "legs": [
+    {
+     "player": "Australia",
+     "milestone": "Australia 1st innings 300+ runs",
+     "stat": "team_runs",
+     "est_hit": 0.55,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.64,
+   "status": "pending",
+   "real_money": false,
+   "stake": 80,
+   "returned": null,
+   "note": "Fatima: model estimate only, no first-innings sample for this pitch yet.",
+   "blurb": "Fatima's model backs Australia to post 300 in their first dig.",
+   "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
+   "signed_by": "cricket.marlon"
+  },
+  {
+   "id": "CRI-20261209-immy",
+   "room": "cricket",
+   "who": "cricket.immy",
+   "type": "personal",
+   "bet_label": "Single",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-07T12:20:00Z",
+   "lock": "first ball (Wed 9 Dec, Perth)",
+   "games": [
+    "Australia v New Zealand, 1st Test, Perth Stadium (from Wed 9 Dec)"
+   ],
+   "legs": [
+    {
+     "player": "Pat Cummins",
+     "milestone": "Top Australia bowler, 1st innings",
+     "stat": "top_bowler",
+     "est_hit": 0.25,
+     "result": "pending"
+    }
+   ],
+   "est_price": 3.6,
+   "status": "pending",
+   "real_money": false,
+   "stake": 50,
+   "returned": null,
+   "note": "Immy: Cummins against NZ's top order. Pairs badly with Marlon's slip, which Marlon noticed.",
+   "blurb": "Immy backs the skipper to lead the attack.",
+   "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
+   "signed_by": "cricket.marlon"
+  },
+  {
+   "id": "CRI-20261209-thandi",
+   "room": "cricket",
+   "who": "cricket.thandi",
+   "type": "personal",
+   "bet_label": "Single",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-07T12:20:00Z",
+   "lock": "first ball (Wed 9 Dec, Perth)",
+   "games": [
+    "Australia v New Zealand, 1st Test, Perth Stadium (from Wed 9 Dec)"
+   ],
+   "legs": [
+    {
+     "player": "Steve Smith",
+     "milestone": "Steve Smith 30+ runs, 1st innings",
+     "stat": "runs",
+     "est_hit": 0.5,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.8,
+   "status": "pending",
+   "real_money": false,
+   "stake": 80,
+   "returned": null,
+   "note": "Thandi: Smith back from his neck issue and named at No.3 in the preview. Void if he's not in the XI.",
+   "blurb": "Thandi backs Steve Smith's return at No.3 with a modest 30.",
+   "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
+   "signed_by": "cricket.marlon"
   }
  ],
  "bankroll_rules": {

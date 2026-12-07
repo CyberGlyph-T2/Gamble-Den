@@ -76,6 +76,11 @@
 
 | Slip | Craziness | Tier | Within meter? |
 |---|---|---|---|
+| CRI-20261209-fatima | 0.86 | T1 | yes |
+| CRI-20261209-immy | 2.82 | T2 | yes |
+| CRI-20261209-marlon | 2.62 | T2 | yes |
+| CRI-20261209-rahul | 3.2 | T2 | yes |
+| CRI-20261209-thandi | 1.02 | T1 | yes |
 | NBA-20261208-aaliyah | 1.22 | T1 | yes |
 | NBA-20261208-danny | 1.3 | T1 | yes |
 | NBA-20261208-gunnar | 1.55 | T1 | yes |

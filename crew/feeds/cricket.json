@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 11,
+ "session": 12,
  "title": "Session 1 · Perth prep",
- "when": "Mon 7 Dec, 7:57pm",
+ "when": "Mon 7 Dec, 10:57pm",
  "speakers": [
   {
    "id": "marlon",
@@ -35,7 +35,7 @@
    "color": "#007749"
   }
  ],
- "headline": "Hosting the Boxing Day Test party",
+ "headline": "First cricket slips: Perth Test",
  "watch": [
   {
    "game": "1st Test · Perth · 9–13 Dec",
@@ -53,15 +53,31 @@
  "chatter": [
   {
    "who": "marlon",
-   "text": "Perth Test starts Wednesday. Slips go in tomorrow once we've seen the pitch reports."
+   "text": "Squad's confirmed. No Lyon, no Labuschagne. Rocchiccioli's the spinner. Perth bounce, so we back pace."
+  },
+  {
+   "who": "rahul",
+   "text": "Team bet: Australia to win. Mine's Head top bat in the first innings. Long price, small stake."
+  },
+  {
+   "who": "immy",
+   "text": "Cummins top bowler."
+  },
+  {
+   "who": "marlon",
+   "text": "Starc top bowler. Immy, you know those two slips can't both land."
+  },
+  {
+   "who": "immy",
+   "text": "Then one of us learns something."
   },
   {
    "who": "thandi",
-   "text": "And now I've got a whiteboard to draw the field on. Fatima, your model's going up there first."
+   "text": "Smith 30-plus on his return. If he's not in the XI it's void."
   },
   {
    "who": "fatima",
-   "text": "Fine. Use the good marker."
+   "text": "Australia 300 in the first innings. It's my model, not gospel. We haven't seen this pitch yet."
   }
  ],
  "card": [],
@@ -70,6 +86,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-07T09:00:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-07T11:58:00Z",
+ "dripMinutes": 8
 }

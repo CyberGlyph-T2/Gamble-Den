@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 31,
+ "session": 32,
  "title": "Saturday morning: the new faces",
- "when": "Mon 7 Dec, 7:57pm",
+ "when": "Mon 7 Dec, 10:57pm",
  "speakers": [
   {
    "id": "tash",
@@ -225,6 +225,12 @@
    "name": "Hannah",
    "role": "Weight cuts",
    "color": "#6a0dad"
+  },
+  {
+   "id": "thandi",
+   "name": "Thandi",
+   "role": "Player markets",
+   "color": "#007749"
   }
  ],
  "headline": "Secret Santa drawn at Sanna's party!",
@@ -252,24 +258,12 @@
  ],
  "chatter": [
   {
-   "who": "danny",
-   "text": "Forty-five PRA, exactly. I need a lie down."
+   "who": "thandi",
+   "text": "Fatima drew the bowling plan on my new whiteboard. Neatest handwriting I've ever seen."
   },
   {
-   "who": "matej",
-   "text": "Brunson dropped 37 and the Knicks still lost. Paid me anyway."
-  },
-  {
-   "who": "brett",
-   "text": "Did everyone see? My chair's in. Same as Earl's."
-  },
-  {
-   "who": "earl",
-   "text": "It's not the same. Mine's broken in."
-  },
-  {
-   "who": "kiko",
-   "text": "You two are bickering over CHAIRS. I love this office."
+   "who": "raine",
+   "text": "Couldn't read a thing at this hour without my new lamp, love. Best thing they've done for me."
   }
  ],
  "card": [],
@@ -339,6 +333,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-07T09:00:00Z",
- "dripMinutes": 12
+ "postedAt": "2026-12-07T11:58:00Z",
+ "dripMinutes": 30
 }

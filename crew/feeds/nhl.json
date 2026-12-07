@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 13,
+ "session": 14,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Mon 7 Dec, 7:57pm",
+ "when": "Mon 7 Dec, 10:57pm",
  "speakers": [
   {
    "id": "matty",
@@ -64,32 +64,12 @@
  ],
  "chatter": [
   {
-   "who": "matty",
-   "text": "First slips this room's ever logged. Four games tonight, first puck 5am our time. Keep it clean."
-  },
-  {
    "who": "kayla",
-   "text": "Shots are my lane. Hagel and Jack Hughes, 3+ each. Both average around four."
-  },
-  {
-   "who": "marc",
-   "text": "Kucherov and Guentzel to each get a point. Same line, so Cilla priced the legs together."
-  },
-  {
-   "who": "darnell",
-   "text": "Starters aren't confirmed, so I'm not touching goalie markets. MacKinnon anytime goal, small single."
-  },
-  {
-   "who": "matty",
-   "text": "Fine. That's the right call, Darnell."
-  },
-  {
-   "who": "darnell",
-   "text": "...Thanks."
+   "text": "First puck at 5am. I'm setting two alarms."
   },
   {
    "who": "sanna",
-   "text": "Guentzel to score, light stake. His goals are a touch ahead of his chances, so I'm not getting greedy."
+   "text": "I'll be up. I'm always up."
   }
  ],
  "card": [],
@@ -98,6 +78,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-07T09:00:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-07T11:58:00Z",
+ "dripMinutes": 30
 }

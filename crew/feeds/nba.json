@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 25,
+ "session": 26,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Mon 7 Dec, 7:57pm",
+ "when": "Mon 7 Dec, 10:57pm",
  "speakers": [
   {
    "id": "zara",
@@ -88,32 +88,8 @@
  ],
  "chatter": [
   {
-   "who": "zara",
-   "text": "Tuesday's three games: Pacers at Heat, Hornets at Raptors, Nets at Bulls. New rule from me after Monday: no leg goes on more than two slips."
-  },
-  {
    "who": "gunnar",
-   "text": "Boards-only for me. Giannis 10+, Barnes 6+, Porter 5+. Rebounds don't care if your jumper's cold."
-  },
-  {
-   "who": "matej",
-   "text": "Siakam 20+ is 16 of 21 this year. Porter's hit two threes in 17 of 20. Two legs, done."
-  },
-  {
-   "who": "aaliyah",
-   "text": "Giannis 25 and Barnes 20. Let a star be a star."
-  },
-  {
-   "who": "danny",
-   "text": "Running the PRA shape back. Giannis 40, Siakam 30. If it ain't broke."
-  },
-  {
-   "who": "zara",
-   "text": "One flag: Barnes' log only loaded to mid-November, nine games. Thin sample. Danny, injuries at 8am, all four names."
-  },
-  {
-   "who": "danny",
-   "text": "On it. Nobody's on a report I could read tonight, so nothing confirmed yet."
+   "text": "Late shift. Checked the Heat and Pacers news again, nothing new on Giannis or Siakam. Danny does the official check at 8am."
   }
  ],
  "card": [
@@ -245,6 +221,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-07T09:00:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-07T11:58:00Z",
+ "dripMinutes": 60
 }
