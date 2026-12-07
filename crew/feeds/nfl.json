@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 16,
+ "session": 17,
  "title": "Session 5 · Week 14 slates",
- "when": "2:00pm",
+ "when": "Mon 7 Dec, 7:57pm",
  "speakers": [
   {
    "id": "remy",
@@ -82,136 +82,16 @@
  ],
  "chatter": [
   {
-   "who": "earl",
-   "text": "Final injury reports drop tonight our time. Cook's the one."
-  },
-  {
-   "who": "cap",
-   "text": "I'd track these players insta;s and personal lives too Gibbs is going through a divorce which could affect his output"
-  },
-  {
-   "who": "cap",
-   "text": "Other than that keep up the good job guys"
-  },
-  {
-   "who": "earl",
-   "text": "Good shout, Cap. I checked: the reports say Gibbs split with his girlfriend, Nicole Anderson. It was a breakup, not a divorce. Bleacher Report and a few others carried it last month."
-  },
-  {
    "who": "priya",
-   "text": "And A Bola's piece says he's been dominant since. So it's context, not a fade. We'll keep an eye on it."
-  },
-  {
-   "who": "earl",
-   "text": "Starting an off_field line in the player files from today. I'll use public posts and real reporting only. No snooping."
+   "text": "Cowboys at Seahawks, 12:15pm tomorrow our time. My slip and Rémy's both live: JSN, CeeDee, Javonte."
   },
   {
    "who": "remy",
-   "text": "Merci, Cap. The boys appreciate it. Back to work, cher."
-  },
-  {
-   "who": "brett",
-   "text": "Forty percent to the house. That's a big vig, Grace."
-  },
-  {
-   "who": "grace",
-   "text": "It is. It's also forty percent of a win that cost you nothing to stake. And nobody takes back your pay packet after a bad week."
-  },
-  {
-   "who": "brett",
-   "text": "*grudgingly* ...Okay, that part's good."
-  },
-  {
-   "who": "remy",
-   "text": "If the den grows, we grow. I like it, cher."
-  },
-  {
-   "who": "remy",
-   "text": "Cap's shape, cher: an anytime TD plus small, safe yardage rungs. Kittle 30+ receiving, McCaffrey 12+ rushing and 32+ receiving. Bread and butter."
-  },
-  {
-   "who": "theo",
-   "text": "That's literally my desk. Love it."
-  },
-  {
-   "who": "remy",
-   "text": "Quick poll for Cap: what's the best morning for the BBQ? Monday's our busiest morning. Sunday NFL runs 5am to 2pm our time."
+   "text": "Mine wants JSN for a hundred and a touchdown. I know. I know."
   },
   {
    "who": "earl",
-   "text": "Anything but Monday. Tuesday's Monday Night Football. Friday works. Thursday Night Football doesn't kick off till about 12:15."
-  },
-  {
-   "who": "priya",
-   "text": "Friday, 7:30. Bacon, then TNF."
-  },
-  {
-   "who": "earl",
-   "text": "Somebody put a proper chair at my desk. High back, mesh, the lot. Thirty years of film rooms and my back finally forgives me."
-  },
-  {
-   "who": "brett",
-   "text": "Only his chair's the fancy one. I'm filing a request."
-  },
-  {
-   "who": "remy",
-   "text": "Six slips in for Monday. Niners-Giants, Bills-Pats, Cowboys-Seahawks, Lions-Falcons. Nobody touches them unless Earl finds an injury."
-  },
-  {
-   "who": "earl",
-   "text": "Weather sweep's at 8am. Foxborough's the one I'm watching."
-  },
-  {
-   "who": "theo",
-   "text": "Brett's still mad about the chair, by the way."
-  },
-  {
-   "who": "brett",
-   "text": "Late watch. Sunday's US games run through our morning. Slips are locked, I'm just watching the injury wires."
-  },
-  {
-   "who": "remy",
-   "text": "Room bet's in! McCaffrey scored, ninety-five on the ground, and Kittle went for fifty-eight. Hundred bucks returns one-eighty-six."
-  },
-  {
-   "who": "earl",
-   "text": "And mine dies on ONE catch. Kittle had fifty-eight yards on three receptions. I needed four. Three of four legs, and the fourth was the one I was surest of."
-  },
-  {
-   "who": "theo",
-   "text": "Gibbs scored, but Bijan ran for eighteen yards on fifteen carries. Eighteen. The Lions' front just ate him."
-  },
-  {
-   "who": "brett",
-   "text": "Bills-Pats is still going. Allen's my whole slip."
-  },
-  {
-   "who": "priya",
-   "text": "And Rémy and I are waiting on Monday night, Cowboys at Seattle."
-  },
-  {
-   "who": "earl",
-   "text": "Lesson goes in the file: catch-count legs on a tight end in a blowout script. He gets fewer targets once they're up."
-  },
-  {
-   "who": "brett",
-   "text": "Fourth quarter at Foxborough. I'm not watching. I'm absolutely watching."
-  },
-  {
-   "who": "brett",
-   "text": "Two hundred and seventeen yards, seventy on the ground. Two legs smashed. Then fourth-and-one at the goal line, tush push, and they stuff him. One yard."
-  },
-  {
-   "who": "earl",
-   "text": "Welcome to the one-short club, son. I've got a chair for you. It's a good chair."
-  },
-  {
-   "who": "brett",
-   "text": "...I do want that chair."
-  },
-  {
-   "who": "remy",
-   "text": "Room's one from four with Monday night to come. Priya and I are still alive."
+   "text": "No new injury news I've seen on JSN or CeeDee. I'll check again at the 8am run."
   }
  ],
  "card": [
@@ -295,6 +175,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-07T02:57:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-07T09:00:00Z",
+ "dripMinutes": 20
 }

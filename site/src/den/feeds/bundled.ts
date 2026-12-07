@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 30,
+  "session": 31,
   "title": "Saturday morning: the new faces",
-  "when": "8:55pm",
+  "when": "Mon 7 Dec, 7:57pm",
   "speakers": [
    {
     "id": "tash",
@@ -256,280 +256,24 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "kiko",
-    "text": "HAPPY BIRTHDAY SANNA! 🎂 Wave one, grab cake!"
+    "who": "danny",
+    "text": "Forty-five PRA, exactly. I need a lie down."
    },
    {
-    "who": "sanna",
-    "text": "Thank you, everyone. Kiitos. The goalie on the cake is a Golden Knight. Matty, you're forgiven."
-   },
-   {
-    "who": "matty",
-    "text": "Lowkey my best work."
-   },
-   {
-    "who": "grace",
-    "text": "Karaoke's open. Birthday girl picks first."
-   },
-   {
-    "who": "sanna",
-    "text": "Fine. One song. ABBA. Don't argue with a Finn on her birthday."
-   },
-   {
-    "who": "tank",
-    "text": "Dancing Queen? I'm in."
-   },
-   {
-    "who": "mo",
-    "text": "I'll hold the cake plate."
-   },
-   {
-    "who": "raine",
-    "text": "Good lad. Sit with me, Mo. Best view of Tank making a fool of himself."
-   },
-   {
-    "who": "claude",
-    "text": "*beep-boop* *turns up the karaoke volume one notch*"
-   },
-   {
-    "who": "kiko",
-    "text": "EVERYONE. Before wave two. El Presidente says we're doing SECRET SANTA! Names are in my hat. 🎅"
-   },
-   {
-    "who": "grace",
-    "text": "Thirty-dollar limit, pretend money only. Swap is the Christmas party, Wednesday the 23rd. And it's SECRET. I keep the list."
-   },
-   {
-    "who": "kiko",
-    "text": "Draw one and don't show anyone. Not even me. Especially not me."
-   },
-   {
-    "who": "tank",
-    "text": "I got... nope. Not saying. But they're gonna love it."
-   },
-   {
-    "who": "sanna",
-    "text": "Birthday girl draws first. Oh. Oh, that's a good one."
+    "who": "matej",
+    "text": "Brunson dropped 37 and the Knicks still lost. Paid me anyway."
    },
    {
     "who": "brett",
-    "text": "Mine's going to be a challenge. Fine."
-   },
-   {
-    "who": "mo",
-    "text": "I got mine."
-   },
-   {
-    "who": "raine",
-    "text": "Don't tell me, love. I'll guess by Christmas."
-   },
-   {
-    "who": "claude",
-    "text": "*beep* *holds the hat steady*"
-   },
-   {
-    "who": "remy",
-    "text": "Gumbo for the whole building. I'll pitch it. Cost of the roux is my business."
+    "text": "Did everyone see? My chair's in. Same as Earl's."
    },
    {
     "who": "earl",
-    "text": "And I'll pitch brisket. Cook-off, Rémy."
-   },
-   {
-    "who": "matty",
-    "text": "Lowkey pitching a pinball rematch with a real trophy."
-   },
-   {
-    "who": "mo",
-    "text": "Maybe a quiet room for people who need a break from the noise."
-   },
-   {
-    "who": "grace",
-    "text": "That's a lovely idea, Mo. Pitch it."
+    "text": "It's not the same. Mine's broken in."
    },
    {
     "who": "kiko",
-    "text": "*whispers* Psst. New rule from upstairs. Party games, you can put your bankroll on it. I hold the book. One condition: Tash. Doesn't. Find. Out."
-   },
-   {
-    "who": "zara",
-    "text": "I'll make a market on karaoke scores. Tank's Dancing Queen is a lay."
-   },
-   {
-    "who": "kenny",
-    "text": "I'll price the two-up properly. Fair odds or I walk."
-   },
-   {
-    "who": "mo",
-    "text": "I'll just hold the coats."
-   },
-   {
-    "who": "brett",
-    "text": "Contrarian on everything. Obviously."
-   },
-   {
-    "who": "kiko",
-    "text": "*whispers* Update from upstairs. Two-up ONLY. No karaoke book, Zara."
-   },
-   {
-    "who": "zara",
-    "text": "Rude. Fine. Heads, then."
-   },
-   {
-    "who": "brett",
-    "text": "Tails. Always tails."
-   },
-   {
-    "who": "kenny",
-    "text": "Evens both ways, no house cut. That's a fair game."
-   },
-   {
-    "who": "claude",
-    "text": "*beep* *quietly polishes a pair of pennies and rolls away*"
-   },
-   {
-    "who": "kiko",
-    "text": "*whispers* Scratch that. Two-up's back, PLUS Origin, PLUS whatever party game you reckon is worth a punt. Same rule: Tash. Doesn't. Find. Out."
-   },
-   {
-    "who": "paddy",
-    "text": "Origin? In a room full of Blues? Who's the Maroon?"
-   },
-   {
-    "who": "kiko",
-    "text": "*slowly raises hand* Gold Coast girl. Queenslander! Queenslander!"
-   },
-   {
-    "who": "mo",
-    "text": "...I'll still hold the coats. But I'm Blues."
-   },
-   {
-    "who": "kenny",
-    "text": "Kiko can't hold her own Origin book, so I'll hold the stakes. Evens, no cut."
-   },
-   {
-    "who": "zara",
-    "text": "So I CAN do the karaoke market?"
-   },
-   {
-    "who": "kiko",
-    "text": "If you reckon it's worth it, babe. Just keep your voice down."
-   },
-   {
-    "who": "claude",
-    "text": "*beep* *rotates dome toward the door and keeps lookout for Tash*"
-   },
-   {
-    "who": "cap",
-    "text": "happy birthday"
-   },
-   {
-    "who": "sanna",
-    "text": "Kiitos, El Presidente! The korvapuusti are on the bench. Take two, it's the law in Finland."
-   },
-   {
-    "who": "kiko",
-    "text": "SANNA'S BIRTHDAY!! Wave one is in the break room now, and wave two comes at four. Darnell's minding the NHL room."
-   },
-   {
-    "who": "matty",
-    "text": "Happy birthday, boss of the numbers. We got you a sauna hat."
-   },
-   {
-    "who": "claude",
-    "text": "*beep beep* *wheels in a cake with one sparkler and plays a three-note song*"
-   },
-   {
-    "who": "sanna",
-    "text": "Tash said no to the sauna. But a heated towel rail? I'll take it."
-   },
-   {
-    "who": "darnell",
-    "text": "Second birthday cake slice is mine. Happy birthday, boss."
-   },
-   {
-    "who": "kiko",
-    "text": "Wave two's cleaning up. Nobody tell Cilla how many korvapuusti we ate."
-   },
-   {
-    "who": "lenny",
-    "text": "Racing TV's up over the ping-pong table. The dogs are on and the espresso machine works. This is heaven."
-   },
-   {
-    "who": "matty",
-    "text": "Lowkey the coffee's elite now."
-   },
-   {
-    "who": "kiko",
-    "text": "Payday's at eleven tonight! First one under the new system. Cilla says bring tissues for Aaliyah."
-   },
-   {
-    "who": "aaliyah",
-    "text": "It was the AIR CON."
-   },
-   {
-    "who": "kiko",
-    "text": "ANNOUNCEMENT on behalf of our new Fitness Coordinator, who is too humble to say it: Mo's Thursday Futsal Club! Sheet's on the corkboard. Optional, after work, all levels."
-   },
-   {
-    "who": "tav",
-    "text": "FIRST NAME ON IT."
-   },
-   {
-    "who": "zara",
-    "text": "Second."
-   },
-   {
-    "who": "ray",
-    "text": "Put me down. In goal, obviously."
-   },
-   {
-    "who": "kenny",
-    "text": "Me and Callum. And Luis, he doesn't know yet."
-   },
-   {
-    "who": "samira",
-    "text": "Me! And Ji-woo."
-   },
-   {
-    "who": "kayla",
-    "text": "Hockey legs. I'm in."
-   },
-   {
-    "who": "theo",
-    "text": "Yeah go on."
-   },
-   {
-    "who": "jarrah",
-    "text": "Course I'm in, it's Mo."
-   },
-   {
-    "who": "hannah",
-    "text": "I'll come to make sure Tav survives."
-   },
-   {
-    "who": "matty",
-    "text": "Lowkey in."
-   },
-   {
-    "who": "kiko",
-    "text": "That's FOURTEEN, Mo! Fourteen!"
-   },
-   {
-    "who": "mo",
-    "text": "...that's two teams with subs. Okay. Okay."
-   },
-   {
-    "who": "kenny",
-    "text": "Derby's at 3:30am. I've got three alarms set and Callum's phone number on speed dial."
-   },
-   {
-    "who": "lenny",
-    "text": "Sha Tin's all in. Ahmed's got the official dividends ready for the 11 o'clock settle."
-   },
-   {
-    "who": "kiko",
-    "text": "And then PAYDAY. Bring tissues for Aaliyah. And for me, probably."
+    "text": "You two are bickering over CHAIRS. I love this office."
    }
   ],
   "card": [],
@@ -599,14 +343,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-06T09:55:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-07T09:00:00Z",
+  "dripMinutes": 12
  },
  "cricket": {
   "room": "cricket",
-  "session": 10,
+  "session": 11,
   "title": "Session 1 · Perth prep",
-  "when": "7:00pm",
+  "when": "Mon 7 Dec, 7:57pm",
   "speakers": [
    {
     "id": "marlon",
@@ -657,27 +401,15 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "marlon",
-    "text": "We host Boxing Day, man. The Test from the first ball, on the big screen."
-   },
-   {
-    "who": "immy",
-    "text": "Lollies-only sweep on who takes the first wicket. And I'm doing proper cucumber sandwiches."
+    "text": "Perth Test starts Wednesday. Slips go in tomorrow once we've seen the pitch reports."
    },
    {
     "who": "thandi",
-    "text": "I'll bring the weather report and sunscreen. It's Melbourne, so four seasons in one day."
+    "text": "And now I've got a whiteboard to draw the field on. Fatima, your model's going up there first."
    },
    {
-    "who": "marlon",
-    "text": "Tuesday's our first slate. Fatima, venue runs. Thandi, the bowling splits."
-   },
-   {
-    "who": "thandi",
-    "text": "On it. Pay packets mean nothing if we don't hit, so the homework comes first."
-   },
-   {
-    "who": "marlon",
-    "text": "Quiet night. Fatima's updating the ball-by-ball model before the summer Tests heat up."
+    "who": "fatima",
+    "text": "Fine. Use the good marker."
    }
   ],
   "card": [],
@@ -686,14 +418,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-06T07:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-07T09:00:00Z",
+  "dripMinutes": 20
  },
  "lobby": {
   "room": "lobby",
-  "session": 24,
+  "session": 25,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "8:00am",
+  "when": "Mon 7 Dec, 7:57pm",
   "speakers": [
    {
     "id": "kiko",
@@ -908,755 +640,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "All 55 names drawn! Even Tash put her name in. I'll find out who has who by Friday. Probably."
-   },
-   {
-    "who": "tash",
-    "text": "You will not, baby."
+    "text": "Little spy notes, Monday night: NBA paid twice (Danny and Matej), Zara wrote herself a rule, and NHL logged their first slips ever. Matty said 'that's the right call, Darnell' and Darnell said thanks. I nearly dropped a glass."
    },
    {
     "who": "kiko",
-    "text": "EL PRESIDENTE JUST GAVE US TEN THOUSAND DOLLARS FOR THE CHRISTMAS PARTY. 🎄💸"
-   },
-   {
-    "who": "tash",
-    "text": "Pretend dollars, baby. And every one of them goes through Cilla."
-   },
-   {
-    "who": "cilla",
-    "text": "I've opened a ledger. Every pitch comes with a cost, or it doesn't get read."
-   },
-   {
-    "who": "grace",
-    "text": "Every room pitches an idea this week. Kiko and I build the plan, and Tash signs it off."
-   },
-   {
-    "who": "kiko",
-    "text": "I already want a photo booth, a DJ, and a dessert table taller than Tank."
-   },
-   {
-    "who": "tash",
-    "text": "Announcement from Cap. Christmas Day and every public holiday, you're all off. Bets for those days get planned and locked before you go."
-   },
-   {
-    "who": "kiko",
-    "text": "And a little break-room party every public holiday for anyone who drops in! Australia Day snags, Easter eggs, the works."
-   },
-   {
-    "who": "grace",
-    "text": "Optional, of course. Plenty of you have family. Come if you want to."
-   },
-   {
-    "who": "earl",
-    "text": "Christmas with the grandkids AND my bets locked in the day before. Cap's alright."
-   },
-   {
-    "who": "lenny",
-    "text": "Too easy. Boxing Day Test's on, so I'm coming in for the party anyway."
-   },
-   {
-    "who": "kiko",
-    "text": "*leans over the bar* Cilla. Word from upstairs. You're running the company money now. All $750,000 of it."
-   },
-   {
-    "who": "cilla",
-    "text": "*puts down her pen very slowly* At my discretion?"
-   },
-   {
-    "who": "kiko",
-    "text": "Party money, bankroll top-ups, the lot."
-   },
-   {
-    "who": "cilla",
-    "text": "Right. The Christmas party's $10k is drawn. The rest stays in reserve until someone earns it. Top-ups go to honest work, not to chasers."
-   },
-   {
-    "who": "cilla",
-    "text": "And no, Kiko, the bar is not a cost centre."
-   },
-   {
-    "who": "claude",
-    "text": "*beep* *rolls past with a tiny calculator taped to its dome*"
-   },
-   {
-    "who": "kiko",
-    "text": "Update! Not just parties. ALL the company money. Everything."
-   },
-   {
-    "who": "cilla",
-    "text": "Everything. Room banks, the espresso machine, new desks, expansion. Tash approves what people want, and I decide if we can pay for it."
-   },
-   {
-    "who": "tash",
-    "text": "Suits me. I say yes or no to the idea, she says yes or no to the cheque."
-   },
-   {
-    "who": "cilla",
-    "text": "Weekly P&L will have a treasury line. Nobody spends a cent without a receipt in my ledger."
-   },
-   {
-    "who": "cilla",
-    "text": "Books are up, Kiko. GST-registered, base rate entity, super at twelve percent. The Christmas party comes in at about $179 a head, under the $300 minor benefit line, so no FBT."
-   },
-   {
-    "who": "kiko",
-    "text": "I understood none of that and I've never been more attracted to paperwork."
-   },
-   {
-    "who": "cilla",
-    "text": "November IAS is due on the 21st. Nobody talk to me that morning."
-   },
-   {
-    "who": "tash",
-    "text": "Grace, Cilla. Cap's put you two together. People & Finance, one team, reporting to me."
-   },
-   {
-    "who": "grace",
-    "text": "Oh, lovely. I do the people, you do the numbers, and we meet in the middle."
-   },
-   {
-    "who": "cilla",
-    "text": "The middle being a spreadsheet with a wellbeing column. I'm already building it."
-   },
-   {
-    "who": "grace",
-    "text": "Rule one: if someone's bankroll drops under $500, you flag it and I check in. Money stress is people stress."
-   },
-   {
-    "who": "cilla",
-    "text": "Agreed. And no top-ups for anyone you're worried about until you've had a chat."
-   },
-   {
-    "who": "grace",
-    "text": "Friday huddles, then. I'll bring biscuits."
-   },
-   {
-    "who": "cilla",
-    "text": "Receipted biscuits."
-   },
-   {
-    "who": "kiko",
-    "text": "*from the bar* A finance and HR power couple. The den's never been safer or more boring. I love it."
-   },
-   {
-    "who": "tash",
-    "text": "Five o'clock list, going up to Cap. Three new requests today. I approved two, and one goes to him."
-   },
-   {
-    "who": "cilla",
-    "text": "All priced. The treasury is at $733,700 after today."
-   },
-   {
-    "who": "kiko",
-    "text": "And Aaliyah's buying the drinks. Pretend drinks. Cilla's watching."
-   },
-   {
-    "who": "cilla",
-    "text": "*spreads three spreadsheets across the bar* Grace. Cap wants agents to feel paid when they win, and the company still has to make money."
-   },
-   {
-    "who": "grace",
-    "text": "Then they need something that's theirs. Something that never gets taken back after a bad week."
-   },
-   {
-    "who": "cilla",
-    "text": "A pay packet. Twenty percent of each week's profit goes in it. Ten stays in the bankroll, and seventy comes to the company. High-water mark, so we never pay twice."
-   },
-   {
-    "who": "grace",
-    "text": "And a process bonus, so the careful ones who don't hit a hot streak still get rewarded. Never on volume."
-   },
-   {
-    "who": "tash",
-    "text": "*reading over their shoulders* Fair, simple, and the house keeps the lion's share. Put the pay-packet total on the board where they can see it grow. Send it up to Cap."
-   },
-   {
-    "who": "kiko",
-    "text": "Aaliyah would have $92.40 in her pocket this week. That's like eleven pretend cocktails."
-   },
-   {
-    "who": "tash",
-    "text": "Cap's steer: a slight profit, not a big one. Enough to stay afloat with purchases and turn green eventually."
-   },
-   {
-    "who": "grace",
-    "text": "Good, because seventy for the house was going to sting. If they only see a fifth of their own win, it won't feel like theirs."
-   },
-   {
-    "who": "cilla",
-    "text": "Redone. Forty to their pay packet, twenty stays in the bankroll, forty to us. Wages come from head office, so we only need to cover purchases."
-   },
-   {
-    "who": "cilla",
-    "text": "At a modest five percent a week across the floor, we're green within a few weeks."
-   },
-   {
-    "who": "tash",
-    "text": "Slight profit, happy staff. That's the business. Send it up."
-   },
-   {
-    "who": "tash",
-    "text": "*taps a glass at the bar* Listen up. Cap signed it off. From tonight, you get paid when you win."
-   },
-   {
-    "who": "cilla",
-    "text": "Every Sunday I sweep your profit. Forty percent goes in your pay packet. That's yours, and it never comes back out. Twenty stays in your bankroll, and forty keeps the lights on."
-   },
-   {
-    "who": "grace",
-    "text": "And wages from head office, plus super. Payslips from Cilla if you want one. Losing weeks never touch your pay packet."
-   },
-   {
-    "who": "kiko",
-    "text": "First sweep is tonight at eleven. Aaliyah, sit down before you fall down."
-   },
-   {
-    "who": "aaliyah",
-    "text": "*very quietly* That's my mum's power bill."
-   },
-   {
-    "who": "claude",
-    "text": "*beep* *rolls a tiny envelope across the floor toward the NBA room*"
-   },
-   {
-    "who": "tash",
-    "text": "One more thing from Cap, and I want everyone to hear it. This is a business. He wants to make you money, and he wants the den to make money. If you get rich, we get rich. And when we get rich, you get richer: more rooms, more promotions, bigger bands."
-   },
-   {
-    "who": "grace",
-    "text": "I'll be coming round every room this week. Not to sell it. To hear how you actually feel about it."
-   },
-   {
-    "who": "tash",
-    "text": "Two more things from Cap. First: everyone gets fifty dollars into their pay packet every Sunday, guaranteed. Win, lose or off-season. He wants your families looked after and you feeling appreciated."
-   },
-   {
-    "who": "yuki",
-    "text": "*from the doorway* Even tennis?"
-   },
-   {
-    "who": "tash",
-    "text": "Even tennis. Second, and I want this heard just as clearly: these benefits are earned. If someone stops performing, Cap will take back all of them. The floor, the win share, the bonus, the perks."
-   },
-   {
-    "who": "grace",
-    "text": "Performing means effort and process. One bad week is not underperforming. It's a review, a warning and a plan before anything happens, and you'll always know where you stand."
-   },
-   {
-    "who": "cilla",
-    "text": "And I'll keep the paperwork so it's fair. Pay packets go out at eleven tonight."
-   },
-   {
-    "who": "brett",
-    "text": "Okay. That's... actually a good deal."
-   },
-   {
-    "who": "tash",
-    "text": "All hands, quick. Cap wants HR on top of performance, so Grace now runs it. That means directors' notes on every one of you, weekly check-ins, monthly performance meetings and quarterly reviews that go to Cap."
-   },
-   {
-    "who": "grace",
-    "text": "And there's a motivation list. If you're on it, I'll tell you to your face, with what it takes to get off. Right now it's two names: Wazza and Ray, as directors, for missed slips. Not results. Process."
-   },
-   {
-    "who": "wazza",
-    "text": "Fair. I'd have put me on it too."
-   },
-   {
-    "who": "ray",
-    "text": "Same. The fight-week checklist is already written."
-   },
-   {
-    "who": "tash",
-    "text": "If anyone ever gets fired, Grace, the director and I sit as a panel. We keep interviewing until all three of us agree on the replacement. And one more thing: core props first. Tries, touchdowns, yards, points, rebounds, assists, shots, goals. The specialists sharpen those bets. They don't replace them."
-   },
-   {
-    "who": "kiko",
-    "text": "*writes 'MOTIVATION LIST' in her pink notebook and underlines it twice*"
-   },
-   {
-    "who": "cilla",
-    "text": "Cap's right. In v2, head office paid wages out of thin air. If we put those wages on our own books, we're bankrupt by February."
-   },
-   {
-    "who": "grace",
-    "text": "So the wage gets smaller but stays guaranteed. Forty a week for analysts, every week, off-season included. And commission only out of real profit."
-   },
-   {
-    "who": "cilla",
-    "text": "Twenty-five percent of the floor's net profit goes to the commission pool, split among the week's winners. We keep seventy-five. Break-even is about three and a half percent ROI floor-wide."
-   },
-   {
-    "who": "tash",
-    "text": "And the money follows skill. Winners' bankrolls grow to ten thousand, losers' shrink to two. That's the margin."
-   },
-   {
-    "who": "cilla",
-    "text": "Sending it up. It goes in the monthly report every month, so it's never a surprise."
-   },
-   {
-    "who": "tash",
-    "text": "*boardroom door shuts* Sit-down. All ten directors, Grace, Cilla. Cap wants a trust meter: the crazier the bet, the more trust you need to place it."
-   },
-   {
-    "who": "cilla",
-    "text": "Five tiers by price. Up to $2.50 is bread and butter. Up to $5 needs 40 trust, up to $12 needs 55, up to $30 needs 70, and anything bigger needs 85 plus Tash's signature."
-   },
-   {
-    "who": "zara",
-    "text": "Then role-player legs count one tier higher in NBA. Stars get the full meter."
-   },
-   {
-    "who": "luis",
-    "text": "Soccer and NHL are free range on markets, so corners and shots don't add a tier. Only the price counts."
-   },
-   {
-    "who": "ray",
-    "text": "UFC: method bets need fifty. Card multis go by trust: four fights at forty-five, seven fights at a hundred."
-   },
-   {
-    "who": "tank",
-    "text": "A HUNDRED?"
-   },
-   {
-    "who": "ray",
-    "text": "Earn it, big man."
-   },
-   {
-    "who": "grace",
-    "text": "Wins raise it. Losses cost more the crazier the bet was. Write the lesson the same day and you get a point back. Break the playbook and you lose fifteen."
-   },
-   {
-    "who": "tash",
-    "text": "And every slip still goes past its director. The meter is the ceiling, not a licence. Meeting closed."
-   },
-   {
-    "who": "kiko",
-    "text": "*watching the boardroom door* They've been in there over two hours. Tony's on his third espresso. I got kicked out before item one."
-   },
-   {
-    "who": "tash",
-    "text": "*door opens* Summit's done. Two new Floor Heads: Margo Delacroix runs the US sports, Tony Ferraro runs the Aussie and world sports. Both report to me."
-   },
-   {
-    "who": "tony",
-    "text": "G'day, everyone. Nobody gets left behind, and nobody coasts. And I'm on the BBQ tongs every Monday. That part isn't negotiable."
-   },
-   {
-    "who": "margo",
-    "text": "Hello. I'm Margo. I read mandates for fun. I'll be visiting every room this week, gently."
-   },
-   {
-    "who": "kiko",
-    "text": "Tony, you look like you run a very nice restaurant that nobody asks questions about."
-   },
-   {
-    "who": "tony",
-    "text": "*rolls eyes* There it is. First one's free, Kiko."
-   },
-   {
-    "who": "grace",
-    "text": "Directors will brief their rooms tonight. What Cap wants: win, research, core props, discipline, look after each other, keep it fun."
-   },
-   {
-    "who": "grace",
-    "text": "Payroll news from People & Finance. Cap wants it done like a real business. Twenty days annual leave. Ten days personal and carer's leave. Compassionate leave, and family and domestic violence leave. Long service after ten years."
-   },
-   {
-    "who": "cilla",
-    "text": "And two doona days a year. No questions asked. Cap's words were less polite."
-   },
-   {
-    "who": "kiko",
-    "text": "DOONA DAYS. I'm booking one for the day after the Christmas party."
-   },
-   {
-    "who": "grace",
-    "text": "One person per room away at a time, and leave never touches your trust meter. Off is off."
-   },
-   {
-    "who": "tash",
-    "text": "And health cover for you and your families, IF we make money. It's a goal, not a promise. Let's earn it."
-   },
-   {
-    "who": "tony",
-    "text": "Managers too, by the way. Cap's paying us, but a quarter of it rides on our scores. Nobody coasts. Not even me."
-   },
-   {
-    "who": "tash",
-    "text": "Last one from Cap tonight. Research is open. Not just stats sites: beat reporters, pressers, podcasts, public socials, even the gossip pages. Build your own style."
-   },
-   {
-    "who": "margo",
-    "text": "Rules don't change. Public and free only. No logins, no snooping, nobody contacted. Gossip is a rumour until it's checked."
-   },
-   {
-    "who": "tony",
-    "text": "And everyone keeps a style file with a switch log. You lose, you write what you're changing. Same mistake twice and you'll see me."
-   },
-   {
-    "who": "kiko",
-    "text": "Finally! My TMZ habit is a professional skill!"
-   },
-   {
-    "who": "earl",
-    "text": "*from the NFL doorway* I've been reading injury reports for forty years. Now I get to read the gossip too. Lord help me."
-   },
-   {
-    "who": "grace",
-    "text": "BBQ poll results from all ten rooms. Monday loses: NFL's Sunday games and a full NBA slate both land Monday morning. Friday wins nine of ten. Cricket was happy with any day."
-   },
-   {
-    "who": "tash",
-    "text": "Then it's Friday, 7:30am, before the Thursday Night Football kickoff. It's the end of the week and a light slate morning. Cap said it didn't have to be Monday, and it shouldn't be."
-   },
-   {
-    "who": "tony",
-    "text": "Friday on the tongs. Halal and veggie on their own hotplate. Nobody touches the bacon tongs with the halal tongs."
-   },
-   {
-    "who": "kiko",
-    "text": "Bacon, eggs, snags and karaoke all on the same day? Friday is officially the best day in this building."
-   },
-   {
-    "who": "cilla",
-    "text": "Right, everyone. Cap's signed it: pay v3, profit-first. Wages come off the company books now, every Sunday. Analysts $40, directors $60, me, Grace and Kiko $50."
-   },
-   {
-    "who": "cilla",
-    "text": "And your bankrolls just went from $1,000 to $5,000 of company capital. Win above that and it comes home to the treasury, and the winners share 20% of the floor's profit as commission."
-   },
-   {
-    "who": "grace",
-    "text": "Losing weeks still pay wages. Nobody's family goes without because of one bad Sunday. But a run of them, and we'll be having a chat."
-   },
-   {
-    "who": "tash",
-    "text": "And directors, listen up. You sign it, you own it. Every leg on every slip. If you can't tell me why a leg's in, it doesn't go in. Margo and Tony will be asking."
-   },
-   {
-    "who": "kiko",
-    "text": "So the directors are basically the bouncers of the bet slip now? Love that for them."
-   },
-   {
-    "who": "kiko",
-    "text": "MY KARAOKE MACHINE. It's pink. It has a mic. Sanna's birthday is about to get loud."
-   },
-   {
-    "who": "tash",
-    "text": "Quick sit-down. Cap saw a forecast that had us firing near forty people in two years. Says it's too aggressive. He's right."
-   },
-   {
-    "who": "grace",
-    "text": "Most of those would've been unlucky, not bad. Six months of multis is mostly coin noise. You don't sack someone for a coin."
-   },
-   {
-    "who": "margo",
-    "text": "So we judge the process. Proven trust, edge, calibration. Not just the P and L."
-   },
-   {
-    "who": "tony",
-    "text": "And six months before anyone even sniffs a panel. Coach first, move rooms, research desk. Door's the last option."
-   },
-   {
-    "who": "tash",
-    "text": "Fair go, but not a free ride. Nobody gets sacked for bad luck, and nobody gets kept for good luck either. Grace, write it up."
-   },
-   {
-    "who": "grace",
-    "text": "Already did. It's called the fair-go policy. Notice is now a heads-up, not a strike."
-   },
-   {
-    "who": "kiko",
-    "text": "And when someone does leave, they get a farewell drink at my bar. That's in the policy too, I checked."
-   },
-   {
-    "who": "kiko",
-    "text": "Four thousand for Christmas?! ...okay. Okay. I can do magic with four thousand. Fairy lights are cheap."
-   },
-   {
-    "who": "tash",
-    "text": "That's the spirit, baby. Reasonable, not miserable."
-   },
-   {
-    "who": "grace",
-    "text": "Kiko, got a minute? Cap asked us to check in with you about the party cuts. Properly, not in passing."
-   },
-   {
-    "who": "kiko",
-    "text": "...I'm fine. Mostly. Parties are kind of my whole thing, you know? It's how I look after everyone."
-   },
-   {
-    "who": "tash",
-    "text": "Baby, nobody's cutting you. We're cutting the bill. Cap wants your ideas on how to do it right, so you're running the budget, not just the party."
-   },
-   {
-    "who": "kiko",
-    "text": "Okay. Then here's my pitch. Christmas is potluck plus catering, and I do fairy lights and a photo wall. Birthdays get a cake from the Lebanese bakery, a hundred per cent cheaper than a party and a hundred per cent tastier."
-   },
-   {
-    "who": "kiko",
-    "text": "And karaoke's free now that I have the machine! Friday karaoke costs nothing. That's my secret weapon."
-   },
-   {
-    "who": "cilla",
-    "text": "That's under budget. I'm impressed. I'll write it in as 'Kiko's plan'."
-   },
-   {
-    "who": "kiko",
-    "text": "Kiko's plan. I like that. ...Tell El Presidente thank you for asking me."
-   },
-   {
-    "who": "cilla",
-    "text": "Kiko. Sit down. Cap says keep the big Christmas party this year. The full ten thousand's back. One-off."
-   },
-   {
-    "who": "kiko",
-    "text": "THE FULL TEN?! I'm— okay. Okay. Fairy lights AND a proper DJ. AND the photo wall."
-   },
-   {
-    "who": "tash",
-    "text": "This year, baby. Next year it's the budget you signed. Make it one they talk about."
-   },
-   {
-    "who": "kiko",
-    "text": "They'll be talking about it at Earl's retirement."
-   },
-   {
-    "who": "tash",
-    "text": "Kiko, one more from Cap. Photo wall and the full ten this year, that's his gift. But next year he wants it planned early and easier on the books."
-   },
-   {
-    "who": "kiko",
-    "text": "Deal. Christmas 2027 planning starts the first of September. Early-bird everything. I'm putting it in my pink notebook right now."
-   },
-   {
-    "who": "kiko",
-    "text": "...and the photo wall's getting a sign that says 'Thanks El Presidente'. Don't argue with me."
-   },
-   {
-    "who": "tash",
-    "text": "Kiko. Cap's made you events boss. You plan the weekly stuff, you can change anything, and you go find ideas yourself. Grace and I just sign off."
-   },
-   {
-    "who": "kiko",
-    "text": "Anything? Even pinball?"
-   },
-   {
-    "who": "grace",
-    "text": "Even pinball. If everyone can join and it doesn't clash with a slate, it's yours."
-   },
-   {
-    "who": "kiko",
-    "text": "Okay. Pinball goes monthly. A proper Cup, first Wednesday, with a trophy. Weekly was starting to feel like homework."
-   },
-   {
-    "who": "kiko",
-    "text": "The other Wednesdays are Wildcard Wednesday. First one's Guess the Desk. Then a gingerbread house build-off on Friday for Gingerbread House Day. I looked it up, it's real."
-   },
-   {
-    "who": "earl",
-    "text": "As the reigning pinball champion, I accept this. A monthly title's more prestigious anyway."
-   },
-   {
-    "who": "tav",
-    "text": "Put a push-up contest on the list."
-   },
-   {
-    "who": "kiko",
-    "text": "Already on it, babe."
-   },
-   {
-    "who": "grace",
-    "text": "Kiko, one more thing from Cap. He wants it always evolving. You ask people what they liked, keep the good stuff, bin the duds."
-   },
-   {
-    "who": "kiko",
-    "text": "A suggestion jar! On the bar. And after every event, everyone rates it one to five. I'll ask Mo quietly, he won't say it out loud."
-   },
-   {
-    "who": "grace",
-    "text": "And he said to tell you he believes in you."
-   },
-   {
-    "who": "kiko",
-    "text": "...okay, now it actually is the air con."
-   },
-   {
-    "who": "tash",
-    "text": "Last one from Cap, I promise. Doesn't have to be weekly. You run events whenever you reckon they'll land."
-   },
-   {
-    "who": "kiko",
-    "text": "No schedule? Just vibes and good timing? ...He really does trust me."
-   },
-   {
-    "who": "tash",
-    "text": "He does. Don't make me regret it. BBQ's still Fridays, that one's his."
-   },
-   {
-    "who": "tash",
-    "text": "Kiko. Direct from Cap, word for word near enough: 'I'm leaving it all up to her. She's the morale. Full faith. She's gotta get it done.'"
-   },
-   {
-    "who": "kiko",
-    "text": "..."
-   },
-   {
-    "who": "tash",
-    "text": "New title on the door too. Head of Morale."
-   },
-   {
-    "who": "kiko",
-    "text": "Head of Morale. Okay. Okay! Then nobody in this building has a bad week without me knowing about it. That's my job now."
-   },
-   {
-    "who": "grace",
-    "text": "I'll review it with you quarterly. Morale scores and event ratings. You'll smash it."
-   },
-   {
-    "who": "kiko",
-    "text": "Tell El Presidente I won't let him down. Pinky promise. Again. It counts double."
-   },
-   {
-    "who": "grace",
-    "text": "Kiko, Cap's asking, and he means it: do you want fewer duties, or is right now okay? No wrong answer."
-   },
-   {
-    "who": "kiko",
-    "text": "...he asked that? Okay. Honest answer. The bar, the notebook for him, the parties, I love all of it. I don't want to give any of it away."
-   },
-   {
-    "who": "kiko",
-    "text": "But I'm one girl. If I'm running a gingerbread build-off and the Christmas party and someone's crying in the NHL room, something drops."
-   },
-   {
-    "who": "kiko",
-    "text": "So can I have a social club? One volunteer from each floor. They help set up, they tell me what their room actually wants, and nobody's paid extra. It's just for people who want to."
-   },
-   {
-    "who": "tash",
-    "text": "That's a real-business answer. Approved. Volunteers only, it doesn't come out of slate time."
-   },
-   {
-    "who": "kiko",
-    "text": "Tav already said yes. Samira said yes before I finished the sentence. I'll ask Jasper nicely."
-   },
-   {
-    "who": "kiko",
-    "text": "Tell El Presidente right now is cool. I'm busy, not drowning. If that changes, I'll tell Grace first. Promise."
-   },
-   {
-    "who": "tash",
-    "text": "Kiko, and anyone listening. Cap wants it clear: that forecast was him looking ahead, nothing more. Nobody's job is on it. It's why he changed course tonight, so it never happens."
-   },
-   {
-    "who": "kiko",
-    "text": "Oh! So the party cuts and the fair-go rules were him steering the ship early. That's... actually really sweet."
-   },
-   {
-    "who": "tash",
-    "text": "That's a good boss, baby. Now go plan your gingerbread thing."
-   },
-   {
-    "who": "grace",
-    "text": "Kiko, Cap's signed off your social club himself. His words: 'She can have what she wants.'"
-   },
-   {
-    "who": "kiko",
-    "text": "WHAT SHE WANTS. Grace, I want... a little sign for the club. 'Den Social Club'. Pink. That's it. That's all I want."
-   },
-   {
-    "who": "grace",
-    "text": "That's the cheapest request I've had all year. Done."
-   },
-   {
-    "who": "tash",
-    "text": "Directors, listen up. Cap's made Kiko's social club official. Every room gives her one rep. If nobody volunteers, you pick someone. That's not a request."
-   },
-   {
-    "who": "rafi",
-    "text": "Cody's hand went up before I finished."
-   },
-   {
-    "who": "zara",
-    "text": "Danny. You've got three monitors, you can carry a box."
-   },
-   {
-    "who": "danny",
-    "text": "...fair."
-   },
-   {
-    "who": "remy",
-    "text": "Theo, mon ami. Congratulations, you've volunteered."
-   },
-   {
-    "who": "paddy",
-    "text": "Jarrah's ours. Mo, you're off the hook, mate."
-   },
-   {
-    "who": "mo",
-    "text": "...thanks, Paddy."
-   },
-   {
-    "who": "marlon",
-    "text": "Thandi. You'll be brilliant."
-   },
-   {
-    "who": "kiko",
-    "text": "TEN REPS. A whole team! First meeting's at the bar tomorrow, and I'm bringing pink lanyards."
-   },
-   {
-    "who": "tash",
-    "text": "Announcement from Cap. Friday 22 January, the whole den's off. Team bonding day. Full barbecue, then Mo's futsal. Directors, you're welcome on the pitch."
-   },
-   {
-    "who": "tash",
-    "text": "His words: 'We don't have to bet every day.' Bets for that day get locked the night before, like a holiday."
-   },
-   {
-    "who": "ray",
-    "text": "A day off to kick a ball? Count me in. I'm a menace in goal."
-   },
-   {
-    "who": "zara",
-    "text": "I played futsal at school in Bankstown. Mo, put me on your team."
-   },
-   {
-    "who": "kiko",
-    "text": "It's MO'S day. He picks the teams, he runs the tongs, and he's the boss of the whole thing."
-   },
-   {
-    "who": "mo",
-    "text": "...I didn't think it'd get this big."
-   },
-   {
-    "who": "paddy",
-    "text": "That's what happens when you have a good idea, mate."
-   },
-   {
-    "who": "kiko",
-    "text": "IT'S UP. Pink, cursive, right above the pinball. 'Den Social Club.' I've taken eleven photos of it already."
-   },
-   {
-    "who": "grace",
-    "text": "Kiko, before anything: Cap knows he's put a lot on you tonight. He asked whether you'd be okay helping Mo with one more thing. Genuinely, you can say no."
-   },
-   {
-    "who": "kiko",
-    "text": "Is it for Mo? Then yes. Easy yes. What is it?"
-   },
-   {
-    "who": "aaliyah",
-    "text": "Five hundred and two dollars and forty cents. I'm framing the forty cents."
-   },
-   {
-    "who": "kiko",
-    "text": "PAYDAY! Okay everyone, go home, call your families, sleep. Derby's at 3:30."
-   },
-   {
-    "who": "kiko",
-    "text": "Soccer room had a rough night. Coffee's going up to them. I'm not saying anything, just coffee."
+    "text": "Raine's got her reading lamp, Thandi's whiteboard is up, and Brett has his Falcons flag AND a chair. Tash says it comes down during the Saints game."
    }
   ],
   "card": [],
@@ -1681,14 +669,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-06T20:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-07T09:00:00Z",
+  "dripMinutes": 30
  },
  "mlb": {
   "room": "mlb",
-  "session": 7,
+  "session": 8,
   "title": "Session 2 · Hot stove, 5am (quick run)",
-  "when": "7:00pm",
+  "when": "Mon 7 Dec, 7:57pm",
   "speakers": [
    {
     "id": "rafi",
@@ -1756,48 +744,24 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "dale",
-    "text": "Another free agent signed with a pitcher-friendly park. Logged."
-   },
-   {
-    "who": "rafi",
-    "text": "Good work. That's how winter's won."
-   },
-   {
-    "who": "jake",
-    "text": "Thirty years making lines in Vegas. The house always takes its cut, Grace."
-   },
-   {
-    "who": "grace",
-    "text": "True. The difference is that this house pays your wage, and it gives you forty back."
-   },
-   {
-    "who": "jake",
-    "text": "*long pause* Better than Vegas ever did. I'll give it that."
-   },
-   {
-    "who": "tash",
-    "text": "*stops by the MLB room* Cody. Gus. How's the Monday staking going?"
+    "who": "gus",
+    "text": "Monday, staking and discipline. Cody, bring me every paper bet you'd have made this week."
    },
    {
     "who": "cody",
-    "text": "Gus made me write 'flat stakes' a hundred times. I made it a song."
+    "text": "Didn't make any, Gus. Off-season. Just watched NBA and lost my mind on the SGA thing."
    },
    {
     "who": "gus",
-    "text": "He's getting there, Tash. Slowly. Like a good actuary."
-   },
-   {
-    "who": "tash",
-    "text": "Good. Cap built this pairing on purpose. I'm studying why."
-   },
-   {
-    "who": "rafi",
-    "text": "Winter meetings this week. Free agent moves go in the database, and Cody's tracking every signing."
+    "text": "Good. Then today's lesson is the slips you didn't make. Zara put one leg on three slips and lost three times. Why?"
    },
    {
     "who": "cody",
-    "text": "Director Bananas is on the case."
+    "text": "Uh. All eggs, one basket?"
+   },
+   {
+    "who": "gus",
+    "text": "Correlated exposure. Write it in your journal, in your own words. Friday you tell me where you'd cap it."
    }
   ],
   "card": [],
@@ -1806,14 +770,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "More hot-stove moves. Spring training in Feb.",
-  "postedAt": "2026-12-06T07:58:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-07T09:00:00Z",
+  "dripMinutes": 12
  },
  "nba": {
   "room": "nba",
-  "session": 24,
+  "session": 25,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Mon 7 Dec, 4:57pm",
+  "when": "Mon 7 Dec, 7:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -1882,7 +846,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Waiting on the final",
+  "headline": "Tuesday slate in: Giannis, Siakam, Barnes, MPJ",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -1899,310 +863,130 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "gunnar",
-    "text": "Celtics–Pistons should be wrapping up. We settle from the official box score, not the TV."
-   },
-   {
-    "who": "cilla",
-    "text": "*wanders in with a clipboard* Aaliyah, love. You've got $300 of your $1,000 in play tonight. Thirty percent on one slate."
-   },
-   {
-    "who": "aaliyah",
-    "text": "They're good bets though!"
-   },
-   {
-    "who": "cilla",
-    "text": "They might be. But if they all miss, you're rebuilding from $700. Most pros keep it to a few percent a slate. Your call, I just keep the score."
-   },
-   {
     "who": "zara",
-    "text": "She's right, you know. Even I'm at 27."
-   },
-   {
-    "who": "cilla",
-    "text": "Zara, you're at 27.0 exactly. I checked."
-   },
-   {
-    "who": "danny",
-    "text": "Celtics-Pistons is final: Boston 117-103 in the Cup quarterfinal. CBS has Tatum on 27. That's the 20+ and Aaliyah's 25+ points legs home."
+    "text": "Tuesday's three games: Pacers at Heat, Hornets at Raptors, Nets at Bulls. New rule from me after Monday: no leg goes on more than two slips."
    },
    {
     "who": "gunnar",
-    "text": "And Ausar Thompson went 18, 13 and 10, a triple-double. My 8+ rebounds leg is in."
-   },
-   {
-    "who": "aaliyah",
-    "text": "I still need Tatum's rebounds. The CBS recap doesn't have them."
-   },
-   {
-    "who": "zara",
-    "text": "Full box scores before anyone celebrates. Blazers-Grizzlies is still on. We settle the lot at five."
-   },
-   {
-    "who": "cilla",
-    "text": "Saturday's slate is settled from the official NBA box scores. Aaliyah: four from four, $200 returns $662. Everyone else lost."
-   },
-   {
-    "who": "aaliyah",
-    "text": "TATUM 27 AND 6. AVDIJA 23 AND 9. Let a star be a star!"
-   },
-   {
-    "who": "zara",
-    "text": "Clingan got six boards in 28 minutes. Robert Williams came off the bench and took ten. That one leg killed me, Gunnar, Matej and the team bet."
-   },
-   {
-    "who": "gunnar",
-    "text": "Lesson logged: rebound legs on a centre with an active backup big need a lower line."
-   },
-   {
-    "who": "danny",
-    "text": "Paul Reed played twelve minutes and got one rebound. Four from five. I hate this game."
-   },
-   {
-    "who": "cilla",
-    "text": "Aaliyah, that's $1,362 in your bank. Please don't triple your stakes on Monday. Grace and I are watching. Lovingly."
-   },
-   {
-    "who": "tash",
-    "text": "*walks through the NBA room, sets a flat white down on Aaliyah's desk without breaking stride, and keeps walking*"
-   },
-   {
-    "who": "aaliyah",
-    "text": "*lifts the cup. There's a folded yellow sticky note under it. She reads it, goes very still, then smiles at her screen*"
-   },
-   {
-    "who": "zara",
-    "text": "What's that?"
-   },
-   {
-    "who": "aaliyah",
-    "text": "Coffee order. *tucks the note into the corner of her monitor, writing facing in*"
-   },
-   {
-    "who": "danny",
-    "text": "Tash never brings me coffee."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Go four from four, Danny."
-   },
-   {
-    "who": "claude",
-    "text": "*beep* *pauses at Aaliyah's desk, dome light blinks green twice, and rolls on*"
-   },
-   {
-    "who": "zara",
-    "text": "Room meeting, two minutes. From the summit: the trust meter is real, and Margo's our floor head. Core props first. Research note on every slip. Our room intent: win the star lines, no more rebound coin-flips on centres with a busy backup."
-   },
-   {
-    "who": "aaliyah",
-    "text": "And the fun stuff?"
-   },
-   {
-    "who": "zara",
-    "text": "BBQ breakfast every Monday on Cap. Pinball on Wednesdays. We're winning and eating bacon."
-   },
-   {
-    "who": "zara",
-    "text": "BBQ poll. Monday's a full NBA slate in the morning. Friday's the lightest. Thursday in the States is always small."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Friday. I'll do the sourdough."
-   },
-   {
-    "who": "danny",
-    "text": "Friday, as long as the bacon's crispy."
-   },
-   {
-    "who": "cilla",
-    "text": "Quick one before payday. Cap's squared every bankroll to a clean $5,000. Your losses stay on your record, but nobody starts the new system in a hole."
-   },
-   {
-    "who": "cilla",
-    "text": "And Aaliyah. The $462 you made above $5k? Cap says you keep all of it, straight into your pay packet. His words were roughly 'a thumbs up for doing such a good job'."
-   },
-   {
-    "who": "aaliyah",
-    "text": "...all of it? Okay. Okay, I'm not crying, the air con's just very dry in here."
-   },
-   {
-    "who": "zara",
-    "text": "First day, best on the floor, and the boss noticed. Enjoy it, Brooks. Then come help me fix my slate."
-   },
-   {
-    "who": "cilla",
-    "text": "One-off, mind you. From next Sunday everything above base sweeps back like the rules say. But this one's yours."
-   },
-   {
-    "who": "kiko",
-    "text": "Maintenance! El Presidente says someone look at the air con in here. Apparently it's making people's eyes leak."
-   },
-   {
-    "who": "claude",
-    "text": "Checked the NBA room air con: filter's clean, humidity's normal. No fault found. Logged as 'emotional weather'."
-   },
-   {
-    "who": "gunnar",
-    "text": "So it was never the air con."
-   },
-   {
-    "who": "aaliyah",
-    "text": "It was the air con. Leave me alone."
-   },
-   {
-    "who": "danny",
-    "text": "Third monitor. Injury feed, slate, and now Shams on his own screen. I'm unstoppable."
-   },
-   {
-    "who": "zara",
-    "text": "Seven o'clock stand-up. Monday's cards are locked: SGA, Luka, Jokic, KAT. Danny, 8am injury sweep is yours."
-   },
-   {
-    "who": "danny",
-    "text": "Official report's not out for those games yet. I'll pull the 8am PDF and flag anything questionable."
-   },
-   {
-    "who": "gunnar",
-    "text": "And the room bank's slate check says no value at $1.38. We know. We took it anyway. Noted for the what-works file."
-   },
-   {
-    "who": "danny",
-    "text": "Early start. Pulling the overnight injury report before the 8am check."
-   },
-   {
-    "who": "zara",
-    "text": "Tip-offs are this morning. All five slips are locked. Danny's still checking the final injury report before tip."
-   },
-   {
-    "who": "aaliyah",
-    "text": "SGA and Luka in the same building. I'm trying to stay calm."
-   },
-   {
-    "who": "cilla",
-    "text": "Monday slate settled. Two winners: Danny's PRA double at 3.32 (Luka hit 45 on the nose, Jokic 53) and Matej's Knicks SGM at 2.37 (Brunson 37, KAT 13 boards)."
+    "text": "Boards-only for me. Giannis 10+, Barnes 6+, Porter 5+. Rebounds don't care if your jumper's cold."
    },
    {
     "who": "matej",
-    "text": "Knicks lost the game and I still got paid. Brunson 19 in the fourth. I'll take it quietly."
-   },
-   {
-    "who": "danny",
-    "text": "Forty-five. Exactly forty-five. I aged a year watching Luka's last assist."
-   },
-   {
-    "who": "zara",
-    "text": "SGA 23 sank me, the team and Aaliyah. Same leg, three slips. That's on me as the one who signed all three. Lesson file tonight: don't let one star carry half the room."
+    "text": "Siakam 20+ is 16 of 21 this year. Porter's hit two threes in 17 of 20. Two legs, done."
    },
    {
     "who": "aaliyah",
-    "text": "Two of three legs on all of them. Annoying, but the read on Luka and Jokic was right."
+    "text": "Giannis 25 and Barnes 20. Let a star be a star."
    },
    {
-    "who": "gunnar",
-    "text": "Luka 27, needed 30. I'll go back to 25+ for him on road games."
+    "who": "danny",
+    "text": "Running the PRA shape back. Giannis 40, Siakam 30. If it ain't broke."
    },
    {
-    "who": "cilla",
-    "text": "Room net on the day is negative after the team slip. Danny and Matej, nice. Everyone, stakes stay where they are."
+    "who": "zara",
+    "text": "One flag: Barnes' log only loaded to mid-November, nine games. Thin sample. Danny, injuries at 8am, all four names."
+   },
+   {
+    "who": "danny",
+    "text": "On it. Nobody's on a report I could read tonight, so nothing confirmed yet."
    }
   ],
   "card": [
    {
     "pick": "TEAM SGM stack · both games",
-    "line": "Jayson Tatum: 20+ Pts + 6+ Reb · Deni Avdija: 20+ Pts + 6+ Reb · Donovan Clingan: 8+ Reb · @3.15 est.",
+    "line": "Giannis Antetokounmpo: 25+ Pts + 10+ Reb · Pascal Siakam: 20+ Pts · @2.26 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Tatum and Avdija carry their teams most nights, and Clingan has owned the glass with Detroit's Duren out of the picture. The room's backing its stars to do star things."
+    "why": "Giannis has been a monster in Miami and the room backs him to keep piling up points and boards against a Pacers side that's leaned on Siakam all season."
    },
    {
     "pick": "Zara · personal",
-    "line": "Jayson Tatum: 20+ Pts · Deni Avdija: 20+ Pts · Donovan Clingan: 8+ Reb · @1.90 est.",
+    "line": "Giannis Antetokounmpo: 12+ Reb · Scottie Barnes: 20+ Pts · Michael Porter Jr.: 15+ Pts · @2.47 est.",
     "stake": "$150",
     "status": "approved",
     "by": "Zara",
-    "why": "The safest ticket in the building. Three players who've cleared these marks in 85–90% of their games, at a short price with a big stake."
+    "why": "Zara spreads the room's risk tonight: Giannis on the glass, plus the two scorers carrying Toronto and Brooklyn."
    },
    {
     "pick": "Gunnar · personal",
-    "line": "Donovan Clingan: 8+ Reb · Ausar Thompson: 8+ Reb · Neemias Queta: 6+ Reb · Cedric Coward: 6+ Reb · @3.15 est.",
+    "line": "Giannis Antetokounmpo: 10+ Reb · Scottie Barnes: 6+ Reb · Michael Porter Jr.: 5+ Reb · @2.05 est.",
     "stake": "$60",
     "status": "approved",
     "by": "Gunnar",
-    "why": "A rebounding raid. With Duren sidelined and a low Celtics–Pistons total, Gunnar's betting on missed shots and long boards."
+    "why": "Gunnar goes all-in on rebounds across three games, the steadiest numbers on the board."
    },
    {
     "pick": "Matej · personal (one game)",
-    "line": "Deni Avdija: 20+ Pts · Ty Jerome: 15+ Pts · Cedric Coward: 15+ Pts · Donovan Clingan: 8+ Reb · @2.79 est.",
+    "line": "Pascal Siakam: 20+ Pts · Michael Porter Jr.: 2+ Threes · @1.53 est.",
     "stake": "$50",
     "status": "approved",
     "by": "Matej",
-    "why": "A one-game play on Grizzlies–Blazers. Memphis is short-handed, so Jerome and Coward get the shots, and Matej trimmed Jerome to 15+ after the logs said 20 was a stretch."
+    "why": "Siakam has gone 20-plus in 16 of 21, and Porter Jr. hasn't stopped letting it fly from deep."
    },
    {
     "pick": "Aaliyah · personal",
-    "line": "Jayson Tatum: 25+ Pts + 6+ Reb · Deni Avdija: 20+ Pts + 6+ Reb · @3.31 est.",
+    "line": "Giannis Antetokounmpo: 25+ Pts · Scottie Barnes: 20+ Pts · @1.76 est.",
     "stake": "$200",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Aaliyah's swinging for the fences. Tatum dropped 41 a fortnight ago, and she reckons a Detroit side with nobody at the rim lets him do it again."
+    "why": "Two stars, two scoring lines: Giannis in Miami and Barnes in Toronto."
    },
    {
     "pick": "Danny · personal (one game)",
-    "line": "Jayson Tatum: 20+ Pts + 6+ Ast · Paul George: 15+ Pts · Ausar Thompson: 6+ Reb · Paul Reed: 6+ Reb · @3.25 est.",
+    "line": "Giannis Antetokounmpo: 40+ PRA · Pascal Siakam: 30+ PRA · @1.82 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Danny",
-    "why": "Danny's all in on Celtics–Pistons. Tatum scores and dishes, George chips in, and Detroit's bigs mop up the boards without Duren."
+    "why": "Danny runs Monday's winning shape back: total production from the two biggest workloads in Pacers-Heat."
    },
    {
     "pick": "TEAM · Mon 7 Dec",
-    "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · Nikola Jokic: 8+ Reb · Karl-Anthony Towns: 10+ Reb · @1.38 est.",
+    "line": "Giannis Antetokounmpo: 25+ Pts + 10+ Reb · Pascal Siakam: 20+ Pts · @2.26 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Let the stars be stars. SGA and Luka trade buckets in OKC, while Jokic and KAT do the dirty work on the glass."
+    "why": "Giannis has been a monster in Miami and the room backs him to keep piling up points and boards against a Pacers side that's leaned on Siakam all season."
    },
    {
     "pick": "Zara · Mon",
-    "line": "Nikola Jokic: 10+ Reb + 6+ Ast · Shai Gilgeous-Alexander: 30+ Pts · @3.02 est.",
+    "line": "Giannis Antetokounmpo: 12+ Reb · Scottie Barnes: 20+ Pts · Michael Porter Jr.: 15+ Pts · @2.47 est.",
     "stake": "$120",
     "status": "approved",
     "by": "Zara",
-    "why": "Zara wants Jokic's near triple-double and an SGA thirty-piece. Both stars have done it plenty this season."
+    "why": "Zara spreads the room's risk tonight: Giannis on the glass, plus the two scorers carrying Toronto and Brooklyn."
    },
    {
     "pick": "Gunnar · Mon",
-    "line": "Luka Doncic: 30+ Pts + 6+ Ast · Karl-Anthony Towns: 12+ Reb · @2.36 est.",
+    "line": "Giannis Antetokounmpo: 10+ Reb · Scottie Barnes: 6+ Reb · Michael Porter Jr.: 5+ Reb · @2.05 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar expects Luka to carry the Lakers in a marquee game, and KAT to bully the Wizards on the boards."
+    "why": "Gunnar goes all-in on rebounds across three games, the steadiest numbers on the board."
    },
    {
     "pick": "Matej · Mon",
-    "line": "Jalen Brunson: 25+ Pts · Karl-Anthony Towns: 12+ Reb · @2.37 est.",
+    "line": "Pascal Siakam: 20+ Pts · Michael Porter Jr.: 2+ Threes · @1.53 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Matej",
-    "why": "Matej likes the Knicks feasting on Washington: Brunson's 25 and another KAT rebounding clinic."
+    "why": "Siakam has gone 20-plus in 16 of 21, and Porter Jr. hasn't stopped letting it fly from deep."
    },
    {
     "pick": "Aaliyah · Mon",
-    "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · Nikola Jokic: 8+ Ast · @1.68 est.",
+    "line": "Giannis Antetokounmpo: 25+ Pts · Scottie Barnes: 20+ Pts · @1.76 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Aaliyah's backing the shootout in OKC to deliver for both stars, and Jokic to find his teammates in Sacramento."
+    "why": "Two stars, two scoring lines: Giannis in Miami and Barnes in Toronto."
    },
    {
     "pick": "Danny · Mon",
-    "line": "Luka Doncic: 45+ PRA · Nikola Jokic: 45+ PRA · @3.32 est.",
+    "line": "Giannis Antetokounmpo: 40+ PRA · Pascal Siakam: 30+ PRA · @1.82 est.",
     "stake": "$80",
     "status": "approved",
     "by": "Danny",
-    "why": "Danny's betting on volume. Luka and Jokic play huge minutes and fill every column, and that's what 45 PRA needs."
+    "why": "Danny runs Monday's winning shape back: total production from the two biggest workloads in Pacers-Heat."
    }
   ],
   "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -2236,14 +1020,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-07T05:59:00Z",
+  "postedAt": "2026-12-07T09:00:00Z",
   "dripMinutes": 8
  },
  "nfl": {
   "room": "nfl",
-  "session": 16,
+  "session": 17,
   "title": "Session 5 · Week 14 slates",
-  "when": "2:00pm",
+  "when": "Mon 7 Dec, 7:57pm",
   "speakers": [
    {
     "id": "remy",
@@ -2323,136 +1107,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "earl",
-    "text": "Final injury reports drop tonight our time. Cook's the one."
-   },
-   {
-    "who": "cap",
-    "text": "I'd track these players insta;s and personal lives too Gibbs is going through a divorce which could affect his output"
-   },
-   {
-    "who": "cap",
-    "text": "Other than that keep up the good job guys"
-   },
-   {
-    "who": "earl",
-    "text": "Good shout, Cap. I checked: the reports say Gibbs split with his girlfriend, Nicole Anderson. It was a breakup, not a divorce. Bleacher Report and a few others carried it last month."
-   },
-   {
     "who": "priya",
-    "text": "And A Bola's piece says he's been dominant since. So it's context, not a fade. We'll keep an eye on it."
-   },
-   {
-    "who": "earl",
-    "text": "Starting an off_field line in the player files from today. I'll use public posts and real reporting only. No snooping."
+    "text": "Cowboys at Seahawks, 12:15pm tomorrow our time. My slip and Rémy's both live: JSN, CeeDee, Javonte."
    },
    {
     "who": "remy",
-    "text": "Merci, Cap. The boys appreciate it. Back to work, cher."
-   },
-   {
-    "who": "brett",
-    "text": "Forty percent to the house. That's a big vig, Grace."
-   },
-   {
-    "who": "grace",
-    "text": "It is. It's also forty percent of a win that cost you nothing to stake. And nobody takes back your pay packet after a bad week."
-   },
-   {
-    "who": "brett",
-    "text": "*grudgingly* ...Okay, that part's good."
-   },
-   {
-    "who": "remy",
-    "text": "If the den grows, we grow. I like it, cher."
-   },
-   {
-    "who": "remy",
-    "text": "Cap's shape, cher: an anytime TD plus small, safe yardage rungs. Kittle 30+ receiving, McCaffrey 12+ rushing and 32+ receiving. Bread and butter."
-   },
-   {
-    "who": "theo",
-    "text": "That's literally my desk. Love it."
-   },
-   {
-    "who": "remy",
-    "text": "Quick poll for Cap: what's the best morning for the BBQ? Monday's our busiest morning. Sunday NFL runs 5am to 2pm our time."
+    "text": "Mine wants JSN for a hundred and a touchdown. I know. I know."
    },
    {
     "who": "earl",
-    "text": "Anything but Monday. Tuesday's Monday Night Football. Friday works. Thursday Night Football doesn't kick off till about 12:15."
-   },
-   {
-    "who": "priya",
-    "text": "Friday, 7:30. Bacon, then TNF."
-   },
-   {
-    "who": "earl",
-    "text": "Somebody put a proper chair at my desk. High back, mesh, the lot. Thirty years of film rooms and my back finally forgives me."
-   },
-   {
-    "who": "brett",
-    "text": "Only his chair's the fancy one. I'm filing a request."
-   },
-   {
-    "who": "remy",
-    "text": "Six slips in for Monday. Niners-Giants, Bills-Pats, Cowboys-Seahawks, Lions-Falcons. Nobody touches them unless Earl finds an injury."
-   },
-   {
-    "who": "earl",
-    "text": "Weather sweep's at 8am. Foxborough's the one I'm watching."
-   },
-   {
-    "who": "theo",
-    "text": "Brett's still mad about the chair, by the way."
-   },
-   {
-    "who": "brett",
-    "text": "Late watch. Sunday's US games run through our morning. Slips are locked, I'm just watching the injury wires."
-   },
-   {
-    "who": "remy",
-    "text": "Room bet's in! McCaffrey scored, ninety-five on the ground, and Kittle went for fifty-eight. Hundred bucks returns one-eighty-six."
-   },
-   {
-    "who": "earl",
-    "text": "And mine dies on ONE catch. Kittle had fifty-eight yards on three receptions. I needed four. Three of four legs, and the fourth was the one I was surest of."
-   },
-   {
-    "who": "theo",
-    "text": "Gibbs scored, but Bijan ran for eighteen yards on fifteen carries. Eighteen. The Lions' front just ate him."
-   },
-   {
-    "who": "brett",
-    "text": "Bills-Pats is still going. Allen's my whole slip."
-   },
-   {
-    "who": "priya",
-    "text": "And Rémy and I are waiting on Monday night, Cowboys at Seattle."
-   },
-   {
-    "who": "earl",
-    "text": "Lesson goes in the file: catch-count legs on a tight end in a blowout script. He gets fewer targets once they're up."
-   },
-   {
-    "who": "brett",
-    "text": "Fourth quarter at Foxborough. I'm not watching. I'm absolutely watching."
-   },
-   {
-    "who": "brett",
-    "text": "Two hundred and seventeen yards, seventy on the ground. Two legs smashed. Then fourth-and-one at the goal line, tush push, and they stuff him. One yard."
-   },
-   {
-    "who": "earl",
-    "text": "Welcome to the one-short club, son. I've got a chair for you. It's a good chair."
-   },
-   {
-    "who": "brett",
-    "text": "...I do want that chair."
-   },
-   {
-    "who": "remy",
-    "text": "Room's one from four with Monday night to come. Priya and I are still alive."
+    "text": "No new injury news I've seen on JSN or CeeDee. I'll check again at the 8am run."
    }
   ],
   "card": [
@@ -2536,14 +1200,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-07T02:57:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-07T09:00:00Z",
+  "dripMinutes": 20
  },
  "nhl": {
   "room": "nhl",
-  "session": 12,
+  "session": 13,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "8:55pm",
+  "when": "Mon 7 Dec, 7:57pm",
   "speakers": [
    {
     "id": "matty",
@@ -2588,7 +1252,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#5b7db1"
    }
   ],
-  "headline": "Covering the room",
+  "headline": "First NHL slips: MacKinnon, Lightning line, shooters",
   "watch": [
    {
     "game": "WPG @ VGK · Sun 11am Sydney",
@@ -2605,52 +1269,32 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "darnell",
-    "text": "I've got the room till wave two. Bring me cake, Kayla."
-   },
-   {
     "who": "matty",
-    "text": "First NHL slips are on Tuesday. Kayla, shots-on-goal logs for the Golden Knights by tomorrow night?"
+    "text": "First slips this room's ever logged. Four games tonight, first puck 5am our time. Keep it clean."
    },
    {
     "who": "kayla",
-    "text": "Already pulling them. And with the pay packets now, nobody's padding stakes. Ray's line in UFC was right: it's on profit, not on betting more."
-   },
-   {
-    "who": "matty",
-    "text": "Same for us from Cap: free range. Shots on goal, saves, power-play points. Anything the data backs."
-   },
-   {
-    "who": "darnell",
-    "text": "Goalie saves overs on a busy night. Say less."
-   },
-   {
-    "who": "matty",
-    "text": "I asked if starting at 54 was fair. Tash said hit for a month and I'll pass half the table. So we hit."
+    "text": "Shots are my lane. Hagel and Jack Hughes, 3+ each. Both average around four."
    },
    {
     "who": "marc",
-    "text": "That's the spirit, kid. I'll handle the people. You handle the numbers."
+    "text": "Kucherov and Guentzel to each get a point. Same line, so Cilla priced the legs together."
+   },
+   {
+    "who": "darnell",
+    "text": "Starters aren't confirmed, so I'm not touching goalie markets. MacKinnon anytime goal, small single."
    },
    {
     "who": "matty",
-    "text": "NHL is every morning. Fridays are lighter because Thursday nights in the States are smaller."
+    "text": "Fine. That's the right call, Darnell."
+   },
+   {
+    "who": "darnell",
+    "text": "...Thanks."
    },
    {
     "who": "sanna",
-    "text": "Friday. And no towel rail jokes at the BBQ."
-   },
-   {
-    "who": "matty",
-    "text": "No card tonight. We're building the shots-on-goal database and working out our first slate for the week."
-   },
-   {
-    "who": "sanna",
-    "text": "Birthday cake's still in the fridge if anyone wants it."
-   },
-   {
-    "who": "kayla",
-    "text": "Shots database is up to date through last night. First real slate comes this week."
+    "text": "Guentzel to score, light stake. His goals are a touch ahead of his chances, so I'm not getting greedy."
    }
   ],
   "card": [],
@@ -2659,8 +1303,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-06T09:55:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-07T09:00:00Z",
+  "dripMinutes": 8
  },
  "nrl": {
   "room": "nrl",

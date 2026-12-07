@@ -76,8 +76,18 @@
 
 | Slip | Craziness | Tier | Within meter? |
 |---|---|---|---|
+| NBA-20261208-aaliyah | 1.22 | T1 | yes |
+| NBA-20261208-danny | 1.3 | T1 | yes |
+| NBA-20261208-gunnar | 1.55 | T1 | yes |
+| NBA-20261208-matej | 0.92 | T1 | yes |
+| NBA-20261208-zara | 1.96 | T1 | yes |
 | NFL-20261207-priya | 1.64 | T1 | yes |
 | NFL-20261207-remy | 2.52 | T2 | yes |
+| NHL-20261208-darnell | 2.05 | T1 | yes |
+| NHL-20261208-kayla | 1.02 | T1 | yes |
+| NHL-20261208-marc | 1.03 | T1 | yes |
+| NHL-20261208-matty | 1.82 | T1 | yes |
+| NHL-20261208-sanna | 1.8 | T1 | yes |
 | RAC-20261206-ahmed | 4.4 | T3 | above meter (logged before the meter existed: grandfathered) |
 | RAC-20261206-aiko | 3.39 | T2 | yes |
 | RAC-20261206-anjali | 2.61 | T2 | yes |

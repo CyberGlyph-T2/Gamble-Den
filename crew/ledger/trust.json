@@ -318,7 +318,7 @@
   "cooling_off": false,
   "streak_losses": 1,
   "drawdown": 0.068,
-  "utilisation": 0.0,
+  "utilisation": 0.07,
   "parts": {
    "start": 45,
    "results": 4.4,
@@ -338,7 +338,14 @@
    "max_night_pct": 21.1
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261208-aaliyah",
+    "craziness": 1.22,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nba.danny": {
   "trust": 53.4,
@@ -349,7 +356,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.07,
   "parts": {
    "start": 45,
    "results": 1.1,
@@ -369,7 +376,14 @@
    "max_night_pct": 20.7
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261208-danny",
+    "craziness": 1.3,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nba.gunnar": {
   "trust": 54.7,
@@ -380,7 +394,7 @@
   "cooling_off": false,
   "streak_losses": 2,
   "drawdown": 0.16,
-  "utilisation": 0.0,
+  "utilisation": 0.12,
   "parts": {
    "start": 55,
    "results": -2.0,
@@ -400,7 +414,14 @@
    "max_night_pct": 20.9
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261208-gunnar",
+    "craziness": 1.55,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nba.matej": {
   "trust": 46.0,
@@ -411,7 +432,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.09,
   "parts": {
    "start": 45,
    "results": 1.1,
@@ -431,7 +452,14 @@
    "max_night_pct": 19.2
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261208-matej",
+    "craziness": 0.92,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nba.zara": {
   "trust": 61.3,
@@ -442,7 +470,7 @@
   "cooling_off": true,
   "streak_losses": 2,
   "drawdown": 0.27,
-  "utilisation": 0.0,
+  "utilisation": 0.14,
   "parts": {
    "start": 64,
    "results": -3.3,
@@ -462,7 +490,14 @@
    "max_night_pct": 22.3
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261208-zara",
+    "craziness": 1.96,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nfl.brett": {
   "trust": 45.4,
@@ -642,7 +677,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.06,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -662,7 +697,14 @@
    "max_night_pct": 19.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NHL-20261208-darnell",
+    "craziness": 2.05,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nhl.kayla": {
   "trust": 45.0,
@@ -673,7 +715,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.1,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -693,7 +735,14 @@
    "max_night_pct": 19.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NHL-20261208-kayla",
+    "craziness": 1.02,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nhl.marc": {
   "trust": 55.0,
@@ -704,7 +753,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.1,
   "parts": {
    "start": 55,
    "results": 0.0,
@@ -724,7 +773,14 @@
    "max_night_pct": 21.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NHL-20261208-marc",
+    "craziness": 1.03,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nhl.matty": {
   "trust": 54.0,
@@ -735,7 +791,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.1,
   "parts": {
    "start": 54,
    "results": 0.0,
@@ -755,7 +811,14 @@
    "max_night_pct": 20.8
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NHL-20261208-matty",
+    "craziness": 1.82,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nhl.sanna": {
   "trust": 45.0,
@@ -766,7 +829,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.06,
   "parts": {
    "start": 45,
    "results": 0.0,
@@ -786,7 +849,14 @@
    "max_night_pct": 19.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NHL-20261208-sanna",
+    "craziness": 1.8,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nrl.jarrah": {
   "trust": 45.0,

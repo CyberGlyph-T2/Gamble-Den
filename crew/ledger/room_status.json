@@ -1,14 +1,14 @@
 {
  "about": "Per-room betting status for the site's slips and money panels (crew thread keeps it current).",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "rooms": {
   "nfl": {
    "state": "in_season",
-   "note": "Week 14 slips in. Settle Mon-Tue."
+   "note": "Week 14: Priya and Rémy wait on Cowboys @ Seahawks (Tue 8 Dec, 12:15pm Sydney)."
   },
   "nba": {
    "state": "in_season",
-   "note": "Slates every game day."
+   "note": "Slates every game day. Tue 8 Dec slips in (Pacers-Heat, Hornets-Raptors, Nets-Bulls)."
   },
   "soccer": {
    "state": "in_season",
@@ -24,11 +24,11 @@
   },
   "nhl": {
    "state": "in_season",
-   "note": "First slips on Tue 8 Dec."
+   "note": "First slips in for Tue 8 Dec (four games)."
   },
   "cricket": {
    "state": "in_season",
-   "note": "First slips on Tue 8 Dec."
+   "note": "First slips for the Perth Test (Aus v NZ, from Wed 9 Dec), built at the next main runs."
   },
   "tennis": {
    "state": "off_season",

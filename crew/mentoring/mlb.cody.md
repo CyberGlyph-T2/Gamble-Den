@@ -19,3 +19,4 @@
 ## Log
 - **5 Dec 2026:** Programme set up by Cap's request. Cody's reaction: "Y'all are investing in ME? Let's goooo." Then, more quietly, to Kiko: "Nobody's ever done that for me."
 - **5 Dec 2026:** Gus Pappas signs on as Cody's mentor. First session is Monday at 7pm (staking and discipline). Jake on hearing a Cubs fan is joining: "Oh, come ON."
+- **7 Dec 2026 (Mon, staking):** Off-season, so no paper bets to review. Gus used the NBA room's Monday (one leg on three slips, three losses) to teach correlated exposure. Homework: Cody writes, in his own words, where he'd cap one leg's exposure. Due Friday.

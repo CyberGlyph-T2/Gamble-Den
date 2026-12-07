@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 12,
+ "session": 13,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "8:55pm",
+ "when": "Mon 7 Dec, 7:57pm",
  "speakers": [
   {
    "id": "matty",
@@ -47,7 +47,7 @@
    "color": "#5b7db1"
   }
  ],
- "headline": "Covering the room",
+ "headline": "First NHL slips: MacKinnon, Lightning line, shooters",
  "watch": [
   {
    "game": "WPG @ VGK · Sun 11am Sydney",
@@ -64,52 +64,32 @@
  ],
  "chatter": [
   {
-   "who": "darnell",
-   "text": "I've got the room till wave two. Bring me cake, Kayla."
-  },
-  {
    "who": "matty",
-   "text": "First NHL slips are on Tuesday. Kayla, shots-on-goal logs for the Golden Knights by tomorrow night?"
+   "text": "First slips this room's ever logged. Four games tonight, first puck 5am our time. Keep it clean."
   },
   {
    "who": "kayla",
-   "text": "Already pulling them. And with the pay packets now, nobody's padding stakes. Ray's line in UFC was right: it's on profit, not on betting more."
-  },
-  {
-   "who": "matty",
-   "text": "Same for us from Cap: free range. Shots on goal, saves, power-play points. Anything the data backs."
-  },
-  {
-   "who": "darnell",
-   "text": "Goalie saves overs on a busy night. Say less."
-  },
-  {
-   "who": "matty",
-   "text": "I asked if starting at 54 was fair. Tash said hit for a month and I'll pass half the table. So we hit."
+   "text": "Shots are my lane. Hagel and Jack Hughes, 3+ each. Both average around four."
   },
   {
    "who": "marc",
-   "text": "That's the spirit, kid. I'll handle the people. You handle the numbers."
+   "text": "Kucherov and Guentzel to each get a point. Same line, so Cilla priced the legs together."
+  },
+  {
+   "who": "darnell",
+   "text": "Starters aren't confirmed, so I'm not touching goalie markets. MacKinnon anytime goal, small single."
   },
   {
    "who": "matty",
-   "text": "NHL is every morning. Fridays are lighter because Thursday nights in the States are smaller."
+   "text": "Fine. That's the right call, Darnell."
+  },
+  {
+   "who": "darnell",
+   "text": "...Thanks."
   },
   {
    "who": "sanna",
-   "text": "Friday. And no towel rail jokes at the BBQ."
-  },
-  {
-   "who": "matty",
-   "text": "No card tonight. We're building the shots-on-goal database and working out our first slate for the week."
-  },
-  {
-   "who": "sanna",
-   "text": "Birthday cake's still in the fridge if anyone wants it."
-  },
-  {
-   "who": "kayla",
-   "text": "Shots database is up to date through last night. First real slate comes this week."
+   "text": "Guentzel to score, light stake. His goals are a touch ahead of his chances, so I'm not getting greedy."
   }
  ],
  "card": [],
@@ -118,6 +98,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-06T09:55:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-07T09:00:00Z",
+ "dripMinutes": 8
 }
