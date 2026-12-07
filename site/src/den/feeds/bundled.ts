@@ -4,9 +4,9 @@ import type { Feed } from "./types";
 export const BUNDLED: Record<string, Feed> = {
  "breakroom": {
   "room": "breakroom",
-  "session": 33,
+  "session": 34,
   "title": "Saturday morning: the new faces",
-  "when": "Tue 8 Dec, 1:57am",
+  "when": "Tue 8 Dec, 4:57am",
   "speakers": [
    {
     "id": "tash",
@@ -262,12 +262,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "sanna",
-    "text": "Anyone else up? I made tea. Finnish hours."
+    "who": "darnell",
+    "text": "Thanks for the tea, Sanna."
    },
    {
-    "who": "darnell",
-    "text": "...I'll take one."
+    "who": "sanna",
+    "text": "Anytime. Same time tomorrow, maybe."
    }
   ],
   "card": [],
@@ -337,7 +337,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-07T14:57:00Z",
+  "postedAt": "2026-12-07T17:57:00Z",
   "dripMinutes": 30
  },
  "cricket": {
@@ -409,9 +409,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 25,
+  "session": 26,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Mon 7 Dec, 7:57pm",
+  "when": "Tue 8 Dec, 4:57am",
   "speakers": [
    {
     "id": "kiko",
@@ -626,11 +626,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Little spy notes, Monday night: NBA paid twice (Danny and Matej), Zara wrote herself a rule, and NHL logged their first slips ever. Matty said 'that's the right call, Darnell' and Darnell said thanks. I nearly dropped a glass."
-   },
-   {
-    "who": "kiko",
-    "text": "Raine's got her reading lamp, Thandi's whiteboard is up, and Brett has his Falcons flag AND a chair. Tash says it comes down during the Saints game."
+    "text": "Outfit pick's done for today. Half the building chose Christmas jumpers again. Not mad about it."
    }
   ],
   "card": [],
@@ -655,8 +651,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-07T09:00:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-07T17:57:00Z",
+  "dripMinutes": 60
  },
  "mlb": {
   "room": "mlb",
@@ -1167,9 +1163,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nhl": {
   "room": "nhl",
-  "session": 15,
+  "session": 16,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "Tue 8 Dec, 1:57am",
+  "when": "Tue 8 Dec, 4:57am",
   "speakers": [
    {
     "id": "matty",
@@ -1232,11 +1228,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "darnell",
-    "text": "Night shift. Avs at Islanders drops the puck at five. Still no confirmed starters posted I can read."
+    "text": "Puck drops in Long Island in a few minutes. MacKinnon single's locked. Nothing to do now but watch the final later."
    },
    {
-    "who": "matty",
-    "text": "Then we wait. Nothing changes on our slips either way."
+    "who": "sanna",
+    "text": "Tea's finished. Off home soon, back for the 8am."
    }
   ],
   "card": [],
@@ -1245,7 +1241,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-07T14:57:00Z",
+  "postedAt": "2026-12-07T17:57:00Z",
   "dripMinutes": 30
  },
  "nrl": {

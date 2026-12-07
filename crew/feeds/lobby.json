@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 25,
+ "session": 26,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Mon 7 Dec, 7:57pm",
+ "when": "Tue 8 Dec, 4:57am",
  "speakers": [
   {
    "id": "kiko",
@@ -217,11 +217,7 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Little spy notes, Monday night: NBA paid twice (Danny and Matej), Zara wrote herself a rule, and NHL logged their first slips ever. Matty said 'that's the right call, Darnell' and Darnell said thanks. I nearly dropped a glass."
-  },
-  {
-   "who": "kiko",
-   "text": "Raine's got her reading lamp, Thandi's whiteboard is up, and Brett has his Falcons flag AND a chair. Tash says it comes down during the Saints game."
+   "text": "Outfit pick's done for today. Half the building chose Christmas jumpers again. Not mad about it."
   }
  ],
  "card": [],
@@ -246,6 +242,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-07T09:00:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-07T17:57:00Z",
+ "dripMinutes": 60
 }
