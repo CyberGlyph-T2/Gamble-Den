@@ -263,7 +263,7 @@
    "room": "nrl",
    "what": "A proper reading lamp at my desk",
    "why": "Sixty-six-year-old eyes and form guides in 8-point font. I'm not asking for much, love.",
-   "status": "approved",
+   "status": "built",
    "trail": [
     {
      "status": "raised",
@@ -280,6 +280,11 @@
      "status": "approved",
      "note": "Tash: 'Money: Raine reads more form than anyone in the building. Morale: she's earned it. Approved.'",
      "date": "2026-12-05"
+    },
+    {
+     "status": "built",
+     "note": "Brass lamp + form guides on Raine's desk, NRL room front-left",
+     "date": "2026-12-07"
     }
    ]
   },
@@ -289,7 +294,7 @@
    "room": "cricket",
    "what": "A small whiteboard for the cricket room",
    "why": "So we can sketch field settings and bowling plans for the Test. Talking it through isn't the same.",
-   "status": "approved",
+   "status": "built",
    "trail": [
     {
      "status": "raised",
@@ -306,6 +311,11 @@
      "status": "approved",
      "note": "Tash: 'Money: better bowling plans, better Test reads. Approved. Cheap and useful.'",
      "date": "2026-12-05"
+    },
+    {
+     "status": "built",
+     "note": "Whiteboard with field sketch on a wheeled stand, cricket room left desks",
+     "date": "2026-12-07"
     }
    ]
   },
@@ -315,7 +325,7 @@
    "room": "nfl",
    "what": "Permission to put a Falcons flag on my desk",
    "why": "Everyone else has their team stuff out. I'm not ashamed. Mostly.",
-   "status": "approved",
+   "status": "built",
    "trail": [
     {
      "status": "raised",
@@ -337,6 +347,11 @@
      "status": "approved",
      "note": "Brett: 'Because Rémy's got a Saints mug, Priya has a Ravens cap, and if I'm the only one without my team out, I'm the outsider again.' Tash: 'Lord. That's a fair answer, and morale counts. Approved. Desk-sized, and it comes down during the Saints game.'",
      "date": "2026-12-05"
+    },
+    {
+     "status": "built",
+     "note": "Red/black Falcons desk flag on Brett's desk, NFL front-left",
+     "date": "2026-12-07"
     }
    ]
   },
@@ -465,7 +480,7 @@
    "room": "nfl",
    "what": "A chair like Earl's",
    "why": "Earl's been floating on that ergonomic throne for two days. My back's 39 too, Tash.",
-   "status": "approved",
+   "status": "built",
    "trail": [
     {
      "status": "raised",
@@ -481,6 +496,11 @@
     {
      "status": "approved",
      "note": "Tash: 'Money: a sore back makes lazy slips. Morale: he'll stop staring at Earl's chair. Approved, same model, and Cilla books it as kit.'",
+     "date": "2026-12-07"
+    },
+    {
+     "status": "built",
+     "note": "Same tall mesh chair as Earl's at Brett's desk",
      "date": "2026-12-07"
     }
    ]

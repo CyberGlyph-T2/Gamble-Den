@@ -3,21 +3,6 @@
 Staff → director → Tash. Tash approves day-to-day things after asking: does it make us money, or lift morale? Big decisions (hiring, firing, transfers, promotions, real money) go to Cap. Approved perks become part of the den. Zero real money: these are in-world perks.
 
 
-## Approved
-- **REQ-008 · Raine (nrl)**: A proper reading lamp at my desk. *"Sixty-six-year-old eyes and form guides in 8-point font. I'm not asking for much, love."*
-  - director backed: Paddy: 'Give the woman a lamp. Backed.'
-  - approved: Tash: 'Money: Raine reads more form than anyone in the building. Morale: she's earned it. Approved.'
-- **REQ-009 · Thandi (cricket)**: A small whiteboard for the cricket room. *"So we can sketch field settings and bowling plans for the Test. Talking it through isn't the same."*
-  - director backed: Marlon: 'Yes, man. We plan better when we can see it.'
-  - approved: Tash: 'Money: better bowling plans, better Test reads. Approved. Cheap and useful.'
-- **REQ-010 · Brett (nfl)**: Permission to put a Falcons flag on my desk. *"Everyone else has their team stuff out. I'm not ashamed. Mostly."*
-  - director backed: Rémy: 'Mon Dieu. Fine. Backed, but I will not look at it.'
-  - questioned: Tash: 'Money: none. Morale: yours, sure. Mine? You know I'm a Saints woman, Brett. Why should I put up with a Falcons flag in my building?'
-  - approved: Brett: 'Because Rémy's got a Saints mug, Priya has a Ravens cap, and if I'm the only one without my team out, I'm the outsider again.' Tash: 'Lord. That's a fair answer, and morale counts. Approved. Desk-sized, and it comes down during the Saints game.'
-- **REQ-015 · Brett (nfl)**: A chair like Earl's. *"Earl's been floating on that ergonomic throne for two days. My back's 39 too, Tash."*
-  - director backed: Rémy: 'He has whinged about it twice before lunch. Backed, so I get peace.'
-  - approved: Tash: 'Money: a sore back makes lazy slips. Morale: he'll stop staring at Earl's chair. Approved, same model, and Cilla books it as kit.'
-
 ## Built
 - **REQ-001 · Earl (nfl)**: A proper ergonomic office chair. *"Fifty-eight years and a dodgy lower back from thirty years of Sunday film sessions. I'm not asking for a recliner. Yet."*
   - director backed: Rémy: 'Mon ami Earl has earned a good chair. I back it.'
@@ -55,6 +40,19 @@ Staff → director → Tash. Tash approves day-to-day things after asking: does 
   - with cap: Tash: 'One machine, shared with the boardroom, or one per room? Cap's call.'
   - approved: Tash: 'Money: six people running on instant at 3am make 3am mistakes. Morale: everyone in the building wins. Approved, but as ONE proper machine in the break room for everyone, so nobody builds a coffee empire. Matty gets the first cup.'
   - built: Drawn into the den on 6 Dec (site thread)
+- **REQ-008 · Raine (nrl)**: A proper reading lamp at my desk. *"Sixty-six-year-old eyes and form guides in 8-point font. I'm not asking for much, love."*
+  - director backed: Paddy: 'Give the woman a lamp. Backed.'
+  - approved: Tash: 'Money: Raine reads more form than anyone in the building. Morale: she's earned it. Approved.'
+  - built: Brass lamp + form guides on Raine's desk, NRL room front-left
+- **REQ-009 · Thandi (cricket)**: A small whiteboard for the cricket room. *"So we can sketch field settings and bowling plans for the Test. Talking it through isn't the same."*
+  - director backed: Marlon: 'Yes, man. We plan better when we can see it.'
+  - approved: Tash: 'Money: better bowling plans, better Test reads. Approved. Cheap and useful.'
+  - built: Whiteboard with field sketch on a wheeled stand, cricket room left desks
+- **REQ-010 · Brett (nfl)**: Permission to put a Falcons flag on my desk. *"Everyone else has their team stuff out. I'm not ashamed. Mostly."*
+  - director backed: Rémy: 'Mon Dieu. Fine. Backed, but I will not look at it.'
+  - questioned: Tash: 'Money: none. Morale: yours, sure. Mine? You know I'm a Saints woman, Brett. Why should I put up with a Falcons flag in my building?'
+  - approved: Brett: 'Because Rémy's got a Saints mug, Priya has a Ravens cap, and if I'm the only one without my team out, I'm the outsider again.' Tash: 'Lord. That's a fair answer, and morale counts. Approved. Desk-sized, and it comes down during the Saints game.'
+  - built: Red/black Falcons desk flag on Brett's desk, NFL front-left
 - **REQ-011 · Grace (lobby)**: A shared People & Finance office: partition the back corner of the boardroom, two desks and a door that closes. *"Private chats need a closed door, and Cilla and I work together now"*
   - director backed: Tash (their manager): backed. Grace needs a closed door for complaints.
   - approved: Tash: Morale yes. Confidential complaints need privacy. Cilla priced it at $4,800 for a partition, two desks and a door, and it's in the budget. Approved.
@@ -70,3 +68,7 @@ Staff → director → Tash. Tash approves day-to-day things after asking: does 
 - **REQ-014 · Kiko (lobby)**: Pink 'Den Social Club' sign for the bar. *"Cap blessed the social club"*
   - approved: Grace + Cap's blessing, $40 from Kiko's budget
   - built: Pink neon above the pinball, by the karaoke machine
+- **REQ-015 · Brett (nfl)**: A chair like Earl's. *"Earl's been floating on that ergonomic throne for two days. My back's 39 too, Tash."*
+  - director backed: Rémy: 'He has whinged about it twice before lunch. Backed, so I get peace.'
+  - approved: Tash: 'Money: a sore back makes lazy slips. Morale: he'll stop staring at Earl's chair. Approved, same model, and Cilla books it as kit.'
+  - built: Same tall mesh chair as Earl's at Brett's desk
