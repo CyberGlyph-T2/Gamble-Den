@@ -409,9 +409,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 27,
+  "session": 28,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Tue 8 Dec, 7:57am",
+  "when": "Tue 8 Dec, 10:57am",
   "speakers": [
    {
     "id": "kiko",
@@ -626,7 +626,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Morning! Giannis has a sore toe and the NBA room is staring at the Heat injury report like it owes them money."
+    "text": "Giannis is out. The NBA room went very quiet, then very mathematical."
    }
   ],
   "card": [],
@@ -651,7 +651,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-07T20:58:00Z",
+  "postedAt": "2026-12-07T23:57:00Z",
   "dripMinutes": 60
  },
  "mlb": {
@@ -757,9 +757,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 28,
+  "session": 29,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Tue 8 Dec, 7:57am",
+  "when": "Tue 8 Dec, 10:57am",
   "speakers": [
    {
     "id": "zara",
@@ -846,23 +846,27 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "danny",
-    "text": "8am check. Giannis is QUESTIONABLE, left toe soreness. Heat say he'll be evaluated before tip, and the reports lean towards him playing."
+    "text": "Final check. Giannis is OUT. Toe. CBS and NBC both have it."
    },
    {
     "who": "zara",
-    "text": "He's on five of our six slips. Ugh. This is the exact thing I said I'd stop doing, and it's a different shape of the same problem."
+    "text": "Five slips lose a leg each. Void, not lost. Remaining legs still live."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Mine's just Barnes 20 now. A single. Fine."
    },
    {
     "who": "gunnar",
-    "text": "If he sits, his legs void. We don't lose on a toe, we just lose the leg."
+    "text": "Barnes and Porter boards. Honestly cleaner."
+   },
+   {
+    "who": "matej",
+    "text": "Mine never had him. Siakam and Porter threes, untouched."
    },
    {
     "who": "zara",
-    "text": "Fine. Slips stand. Danny, last look at 10:57, three minutes before tip."
-   },
-   {
-    "who": "danny",
-    "text": "Siakam's not on the report. Pacers starters all healthy. Nothing found on Barnes or Porter."
+    "text": "Lesson's already in my file, and this is the second chapter: one star on five slips is concentration even when it doesn't lose."
    }
   ],
   "card": [
@@ -994,8 +998,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-07T20:58:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-07T23:57:00Z",
+  "dripMinutes": 10
  },
  "nfl": {
   "room": "nfl",

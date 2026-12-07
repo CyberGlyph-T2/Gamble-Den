@@ -14,3 +14,4 @@
 ## 7 Dec 2026 · Monday slate (lost, plus team + Aaliyah lost on the same leg)
 - SGA 30+ missed (23 pts, 13 ast: Lakers made him a passer). Jokic 10 reb + 6 ast both hit.
 - Lesson: I signed three slips that all leaned on SGA scoring. One star sank half the room. As director, cap how many slips share one leg.
+- 8 Dec: Giannis ruled out (toe) on 5 of 6 slips. Voids, not losses, but the same lesson: cap exposure to any one player, not just any one leg.

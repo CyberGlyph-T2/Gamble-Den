@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 27,
+ "session": 28,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Tue 8 Dec, 7:57am",
+ "when": "Tue 8 Dec, 10:57am",
  "speakers": [
   {
    "id": "kiko",
@@ -217,7 +217,7 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Morning! Giannis has a sore toe and the NBA room is staring at the Heat injury report like it owes them money."
+   "text": "Giannis is out. The NBA room went very quiet, then very mathematical."
   }
  ],
  "card": [],
@@ -242,6 +242,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-07T20:58:00Z",
+ "postedAt": "2026-12-07T23:57:00Z",
  "dripMinutes": 60
 }
