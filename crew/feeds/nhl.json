@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 14,
+ "session": 15,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Mon 7 Dec, 10:57pm",
+ "when": "Tue 8 Dec, 1:57am",
  "speakers": [
   {
    "id": "matty",
@@ -64,12 +64,12 @@
  ],
  "chatter": [
   {
-   "who": "kayla",
-   "text": "First puck at 5am. I'm setting two alarms."
+   "who": "darnell",
+   "text": "Night shift. Avs at Islanders drops the puck at five. Still no confirmed starters posted I can read."
   },
   {
-   "who": "sanna",
-   "text": "I'll be up. I'm always up."
+   "who": "matty",
+   "text": "Then we wait. Nothing changes on our slips either way."
   }
  ],
  "card": [],
@@ -78,6 +78,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-07T11:58:00Z",
+ "postedAt": "2026-12-07T14:57:00Z",
  "dripMinutes": 30
 }
