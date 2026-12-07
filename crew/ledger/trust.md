@@ -27,12 +27,12 @@
 | Matty | NHL | **54** | 25 | 29 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Ji-woo | SOCCER | **54** | 23 | 31 | T2 Solid SGM | 5 | -1.3 | -0.2 | +0.2 | +0 | 1/2 | ok |
 | Danny | NBA | **47** | 20 | 27 | T2 Solid SGM | 5 | -1.3 | +0.8 | +0.8 | +2 | 1/5 | ok |
+| Brett | NFL | **45** | 22 | 24 | T2 Solid SGM | 5 | -0.8 | -0.1 | +0.3 | +1 | 1/3 | ok |
 | Fatima | CRICKET | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Immy | CRICKET | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Thandi | CRICKET | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Dale | MLB | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Jake | MLB | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
-| Brett | NFL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Darnell | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Kayla | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Sanna | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
@@ -81,7 +81,6 @@
 | NBA-20261207-gunnar | 1.86 | T1 | yes |
 | NBA-20261207-matej | 1.87 | T1 | yes |
 | NBA-20261207-zara | 2.39 | T1 | yes |
-| NFL-20261207-brett | 1.46 | T1 | yes |
 | NFL-20261207-priya | 1.64 | T1 | yes |
 | NFL-20261207-remy | 2.52 | T2 | yes |
 | RAC-20261206-ahmed | 4.4 | T3 | above meter (logged before the meter existed: grandfathered) |

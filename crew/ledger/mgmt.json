@@ -2,10 +2,10 @@
  "directors": {
   "nfl.remy": {
    "room": "nfl",
-   "score": 58.5,
+   "score": 57.6,
    "own_trust": 62.0,
-   "room_results": 42.6,
-   "room_pl": -94.0,
+   "room_results": 40.5,
+   "room_pl": -154.0,
    "discipline": 70,
    "people": 82.0,
    "motivation_entries": 0
@@ -110,8 +110,8 @@
     "mlb",
     "ufc"
    ],
-   "score": 56.9,
-   "directors_avg": 59.9,
+   "score": 56.8,
+   "directors_avg": 59.7,
    "diligence": 50,
    "audits_7d": 0
   },
@@ -130,8 +130,8 @@
   }
  },
  "tash": {
-  "score": 58.0,
-  "floor_pl": -692.0,
+  "score": 57.8,
+  "floor_pl": -752.0,
   "floor_morale": 8.4
  }
 }

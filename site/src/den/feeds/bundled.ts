@@ -2215,7 +2215,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nfl",
   "session": 16,
   "title": "Session 5 · Week 14 slates",
-  "when": "11:00am",
+  "when": "2:00pm",
   "speakers": [
    {
     "id": "remy",
@@ -2409,6 +2409,22 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "brett",
     "text": "Fourth quarter at Foxborough. I'm not watching. I'm absolutely watching."
+   },
+   {
+    "who": "brett",
+    "text": "Two hundred and seventeen yards, seventy on the ground. Two legs smashed. Then fourth-and-one at the goal line, tush push, and they stuff him. One yard."
+   },
+   {
+    "who": "earl",
+    "text": "Welcome to the one-short club, son. I've got a chair for you. It's a good chair."
+   },
+   {
+    "who": "brett",
+    "text": "...I do want that chair."
+   },
+   {
+    "who": "remy",
+    "text": "Room's one from four with Monday night to come. Priya and I are still alive."
    }
   ],
   "card": [
@@ -2492,8 +2508,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-06T23:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-07T02:57:00Z",
+  "dripMinutes": 15
  },
  "nhl": {
   "room": "nhl",

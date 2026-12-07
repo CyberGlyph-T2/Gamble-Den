@@ -500,42 +500,35 @@
   ]
  },
  "nfl.brett": {
-  "trust": 45.0,
-  "band": 25.0,
-  "proven": 20.0,
+  "trust": 45.4,
+  "band": 21.9,
+  "proven": 23.5,
   "max_tier": 2,
   "max_legs": 5,
   "cooling_off": false,
-  "streak_losses": 0,
-  "drawdown": 0.0,
-  "utilisation": 0.06,
+  "streak_losses": 1,
+  "drawdown": 0.06,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
-   "results": 0.0,
-   "edge": 0.0,
-   "calibration": 0,
-   "discipline": 0
+   "results": -0.8,
+   "edge": -0.1,
+   "calibration": 0.3,
+   "discipline": 1
   },
   "sample": {
-   "slips": 0,
-   "legs": 0,
-   "hits": 0,
-   "expected": 0,
-   "brier": null
+   "slips": 1,
+   "legs": 3,
+   "hits": 2,
+   "expected": 2.0,
+   "brier": 0.191
   },
   "guide": {
-   "max_stake_pct": 4.2,
-   "max_night_pct": 19.0
+   "max_stake_pct": 4.3,
+   "max_night_pct": 19.1
   },
   "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NFL-20261207-brett",
-    "craziness": 1.46,
-    "tier": 1,
-    "ok": true
-   }
-  ]
+  "pending": []
  },
  "nfl.earl": {
   "trust": 44.5,

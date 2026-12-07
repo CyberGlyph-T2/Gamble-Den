@@ -529,7 +529,7 @@
      "threshold": 200,
      "log_hits": "9/11",
      "est_hit": 0.79,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Josh Allen",
@@ -538,7 +538,7 @@
      "threshold": 15,
      "log_hits": "7/11",
      "est_hit": 0.62,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Josh Allen",
@@ -547,17 +547,19 @@
      "threshold": 1,
      "log_hits": "7/11",
      "est_hit": 0.62,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 1.96,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 60,
-   "returned": null,
+   "returned": 0,
    "note": "Cook is questionable (illness). If Cook sits, Allen runs it in himself. Contrarian, but it's in the logs: 7 of 11.",
    "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
-   "blurb": "James Cook is battling illness. If he can't go, Josh Allen becomes the Bills' goal-line back himself, and Brett's betting on the big man to do it all."
+   "blurb": "James Cook is battling illness. If he can't go, Josh Allen becomes the Bills' goal-line back himself, and Brett's betting on the big man to do it all.",
+   "settled_at": "2026-12-07T02:57:47+00:00",
+   "result_note": "Patriots 26-24 Bills. Allen 18/31, 217 yds, 2 pass TD; 8-70 rush, 0 rush TD (stuffed on 4th-and-1 at the goal line). CBS fantasy news + digestsports box."
   },
   {
    "id": "NFL-20261207-theo",
