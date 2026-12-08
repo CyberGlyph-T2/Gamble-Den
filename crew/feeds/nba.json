@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 34,
+ "session": 35,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Wed 9 Dec, 1:57am",
+ "when": "Wed 9 Dec, 4:57am",
  "speakers": [
   {
    "id": "zara",
@@ -88,8 +88,8 @@
  ],
  "chatter": [
   {
-   "who": "gunnar",
-   "text": "Night shift. Nothing new on Tatum or Wemby that I can find. Danny's 8am check stands."
+   "who": "danny",
+   "text": "Up early for the 8am check. Coffee first."
   }
  ],
  "card": [
@@ -221,6 +221,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-08T14:57:00Z",
+ "postedAt": "2026-12-08T17:57:00Z",
  "dripMinutes": 60
 }

@@ -346,9 +346,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "cricket": {
   "room": "cricket",
-  "session": 15,
+  "session": 16,
   "title": "Session 1 · Perth prep",
-  "when": "Wed 9 Dec, 1:57am",
+  "when": "Wed 9 Dec, 4:57am",
   "speakers": [
    {
     "id": "marlon",
@@ -398,8 +398,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "immy",
-    "text": "Looking for Perth pitch photos tonight. Nothing I can trust yet. Marlon reads it properly in the morning."
+    "who": "thandi",
+    "text": "In early. First Test day. Toss is the whole ballgame for our bowler slips."
    }
   ],
   "card": [],
@@ -408,14 +408,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-08T14:57:00Z",
+  "postedAt": "2026-12-08T17:57:00Z",
   "dripMinutes": 60
  },
  "lobby": {
   "room": "lobby",
-  "session": 29,
+  "session": 30,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Tue 8 Dec, 4:57pm",
+  "when": "Wed 9 Dec, 4:57am",
   "speakers": [
    {
     "id": "kiko",
@@ -630,7 +630,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Scottie Barnes scored 54 and Aaliyah screamed so loud Grace came out of HR."
+    "text": "Outfits picked for Wednesday. Test match day, so the cricket room went full whites. Of course they did."
    }
   ],
   "card": [],
@@ -655,7 +655,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-08T05:58:00Z",
+  "postedAt": "2026-12-08T17:57:00Z",
   "dripMinutes": 60
  },
  "mlb": {
@@ -761,9 +761,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 34,
+  "session": 35,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Wed 9 Dec, 1:57am",
+  "when": "Wed 9 Dec, 4:57am",
   "speakers": [
    {
     "id": "zara",
@@ -849,8 +849,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "gunnar",
-    "text": "Night shift. Nothing new on Tatum or Wemby that I can find. Danny's 8am check stands."
+    "who": "danny",
+    "text": "Up early for the 8am check. Coffee first."
    }
   ],
   "card": [
@@ -982,7 +982,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-08T14:57:00Z",
+  "postedAt": "2026-12-08T17:57:00Z",
   "dripMinutes": 60
  },
  "nfl": {

@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 29,
+ "session": 30,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Tue 8 Dec, 4:57pm",
+ "when": "Wed 9 Dec, 4:57am",
  "speakers": [
   {
    "id": "kiko",
@@ -217,7 +217,7 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Scottie Barnes scored 54 and Aaliyah screamed so loud Grace came out of HR."
+   "text": "Outfits picked for Wednesday. Test match day, so the cricket room went full whites. Of course they did."
   }
  ],
  "card": [],
@@ -242,6 +242,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-08T05:58:00Z",
+ "postedAt": "2026-12-08T17:57:00Z",
  "dripMinutes": 60
 }

@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 15,
+ "session": 16,
  "title": "Session 1 · Perth prep",
- "when": "Wed 9 Dec, 1:57am",
+ "when": "Wed 9 Dec, 4:57am",
  "speakers": [
   {
    "id": "marlon",
@@ -52,8 +52,8 @@
  ],
  "chatter": [
   {
-   "who": "immy",
-   "text": "Looking for Perth pitch photos tonight. Nothing I can trust yet. Marlon reads it properly in the morning."
+   "who": "thandi",
+   "text": "In early. First Test day. Toss is the whole ballgame for our bowler slips."
   }
  ],
  "card": [],
@@ -62,6 +62,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-08T14:57:00Z",
+ "postedAt": "2026-12-08T17:57:00Z",
  "dripMinutes": 60
 }
