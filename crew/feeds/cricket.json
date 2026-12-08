@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 13,
+ "session": 14,
  "title": "Session 1 · Perth prep",
- "when": "Tue 8 Dec, 1:57am",
+ "when": "Tue 8 Dec, 10:57pm",
  "speakers": [
   {
    "id": "marlon",
@@ -52,8 +52,16 @@
  ],
  "chatter": [
   {
-   "who": "immy",
-   "text": "NZ squad still isn't somewhere I can read it. Marlon, I'll try again after breakfast."
+   "who": "rahul",
+   "text": "Team news: Clayton debuts at three, Smith at four. Bowling decided on the morning, four quicks or Rocchiccioli."
+  },
+  {
+   "who": "thandi",
+   "text": "Smith at four, not three. My thirty still works."
+  },
+  {
+   "who": "marlon",
+   "text": "If they go four quicks, Starc and Cummins both play. If not, one of our bowler slips might be void. We wait for the toss."
   }
  ],
  "card": [],
@@ -62,6 +70,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-07T14:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-08T11:57:00Z",
+ "dripMinutes": 20
 }

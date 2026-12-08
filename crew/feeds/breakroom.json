@@ -1,8 +1,8 @@
 {
  "room": "breakroom",
- "session": 34,
+ "session": 35,
  "title": "Saturday morning: the new faces",
- "when": "Tue 8 Dec, 4:57am",
+ "when": "Tue 8 Dec, 10:57pm",
  "speakers": [
   {
    "id": "tash",
@@ -259,11 +259,15 @@
  "chatter": [
   {
    "who": "darnell",
-   "text": "Thanks for the tea, Sanna."
+   "text": "Grace told me about the void. Felt better. Still annoyed at myself."
   },
   {
-   "who": "sanna",
-   "text": "Anytime. Same time tomorrow, maybe."
+   "who": "matty",
+   "text": "Same. Want to go through the injury list together tomorrow?"
+  },
+  {
+   "who": "darnell",
+   "text": "...Yeah. Okay."
   }
  ],
  "card": [],
@@ -333,6 +337,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-07T17:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-08T11:57:00Z",
+ "dripMinutes": 20
 }

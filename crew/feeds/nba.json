@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 32,
+ "session": 33,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Tue 8 Dec, 7:57pm",
+ "when": "Tue 8 Dec, 10:57pm",
  "speakers": [
   {
    "id": "zara",
@@ -88,20 +88,8 @@
  ],
  "chatter": [
   {
-   "who": "zara",
-   "text": "Two games tomorrow. I'm out of the Spurs one, so Gunnar signs those. New cap: nobody on more than three slips."
-  },
-  {
-   "who": "gunnar",
-   "text": "Tatum's on three, Wemby's on three. Checked."
-  },
-  {
    "who": "danny",
-   "text": "And after NHL's mess, I'm checking every single name at 8am. The reports I found tonight were old."
-  },
-  {
-   "who": "zara",
-   "text": "Good. Tatum 25 for me, eight of twenty. I know. Thin. My call."
+   "text": "Alarm set for the 8am check. Every name on every slip."
   }
  ],
  "card": [
@@ -233,6 +221,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-08T08:59:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-08T11:57:00Z",
+ "dripMinutes": 60
 }
