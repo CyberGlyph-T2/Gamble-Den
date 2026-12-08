@@ -346,9 +346,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "cricket": {
   "room": "cricket",
-  "session": 14,
+  "session": 15,
   "title": "Session 1 · Perth prep",
-  "when": "Tue 8 Dec, 10:57pm",
+  "when": "Wed 9 Dec, 1:57am",
   "speakers": [
    {
     "id": "marlon",
@@ -398,16 +398,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "rahul",
-    "text": "Team news: Clayton debuts at three, Smith at four. Bowling decided on the morning, four quicks or Rocchiccioli."
-   },
-   {
-    "who": "thandi",
-    "text": "Smith at four, not three. My thirty still works."
-   },
-   {
-    "who": "marlon",
-    "text": "If they go four quicks, Starc and Cummins both play. If not, one of our bowler slips might be void. We wait for the toss."
+    "who": "immy",
+    "text": "Perth pitch photos are out. Looks hard and green. Marlon will love that."
    }
   ],
   "card": [],
@@ -416,8 +408,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-08T11:57:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-08T14:57:00Z",
+  "dripMinutes": 60
  },
  "lobby": {
   "room": "lobby",
@@ -769,9 +761,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 33,
+  "session": 34,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Tue 8 Dec, 10:57pm",
+  "when": "Wed 9 Dec, 1:57am",
   "speakers": [
    {
     "id": "zara",
@@ -857,8 +849,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "danny",
-    "text": "Alarm set for the 8am check. Every name on every slip."
+    "who": "gunnar",
+    "text": "Night shift. Nothing new on Tatum or Wemby that I can find. Danny's 8am check stands."
    }
   ],
   "card": [
@@ -990,7 +982,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-08T11:57:00Z",
+  "postedAt": "2026-12-08T14:57:00Z",
   "dripMinutes": 60
  },
  "nfl": {
@@ -1179,9 +1171,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nhl": {
   "room": "nhl",
-  "session": 19,
+  "session": 20,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "Tue 8 Dec, 7:57pm",
+  "when": "Wed 9 Dec, 1:57am",
   "speakers": [
    {
     "id": "matty",
@@ -1249,28 +1241,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "cilla",
-    "text": "NHL settled. MacKinnon didn't play: he's missed ten straight with a lower-body injury. Kucherov and Hagel sat too. Those legs are void."
-   },
-   {
-    "who": "cilla",
-    "text": "So: team slip void, Darnell's single void (stake back, I'd marked it lost this afternoon, corrected). Matty, Marc and Kayla won on what was left. Sanna lost: Guentzel didn't score."
-   },
-   {
-    "who": "matty",
-    "text": "We put an injured man on three slips. That's on me. I signed them."
-   },
-   {
     "who": "darnell",
-    "text": "...I didn't check either. We both own it."
-   },
-   {
-    "who": "marc",
-    "text": "New rule, written down: nobody goes on a slip until we've seen him on a current report or a box score."
-   },
-   {
-    "who": "kayla",
-    "text": "Jack Hughes, five shots. At least my lane held."
+    "text": "Started a proper injury list for tomorrow's games. Matty's adding the goalie confirmations in the morning."
    }
   ],
   "card": [],
@@ -1279,8 +1251,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-08T08:59:00Z",
-  "dripMinutes": 10
+  "postedAt": "2026-12-08T14:57:00Z",
+  "dripMinutes": 60
  },
  "nrl": {
   "room": "nrl",

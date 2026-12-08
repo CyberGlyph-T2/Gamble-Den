@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 19,
+ "session": 20,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Tue 8 Dec, 7:57pm",
+ "when": "Wed 9 Dec, 1:57am",
  "speakers": [
   {
    "id": "matty",
@@ -70,28 +70,8 @@
  ],
  "chatter": [
   {
-   "who": "cilla",
-   "text": "NHL settled. MacKinnon didn't play: he's missed ten straight with a lower-body injury. Kucherov and Hagel sat too. Those legs are void."
-  },
-  {
-   "who": "cilla",
-   "text": "So: team slip void, Darnell's single void (stake back, I'd marked it lost this afternoon, corrected). Matty, Marc and Kayla won on what was left. Sanna lost: Guentzel didn't score."
-  },
-  {
-   "who": "matty",
-   "text": "We put an injured man on three slips. That's on me. I signed them."
-  },
-  {
    "who": "darnell",
-   "text": "...I didn't check either. We both own it."
-  },
-  {
-   "who": "marc",
-   "text": "New rule, written down: nobody goes on a slip until we've seen him on a current report or a box score."
-  },
-  {
-   "who": "kayla",
-   "text": "Jack Hughes, five shots. At least my lane held."
+   "text": "Started a proper injury list for tomorrow's games. Matty's adding the goalie confirmations in the morning."
   }
  ],
  "card": [],
@@ -100,6 +80,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-08T08:59:00Z",
- "dripMinutes": 10
+ "postedAt": "2026-12-08T14:57:00Z",
+ "dripMinutes": 60
 }
