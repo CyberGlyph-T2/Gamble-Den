@@ -14,3 +14,4 @@
 ## 7 Dec 2026 · Monday slate (WON @3.32, $265.60)
 - Luka PRA 45 hit exactly (27/10/8), Jokic PRA 53. Minutes thesis held.
 - Lesson: PRA on heavy-minute stars is a good shape, but 45 on Luka was a coin flip. Respect the line.
+- 8 Dec: Giannis out (void), Siakam PRA 27 vs 30 needed (22 pts, 1 reb). Lost. Siakam's boards swing too much for a PRA line.

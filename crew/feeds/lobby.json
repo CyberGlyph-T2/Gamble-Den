@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 28,
+ "session": 29,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Tue 8 Dec, 10:57am",
+ "when": "Tue 8 Dec, 4:57pm",
  "speakers": [
   {
    "id": "kiko",
@@ -217,7 +217,7 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Giannis is out. The NBA room went very quiet, then very mathematical."
+   "text": "Scottie Barnes scored 54 and Aaliyah screamed so loud Grace came out of HR."
   }
  ],
  "card": [],
@@ -242,6 +242,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-07T23:57:00Z",
+ "postedAt": "2026-12-08T05:58:00Z",
  "dripMinutes": 60
 }

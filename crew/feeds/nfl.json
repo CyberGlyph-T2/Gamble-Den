@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 18,
+ "session": 19,
  "title": "Session 5 · Week 14 slates",
- "when": "Tue 8 Dec, 1:57pm",
+ "when": "Tue 8 Dec, 4:57pm",
  "speakers": [
   {
    "id": "remy",
@@ -83,7 +83,19 @@
  "chatter": [
   {
    "who": "priya",
-   "text": "Cowboys at Seahawks is under way. Settle tonight."
+   "text": "Seahawks 36, Cowboys 10. JSN had two catches. Two."
+  },
+  {
+   "who": "remy",
+   "text": "My four legs, four misses. Mon Dieu. Lamb had 99 yards on five catches and I needed six."
+  },
+  {
+   "who": "earl",
+   "text": "Game script killed it. Dallas was chasing all night and still nobody fed the run."
+  },
+  {
+   "who": "remy",
+   "text": "Lesson written. Next week we check who is likely to be losing by three scores."
   }
  ],
  "card": [
@@ -167,6 +179,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-08T02:58:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-08T05:58:00Z",
+ "dripMinutes": 15
 }

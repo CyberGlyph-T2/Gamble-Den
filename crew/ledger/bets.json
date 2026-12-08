@@ -420,7 +420,7 @@
      "threshold": 80,
      "log_hits": "9/11",
      "est_hit": 0.79,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "CeeDee Lamb",
@@ -429,7 +429,7 @@
      "threshold": 60,
      "log_hits": "9/12",
      "est_hit": 0.73,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Javonte Williams",
@@ -438,17 +438,19 @@
      "threshold": 1,
      "log_hits": "9/12",
      "est_hit": 0.73,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 2.13,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 120,
-   "returned": null,
+   "returned": 0,
    "note": "Both WR1s plus Dallas's goal-line back. Shootout script, total in the high 40s.",
    "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
-   "blurb": "Seattle–Dallas shapes as a shootout. Priya's backing both No. 1 receivers to get going, plus Javonte Williams, Dallas's goal-line hammer."
+   "blurb": "Seattle–Dallas shapes as a shootout. Priya's backing both No. 1 receivers to get going, plus Javonte Williams, Dallas's goal-line hammer.",
+   "settled_at": "2026-12-08T06:00:00Z",
+   "result_note": "SEA 36-10 DAL. JSN 2-32-0, Lamb 5-99, Javonte 14-32-0 (StatMuse + Bleacher Report box)."
   },
   {
    "id": "NFL-20261207-earl",
@@ -631,7 +633,7 @@
      "threshold": 100,
      "log_hits": "9/11",
      "est_hit": 0.79,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Jaxon Smith-Njigba",
@@ -640,7 +642,7 @@
      "threshold": 1,
      "log_hits": "8/11",
      "est_hit": 0.71,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Javonte Williams",
@@ -649,7 +651,7 @@
      "threshold": 50,
      "log_hits": "8/12",
      "est_hit": 0.65,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "CeeDee Lamb",
@@ -658,17 +660,19 @@
      "threshold": 6,
      "log_hits": "9/12",
      "est_hit": 0.73,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 2.66,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Director's slate. JSN 100+ and a TD in 8 of 11 games together.",
    "price_source": "Sportsbet SGM markets; player prices load in-app only, so est. from real game logs (crew/nfl/slate_price.py, 10% margin)",
-   "blurb": "Rémy's betting on JSN, the best receiver in football right now. He's had 100 yards and a score in 8 of 11 games, with Dallas's ground game and Lamb's volume alongside."
+   "blurb": "Rémy's betting on JSN, the best receiver in football right now. He's had 100 yards and a score in 8 of 11 games, with Dallas's ground game and Lamb's volume alongside.",
+   "settled_at": "2026-12-08T06:00:00Z",
+   "result_note": "SEA 36-10 DAL. JSN 2-32-0, Lamb 5-99, Javonte 14-32-0 (StatMuse + Bleacher Report box)."
   },
   {
    "id": "SOC-20261205-team",
@@ -1699,20 +1703,23 @@
      "threshold": 20,
      "log_hits": "16/21",
      "est_hit": 0.71,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.27,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 127.0,
    "note": "Room bet. Giannis 25 and 10 in 14 of 19, Siakam 20+ in 16 of 21. Signed by Zara.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (ESPN) blended with a normal model. Injuries re-checked at the 8am run.",
    "signed_by": "nba.zara",
    "blurb": "Giannis has been a monster in Miami and the room backs him to keep piling up points and boards against a Pacers side that's leaned on Siakam all season.",
    "injury_watch": "Giannis RULED OUT (toe) before tip: CBS/RotoWire 6:03pm ET 7 Dec, NBC Sports 23:03 UTC. His legs are VOID (did not take the court); the slip rides on the remaining legs at the re-estimated price.",
-   "est_price_original": 2.26
+   "est_price_original": 2.26,
+   "settled_price": 1.27,
+   "settled_at": "2026-12-08T06:00:00Z",
+   "result_note": "Siakam 22/1/4 (digestsports; 22 pts + 4 ast also NerdSports), Barnes 54/7/7 (ClutchPoints), Porter Jr. 21 pts, 6 reb, 5 3PM (NBC Sports). Giannis DNP (toe): legs void."
   },
   {
    "id": "NBA-20261208-zara",
@@ -1744,7 +1751,7 @@
      "threshold": 20,
      "log_hits": "7/9",
      "est_hit": 0.735,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Michael Porter Jr.",
@@ -1753,20 +1760,23 @@
      "threshold": 15,
      "log_hits": "15/20",
      "est_hit": 0.778,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.57,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 157.0,
    "note": "Zara spreads the risk after Monday: no leg shared with more than one other slip. Giannis boards, Barnes and MPJ scoring.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (ESPN) blended with a normal model. Injuries re-checked at the 8am run.",
    "signed_by": "nba.zara",
    "blurb": "Zara spreads the room's risk tonight: Giannis on the glass, plus the two scorers carrying Toronto and Brooklyn.",
    "injury_watch": "Giannis RULED OUT (toe) before tip: CBS/RotoWire 6:03pm ET 7 Dec, NBC Sports 23:03 UTC. His legs are VOID (did not take the court); the slip rides on the remaining legs at the re-estimated price.",
-   "est_price_original": 2.47
+   "est_price_original": 2.47,
+   "settled_price": 1.57,
+   "settled_at": "2026-12-08T06:00:00Z",
+   "result_note": "Siakam 22/1/4 (digestsports; 22 pts + 4 ast also NerdSports), Barnes 54/7/7 (ClutchPoints), Porter Jr. 21 pts, 6 reb, 5 3PM (NBC Sports). Giannis DNP (toe): legs void."
   },
   {
    "id": "NBA-20261208-gunnar",
@@ -1798,7 +1808,7 @@
      "threshold": 6,
      "log_hits": "7/9",
      "est_hit": 0.753,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Michael Porter Jr.",
@@ -1807,20 +1817,23 @@
      "threshold": 5,
      "log_hits": "16/20",
      "est_hit": 0.793,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.51,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 151.0,
    "note": "Gunnar goes boards-only across three games: the steadiest stat he's found.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (ESPN) blended with a normal model. Injuries re-checked at the 8am run.",
    "signed_by": "nba.zara",
    "blurb": "Gunnar goes all-in on rebounds across three games, the steadiest numbers on the board.",
    "injury_watch": "Giannis RULED OUT (toe) before tip: CBS/RotoWire 6:03pm ET 7 Dec, NBC Sports 23:03 UTC. His legs are VOID (did not take the court); the slip rides on the remaining legs at the re-estimated price.",
-   "est_price_original": 2.05
+   "est_price_original": 2.05,
+   "settled_price": 1.51,
+   "settled_at": "2026-12-08T06:00:00Z",
+   "result_note": "Siakam 22/1/4 (digestsports; 22 pts + 4 ast also NerdSports), Barnes 54/7/7 (ClutchPoints), Porter Jr. 21 pts, 6 reb, 5 3PM (NBC Sports). Giannis DNP (toe): legs void."
   },
   {
    "id": "NBA-20261208-matej",
@@ -1842,7 +1855,7 @@
      "threshold": 20,
      "log_hits": "16/21",
      "est_hit": 0.71,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Michael Porter Jr.",
@@ -1851,18 +1864,21 @@
      "threshold": 2,
      "log_hits": "17/20",
      "est_hit": 0.829,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.53,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 153.0,
    "note": "Matej: Siakam is 16/21 at 20+, MPJ has 2+ threes in 17 of 20.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (ESPN) blended with a normal model. Injuries re-checked at the 8am run.",
    "signed_by": "nba.zara",
-   "blurb": "Siakam has gone 20-plus in 16 of 21, and Porter Jr. hasn't stopped letting it fly from deep."
+   "blurb": "Siakam has gone 20-plus in 16 of 21, and Porter Jr. hasn't stopped letting it fly from deep.",
+   "settled_price": 1.53,
+   "settled_at": "2026-12-08T06:00:00Z",
+   "result_note": "Siakam 22/1/4 (digestsports; 22 pts + 4 ast also NerdSports), Barnes 54/7/7 (ClutchPoints), Porter Jr. 21 pts, 6 reb, 5 3PM (NBC Sports). Giannis DNP (toe): legs void."
   },
   {
    "id": "NBA-20261208-aaliyah",
@@ -1893,20 +1909,23 @@
      "threshold": 20,
      "log_hits": "7/9",
      "est_hit": 0.735,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.22,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 122.0,
    "note": "Aaliyah: two stars, two scoring lines. Let a star be a star.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (ESPN) blended with a normal model. Injuries re-checked at the 8am run.",
    "signed_by": "nba.zara",
    "blurb": "Two stars, two scoring lines: Giannis in Miami and Barnes in Toronto.",
    "injury_watch": "Giannis RULED OUT (toe) before tip: CBS/RotoWire 6:03pm ET 7 Dec, NBC Sports 23:03 UTC. His legs are VOID (did not take the court); the slip rides on the remaining legs at the re-estimated price.",
-   "est_price_original": 1.76
+   "est_price_original": 1.76,
+   "settled_price": 1.22,
+   "settled_at": "2026-12-08T06:00:00Z",
+   "result_note": "Siakam 22/1/4 (digestsports; 22 pts + 4 ast also NerdSports), Barnes 54/7/7 (ClutchPoints), Porter Jr. 21 pts, 6 reb, 5 3PM (NBC Sports). Giannis DNP (toe): legs void."
   },
   {
    "id": "NBA-20261208-danny",
@@ -1936,20 +1955,22 @@
      "threshold": 30,
      "log_hits": "14/21",
      "est_hit": 0.643,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 1.4,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 80,
-   "returned": null,
+   "returned": 0,
    "note": "Danny runs the PRA shape back after Monday's hit, on the Pacers-Heat game.",
    "price_source": "Sportsbet player markets load in-app only, so est. from real game logs (ESPN) blended with a normal model. Injuries re-checked at the 8am run.",
    "signed_by": "nba.zara",
    "blurb": "Danny runs Monday's winning shape back: total production from the two biggest workloads in Pacers-Heat.",
    "injury_watch": "Giannis RULED OUT (toe) before tip: CBS/RotoWire 6:03pm ET 7 Dec, NBC Sports 23:03 UTC. His legs are VOID (did not take the court); the slip rides on the remaining legs at the re-estimated price.",
-   "est_price_original": 1.82
+   "est_price_original": 1.82,
+   "settled_at": "2026-12-08T06:00:00Z",
+   "result_note": "Siakam 22/1/4 (digestsports; 22 pts + 4 ast also NerdSports), Barnes 54/7/7 (ClutchPoints), Porter Jr. 21 pts, 6 reb, 5 3PM (NBC Sports). Giannis DNP (toe): legs void."
   },
   {
    "id": "NHL-20261208-team",

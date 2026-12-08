@@ -409,9 +409,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 28,
+  "session": 29,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Tue 8 Dec, 10:57am",
+  "when": "Tue 8 Dec, 4:57pm",
   "speakers": [
    {
     "id": "kiko",
@@ -626,7 +626,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Giannis is out. The NBA room went very quiet, then very mathematical."
+    "text": "Scottie Barnes scored 54 and Aaliyah screamed so loud Grace came out of HR."
    }
   ],
   "card": [],
@@ -651,7 +651,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-07T23:57:00Z",
+  "postedAt": "2026-12-08T05:58:00Z",
   "dripMinutes": 60
  },
  "mlb": {
@@ -757,9 +757,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 30,
+  "session": 31,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Tue 8 Dec, 1:57pm",
+  "when": "Tue 8 Dec, 4:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -845,8 +845,24 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
+    "who": "cilla",
+    "text": "Tuesday's settled. Five of six won, even with Giannis out: team, Zara, Gunnar, Matej and Aaliyah. Danny lost on Siakam's PRA, 27 against 30."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Scottie Barnes scored FIFTY-FOUR. My leg needed twenty."
+   },
+   {
+    "who": "zara",
+    "text": "Record-tying night for him. We'll take it, but we were lucky the void landed softly."
+   },
+   {
+    "who": "danny",
+    "text": "One rebound. Siakam got ONE rebound."
+   },
+   {
     "who": "gunnar",
-    "text": "Games are on. Results at the 7:57 run, no peeking at live numbers. We don't bet in-play anyway."
+    "text": "Boards slip cashed. Told you rebounds don't care."
    }
   ],
   "card": [
@@ -978,14 +994,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-08T02:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-08T05:58:00Z",
+  "dripMinutes": 12
  },
  "nfl": {
   "room": "nfl",
-  "session": 18,
+  "session": 19,
   "title": "Session 5 · Week 14 slates",
-  "when": "Tue 8 Dec, 1:57pm",
+  "when": "Tue 8 Dec, 4:57pm",
   "speakers": [
    {
     "id": "remy",
@@ -1066,7 +1082,19 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "priya",
-    "text": "Cowboys at Seahawks is under way. Settle tonight."
+    "text": "Seahawks 36, Cowboys 10. JSN had two catches. Two."
+   },
+   {
+    "who": "remy",
+    "text": "My four legs, four misses. Mon Dieu. Lamb had 99 yards on five catches and I needed six."
+   },
+   {
+    "who": "earl",
+    "text": "Game script killed it. Dallas was chasing all night and still nobody fed the run."
+   },
+   {
+    "who": "remy",
+    "text": "Lesson written. Next week we check who is likely to be losing by three scores."
    }
   ],
   "card": [
@@ -1150,8 +1178,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-08T02:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-08T05:58:00Z",
+  "dripMinutes": 15
  },
  "nhl": {
   "room": "nhl",

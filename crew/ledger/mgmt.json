@@ -2,20 +2,20 @@
  "directors": {
   "nfl.remy": {
    "room": "nfl",
-   "score": 57.6,
-   "own_trust": 62.0,
-   "room_results": 40.5,
-   "room_pl": -154.0,
+   "score": 49.3,
+   "own_trust": 47.2,
+   "room_results": 30.8,
+   "room_pl": -374.0,
    "discipline": 70,
    "people": 82.0,
    "motivation_entries": 0
   },
   "nba.zara": {
    "room": "nba",
-   "score": 62.7,
-   "own_trust": 61.3,
-   "room_results": 49.3,
-   "room_pl": -95.4,
+   "score": 65.8,
+   "own_trust": 64.7,
+   "room_results": 54.5,
+   "room_pl": 34.6,
    "discipline": 80,
    "people": 84.0,
    "motivation_entries": 0
@@ -110,8 +110,8 @@
     "mlb",
     "ufc"
    ],
-   "score": 56.5,
-   "directors_avg": 59.3,
+   "score": 55.8,
+   "directors_avg": 58.3,
    "diligence": 50,
    "audits_7d": 0
   },
@@ -130,8 +130,8 @@
   }
  },
  "tash": {
-  "score": 57.4,
-  "floor_pl": -909.4,
+  "score": 57.1,
+  "floor_pl": -999.4,
   "floor_morale": 8.4
  }
 }
