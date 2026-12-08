@@ -2452,7 +2452,8 @@
    "note": "Room bet across both games, signed by Gunnar (Zara recuses from Spurs games).",
    "blurb": "The room backs the two headline stars: Tatum in Atlanta and Wembanyama in Memphis.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
-   "signed_by": "nba.gunnar"
+   "signed_by": "nba.gunnar",
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
   },
   {
    "id": "NBA-20261209-zara",
@@ -2493,7 +2494,8 @@
    "note": "Zara stays out of the Spurs game (her team). One-game Tatum double.",
    "blurb": "Zara keeps it to Boston: Tatum to score and rebound like a star.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
   },
   {
    "id": "NBA-20261209-gunnar",
@@ -2544,7 +2546,8 @@
    "note": "Gunnar goes boards again after Tuesday's cash.",
    "blurb": "Gunnar sticks with what paid: rebounds, three ways.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
-   "signed_by": "nba.gunnar"
+   "signed_by": "nba.gunnar",
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
   },
   {
    "id": "NBA-20261209-matej",
@@ -2565,7 +2568,7 @@
      "threshold": 15,
      "log_hits": "14/17",
      "est_hit": 0.837,
-     "result": "pending"
+     "result": "void"
     },
     {
      "player": "Cedric Coward",
@@ -2577,7 +2580,7 @@
      "result": "pending"
     }
    ],
-   "est_price": 1.68,
+   "est_price": 1.41,
    "status": "pending",
    "real_money": false,
    "stake": 100,
@@ -2585,7 +2588,9 @@
    "note": "Matej: Grizzlies' two scorers at home.",
    "blurb": "Matej backs Memphis's backcourt scoring at home.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
-   "signed_by": "nba.gunnar"
+   "signed_by": "nba.gunnar",
+   "est_price_original": 1.68,
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
   },
   {
    "id": "NBA-20261209-aaliyah",
@@ -2615,10 +2620,10 @@
      "threshold": 15,
      "log_hits": "14/17",
      "est_hit": 0.837,
-     "result": "pending"
+     "result": "void"
     }
    ],
-   "est_price": 1.4,
+   "est_price": 1.17,
    "status": "pending",
    "real_money": false,
    "stake": 100,
@@ -2626,7 +2631,9 @@
    "note": "Aaliyah: Wemby 25 plus Jerome 15, one game.",
    "blurb": "Aaliyah lets a star be a star: Wembanyama, with Jerome alongside.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
-   "signed_by": "nba.gunnar"
+   "signed_by": "nba.gunnar",
+   "est_price_original": 1.4,
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
   },
   {
    "id": "NBA-20261209-danny",
@@ -2668,7 +2675,8 @@
    "note": "Danny keeps the PRA shape, across both games this time.",
    "blurb": "Danny backs total production from Tatum and Coward.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
-   "signed_by": "nba.gunnar"
+   "signed_by": "nba.gunnar",
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
   }
  ],
  "bankroll_rules": {

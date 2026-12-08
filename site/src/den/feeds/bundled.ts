@@ -421,9 +421,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 30,
+  "session": 31,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Wed 9 Dec, 4:57am",
+  "when": "Wed 9 Dec, 10:57am",
   "speakers": [
    {
     "id": "kiko",
@@ -638,7 +638,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Outfits picked for Wednesday. Test match day, so the whole cricket room picked game-day kit. Of course they did."
+    "text": "Danny caught an injury BEFORE the game today. Zara nodded at him. That's basically a hug from Zara."
    }
   ],
   "card": [],
@@ -663,7 +663,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-08T17:57:00Z",
+  "postedAt": "2026-12-08T23:57:00Z",
   "dripMinutes": 60
  },
  "mlb": {
@@ -769,9 +769,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 36,
+  "session": 37,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Wed 9 Dec, 7:57am",
+  "when": "Wed 9 Dec, 10:57am",
   "speakers": [
    {
     "id": "zara",
@@ -858,15 +858,19 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "danny",
-    "text": "8am check, every name. Tomorrow's are NBA Cup semis. Celtics listed nobody, so Tatum and Queta are clear. Wemby's not on the Spurs report."
+    "text": "Final check. Jerome is OUT, hamstring strain. ESPN and SI both have it. Coward's still questionable but SI projects him to start."
    },
    {
-    "who": "danny",
-    "text": "Grizzlies: Coward (calf) and Jerome (hamstring) are questionable. Both played about 27 minutes Saturday. Final look at 10:57."
+    "who": "matej",
+    "text": "So mine's just Coward 15-plus now. And he's questionable. Wonderful."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Mine's just Wemby 25 now. I'm fine with that."
    },
    {
     "who": "zara",
-    "text": "Good. That's how it's done."
+    "text": "Caught it before tip this time. That's the process working."
    }
   ],
   "card": [
@@ -998,8 +1002,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-08T20:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-08T23:57:00Z",
+  "dripMinutes": 15
  },
  "nfl": {
   "room": "nfl",
