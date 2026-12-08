@@ -399,7 +399,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "immy",
-    "text": "Perth pitch photos are out. Looks hard and green. Marlon will love that."
+    "text": "Looking for Perth pitch photos tonight. Nothing I can trust yet. Marlon reads it properly in the morning."
    }
   ],
   "card": [],
