@@ -630,7 +630,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Outfits picked for Wednesday. Test match day, so the cricket room went full whites. Of course they did."
+    "text": "Outfits picked for Wednesday. Test match day, so the whole cricket room picked game-day kit. Of course they did."
    }
   ],
   "card": [],
