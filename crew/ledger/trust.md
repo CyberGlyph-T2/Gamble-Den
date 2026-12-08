@@ -34,7 +34,6 @@
 | Thandi | CRICKET | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Dale | MLB | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Jake | MLB | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
-| Darnell | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Kayla | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Sanna | NHL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Jarrah | NRL | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
@@ -52,6 +51,7 @@
 | Tav | UFC | **45** | 25 | 20 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Earl | NFL | **44** | 21 | 23 | T2 Solid SGM | 4 | -1.0 | -0.9 | +0.5 | +1 | 1/4 | ok |
 | Kenny | SOCCER | **43** | 23 | 21 | T2 Solid SGM | 4 | -1.3 | -0.2 | -0.1 | +0 | 1/2 | ok |
+| Darnell | NHL | **42** | 24 | 19 | T2 Solid SGM | 4 | -0.8 | -1.9 | +0.2 | +0 | 1/1 | ok |
 | Samira | SOCCER | **41** | 24 | 17 | T2 Solid SGM | 4 | -1.3 | -2.7 | -0.1 | +0 | 1/1 | ok |
 | Theo | NFL | **40** | 23 | 18 | T2 Solid SGM | 4 | -1.3 | -3.1 | -0.3 | +0 | 1/2 | ok |
 | Callum | SOCCER | **39** | 23 | 17 | T1 Bread and butter | 4 | -1.3 | -4.4 | +0.1 | +0 | 1/2 | ok |
@@ -67,7 +67,7 @@
 | CRICKET | 50 | T2 |
 | RACING | 50 | T2 |
 | NFL | 49 | T1 |
-| NHL | 49 | T1 |
+| NHL | 48 | T1 |
 | MLB | 48 | T1 |
 | UFC | 48 | T1 |
 | SOCCER | 47 | T1 |
@@ -81,14 +81,13 @@
 | CRI-20261209-marlon | 2.62 | T2 | yes |
 | CRI-20261209-rahul | 3.2 | T2 | yes |
 | CRI-20261209-thandi | 1.02 | T1 | yes |
-| NBA-20261208-aaliyah | 1.22 | T1 | yes |
-| NBA-20261208-danny | 1.3 | T1 | yes |
-| NBA-20261208-gunnar | 1.55 | T1 | yes |
+| NBA-20261208-aaliyah | 0.43 | T1 | yes |
+| NBA-20261208-danny | 0.73 | T1 | yes |
+| NBA-20261208-gunnar | 0.89 | T1 | yes |
 | NBA-20261208-matej | 0.92 | T1 | yes |
-| NBA-20261208-zara | 1.96 | T1 | yes |
+| NBA-20261208-zara | 0.98 | T1 | yes |
 | NFL-20261207-priya | 1.64 | T1 | yes |
 | NFL-20261207-remy | 2.52 | T2 | yes |
-| NHL-20261208-darnell | 2.05 | T1 | yes |
 | NHL-20261208-kayla | 1.02 | T1 | yes |
 | NHL-20261208-marc | 1.03 | T1 | yes |
 | NHL-20261208-matty | 1.82 | T1 | yes |

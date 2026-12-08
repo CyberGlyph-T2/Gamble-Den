@@ -52,10 +52,10 @@
   },
   "nhl.matty": {
    "room": "nhl",
-   "score": 58.3,
+   "score": 57.1,
    "own_trust": 54.0,
-   "room_results": 47.5,
-   "room_pl": 0,
+   "room_results": 44.5,
+   "room_pl": -60,
    "discipline": 70,
    "people": 84.0,
    "motivation_entries": 0
@@ -110,8 +110,8 @@
     "mlb",
     "ufc"
    ],
-   "score": 56.7,
-   "directors_avg": 59.6,
+   "score": 56.5,
+   "directors_avg": 59.3,
    "diligence": 50,
    "audits_7d": 0
   },
@@ -130,8 +130,8 @@
   }
  },
  "tash": {
-  "score": 57.6,
-  "floor_pl": -849.4,
+  "score": 57.4,
+  "floor_pl": -909.4,
   "floor_morale": 8.4
  }
 }

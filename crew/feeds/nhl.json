@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 17,
+ "session": 18,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Tue 8 Dec, 7:57am",
+ "when": "Tue 8 Dec, 1:57pm",
  "speakers": [
   {
    "id": "matty",
@@ -64,8 +64,16 @@
  ],
  "chatter": [
   {
+   "who": "darnell",
+   "text": "Avs won 2-1 in a shootout. Kadri and Chaffee scored in regulation, Makar in the shootout. No MacKinnon goal. My single's dead."
+  },
+  {
    "who": "matty",
-   "text": "Avs and Islanders should be done by now. Can't find a final I can read yet. Settle tonight with the rest."
+   "text": "Shootout goals don't count, so that's a clean loss. Still waiting on his assists for the team slip."
+  },
+  {
+   "who": "darnell",
+   "text": "Yeah. Should've stayed in my lane and waited for the goalies."
   }
  ],
  "card": [],
@@ -74,6 +82,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-07T20:58:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-08T02:58:00Z",
+ "dripMinutes": 20
 }

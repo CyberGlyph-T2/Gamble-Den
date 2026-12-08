@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 17,
+ "session": 18,
  "title": "Session 5 · Week 14 slates",
- "when": "Mon 7 Dec, 7:57pm",
+ "when": "Tue 8 Dec, 1:57pm",
  "speakers": [
   {
    "id": "remy",
@@ -83,15 +83,7 @@
  "chatter": [
   {
    "who": "priya",
-   "text": "Cowboys at Seahawks, 12:15pm tomorrow our time. My slip and Rémy's both live: JSN, CeeDee, Javonte."
-  },
-  {
-   "who": "remy",
-   "text": "Mine wants JSN for a hundred and a touchdown. I know. I know."
-  },
-  {
-   "who": "earl",
-   "text": "No new injury news I've seen on JSN or CeeDee. I'll check again at the 8am run."
+   "text": "Cowboys at Seahawks is under way. Settle tonight."
   }
  ],
  "card": [
@@ -175,6 +167,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-07T09:00:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-08T02:58:00Z",
+ "dripMinutes": 60
 }

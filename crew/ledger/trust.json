@@ -376,7 +376,7 @@
   "pending": [
    {
     "id": "NBA-20261208-aaliyah",
-    "craziness": 1.22,
+    "craziness": 0.43,
     "tier": 1,
     "ok": true
    }
@@ -414,7 +414,7 @@
   "pending": [
    {
     "id": "NBA-20261208-danny",
-    "craziness": 1.3,
+    "craziness": 0.73,
     "tier": 1,
     "ok": true
    }
@@ -452,7 +452,7 @@
   "pending": [
    {
     "id": "NBA-20261208-gunnar",
-    "craziness": 1.55,
+    "craziness": 0.89,
     "tier": 1,
     "ok": true
    }
@@ -528,7 +528,7 @@
   "pending": [
    {
     "id": "NBA-20261208-zara",
-    "craziness": 1.96,
+    "craziness": 0.98,
     "tier": 1,
     "ok": true
    }
@@ -704,42 +704,35 @@
   "pending": []
  },
  "nhl.darnell": {
-  "trust": 45.0,
-  "band": 25.0,
-  "proven": 20.0,
+  "trust": 42.5,
+  "band": 23.8,
+  "proven": 18.7,
   "max_tier": 2,
-  "max_legs": 5,
+  "max_legs": 4,
   "cooling_off": false,
-  "streak_losses": 0,
-  "drawdown": 0.0,
-  "utilisation": 0.06,
+  "streak_losses": 1,
+  "drawdown": 0.06,
+  "utilisation": 0.0,
   "parts": {
    "start": 45,
-   "results": 0.0,
-   "edge": 0.0,
-   "calibration": 0,
+   "results": -0.8,
+   "edge": -1.9,
+   "calibration": 0.2,
    "discipline": 0
   },
   "sample": {
-   "slips": 0,
-   "legs": 0,
+   "slips": 1,
+   "legs": 1,
    "hits": 0,
-   "expected": 0,
-   "brier": null
+   "expected": 0.4,
+   "brier": 0.152
   },
   "guide": {
-   "max_stake_pct": 4.2,
-   "max_night_pct": 19.0
+   "max_stake_pct": 4.1,
+   "max_night_pct": 18.5
   },
   "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NHL-20261208-darnell",
-    "craziness": 2.05,
-    "tier": 1,
-    "ok": true
-   }
-  ]
+  "pending": []
  },
  "nhl.kayla": {
   "trust": 45.0,

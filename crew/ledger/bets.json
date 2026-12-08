@@ -2097,18 +2097,20 @@
      "stat": "goal",
      "threshold": 1,
      "est_hit": 0.39,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 2.31,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 60,
-   "returned": null,
+   "returned": 0,
    "note": "Darnell: starters not confirmed tonight, so no goalie market. A single on MacKinnon to score against an Islanders side he's tracked all week.",
    "blurb": "Darnell keeps it simple: MacKinnon to find the net in Long Island.",
    "price_source": "Sportsbet NHL player markets load in-app only, so est. from Poisson on season per-game rates (nhl/prop-map.md).",
-   "signed_by": "nhl.matty"
+   "signed_by": "nhl.matty",
+   "settled_at": "2026-12-08T03:00:00Z",
+   "result_note": "COL 2-1 NYI (SO). Regulation goals: Kadri and Chaffee; Makar scored the only shootout goal (shootout goals don't count). Source: NHL.com recap."
   },
   {
    "id": "NHL-20261208-kayla",

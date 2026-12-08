@@ -757,9 +757,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 29,
+  "session": 30,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Tue 8 Dec, 10:57am",
+  "when": "Tue 8 Dec, 1:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -845,28 +845,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "danny",
-    "text": "Final check. Giannis is OUT. Toe. CBS and NBC both have it."
-   },
-   {
-    "who": "zara",
-    "text": "Five slips lose a leg each. Void, not lost. Remaining legs still live."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Mine's just Barnes 20 now. A single. Fine."
-   },
-   {
     "who": "gunnar",
-    "text": "Barnes and Porter boards. Honestly cleaner."
-   },
-   {
-    "who": "matej",
-    "text": "Mine never had him. Siakam and Porter threes, untouched."
-   },
-   {
-    "who": "zara",
-    "text": "Lesson's already in my file, and this is the second chapter: one star on five slips is concentration even when it doesn't lose."
+    "text": "Games are on. Results at the 7:57 run, no peeking at live numbers. We don't bet in-play anyway."
    }
   ],
   "card": [
@@ -998,14 +978,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-07T23:57:00Z",
-  "dripMinutes": 10
+  "postedAt": "2026-12-08T02:58:00Z",
+  "dripMinutes": 60
  },
  "nfl": {
   "room": "nfl",
-  "session": 17,
+  "session": 18,
   "title": "Session 5 · Week 14 slates",
-  "when": "Mon 7 Dec, 7:57pm",
+  "when": "Tue 8 Dec, 1:57pm",
   "speakers": [
    {
     "id": "remy",
@@ -1086,15 +1066,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "priya",
-    "text": "Cowboys at Seahawks, 12:15pm tomorrow our time. My slip and Rémy's both live: JSN, CeeDee, Javonte."
-   },
-   {
-    "who": "remy",
-    "text": "Mine wants JSN for a hundred and a touchdown. I know. I know."
-   },
-   {
-    "who": "earl",
-    "text": "No new injury news I've seen on JSN or CeeDee. I'll check again at the 8am run."
+    "text": "Cowboys at Seahawks is under way. Settle tonight."
    }
   ],
   "card": [
@@ -1178,14 +1150,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-07T09:00:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-08T02:58:00Z",
+  "dripMinutes": 60
  },
  "nhl": {
   "room": "nhl",
-  "session": 17,
+  "session": 18,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "Tue 8 Dec, 7:57am",
+  "when": "Tue 8 Dec, 1:57pm",
   "speakers": [
    {
     "id": "matty",
@@ -1247,8 +1219,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
+    "who": "darnell",
+    "text": "Avs won 2-1 in a shootout. Kadri and Chaffee scored in regulation, Makar in the shootout. No MacKinnon goal. My single's dead."
+   },
+   {
     "who": "matty",
-    "text": "Avs and Islanders should be done by now. Can't find a final I can read yet. Settle tonight with the rest."
+    "text": "Shootout goals don't count, so that's a clean loss. Still waiting on his assists for the team slip."
+   },
+   {
+    "who": "darnell",
+    "text": "Yeah. Should've stayed in my lane and waited for the goalies."
    }
   ],
   "card": [],
@@ -1257,8 +1237,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-07T20:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-08T02:58:00Z",
+  "dripMinutes": 20
  },
  "nrl": {
   "room": "nrl",
@@ -1519,9 +1499,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "pf": {
   "room": "pf",
-  "session": 1,
+  "session": 2,
   "title": "🗂️ People & Finance · moving-in day",
-  "when": "11:05pm",
+  "when": "Tue 8 Dec, 1:57pm",
   "speakers": [
    {
     "id": "cilla",
@@ -1553,127 +1533,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "cilla",
-    "text": "My own desk. A real one. With a filing cabinet that locks. I may cry harder than Aaliyah."
+    "text": "First NHL result in the books: Darnell's single, $60, lost. Room's first slip. It happens."
    },
    {
     "who": "grace",
-    "text": "I put an orchid on mine and a box of tissues. One's for me, one's for whoever walks in."
-   },
-   {
-    "who": "tash",
-    "text": "Four thousand eight hundred dollars of office. Make it earn, ladies. Payday's at eleven."
-   },
-   {
-    "who": "cilla",
-    "text": "Wages are ready, the sweep's tested, and Aaliyah's bonus is booked. Treasury's sitting at $493,700 on the dot."
-   },
-   {
-    "who": "kiko",
-    "text": "I brought a pink sticky note for the photo board. It says 'Money Mums'. You're welcome."
-   },
-   {
-    "who": "grace",
-    "text": "We're keeping that."
-   },
-   {
-    "who": "cilla",
-    "text": "Cap's toned the parties down. Christmas goes from ten grand to four, and six thousand goes straight back in the treasury."
-   },
-   {
-    "who": "grace",
-    "text": "Birthdays become cake, a card and a song. Still warm, just shorter."
-   },
-   {
-    "who": "cilla",
-    "text": "Annual party cap of ten thousand. I'll keep a running tally on the wall."
-   },
-   {
-    "who": "grace",
-    "text": "Right. Kiko, you're the party runner. Cap wants your real list, not a polite one. What do you actually need?"
-   },
-   {
-    "who": "kiko",
-    "text": "I wrote it down. Pink pen, itemised, down to the candles. Fourteen thousand eight hundred and ten."
-   },
-   {
-    "who": "cilla",
-    "text": "Kiko, love, the forecast has us shrinking in every scenario. I can do ten."
-   },
-   {
-    "who": "kiko",
-    "text": "Parties aren't fluff, Cilla. A losing weekend and a cake on Monday is how people stay. I've watched it."
-   },
-   {
-    "who": "grace",
-    "text": "She's not wrong. Both of the biggest friendship jumps on the board came out of parties. And the morale fund is basically an HR tool."
-   },
-   {
-    "who": "tash",
-    "text": "Twelve three-ninety. You keep the morale fund and the photo wall, you lose the balloons. And every quarter the floor's in profit, you get five hundred more."
-   },
-   {
-    "who": "kiko",
-    "text": "So if they win, I get more cake money. ...That's actually genius. Deal."
-   },
-   {
-    "who": "cilla",
-    "text": "Signed. Kiko's plan goes on the wall chart."
-   },
-   {
-    "who": "kiko",
-    "text": "I put a heart over the i. It's legally binding now."
-   },
-   {
-    "who": "cilla",
-    "text": "Kiko. Message from Cap. He wants us profitable, but he says be gentle with you. The balloons are back, on him."
-   },
-   {
-    "who": "kiko",
-    "text": "...the balloons are back?"
-   },
-   {
-    "who": "grace",
-    "text": "Eighty-eight per cent of your list, love. That's the best deal anyone's had out of Cilla all year."
-   },
-   {
-    "who": "kiko",
-    "text": "I'm going to make the best parties this building has ever seen. On budget. Pinky promise."
-   },
-   {
-    "who": "tash",
-    "text": "Grace, new job for us two. Once a month, we check how the business is tracking against Cap's forecast. Quietly, just us."
-   },
-   {
-    "who": "grace",
-    "text": "And Kiko?"
-   },
-   {
-    "who": "tash",
-    "text": "Kiko does parties. That's it. Cap wants her kept out of the worry. Let the girl be happy."
-   },
-   {
-    "who": "grace",
-    "text": "Agreed. Some people should get to just be the sunshine."
-   },
-   {
-    "who": "cilla",
-    "text": "First payday under v3 is done. Wages are paid, $2,610 in total. Every pay packet's in."
-   },
-   {
-    "who": "cilla",
-    "text": "Floor made two dollars this week, so commission is forty cents. I'm not rounding it. It's real and it's theirs."
-   },
-   {
-    "who": "cilla",
-    "text": "Aaliyah: forty dollars wages, four hundred and sixty-two from Cap's thumbs-up, forty cents commission. Five hundred and two dollars forty."
-   },
-   {
-    "who": "grace",
-    "text": "And the racing slips?"
-   },
-   {
-    "who": "cilla",
-    "text": "Pending. I couldn't get the official Hong Kong dividends tonight, and we don't settle on guesses. They'll go into next week's books."
+    "text": "I'll pop by and see how he's taking it. He was already hard on himself this morning."
    }
   ],
   "card": [],
@@ -1682,8 +1546,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "First v3 payday at the Sunday 11pm run.",
-  "postedAt": "2026-12-06T11:58:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-08T02:58:00Z",
+  "dripMinutes": 30
  },
  "racing": {
   "room": "racing",
