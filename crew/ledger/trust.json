@@ -655,9 +655,133 @@
   "pending": []
  },
  "nhl.darnell": {
-  "trust": 42.5,
+  "trust": 45.0,
+  "band": 25.0,
+  "proven": 20.0,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.0,
+   "edge": 0.0,
+   "calibration": 0,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 0,
+   "legs": 0,
+   "hits": 0,
+   "expected": 0,
+   "brier": null
+  },
+  "guide": {
+   "max_stake_pct": 4.2,
+   "max_night_pct": 19.0
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nhl.kayla": {
+  "trust": 46.9,
   "band": 23.8,
-  "proven": 18.7,
+  "proven": 23.1,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 45,
+   "results": 0.3,
+   "edge": 1.3,
+   "calibration": 0.3,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 1,
+   "legs": 1,
+   "hits": 1,
+   "expected": 0.7,
+   "brier": 0.068
+  },
+  "guide": {
+   "max_stake_pct": 4.3,
+   "max_night_pct": 19.4
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nhl.marc": {
+  "trust": 57.1,
+  "band": 23.8,
+  "proven": 33.2,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 55,
+   "results": 0.3,
+   "edge": 1.4,
+   "calibration": 0.3,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 1,
+   "legs": 1,
+   "hits": 1,
+   "expected": 0.7,
+   "brier": 0.084
+  },
+  "guide": {
+   "max_stake_pct": 4.9,
+   "max_night_pct": 21.4
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nhl.matty": {
+  "trust": 55.9,
+  "band": 23.8,
+  "proven": 32.1,
+  "max_tier": 2,
+  "max_legs": 5,
+  "cooling_off": false,
+  "streak_losses": 0,
+  "drawdown": 0.0,
+  "utilisation": 0.0,
+  "parts": {
+   "start": 54,
+   "results": 0.3,
+   "edge": 1.3,
+   "calibration": 0.3,
+   "discipline": 0
+  },
+  "sample": {
+   "slips": 1,
+   "legs": 1,
+   "hits": 1,
+   "expected": 0.7,
+   "brier": 0.068
+  },
+  "guide": {
+   "max_stake_pct": 4.8,
+   "max_night_pct": 21.2
+  },
+  "ufc_max_fights": null,
+  "pending": []
+ },
+ "nhl.sanna": {
+  "trust": 42.1,
+  "band": 23.8,
+  "proven": 18.3,
   "max_tier": 2,
   "max_legs": 4,
   "cooling_off": false,
@@ -667,175 +791,23 @@
   "parts": {
    "start": 45,
    "results": -0.8,
-   "edge": -1.9,
-   "calibration": 0.2,
+   "edge": -2.2,
+   "calibration": 0.1,
    "discipline": 0
   },
   "sample": {
    "slips": 1,
    "legs": 1,
    "hits": 0,
-   "expected": 0.4,
-   "brier": 0.152
+   "expected": 0.5,
+   "brier": 0.203
   },
   "guide": {
    "max_stake_pct": 4.1,
-   "max_night_pct": 18.5
+   "max_night_pct": 18.4
   },
   "ufc_max_fights": null,
   "pending": []
- },
- "nhl.kayla": {
-  "trust": 45.0,
-  "band": 25.0,
-  "proven": 20.0,
-  "max_tier": 2,
-  "max_legs": 5,
-  "cooling_off": false,
-  "streak_losses": 0,
-  "drawdown": 0.0,
-  "utilisation": 0.1,
-  "parts": {
-   "start": 45,
-   "results": 0.0,
-   "edge": 0.0,
-   "calibration": 0,
-   "discipline": 0
-  },
-  "sample": {
-   "slips": 0,
-   "legs": 0,
-   "hits": 0,
-   "expected": 0,
-   "brier": null
-  },
-  "guide": {
-   "max_stake_pct": 4.2,
-   "max_night_pct": 19.0
-  },
-  "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NHL-20261208-kayla",
-    "craziness": 1.02,
-    "tier": 1,
-    "ok": true
-   }
-  ]
- },
- "nhl.marc": {
-  "trust": 55.0,
-  "band": 25.0,
-  "proven": 30.0,
-  "max_tier": 2,
-  "max_legs": 5,
-  "cooling_off": false,
-  "streak_losses": 0,
-  "drawdown": 0.0,
-  "utilisation": 0.1,
-  "parts": {
-   "start": 55,
-   "results": 0.0,
-   "edge": 0.0,
-   "calibration": 0,
-   "discipline": 0
-  },
-  "sample": {
-   "slips": 0,
-   "legs": 0,
-   "hits": 0,
-   "expected": 0,
-   "brier": null
-  },
-  "guide": {
-   "max_stake_pct": 4.8,
-   "max_night_pct": 21.0
-  },
-  "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NHL-20261208-marc",
-    "craziness": 1.03,
-    "tier": 1,
-    "ok": true
-   }
-  ]
- },
- "nhl.matty": {
-  "trust": 54.0,
-  "band": 25.0,
-  "proven": 29.0,
-  "max_tier": 2,
-  "max_legs": 5,
-  "cooling_off": false,
-  "streak_losses": 0,
-  "drawdown": 0.0,
-  "utilisation": 0.1,
-  "parts": {
-   "start": 54,
-   "results": 0.0,
-   "edge": 0.0,
-   "calibration": 0,
-   "discipline": 0
-  },
-  "sample": {
-   "slips": 0,
-   "legs": 0,
-   "hits": 0,
-   "expected": 0,
-   "brier": null
-  },
-  "guide": {
-   "max_stake_pct": 4.7,
-   "max_night_pct": 20.8
-  },
-  "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NHL-20261208-matty",
-    "craziness": 1.82,
-    "tier": 1,
-    "ok": true
-   }
-  ]
- },
- "nhl.sanna": {
-  "trust": 45.0,
-  "band": 25.0,
-  "proven": 20.0,
-  "max_tier": 2,
-  "max_legs": 5,
-  "cooling_off": false,
-  "streak_losses": 0,
-  "drawdown": 0.0,
-  "utilisation": 0.06,
-  "parts": {
-   "start": 45,
-   "results": 0.0,
-   "edge": 0.0,
-   "calibration": 0,
-   "discipline": 0
-  },
-  "sample": {
-   "slips": 0,
-   "legs": 0,
-   "hits": 0,
-   "expected": 0,
-   "brier": null
-  },
-  "guide": {
-   "max_stake_pct": 4.2,
-   "max_night_pct": 19.0
-  },
-  "ufc_max_fights": null,
-  "pending": [
-   {
-    "id": "NHL-20261208-sanna",
-    "craziness": 1.8,
-    "tier": 1,
-    "ok": true
-   }
-  ]
  },
  "nrl.jarrah": {
   "trust": 45.0,

@@ -278,6 +278,8 @@ Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her
 - More tools: `crew/nhl/leaders.py` (NHL prop map: anytime goal, points, SOG), `crew/soccer/leaders.py <league>` (scorer map), `crew/backtest.py <room>` (weekly: is the pricing model honest?), `crew/me_files.py` (gives any new hire a `_me.md`).
 - NFL: before any slate, run `python3 crew/nfl/td_map.py` with fresh ESPN leader rows and build single-game SGMs from the map's main scorers.
 
+- **Injury check before ANY slip (8 Dec lesson):** the NHL room built slips on MacKinnon off the season prop map while he'd missed 10 straight games (lower body). Before a player goes on a slip in any room, confirm he's active on a current injury report or recent box score. Season-leader tables are not a roster.
+
 ## NBA daily slates (Cap, 5 Dec: "the NBA is on daily, I'd like them daily")
 - **Every NBA game day gets slates**: one room team bet plus a personal slate from each analyst (Zara, Gunnar, Matej, Aaliyah, Danny), built on that day's games ("the daily spread").
 - **When:** build at the **7pm main run the night before** (US games tip roughly 10am to 2pm Sydney). The **8am run re-checks injuries** and runs `slate_check.py`, and any swap is logged as a new version before the first tip. **Settle at the next 7pm run** with `ledger/settle.py`, then each analyst writes a line in their lessons file.

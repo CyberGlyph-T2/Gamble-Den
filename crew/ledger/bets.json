@@ -1991,7 +1991,7 @@
      "stat": "pts",
      "threshold": 1,
      "est_hit": 0.78,
-     "result": "pending"
+     "result": "void"
     },
     {
      "player": "Nikita Kucherov",
@@ -1999,18 +1999,20 @@
      "stat": "pts",
      "threshold": 1,
      "est_hit": 0.76,
-     "result": "pending"
+     "result": "void"
     }
    ],
    "est_price": 1.52,
-   "status": "pending",
+   "status": "void",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 100,
    "note": "Room bet, signed by Matty. Two of the league's most reliable point-getters, one point each.",
    "blurb": "Two of the most dependable point producers in the league, asked for just one point apiece.",
    "price_source": "Sportsbet NHL player markets load in-app only, so est. from Poisson on season per-game rates (nhl/prop-map.md).",
-   "signed_by": "nhl.matty"
+   "signed_by": "nhl.matty",
+   "settled_at": "2026-12-08T09:20:00Z",
+   "result_note": "MacKinnon DNP (lower body, 10th straight missed: ESPN, TSN). Kucherov and Hagel not in TB's lineup (ESPN box). Guentzel 0G 1A 3 SOG (ESPN box, CBJ won in SO). Jack Hughes 0G 2A 5 SOG (CBS, NJD 9-2). Void legs come out of the multi."
   },
   {
    "id": "NHL-20261208-matty",
@@ -2032,7 +2034,7 @@
      "stat": "sog",
      "threshold": 3,
      "est_hit": 0.69,
-     "result": "pending"
+     "result": "void"
     },
     {
      "player": "Brandon Hagel",
@@ -2040,7 +2042,7 @@
      "stat": "sog",
      "threshold": 3,
      "est_hit": 0.76,
-     "result": "pending"
+     "result": "void"
     },
     {
      "player": "Jack Hughes",
@@ -2048,18 +2050,21 @@
      "stat": "sog",
      "threshold": 3,
      "est_hit": 0.74,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.32,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 122.0,
    "note": "Matty: volume shooters only, three games.",
    "blurb": "Matty backs three of the league's busiest shooters to keep firing.",
    "price_source": "Sportsbet NHL player markets load in-app only, so est. from Poisson on season per-game rates (nhl/prop-map.md).",
-   "signed_by": "nhl.matty"
+   "signed_by": "nhl.matty",
+   "settled_at": "2026-12-08T09:20:00Z",
+   "result_note": "MacKinnon DNP (lower body, 10th straight missed: ESPN, TSN). Kucherov and Hagel not in TB's lineup (ESPN box). Guentzel 0G 1A 3 SOG (ESPN box, CBJ won in SO). Jack Hughes 0G 2A 5 SOG (CBS, NJD 9-2). Void legs come out of the multi.",
+   "settled_price": 1.22
   },
   {
    "id": "NHL-20261208-marc",
@@ -2079,7 +2084,7 @@
      "stat": "pts",
      "threshold": 1,
      "est_hit": 0.76,
-     "result": "pending"
+     "result": "void"
     },
     {
      "player": "Jake Guentzel",
@@ -2087,18 +2092,21 @@
      "stat": "pts",
      "threshold": 1,
      "est_hit": 0.71,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.61,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 127.0,
    "note": "Marc: same Lightning line, so the legs move together (priced at 0.56, not 0.54).",
    "blurb": "Marc trusts the Lightning's top line to show up on the scoresheet at home.",
    "price_source": "Sportsbet NHL player markets load in-app only, so est. from Poisson on season per-game rates (nhl/prop-map.md).",
-   "signed_by": "nhl.matty"
+   "signed_by": "nhl.matty",
+   "settled_at": "2026-12-08T09:20:00Z",
+   "result_note": "MacKinnon DNP (lower body, 10th straight missed: ESPN, TSN). Kucherov and Hagel not in TB's lineup (ESPN box). Guentzel 0G 1A 3 SOG (ESPN box, CBJ won in SO). Jack Hughes 0G 2A 5 SOG (CBS, NJD 9-2). Void legs come out of the multi.",
+   "settled_price": 1.27
   },
   {
    "id": "NHL-20261208-darnell",
@@ -2118,20 +2126,20 @@
      "stat": "goal",
      "threshold": 1,
      "est_hit": 0.39,
-     "result": "miss"
+     "result": "void"
     }
    ],
    "est_price": 2.31,
-   "status": "lost",
+   "status": "void",
    "real_money": false,
    "stake": 60,
-   "returned": 0,
+   "returned": 60,
    "note": "Darnell: starters not confirmed tonight, so no goalie market. A single on MacKinnon to score against an Islanders side he's tracked all week.",
    "blurb": "Darnell keeps it simple: MacKinnon to find the net in Long Island.",
    "price_source": "Sportsbet NHL player markets load in-app only, so est. from Poisson on season per-game rates (nhl/prop-map.md).",
    "signed_by": "nhl.matty",
-   "settled_at": "2026-12-08T03:00:00Z",
-   "result_note": "COL 2-1 NYI (SO). Regulation goals: Kadri and Chaffee; Makar scored the only shootout goal (shootout goals don't count). Source: NHL.com recap."
+   "settled_at": "2026-12-08T09:20:00Z",
+   "result_note": "MacKinnon DNP (lower body, 10th straight missed: ESPN, TSN). Kucherov and Hagel not in TB's lineup (ESPN box). Guentzel 0G 1A 3 SOG (ESPN box, CBJ won in SO). Jack Hughes 0G 2A 5 SOG (CBS, NJD 9-2). Void legs come out of the multi."
   },
   {
    "id": "NHL-20261208-kayla",
@@ -2152,7 +2160,7 @@
      "stat": "sog",
      "threshold": 3,
      "est_hit": 0.76,
-     "result": "pending"
+     "result": "void"
     },
     {
      "player": "Jack Hughes",
@@ -2160,18 +2168,21 @@
      "stat": "sog",
      "threshold": 3,
      "est_hit": 0.74,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.6,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 122.0,
    "note": "Kayla: shots are her lane. Hagel 4.0 SOG a game, Hughes 3.9.",
    "blurb": "Kayla's lane is shots, and these two don't stop shooting.",
    "price_source": "Sportsbet NHL player markets load in-app only, so est. from Poisson on season per-game rates (nhl/prop-map.md).",
-   "signed_by": "nhl.matty"
+   "signed_by": "nhl.matty",
+   "settled_at": "2026-12-08T09:20:00Z",
+   "result_note": "MacKinnon DNP (lower body, 10th straight missed: ESPN, TSN). Kucherov and Hagel not in TB's lineup (ESPN box). Guentzel 0G 1A 3 SOG (ESPN box, CBJ won in SO). Jack Hughes 0G 2A 5 SOG (CBS, NJD 9-2). Void legs come out of the multi.",
+   "settled_price": 1.22
   },
   {
    "id": "NHL-20261208-sanna",
@@ -2191,18 +2202,20 @@
      "stat": "goal",
      "threshold": 1,
      "est_hit": 0.45,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 2.0,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 60,
-   "returned": null,
+   "returned": 0,
    "note": "Sanna: Guentzel's goal rate (0.59/g) runs slightly ahead of his expected goals, so she stakes small.",
    "blurb": "Sanna backs Guentzel to score at home, with a light stake.",
    "price_source": "Sportsbet NHL player markets load in-app only, so est. from Poisson on season per-game rates (nhl/prop-map.md).",
-   "signed_by": "nhl.matty"
+   "signed_by": "nhl.matty",
+   "settled_at": "2026-12-08T09:20:00Z",
+   "result_note": "MacKinnon DNP (lower body, 10th straight missed: ESPN, TSN). Kucherov and Hagel not in TB's lineup (ESPN box). Guentzel 0G 1A 3 SOG (ESPN box, CBJ won in SO). Jack Hughes 0G 2A 5 SOG (CBS, NJD 9-2). Void legs come out of the multi."
   },
   {
    "id": "CRI-20261209-team",
@@ -2389,6 +2402,273 @@
    "blurb": "Thandi backs Steve Smith's return at No.3 with a modest 30.",
    "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
    "signed_by": "cricket.marlon"
+  },
+  {
+   "id": "NBA-20261209-team",
+   "room": "nba",
+   "who": "nba.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-08T09:40:00Z",
+   "lock": "first tip (Wed 9 Dec, 11am Sydney)",
+   "games": [
+    "Celtics @ Hawks (Wed 9 Dec, 11am Sydney)",
+    "Spurs @ Grizzlies (Wed 9 Dec, 1:30pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "17/20",
+     "est_hit": 0.807,
+     "result": "pending"
+    },
+    {
+     "player": "Victor Wembanyama",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "18/21",
+     "est_hit": 0.859,
+     "result": "pending"
+    },
+    {
+     "player": "Victor Wembanyama",
+     "milestone": "To Record 8+ Rebounds",
+     "stat": "reb",
+     "threshold": 8,
+     "log_hits": "18/21",
+     "est_hit": 0.84,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.48,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Room bet across both games, signed by Gunnar (Zara recuses from Spurs games).",
+   "blurb": "The room backs the two headline stars: Tatum in Atlanta and Wembanyama in Memphis.",
+   "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
+   "signed_by": "nba.gunnar"
+  },
+  {
+   "id": "NBA-20261209-zara",
+   "room": "nba",
+   "who": "nba.zara",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-08T09:40:00Z",
+   "lock": "first tip (Wed 9 Dec, 11am Sydney)",
+   "games": [
+    "Celtics @ Hawks (Wed 9 Dec, 11am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "8/20",
+     "est_hit": 0.491,
+     "result": "pending"
+    },
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Record 6+ Rebounds",
+     "stat": "reb",
+     "threshold": 6,
+     "log_hits": "16/20",
+     "est_hit": 0.75,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.13,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Zara stays out of the Spurs game (her team). One-game Tatum double.",
+   "blurb": "Zara keeps it to Boston: Tatum to score and rebound like a star.",
+   "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261209-gunnar",
+   "room": "nba",
+   "who": "nba.gunnar",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-08T09:40:00Z",
+   "lock": "first tip (Wed 9 Dec, 11am Sydney)",
+   "games": [
+    "Celtics @ Hawks (Wed 9 Dec, 11am Sydney)",
+    "Spurs @ Grizzlies (Wed 9 Dec, 1:30pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Victor Wembanyama",
+     "milestone": "To Record 10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "17/21",
+     "est_hit": 0.759,
+     "result": "pending"
+    },
+    {
+     "player": "Cedric Coward",
+     "milestone": "To Record 6+ Rebounds",
+     "stat": "reb",
+     "threshold": 6,
+     "log_hits": "17/21",
+     "est_hit": 0.785,
+     "result": "pending"
+    },
+    {
+     "player": "Neemias Queta",
+     "milestone": "To Record 6+ Rebounds",
+     "stat": "reb",
+     "threshold": 6,
+     "log_hits": "14/20",
+     "est_hit": 0.72,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.1,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Gunnar goes boards again after Tuesday's cash.",
+   "blurb": "Gunnar sticks with what paid: rebounds, three ways.",
+   "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
+   "signed_by": "nba.gunnar"
+  },
+  {
+   "id": "NBA-20261209-matej",
+   "room": "nba",
+   "who": "nba.matej",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-08T09:40:00Z",
+   "lock": "first tip (Wed 9 Dec, 11am Sydney)",
+   "games": [
+    "Spurs @ Grizzlies (Wed 9 Dec, 1:30pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Ty Jerome",
+     "milestone": "To Score 15+ Points",
+     "stat": "pts",
+     "threshold": 15,
+     "log_hits": "14/17",
+     "est_hit": 0.837,
+     "result": "pending"
+    },
+    {
+     "player": "Cedric Coward",
+     "milestone": "To Score 15+ Points",
+     "stat": "pts",
+     "threshold": 15,
+     "log_hits": "14/21",
+     "est_hit": 0.639,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.68,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Matej: Grizzlies' two scorers at home.",
+   "blurb": "Matej backs Memphis's backcourt scoring at home.",
+   "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
+   "signed_by": "nba.gunnar"
+  },
+  {
+   "id": "NBA-20261209-aaliyah",
+   "room": "nba",
+   "who": "nba.aaliyah",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-08T09:40:00Z",
+   "lock": "first tip (Wed 9 Dec, 11am Sydney)",
+   "games": [
+    "Spurs @ Grizzlies (Wed 9 Dec, 1:30pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Victor Wembanyama",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "17/21",
+     "est_hit": 0.77,
+     "result": "pending"
+    },
+    {
+     "player": "Ty Jerome",
+     "milestone": "To Score 15+ Points",
+     "stat": "pts",
+     "threshold": 15,
+     "log_hits": "14/17",
+     "est_hit": 0.837,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.4,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Aaliyah: Wemby 25 plus Jerome 15, one game.",
+   "blurb": "Aaliyah lets a star be a star: Wembanyama, with Jerome alongside.",
+   "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
+   "signed_by": "nba.gunnar"
+  },
+  {
+   "id": "NBA-20261209-danny",
+   "room": "nba",
+   "who": "nba.danny",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-08T09:40:00Z",
+   "lock": "first tip (Wed 9 Dec, 11am Sydney)",
+   "games": [
+    "Celtics @ Hawks (Wed 9 Dec, 11am Sydney)",
+    "Spurs @ Grizzlies (Wed 9 Dec, 1:30pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "30+ Points + Rebounds + Assists",
+     "stat": "pra",
+     "threshold": 30,
+     "log_hits": "19/20",
+     "est_hit": 0.886,
+     "result": "pending"
+    },
+    {
+     "player": "Cedric Coward",
+     "milestone": "25+ Points + Rebounds + Assists",
+     "stat": "pra",
+     "threshold": 25,
+     "log_hits": "16/21",
+     "est_hit": 0.701,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.45,
+   "status": "pending",
+   "real_money": false,
+   "stake": 80,
+   "returned": null,
+   "note": "Danny keeps the PRA shape, across both games this time.",
+   "blurb": "Danny backs total production from Tatum and Coward.",
+   "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
+   "signed_by": "nba.gunnar"
   }
  ],
  "bankroll_rules": {

@@ -757,9 +757,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 31,
+  "session": 32,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Tue 8 Dec, 4:57pm",
+  "when": "Tue 8 Dec, 7:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -828,7 +828,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Tuesday slate in: Giannis, Siakam, Barnes, MPJ",
+  "headline": "Wednesday: Tatum and Wemby, two games",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -845,122 +845,118 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "cilla",
-    "text": "Tuesday's settled. Five of six won, even with Giannis out: team, Zara, Gunnar, Matej and Aaliyah. Danny lost on Siakam's PRA, 27 against 30."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Scottie Barnes scored FIFTY-FOUR. My leg needed twenty."
-   },
-   {
     "who": "zara",
-    "text": "Record-tying night for him. We'll take it, but we were lucky the void landed softly."
-   },
-   {
-    "who": "danny",
-    "text": "One rebound. Siakam got ONE rebound."
+    "text": "Two games tomorrow. I'm out of the Spurs one, so Gunnar signs those. New cap: nobody on more than three slips."
    },
    {
     "who": "gunnar",
-    "text": "Boards slip cashed. Told you rebounds don't care."
+    "text": "Tatum's on three, Wemby's on three. Checked."
+   },
+   {
+    "who": "danny",
+    "text": "And after NHL's mess, I'm checking every single name at 8am. The reports I found tonight were old."
+   },
+   {
+    "who": "zara",
+    "text": "Good. Tatum 25 for me, eight of twenty. I know. Thin. My call."
    }
   ],
   "card": [
    {
     "pick": "TEAM SGM stack · both games",
-    "line": "Giannis Antetokounmpo: 25+ Pts + 10+ Reb · Pascal Siakam: 20+ Pts · @2.26 est.",
+    "line": "Jayson Tatum: 20+ Pts · Victor Wembanyama: 20+ Pts + 8+ Reb · @1.48 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Giannis has been a monster in Miami and the room backs him to keep piling up points and boards against a Pacers side that's leaned on Siakam all season."
+    "why": "The room backs the two headline stars: Tatum in Atlanta and Wembanyama in Memphis."
    },
    {
     "pick": "Zara · personal",
-    "line": "Giannis Antetokounmpo: 12+ Reb · Scottie Barnes: 20+ Pts · Michael Porter Jr.: 15+ Pts · @2.47 est.",
+    "line": "Jayson Tatum: 25+ Pts + 6+ Reb · @2.13 est.",
     "stake": "$150",
     "status": "approved",
     "by": "Zara",
-    "why": "Zara spreads the room's risk tonight: Giannis on the glass, plus the two scorers carrying Toronto and Brooklyn."
+    "why": "Zara keeps it to Boston: Tatum to score and rebound like a star."
    },
    {
     "pick": "Gunnar · personal",
-    "line": "Giannis Antetokounmpo: 10+ Reb · Scottie Barnes: 6+ Reb · Michael Porter Jr.: 5+ Reb · @2.05 est.",
+    "line": "Victor Wembanyama: 10+ Reb · Cedric Coward: 6+ Reb · Neemias Queta: 6+ Reb · @2.10 est.",
     "stake": "$60",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar goes all-in on rebounds across three games, the steadiest numbers on the board."
+    "why": "Gunnar sticks with what paid: rebounds, three ways."
    },
    {
     "pick": "Matej · personal (one game)",
-    "line": "Pascal Siakam: 20+ Pts · Michael Porter Jr.: 2+ Threes · @1.53 est.",
+    "line": "Ty Jerome: 15+ Pts · Cedric Coward: 15+ Pts · @1.68 est.",
     "stake": "$50",
     "status": "approved",
     "by": "Matej",
-    "why": "Siakam has gone 20-plus in 16 of 21, and Porter Jr. hasn't stopped letting it fly from deep."
+    "why": "Matej backs Memphis's backcourt scoring at home."
    },
    {
     "pick": "Aaliyah · personal",
-    "line": "Giannis Antetokounmpo: 25+ Pts · Scottie Barnes: 20+ Pts · @1.76 est.",
+    "line": "Victor Wembanyama: 25+ Pts · Ty Jerome: 15+ Pts · @1.40 est.",
     "stake": "$200",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Two stars, two scoring lines: Giannis in Miami and Barnes in Toronto."
+    "why": "Aaliyah lets a star be a star: Wembanyama, with Jerome alongside."
    },
    {
     "pick": "Danny · personal (one game)",
-    "line": "Giannis Antetokounmpo: 40+ PRA · Pascal Siakam: 30+ PRA · @1.82 est.",
+    "line": "Jayson Tatum: 30+ PRA · Cedric Coward: 25+ PRA · @1.45 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Danny",
-    "why": "Danny runs Monday's winning shape back: total production from the two biggest workloads in Pacers-Heat."
+    "why": "Danny backs total production from Tatum and Coward."
    },
    {
     "pick": "TEAM · Mon 7 Dec",
-    "line": "Giannis Antetokounmpo: 25+ Pts + 10+ Reb · Pascal Siakam: 20+ Pts · @2.26 est.",
+    "line": "Jayson Tatum: 20+ Pts · Victor Wembanyama: 20+ Pts + 8+ Reb · @1.48 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Giannis has been a monster in Miami and the room backs him to keep piling up points and boards against a Pacers side that's leaned on Siakam all season."
+    "why": "The room backs the two headline stars: Tatum in Atlanta and Wembanyama in Memphis."
    },
    {
     "pick": "Zara · Mon",
-    "line": "Giannis Antetokounmpo: 12+ Reb · Scottie Barnes: 20+ Pts · Michael Porter Jr.: 15+ Pts · @2.47 est.",
+    "line": "Jayson Tatum: 25+ Pts + 6+ Reb · @2.13 est.",
     "stake": "$120",
     "status": "approved",
     "by": "Zara",
-    "why": "Zara spreads the room's risk tonight: Giannis on the glass, plus the two scorers carrying Toronto and Brooklyn."
+    "why": "Zara keeps it to Boston: Tatum to score and rebound like a star."
    },
    {
     "pick": "Gunnar · Mon",
-    "line": "Giannis Antetokounmpo: 10+ Reb · Scottie Barnes: 6+ Reb · Michael Porter Jr.: 5+ Reb · @2.05 est.",
+    "line": "Victor Wembanyama: 10+ Reb · Cedric Coward: 6+ Reb · Neemias Queta: 6+ Reb · @2.10 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar goes all-in on rebounds across three games, the steadiest numbers on the board."
+    "why": "Gunnar sticks with what paid: rebounds, three ways."
    },
    {
     "pick": "Matej · Mon",
-    "line": "Pascal Siakam: 20+ Pts · Michael Porter Jr.: 2+ Threes · @1.53 est.",
+    "line": "Ty Jerome: 15+ Pts · Cedric Coward: 15+ Pts · @1.68 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Matej",
-    "why": "Siakam has gone 20-plus in 16 of 21, and Porter Jr. hasn't stopped letting it fly from deep."
+    "why": "Matej backs Memphis's backcourt scoring at home."
    },
    {
     "pick": "Aaliyah · Mon",
-    "line": "Giannis Antetokounmpo: 25+ Pts · Scottie Barnes: 20+ Pts · @1.76 est.",
+    "line": "Victor Wembanyama: 25+ Pts · Ty Jerome: 15+ Pts · @1.40 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Two stars, two scoring lines: Giannis in Miami and Barnes in Toronto."
+    "why": "Aaliyah lets a star be a star: Wembanyama, with Jerome alongside."
    },
    {
     "pick": "Danny · Mon",
-    "line": "Giannis Antetokounmpo: 40+ PRA · Pascal Siakam: 30+ PRA · @1.82 est.",
+    "line": "Jayson Tatum: 30+ PRA · Cedric Coward: 25+ PRA · @1.45 est.",
     "stake": "$80",
     "status": "approved",
     "by": "Danny",
-    "why": "Danny runs Monday's winning shape back: total production from the two biggest workloads in Pacers-Heat."
+    "why": "Danny backs total production from Tatum and Coward."
    }
   ],
   "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -994,8 +990,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-08T05:58:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-08T08:59:00Z",
+  "dripMinutes": 15
  },
  "nfl": {
   "room": "nfl",
@@ -1183,9 +1179,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nhl": {
   "room": "nhl",
-  "session": 18,
+  "session": 19,
   "title": "Session 2 · Watch list for tonight (quick run)",
-  "when": "Tue 8 Dec, 1:57pm",
+  "when": "Tue 8 Dec, 7:57pm",
   "speakers": [
    {
     "id": "matty",
@@ -1228,6 +1224,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Margo Delacroix",
     "role": "Floor Head (US sports)",
     "color": "#5b7db1"
+   },
+   {
+    "id": "cilla",
+    "name": "Cilla",
+    "role": "Accountant",
+    "color": "#c0c0c0"
    }
   ],
   "headline": "First NHL slips: MacKinnon, Lightning line, shooters",
@@ -1247,16 +1249,28 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "darnell",
-    "text": "Avs won 2-1 in a shootout. Kadri and Chaffee scored in regulation, Makar in the shootout. No MacKinnon goal. My single's dead."
+    "who": "cilla",
+    "text": "NHL settled. MacKinnon didn't play: he's missed ten straight with a lower-body injury. Kucherov and Hagel sat too. Those legs are void."
+   },
+   {
+    "who": "cilla",
+    "text": "So: team slip void, Darnell's single void (stake back, I'd marked it lost this afternoon, corrected). Matty, Marc and Kayla won on what was left. Sanna lost: Guentzel didn't score."
    },
    {
     "who": "matty",
-    "text": "Shootout goals don't count, so that's a clean loss. Still waiting on his assists for the team slip."
+    "text": "We put an injured man on three slips. That's on me. I signed them."
    },
    {
     "who": "darnell",
-    "text": "Yeah. Should've stayed in my lane and waited for the goalies."
+    "text": "...I didn't check either. We both own it."
+   },
+   {
+    "who": "marc",
+    "text": "New rule, written down: nobody goes on a slip until we've seen him on a current report or a box score."
+   },
+   {
+    "who": "kayla",
+    "text": "Jack Hughes, five shots. At least my lane held."
    }
   ],
   "card": [],
@@ -1265,8 +1279,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
-  "postedAt": "2026-12-08T02:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-08T08:59:00Z",
+  "dripMinutes": 10
  },
  "nrl": {
   "room": "nrl",
@@ -1527,9 +1541,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "pf": {
   "room": "pf",
-  "session": 2,
+  "session": 3,
   "title": "🗂️ People & Finance · moving-in day",
-  "when": "Tue 8 Dec, 1:57pm",
+  "when": "Tue 8 Dec, 7:57pm",
   "speakers": [
    {
     "id": "cilla",
@@ -1561,11 +1575,11 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "cilla",
-    "text": "First NHL result in the books: Darnell's single, $60, lost. Room's first slip. It happens."
+    "text": "Correction logged: Darnell's single goes from lost to void. MacKinnon never played. I'd rather fix it than leave it wrong."
    },
    {
     "who": "grace",
-    "text": "I'll pop by and see how he's taking it. He was already hard on himself this morning."
+    "text": "I'll tell him. It'll help."
    }
   ],
   "card": [],
@@ -1574,7 +1588,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "First v3 payday at the Sunday 11pm run.",
-  "postedAt": "2026-12-08T02:58:00Z",
+  "postedAt": "2026-12-08T08:59:00Z",
   "dripMinutes": 30
  },
  "racing": {
