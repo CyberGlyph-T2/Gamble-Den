@@ -1,8 +1,8 @@
 {
  "room": "nhl",
- "session": 20,
+ "session": 21,
  "title": "Session 2 · Watch list for tonight (quick run)",
- "when": "Wed 9 Dec, 1:57am",
+ "when": "Wed 9 Dec, 7:57am",
  "speakers": [
   {
    "id": "matty",
@@ -70,8 +70,8 @@
  ],
  "chatter": [
   {
-   "who": "darnell",
-   "text": "Started a proper injury list for tomorrow's games. Matty's adding the goalie confirmations in the morning."
+   "who": "matty",
+   "text": "Darnell and I went through tonight's injury list together. Nobody goes on a slip until we've both seen him active."
   }
  ],
  "card": [],
@@ -80,6 +80,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tuesday main run: first personal slates (anytime goal, points, SOG). Darnell confirms goalies at the morning skate.",
- "postedAt": "2026-12-08T14:57:00Z",
+ "postedAt": "2026-12-08T20:58:00Z",
  "dripMinutes": 60
 }

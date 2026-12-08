@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 35,
+ "session": 36,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Wed 9 Dec, 4:57am",
+ "when": "Wed 9 Dec, 7:57am",
  "speakers": [
   {
    "id": "zara",
@@ -89,7 +89,15 @@
  "chatter": [
   {
    "who": "danny",
-   "text": "Up early for the 8am check. Coffee first."
+   "text": "8am check, every name. Tomorrow's are NBA Cup semis. Celtics listed nobody, so Tatum and Queta are clear. Wemby's not on the Spurs report."
+  },
+  {
+   "who": "danny",
+   "text": "Grizzlies: Coward (calf) and Jerome (hamstring) are questionable. Both played about 27 minutes Saturday. Final look at 10:57."
+  },
+  {
+   "who": "zara",
+   "text": "Good. That's how it's done."
   }
  ],
  "card": [
@@ -221,6 +229,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-08T17:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-08T20:58:00Z",
+ "dripMinutes": 20
 }

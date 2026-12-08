@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 16,
+ "session": 17,
  "title": "Session 1 · Perth prep",
- "when": "Wed 9 Dec, 4:57am",
+ "when": "Wed 9 Dec, 7:57am",
  "speakers": [
   {
    "id": "marlon",
@@ -52,8 +52,16 @@
  ],
  "chatter": [
   {
+   "who": "marlon",
+   "text": "XI's out. Head, Renshaw, Clayton, Smith, Green, Inglis, Carey, Cummins, Starc, Rocchiccioli, Boland. No Hazlewood."
+  },
+  {
    "who": "thandi",
-   "text": "In early. First Test day. Toss is the whole ballgame for our bowler slips."
+   "text": "Smith at four. Live."
+  },
+  {
+   "who": "immy",
+   "text": "Starc and Cummins both in, so both our bowler slips are live. One of us is going home sad."
   }
  ],
  "card": [],
@@ -62,6 +70,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-08T17:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-08T20:58:00Z",
+ "dripMinutes": 20
 }
