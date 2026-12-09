@@ -353,7 +353,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.053,
-  "utilisation": 0.0,
+  "utilisation": 0.07,
   "parts": {
    "start": 45,
    "results": 4.5,
@@ -373,7 +373,14 @@
    "max_night_pct": 21.4
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261209-aaliyah",
+    "craziness": 0,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nba.danny": {
   "trust": 49.5,
@@ -384,7 +391,7 @@
   "cooling_off": false,
   "streak_losses": 1,
   "drawdown": 0.074,
-  "utilisation": 0.0,
+  "utilisation": 0.08,
   "parts": {
    "start": 45,
    "results": 0.1,
@@ -404,7 +411,14 @@
    "max_night_pct": 19.9
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261209-danny",
+    "craziness": 0.8,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nba.gunnar": {
   "trust": 57.7,
@@ -415,7 +429,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.109,
-  "utilisation": 0.0,
+  "utilisation": 0.11,
   "parts": {
    "start": 55,
    "results": -1.3,
@@ -435,7 +449,14 @@
    "max_night_pct": 21.5
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261209-gunnar",
+    "craziness": 1.61,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nba.matej": {
   "trust": 50.1,
@@ -446,7 +467,7 @@
   "cooling_off": false,
   "streak_losses": 0,
   "drawdown": 0.0,
-  "utilisation": 0.0,
+  "utilisation": 0.09,
   "parts": {
    "start": 45,
    "results": 1.7,
@@ -466,35 +487,42 @@
    "max_night_pct": 20.0
   },
   "ufc_max_fights": null,
-  "pending": []
+  "pending": [
+   {
+    "id": "NBA-20261209-matej",
+    "craziness": 0.74,
+    "tier": 1,
+    "ok": true
+   }
+  ]
  },
  "nba.zara": {
-  "trust": 64.7,
-  "band": 18.6,
-  "proven": 46.0,
+  "trust": 69.0,
+  "band": 17.7,
+  "proven": 51.4,
   "max_tier": 2,
   "max_legs": 6,
   "cooling_off": false,
   "streak_losses": 0,
-  "drawdown": 0.213,
+  "drawdown": 0.1,
   "utilisation": 0.0,
   "parts": {
    "start": 64,
-   "results": -2.5,
-   "edge": 0.6,
-   "calibration": 0.6,
+   "results": -1.2,
+   "edge": 3.4,
+   "calibration": 0.8,
    "discipline": 2
   },
   "sample": {
-   "slips": 3,
-   "legs": 8,
-   "hits": 6,
-   "expected": 5.8,
-   "brier": 0.201
+   "slips": 4,
+   "legs": 10,
+   "hits": 8,
+   "expected": 7.1,
+   "brier": 0.193
   },
   "guide": {
-   "max_stake_pct": 5.2,
-   "max_night_pct": 22.9
+   "max_stake_pct": 5.5,
+   "max_night_pct": 23.8
   },
   "ufc_max_fights": null,
   "pending": []

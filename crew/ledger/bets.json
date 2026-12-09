@@ -2423,7 +2423,7 @@
      "threshold": 20,
      "log_hits": "17/20",
      "est_hit": 0.807,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Victor Wembanyama",
@@ -2474,7 +2474,7 @@
      "threshold": 25,
      "log_hits": "8/20",
      "est_hit": 0.491,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Jayson Tatum",
@@ -2483,19 +2483,22 @@
      "threshold": 6,
      "log_hits": "16/20",
      "est_hit": 0.75,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.13,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 213.0,
    "note": "Zara stays out of the Spurs game (her team). One-game Tatum double.",
    "blurb": "Zara keeps it to Boston: Tatum to score and rebound like a star.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
    "signed_by": "nba.zara",
-   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed.",
+   "settled_price": 2.13,
+   "settled_at": "2026-12-09T03:05:00Z",
+   "result_note": "BOS 111-97 ATL. Tatum 33 pts, 10 reb, 3 ast (NBC Sports; 33 + 10 also NerdSports)."
   },
   {
    "id": "NBA-20261209-gunnar",
@@ -2655,7 +2658,7 @@
      "threshold": 30,
      "log_hits": "19/20",
      "est_hit": 0.886,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Cedric Coward",

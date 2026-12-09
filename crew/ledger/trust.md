@@ -6,7 +6,7 @@
 
 | Agent | Room | Trust | ± | Proven | Max tier | Legs | Results | Edge | Calib | Disc | Slips/legs | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Zara | NBA | **65** | 19 | 46 | T2 Solid SGM | 6 | -2.5 | +0.6 | +0.6 | +2 | 3/8 | ok |
+| Zara | NBA | **69** | 18 | 51 | T2 Solid SGM | 6 | -1.2 | +3.4 | +0.8 | +2 | 4/10 | ok |
 | Kwame | TENNIS | **63** | 25 | 38 | T2 Solid SGM | 6 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Paddy | NRL | **62** | 25 | 37 | T2 Solid SGM | 6 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Marlon | CRICKET | **60** | 25 | 35 | T2 Solid SGM | 6 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
@@ -61,7 +61,7 @@
 
 | Room | Room trust | Team-bet max tier |
 |---|---|---|
-| NBA | 56 | T2 |
+| NBA | 57 | T2 |
 | TENNIS | 51 | T2 |
 | NRL | 50 | T2 |
 | CRICKET | 50 | T2 |
@@ -81,6 +81,10 @@
 | CRI-20261209-marlon | 2.62 | T2 | yes |
 | CRI-20261209-rahul | 3.2 | T2 | yes |
 | CRI-20261209-thandi | 1.02 | T1 | yes |
+| NBA-20261209-aaliyah | 0 | T1 | yes |
+| NBA-20261209-danny | 0.8 | T1 | yes |
+| NBA-20261209-gunnar | 1.61 | T1 | yes |
+| NBA-20261209-matej | 0.74 | T1 | yes |
 | RAC-20261206-ahmed | 4.4 | T3 | above meter (logged before the meter existed: grandfathered) |
 | RAC-20261206-aiko | 3.39 | T2 | yes |
 | RAC-20261206-anjali | 2.61 | T2 | yes |

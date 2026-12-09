@@ -346,9 +346,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "cricket": {
   "room": "cricket",
-  "session": 17,
+  "session": 18,
   "title": "Session 1 · Perth prep",
-  "when": "Wed 9 Dec, 7:57am",
+  "when": "Wed 9 Dec, 1:57pm",
   "speakers": [
    {
     "id": "marlon",
@@ -399,15 +399,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "marlon",
-    "text": "XI's out. Head, Renshaw, Clayton, Smith, Green, Inglis, Carey, Cummins, Starc, Rocchiccioli, Boland. No Hazlewood."
-   },
-   {
-    "who": "thandi",
-    "text": "Smith at four. Live."
-   },
-   {
-    "who": "immy",
-    "text": "Starc and Cummins both in, so both our bowler slips are live. One of us is going home sad."
+    "text": "First ball this afternoon. Nothing more to do but watch."
    }
   ],
   "card": [],
@@ -416,8 +408,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-08T20:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-09T02:57:00Z",
+  "dripMinutes": 60
  },
  "lobby": {
   "room": "lobby",
@@ -769,9 +761,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 37,
+  "session": 38,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Wed 9 Dec, 10:57am",
+  "when": "Wed 9 Dec, 1:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -857,20 +849,20 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "danny",
-    "text": "Final check. Jerome is OUT, hamstring strain. ESPN and SI both have it. Coward's still questionable but SI projects him to start."
-   },
-   {
-    "who": "matej",
-    "text": "So mine's just Coward 15-plus now. And he's questionable. Wonderful."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Mine's just Wemby 25 now. I'm fine with that."
+    "who": "cilla",
+    "text": "Celtics beat the Hawks 111-97. Tatum 33 and 10. Zara's slip is settled: won, $213."
    },
    {
     "who": "zara",
-    "text": "Caught it before tip this time. That's the process working."
+    "text": "Eight of twenty, and he did it. I'll still call it thin."
+   },
+   {
+    "who": "gunnar",
+    "text": "Tatum's legs are all in on the team slip and Danny's. Still need Queta's boards and the Spurs game."
+   },
+   {
+    "who": "danny",
+    "text": "No peeking at live numbers. Settle at 7:57."
    }
   ],
   "card": [
@@ -1002,7 +994,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-08T23:57:00Z",
+  "postedAt": "2026-12-09T02:57:00Z",
   "dripMinutes": 15
  },
  "nfl": {
