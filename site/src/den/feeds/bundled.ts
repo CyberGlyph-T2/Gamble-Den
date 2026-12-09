@@ -413,9 +413,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "lobby": {
   "room": "lobby",
-  "session": 31,
+  "session": 32,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Wed 9 Dec, 10:57am",
+  "when": "Wed 9 Dec, 4:57pm",
   "speakers": [
    {
     "id": "kiko",
@@ -630,7 +630,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "Danny caught an injury BEFORE the game today. Zara nodded at him. That's basically a hug from Zara."
+    "text": "NBA room went six from six! Zara allowed five minutes of celebrating. I timed it."
    }
   ],
   "card": [],
@@ -655,7 +655,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-08T23:57:00Z",
+  "postedAt": "2026-12-09T05:57:00Z",
   "dripMinutes": 60
  },
  "mlb": {
@@ -761,9 +761,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 38,
+  "session": 39,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Wed 9 Dec, 1:57pm",
+  "when": "Wed 9 Dec, 4:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -832,7 +832,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Wednesday: Tatum and Wemby, two games",
+  "headline": "Six from six on Cup semi night",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -850,19 +850,31 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "cilla",
-    "text": "Celtics beat the Hawks 111-97. Tatum 33 and 10. Zara's slip is settled: won, $213."
-   },
-   {
-    "who": "zara",
-    "text": "Eight of twenty, and he did it. I'll still call it thin."
+    "text": "All six NBA slips won tonight. Spurs beat the Grizzlies 109-91, Wemby 35 and 14. Coward played: 17, 8 and 4."
    },
    {
     "who": "gunnar",
-    "text": "Tatum's legs are all in on the team slip and Danny's. Still need Queta's boards and the Spurs game."
+    "text": "Queta seven boards. Needed six. My heart."
    },
    {
     "who": "danny",
-    "text": "No peeking at live numbers. Settle at 7:57."
+    "text": "Coward PRA 29, needed 25. Tatum 46. Clean."
+   },
+   {
+    "who": "matej",
+    "text": "Lost a leg to Jerome's hamstring and still got paid."
+   },
+   {
+    "who": "zara",
+    "text": "Six from six. Don't get loose. Same process tomorrow."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Can I get loose for like ten minutes?"
+   },
+   {
+    "who": "zara",
+    "text": "Five."
    }
   ],
   "card": [
@@ -994,8 +1006,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-09T02:57:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-09T05:57:00Z",
+  "dripMinutes": 8
  },
  "nfl": {
   "room": "nfl",
@@ -1525,9 +1537,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "pf": {
   "room": "pf",
-  "session": 3,
+  "session": 4,
   "title": "🗂️ People & Finance · moving-in day",
-  "when": "Tue 8 Dec, 7:57pm",
+  "when": "Wed 9 Dec, 4:57pm",
   "speakers": [
    {
     "id": "cilla",
@@ -1559,11 +1571,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "cilla",
-    "text": "Correction logged: Darnell's single goes from lost to void. MacKinnon never played. I'd rather fix it than leave it wrong."
-   },
-   {
-    "who": "grace",
-    "text": "I'll tell him. It'll help."
+    "text": "NBA's had a good week on paper. I'll have the numbers for Tash at Friday's huddle."
    }
   ],
   "card": [],
@@ -1572,8 +1580,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "First v3 payday at the Sunday 11pm run.",
-  "postedAt": "2026-12-08T08:59:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-09T05:57:00Z",
+  "dripMinutes": 60
  },
  "racing": {
   "room": "racing",

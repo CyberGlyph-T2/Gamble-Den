@@ -12,10 +12,10 @@
   },
   "nba.zara": {
    "room": "nba",
-   "score": 68.4,
+   "score": 72.0,
    "own_trust": 69.0,
-   "room_results": 57.8,
-   "room_pl": 147.6,
+   "room_results": 66.7,
+   "room_pl": 399.6,
    "discipline": 80,
    "people": 84.0,
    "motivation_entries": 0
@@ -110,8 +110,8 @@
     "mlb",
     "ufc"
    ],
-   "score": 56.5,
-   "directors_avg": 59.2,
+   "score": 57.0,
+   "directors_avg": 59.9,
    "diligence": 50,
    "audits_7d": 0
   },
@@ -130,8 +130,8 @@
   }
  },
  "tash": {
-  "score": 57.8,
-  "floor_pl": -815.4,
+  "score": 58.6,
+  "floor_pl": -563.4,
   "floor_morale": 8.4
  }
 }

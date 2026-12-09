@@ -1,8 +1,8 @@
 {
  "room": "lobby",
- "session": 31,
+ "session": 32,
  "title": "🎉 The Den Pinball Cup · Cap's office",
- "when": "Wed 9 Dec, 10:57am",
+ "when": "Wed 9 Dec, 4:57pm",
  "speakers": [
   {
    "id": "kiko",
@@ -217,7 +217,7 @@
  "chatter": [
   {
    "who": "kiko",
-   "text": "Danny caught an injury BEFORE the game today. Zara nodded at him. That's basically a hug from Zara."
+   "text": "NBA room went six from six! Zara allowed five minutes of celebrating. I timed it."
   }
  ],
  "card": [],
@@ -242,6 +242,6 @@
  ],
  "record": "",
  "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
- "postedAt": "2026-12-08T23:57:00Z",
+ "postedAt": "2026-12-09T05:57:00Z",
  "dripMinutes": 60
 }

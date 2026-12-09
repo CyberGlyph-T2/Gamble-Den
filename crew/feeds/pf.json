@@ -1,8 +1,8 @@
 {
  "room": "pf",
- "session": 3,
+ "session": 4,
  "title": "🗂️ People & Finance · moving-in day",
- "when": "Tue 8 Dec, 7:57pm",
+ "when": "Wed 9 Dec, 4:57pm",
  "speakers": [
   {
    "id": "cilla",
@@ -34,11 +34,7 @@
  "chatter": [
   {
    "who": "cilla",
-   "text": "Correction logged: Darnell's single goes from lost to void. MacKinnon never played. I'd rather fix it than leave it wrong."
-  },
-  {
-   "who": "grace",
-   "text": "I'll tell him. It'll help."
+   "text": "NBA's had a good week on paper. I'll have the numbers for Tash at Friday's huddle."
   }
  ],
  "card": [],
@@ -47,6 +43,6 @@
  "comp": [],
  "record": "",
  "next": "First v3 payday at the Sunday 11pm run.",
- "postedAt": "2026-12-08T08:59:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-09T05:57:00Z",
+ "dripMinutes": 60
 }

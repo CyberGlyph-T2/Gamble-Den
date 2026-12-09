@@ -2432,7 +2432,7 @@
      "threshold": 20,
      "log_hits": "18/21",
      "est_hit": 0.859,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Victor Wembanyama",
@@ -2441,19 +2441,22 @@
      "threshold": 8,
      "log_hits": "18/21",
      "est_hit": 0.84,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.48,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 148.0,
    "note": "Room bet across both games, signed by Gunnar (Zara recuses from Spurs games).",
    "blurb": "The room backs the two headline stars: Tatum in Atlanta and Wembanyama in Memphis.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
    "signed_by": "nba.gunnar",
-   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed.",
+   "settled_price": 1.48,
+   "settled_at": "2026-12-09T06:05:00Z",
+   "result_note": "BOS 111-97 ATL: Tatum 33/10/3 (NBC, NerdSports), Queta 7 reb (Bleacher Report box). SA 109-91 MEM: Wembanyama 35 pts 14 reb (Bleacher, KSAT/AP), Coward 17/8/4 (Bleacher). Jerome DNP: void."
   },
   {
    "id": "NBA-20261209-zara",
@@ -2520,7 +2523,7 @@
      "threshold": 10,
      "log_hits": "17/21",
      "est_hit": 0.759,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Cedric Coward",
@@ -2529,7 +2532,7 @@
      "threshold": 6,
      "log_hits": "17/21",
      "est_hit": 0.785,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Neemias Queta",
@@ -2538,19 +2541,22 @@
      "threshold": 6,
      "log_hits": "14/20",
      "est_hit": 0.72,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.1,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 210.0,
    "note": "Gunnar goes boards again after Tuesday's cash.",
    "blurb": "Gunnar sticks with what paid: rebounds, three ways.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
    "signed_by": "nba.gunnar",
-   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed.",
+   "settled_price": 2.1,
+   "settled_at": "2026-12-09T06:05:00Z",
+   "result_note": "BOS 111-97 ATL: Tatum 33/10/3 (NBC, NerdSports), Queta 7 reb (Bleacher Report box). SA 109-91 MEM: Wembanyama 35 pts 14 reb (Bleacher, KSAT/AP), Coward 17/8/4 (Bleacher). Jerome DNP: void."
   },
   {
    "id": "NBA-20261209-matej",
@@ -2580,20 +2586,23 @@
      "threshold": 15,
      "log_hits": "14/21",
      "est_hit": 0.639,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.41,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 141.0,
    "note": "Matej: Grizzlies' two scorers at home.",
    "blurb": "Matej backs Memphis's backcourt scoring at home.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
    "signed_by": "nba.gunnar",
    "est_price_original": 1.68,
-   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed.",
+   "settled_price": 1.41,
+   "settled_at": "2026-12-09T06:05:00Z",
+   "result_note": "BOS 111-97 ATL: Tatum 33/10/3 (NBC, NerdSports), Queta 7 reb (Bleacher Report box). SA 109-91 MEM: Wembanyama 35 pts 14 reb (Bleacher, KSAT/AP), Coward 17/8/4 (Bleacher). Jerome DNP: void."
   },
   {
    "id": "NBA-20261209-aaliyah",
@@ -2614,7 +2623,7 @@
      "threshold": 25,
      "log_hits": "17/21",
      "est_hit": 0.77,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Ty Jerome",
@@ -2627,16 +2636,19 @@
     }
    ],
    "est_price": 1.17,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 117.0,
    "note": "Aaliyah: Wemby 25 plus Jerome 15, one game.",
    "blurb": "Aaliyah lets a star be a star: Wembanyama, with Jerome alongside.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
    "signed_by": "nba.gunnar",
    "est_price_original": 1.4,
-   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed.",
+   "settled_price": 1.17,
+   "settled_at": "2026-12-09T06:05:00Z",
+   "result_note": "BOS 111-97 ATL: Tatum 33/10/3 (NBC, NerdSports), Queta 7 reb (Bleacher Report box). SA 109-91 MEM: Wembanyama 35 pts 14 reb (Bleacher, KSAT/AP), Coward 17/8/4 (Bleacher). Jerome DNP: void."
   },
   {
    "id": "NBA-20261209-danny",
@@ -2667,19 +2679,22 @@
      "threshold": 25,
      "log_hits": "16/21",
      "est_hit": 0.701,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.45,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 80,
-   "returned": null,
+   "returned": 116.0,
    "note": "Danny keeps the PRA shape, across both games this time.",
    "blurb": "Danny backs total production from Tatum and Coward.",
    "price_source": "Est. from ESPN game logs (to ~1 Dec) blended with a normal model. Injury status NOT yet verified: 8am run must confirm every player is active.",
    "signed_by": "nba.gunnar",
-   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed."
+   "injury_watch": "10:57am final: Ty Jerome OUT (right hamstring strain; ESPN 1:29pm ET 8 Dec, SI). Coward questionable (calf) but projected starter (SI): his legs stand, void if he sits. Tatum, Queta, Wembanyama not listed.",
+   "settled_price": 1.45,
+   "settled_at": "2026-12-09T06:05:00Z",
+   "result_note": "BOS 111-97 ATL: Tatum 33/10/3 (NBC, NerdSports), Queta 7 reb (Bleacher Report box). SA 109-91 MEM: Wembanyama 35 pts 14 reb (Bleacher, KSAT/AP), Coward 17/8/4 (Bleacher). Jerome DNP: void."
   }
  ],
  "bankroll_rules": {
