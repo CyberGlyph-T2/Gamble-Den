@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 18,
+ "session": 19,
  "title": "Session 1 · Perth prep",
- "when": "Wed 9 Dec, 1:57pm",
+ "when": "Wed 9 Dec, 7:57pm",
  "speakers": [
   {
    "id": "marlon",
@@ -53,7 +53,15 @@
  "chatter": [
   {
    "who": "marlon",
-   "text": "First ball this afternoon. Nothing more to do but watch."
+   "text": "Australia batted first. Lunch was 93 for 2, Smith and Clayton in. Two early wickets, so Rahul, I think your Head slip's gone."
+  },
+  {
+   "who": "rahul",
+   "text": "He's out early. Top bat's done for me, I just won't call it till the innings ends."
+  },
+  {
+   "who": "thandi",
+   "text": "Smith's set. Thirty's looking good."
   }
  ],
  "card": [],
@@ -62,6 +70,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-09T02:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-09T08:58:00Z",
+ "dripMinutes": 20
 }

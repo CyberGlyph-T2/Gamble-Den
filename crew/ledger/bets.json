@@ -2695,6 +2695,267 @@
    "settled_price": 1.45,
    "settled_at": "2026-12-09T06:05:00Z",
    "result_note": "BOS 111-97 ATL: Tatum 33/10/3 (NBC, NerdSports), Queta 7 reb (Bleacher Report box). SA 109-91 MEM: Wembanyama 35 pts 14 reb (Bleacher, KSAT/AP), Coward 17/8/4 (Bleacher). Jerome DNP: void."
+  },
+  {
+   "id": "NBA-20261210-team",
+   "room": "nba",
+   "who": "nba.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-09T09:30:00Z",
+   "lock": "first tip (Thu 10 Dec, ~11am Sydney)",
+   "games": [
+    "Suns @ Thunder (Thu 10 Dec Sydney)",
+    "Warriors @ Nuggets (Thu 10 Dec Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "18/20",
+     "est_hit": 0.823,
+     "result": "pending"
+    },
+    {
+     "player": "Nikola Jokic",
+     "milestone": "To Record 8+ Rebounds",
+     "stat": "reb",
+     "threshold": 8,
+     "log_hits": "13/14",
+     "est_hit": 0.847,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.29,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Room bet across three games, signed by Zara. Cade Cunningham leg pulled before logging: knee injury (FanDuel/Yahoo report him out or day-to-day).",
+   "blurb": "Two stars, two steady lines: SGA's scoring and Jokic on the glass.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261210-zara",
+   "room": "nba",
+   "who": "nba.zara",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-09T09:30:00Z",
+   "lock": "first tip (Thu 10 Dec, ~11am Sydney)",
+   "games": [
+    "Mavericks @ Trail Blazers (Thu 10 Dec Sydney)",
+    "Warriors @ Nuggets (Thu 10 Dec Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Nikola Jokic",
+     "milestone": "To Record 10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "8/14",
+     "est_hit": 0.619,
+     "result": "pending"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "16/19",
+     "est_hit": 0.767,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.9,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Zara: Jokic boards and Avdija's scoring.",
+   "blurb": "Zara pairs Jokic's rebounding with Avdija's scoring in Portland.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261210-gunnar",
+   "room": "nba",
+   "who": "nba.gunnar",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-09T09:30:00Z",
+   "lock": "first tip (Thu 10 Dec, ~11am Sydney)",
+   "games": [
+    "Hornets @ Knicks (Thu 10 Dec Sydney)",
+    "Mavericks @ Trail Blazers (Thu 10 Dec Sydney)",
+    "Warriors @ Nuggets (Thu 10 Dec Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Donovan Clingan",
+     "milestone": "To Record 8+ Rebounds",
+     "stat": "reb",
+     "threshold": 8,
+     "log_hits": "19/21",
+     "est_hit": 0.841,
+     "result": "pending"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "milestone": "To Record 10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "20/20",
+     "est_hit": 0.864,
+     "result": "pending"
+    },
+    {
+     "player": "Nikola Jokic",
+     "milestone": "To Record 8+ Rebounds",
+     "stat": "reb",
+     "threshold": 8,
+     "log_hits": "13/14",
+     "est_hit": 0.847,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.46,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Gunnar: boards across three games, again.",
+   "blurb": "Gunnar's rebound run continues: Clingan, Towns and Jokic.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261210-matej",
+   "room": "nba",
+   "who": "nba.matej",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-09T09:30:00Z",
+   "lock": "first tip (Thu 10 Dec, ~11am Sydney)",
+   "games": [
+    "Hornets @ Knicks (Thu 10 Dec Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jalen Brunson",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "11/21",
+     "est_hit": 0.547,
+     "result": "pending"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "milestone": "To Record 12+ Rebounds",
+     "stat": "reb",
+     "threshold": 12,
+     "log_hits": "15/20",
+     "est_hit": 0.683,
+     "result": "pending"
+    }
+   ],
+   "est_price": 2.41,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Matej sits out the Lakers game (his team). Runs back Monday's winning Knicks pair.",
+   "blurb": "Matej runs back the Knicks pair that paid on Monday.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261210-aaliyah",
+   "room": "nba",
+   "who": "nba.aaliyah",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-09T09:30:00Z",
+   "lock": "first tip (Thu 10 Dec, ~11am Sydney)",
+   "games": [
+    "Lakers @ Jazz (Thu 10 Dec Sydney)",
+    "Suns @ Thunder (Thu 10 Dec Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "18/20",
+     "est_hit": 0.823,
+     "result": "pending"
+    },
+    {
+     "player": "Luka Doncic",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "18/19",
+     "est_hit": 0.88,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.24,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Aaliyah sits out Warriors games. Two stars, 25 each.",
+   "blurb": "Two stars, 25 apiece: SGA at home and Luka in Utah.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261210-danny",
+   "room": "nba",
+   "who": "nba.danny",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-09T09:30:00Z",
+   "lock": "first tip (Thu 10 Dec, ~11am Sydney)",
+   "games": [
+    "Lakers @ Jazz (Thu 10 Dec Sydney)",
+    "Suns @ Thunder (Thu 10 Dec Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Luka Doncic",
+     "milestone": "40+ Points + Rebounds + Assists",
+     "stat": "pra",
+     "threshold": 40,
+     "log_hits": "16/19",
+     "est_hit": 0.808,
+     "result": "pending"
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "milestone": "35+ Points + Rebounds + Assists",
+     "stat": "pra",
+     "threshold": 35,
+     "log_hits": "16/20",
+     "est_hit": 0.756,
+     "result": "pending"
+    }
+   ],
+   "est_price": 1.47,
+   "status": "pending",
+   "real_money": false,
+   "stake": 80,
+   "returned": null,
+   "note": "Danny sits out the Knicks game (his team). PRA shape again.",
+   "blurb": "Danny backs total production from Luka and SGA.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
+   "signed_by": "nba.zara"
   }
  ],
  "bankroll_rules": {

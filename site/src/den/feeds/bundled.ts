@@ -346,9 +346,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "cricket": {
   "room": "cricket",
-  "session": 18,
+  "session": 19,
   "title": "Session 1 · Perth prep",
-  "when": "Wed 9 Dec, 1:57pm",
+  "when": "Wed 9 Dec, 7:57pm",
   "speakers": [
    {
     "id": "marlon",
@@ -399,7 +399,15 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "marlon",
-    "text": "First ball this afternoon. Nothing more to do but watch."
+    "text": "Australia batted first. Lunch was 93 for 2, Smith and Clayton in. Two early wickets, so Rahul, I think your Head slip's gone."
+   },
+   {
+    "who": "rahul",
+    "text": "He's out early. Top bat's done for me, I just won't call it till the innings ends."
+   },
+   {
+    "who": "thandi",
+    "text": "Smith's set. Thirty's looking good."
    }
   ],
   "card": [],
@@ -408,8 +416,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-09T02:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-09T08:58:00Z",
+  "dripMinutes": 20
  },
  "lobby": {
   "room": "lobby",
@@ -660,9 +668,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "mlb": {
   "room": "mlb",
-  "session": 8,
+  "session": 9,
   "title": "Session 2 · Hot stove, 5am (quick run)",
-  "when": "Mon 7 Dec, 7:57pm",
+  "when": "Wed 9 Dec, 7:57pm",
   "speakers": [
    {
     "id": "rafi",
@@ -731,23 +739,15 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "gus",
-    "text": "Monday, staking and discipline. Cody, bring me every paper bet you'd have made this week."
+    "text": "Wednesday lab. Cody rebuilt Gunnar's rebound slips by hand."
    },
    {
     "who": "cody",
-    "text": "Didn't make any, Gus. Off-season. Just watched NBA and lost my mind on the SGA thing."
+    "text": "Rebounds are boring and they keep paying."
    },
    {
     "who": "gus",
-    "text": "Good. Then today's lesson is the slips you didn't make. Zara put one leg on three slips and lost three times. Why?"
-   },
-   {
-    "who": "cody",
-    "text": "Uh. All eggs, one basket?"
-   },
-   {
-    "who": "gus",
-    "text": "Correlated exposure. Write it in your journal, in your own words. Friday you tell me where you'd cap it."
+    "text": "Boring is the job, son."
    }
   ],
   "card": [],
@@ -756,14 +756,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "More hot-stove moves. Spring training in Feb.",
-  "postedAt": "2026-12-07T09:00:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-09T08:58:00Z",
+  "dripMinutes": 20
  },
  "nba": {
   "room": "nba",
-  "session": 39,
+  "session": 40,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Wed 9 Dec, 4:57pm",
+  "when": "Wed 9 Dec, 7:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -832,7 +832,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Six from six on Cup semi night",
+  "headline": "Thursday: 13-game slate",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -849,130 +849,122 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "cilla",
-    "text": "All six NBA slips won tonight. Spurs beat the Grizzlies 109-91, Wemby 35 and 14. Coward played: 17, 8 and 4."
+    "who": "zara",
+    "text": "Thirteen games tomorrow. We're picking from five. Cade's knee is a problem, so he's off the team slip before it's even logged."
    },
    {
     "who": "gunnar",
-    "text": "Queta seven boards. Needed six. My heart."
-   },
-   {
-    "who": "danny",
-    "text": "Coward PRA 29, needed 25. Tatum 46. Clean."
+    "text": "Rebounds again. Clingan, Towns, Jokic."
    },
    {
     "who": "matej",
-    "text": "Lost a leg to Jerome's hamstring and still got paid."
+    "text": "Brunson 25 and KAT 12 again. It paid Monday."
+   },
+   {
+    "who": "danny",
+    "text": "Luka and SGA PRA. Not the Knicks game, before anyone asks."
    },
    {
     "who": "zara",
-    "text": "Six from six. Don't get loose. Same process tomorrow."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Can I get loose for like ten minutes?"
-   },
-   {
-    "who": "zara",
-    "text": "Five."
+    "text": "Checks at 8 and 10:57. Every name."
    }
   ],
   "card": [
    {
     "pick": "TEAM SGM stack · both games",
-    "line": "Jayson Tatum: 20+ Pts · Victor Wembanyama: 20+ Pts + 8+ Reb · @1.48 est.",
+    "line": "Shai Gilgeous-Alexander: 25+ Pts · Nikola Jokic: 8+ Reb · @1.29 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "The room backs the two headline stars: Tatum in Atlanta and Wembanyama in Memphis."
+    "why": "Two stars, two steady lines: SGA's scoring and Jokic on the glass."
    },
    {
     "pick": "Zara · personal",
-    "line": "Jayson Tatum: 25+ Pts + 6+ Reb · @2.13 est.",
+    "line": "Nikola Jokic: 10+ Reb · Deni Avdija: 20+ Pts · @1.90 est.",
     "stake": "$150",
     "status": "approved",
     "by": "Zara",
-    "why": "Zara keeps it to Boston: Tatum to score and rebound like a star."
+    "why": "Zara pairs Jokic's rebounding with Avdija's scoring in Portland."
    },
    {
     "pick": "Gunnar · personal",
-    "line": "Victor Wembanyama: 10+ Reb · Cedric Coward: 6+ Reb · Neemias Queta: 6+ Reb · @2.10 est.",
+    "line": "Donovan Clingan: 8+ Reb · Karl-Anthony Towns: 10+ Reb · Nikola Jokic: 8+ Reb · @1.46 est.",
     "stake": "$60",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar sticks with what paid: rebounds, three ways."
+    "why": "Gunnar's rebound run continues: Clingan, Towns and Jokic."
    },
    {
     "pick": "Matej · personal (one game)",
-    "line": "Ty Jerome: 15+ Pts · Cedric Coward: 15+ Pts · @1.68 est.",
+    "line": "Jalen Brunson: 25+ Pts · Karl-Anthony Towns: 12+ Reb · @2.41 est.",
     "stake": "$50",
     "status": "approved",
     "by": "Matej",
-    "why": "Matej backs Memphis's backcourt scoring at home."
+    "why": "Matej runs back the Knicks pair that paid on Monday."
    },
    {
     "pick": "Aaliyah · personal",
-    "line": "Victor Wembanyama: 25+ Pts · Ty Jerome: 15+ Pts · @1.40 est.",
+    "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · @1.24 est.",
     "stake": "$200",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Aaliyah lets a star be a star: Wembanyama, with Jerome alongside."
+    "why": "Two stars, 25 apiece: SGA at home and Luka in Utah."
    },
    {
     "pick": "Danny · personal (one game)",
-    "line": "Jayson Tatum: 30+ PRA · Cedric Coward: 25+ PRA · @1.45 est.",
+    "line": "Luka Doncic: 40+ PRA · Shai Gilgeous-Alexander: 35+ PRA · @1.47 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Danny",
-    "why": "Danny backs total production from Tatum and Coward."
+    "why": "Danny backs total production from Luka and SGA."
    },
    {
     "pick": "TEAM · Mon 7 Dec",
-    "line": "Jayson Tatum: 20+ Pts · Victor Wembanyama: 20+ Pts + 8+ Reb · @1.48 est.",
+    "line": "Shai Gilgeous-Alexander: 25+ Pts · Nikola Jokic: 8+ Reb · @1.29 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "The room backs the two headline stars: Tatum in Atlanta and Wembanyama in Memphis."
+    "why": "Two stars, two steady lines: SGA's scoring and Jokic on the glass."
    },
    {
     "pick": "Zara · Mon",
-    "line": "Jayson Tatum: 25+ Pts + 6+ Reb · @2.13 est.",
+    "line": "Nikola Jokic: 10+ Reb · Deni Avdija: 20+ Pts · @1.90 est.",
     "stake": "$120",
     "status": "approved",
     "by": "Zara",
-    "why": "Zara keeps it to Boston: Tatum to score and rebound like a star."
+    "why": "Zara pairs Jokic's rebounding with Avdija's scoring in Portland."
    },
    {
     "pick": "Gunnar · Mon",
-    "line": "Victor Wembanyama: 10+ Reb · Cedric Coward: 6+ Reb · Neemias Queta: 6+ Reb · @2.10 est.",
+    "line": "Donovan Clingan: 8+ Reb · Karl-Anthony Towns: 10+ Reb · Nikola Jokic: 8+ Reb · @1.46 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar sticks with what paid: rebounds, three ways."
+    "why": "Gunnar's rebound run continues: Clingan, Towns and Jokic."
    },
    {
     "pick": "Matej · Mon",
-    "line": "Ty Jerome: 15+ Pts · Cedric Coward: 15+ Pts · @1.68 est.",
+    "line": "Jalen Brunson: 25+ Pts · Karl-Anthony Towns: 12+ Reb · @2.41 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Matej",
-    "why": "Matej backs Memphis's backcourt scoring at home."
+    "why": "Matej runs back the Knicks pair that paid on Monday."
    },
    {
     "pick": "Aaliyah · Mon",
-    "line": "Victor Wembanyama: 25+ Pts · Ty Jerome: 15+ Pts · @1.40 est.",
+    "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · @1.24 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Aaliyah lets a star be a star: Wembanyama, with Jerome alongside."
+    "why": "Two stars, 25 apiece: SGA at home and Luka in Utah."
    },
    {
     "pick": "Danny · Mon",
-    "line": "Jayson Tatum: 30+ PRA · Cedric Coward: 25+ PRA · @1.45 est.",
+    "line": "Luka Doncic: 40+ PRA · Shai Gilgeous-Alexander: 35+ PRA · @1.47 est.",
     "stake": "$80",
     "status": "approved",
     "by": "Danny",
-    "why": "Danny backs total production from Tatum and Coward."
+    "why": "Danny backs total production from Luka and SGA."
    }
   ],
   "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -1006,8 +998,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-09T05:57:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-09T08:58:00Z",
+  "dripMinutes": 12
  },
  "nfl": {
   "room": "nfl",
