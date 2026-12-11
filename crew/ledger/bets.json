@@ -2958,18 +2958,145 @@
      "threshold": 35,
      "log_hits": "16/20",
      "est_hit": 0.756,
-     "result": "pending"
+     "result": "hit",
+     "actual": 36
     }
    ],
    "est_price": 1.47,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 80,
-   "returned": null,
-   "note": "Danny sits out the Knicks game (his team). PRA shape again. Luka DNP: leg void. SGA PRA 35 needs his assists (25 pts + 9 reb = 34); no readable source lists them yet.",
+   "returned": 95.2,
+   "note": "Danny sits out the Knicks game (his team). PRA shape again. Luka DNP: leg void. SGA PRA 36 found Sat 12 Dec.",
    "blurb": "Danny backs total production from Luka and SGA.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "settled_price": 1.19,
+   "settled_at": "2026-12-11T21:10:00Z",
+   "result_note": "OKC 123-104 PHX: SGA 25 pts, 9 reb, 2 ast = PRA 36 (RotoWire game note; 25/9 also ABC/AP). Luka DNP (calf contusion): leg void, price recomputed on the SGA leg (0.9/0.756 = 1.19)."
+  },
+  {
+   "id": "NBA-20261212-team",
+   "who": "nba.team",
+   "type": "team",
+   "stake": 100,
+   "est_price": 1.42,
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "18/21",
+     "est_hit": 0.816,
+     "result": "pending"
+    },
+    {
+     "player": "Victor Wembanyama",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "17/21",
+     "est_hit": 0.778,
+     "result": "pending"
+    }
+   ],
+   "note": "Room bet signed by Gunnar (Zara recused: Spurs). One-game night, so the room keeps it to the two stars.",
+   "blurb": "One game, two stars: Tatum for 20 and Wembanyama for 25 in the Cup Final.",
+   "room": "nba",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-11T21:20:00Z",
+   "lock": "tip-off (Sat 12 Dec ~12pm Sydney)",
+   "games": [
+    "Celtics v Spurs, NBA Cup Final, Indianapolis (Sat 12 Dec ~12pm Sydney)"
+   ],
+   "status": "pending",
+   "real_money": false,
+   "returned": null,
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Fox Sports + Bleacher Report (Cup Final is the only NBA game US Fri 11 Dec). Injuries: Celtics clean (Yahoo, Sports Mole); Wembanyama questionable (knee) but expected to play (Shams via CBS/RotoWire, 2:05pm ET Fri). Legs void if a player sits.",
+   "signed_by": "nba.gunnar"
+  },
+  {
+   "id": "NBA-20261212-gunnar",
+   "who": "nba.gunnar",
+   "type": "personal",
+   "stake": 100,
+   "est_price": 1.68,
+   "legs": [
+    {
+     "player": "Victor Wembanyama",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "17/21",
+     "est_hit": 0.754,
+     "result": "pending"
+    },
+    {
+     "player": "Neemias Queta",
+     "milestone": "6+ Rebounds",
+     "stat": "reb",
+     "threshold": 6,
+     "log_hits": "14/20",
+     "est_hit": 0.712,
+     "result": "pending"
+    }
+   ],
+   "note": "Rebounds again. Risk flagged by Gunnar himself: Mitchell Robinson is back for Boston and could eat Queta minutes.",
+   "blurb": "Gunnar goes to the glass at both ends: Wemby 10 boards, Queta 6.",
+   "room": "nba",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-11T21:20:00Z",
+   "lock": "tip-off (Sat 12 Dec ~12pm Sydney)",
+   "games": [
+    "Celtics v Spurs, NBA Cup Final, Indianapolis (Sat 12 Dec ~12pm Sydney)"
+   ],
+   "status": "pending",
+   "real_money": false,
+   "returned": null,
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Fox Sports + Bleacher Report (Cup Final is the only NBA game US Fri 11 Dec). Injuries: Celtics clean (Yahoo, Sports Mole); Wembanyama questionable (knee) but expected to play (Shams via CBS/RotoWire, 2:05pm ET Fri). Legs void if a player sits.",
+   "signed_by": "nba.gunnar"
+  },
+  {
+   "id": "NBA-20261212-aaliyah",
+   "who": "nba.aaliyah",
+   "type": "personal",
+   "stake": 100,
+   "est_price": 1.39,
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "18/21",
+     "est_hit": 0.816,
+     "result": "pending"
+    },
+    {
+     "player": "Jayson Tatum",
+     "milestone": "6+ Rebounds",
+     "stat": "reb",
+     "threshold": 6,
+     "log_hits": "17/21",
+     "est_hit": 0.743,
+     "result": "pending"
+    }
+   ],
+   "note": "Same-player SGM, joint priced with rho 0.25.",
+   "blurb": "Aaliyah lets a star be a star: Tatum 20 and 6 off a 33-point semi.",
+   "room": "nba",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-11T21:20:00Z",
+   "lock": "tip-off (Sat 12 Dec ~12pm Sydney)",
+   "games": [
+    "Celtics v Spurs, NBA Cup Final, Indianapolis (Sat 12 Dec ~12pm Sydney)"
+   ],
+   "status": "pending",
+   "real_money": false,
+   "returned": null,
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Fox Sports + Bleacher Report (Cup Final is the only NBA game US Fri 11 Dec). Injuries: Celtics clean (Yahoo, Sports Mole); Wembanyama questionable (knee) but expected to play (Shams via CBS/RotoWire, 2:05pm ET Fri). Legs void if a player sits.",
+   "signed_by": "nba.gunnar"
   }
  ],
  "bankroll_rules": {

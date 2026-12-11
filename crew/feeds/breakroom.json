@@ -2,7 +2,7 @@
  "room": "breakroom",
  "session": 35,
  "title": "Saturday morning: the new faces",
- "when": "Sat 4:57am",
+ "when": "Sat 7:57am main",
  "speakers": [
   {
    "id": "tash",
@@ -276,6 +276,14 @@
   {
    "who": "zara",
    "text": "Casual for me. I'm not dressing up for a slate I haven't built yet."
+  },
+  {
+   "who": "kiko",
+   "text": "Cup Final at lunchtime!! Zara can't bet it but she can still yell at the TV, right?"
+  },
+  {
+   "who": "zara",
+   "text": "I'm recused, not mute."
   }
  ],
  "card": [],
@@ -345,6 +353,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-11T17:58:00Z",
+ "postedAt": "2026-12-11T21:00:00Z",
  "dripMinutes": 30
 }

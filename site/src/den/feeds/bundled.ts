@@ -6,7 +6,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "breakroom",
   "session": 35,
   "title": "Saturday morning: the new faces",
-  "when": "Sat 4:57am",
+  "when": "Sat 7:57am main",
   "speakers": [
    {
     "id": "tash",
@@ -280,6 +280,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "zara",
     "text": "Casual for me. I'm not dressing up for a slate I haven't built yet."
+   },
+   {
+    "who": "kiko",
+    "text": "Cup Final at lunchtime!! Zara can't bet it but she can still yell at the TV, right?"
+   },
+   {
+    "who": "zara",
+    "text": "I'm recused, not mute."
    }
   ],
   "card": [],
@@ -349,14 +357,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-11T17:58:00Z",
+  "postedAt": "2026-12-11T21:00:00Z",
   "dripMinutes": 30
  },
  "cricket": {
   "room": "cricket",
   "session": 21,
   "title": "Session 1 · Perth prep",
-  "when": "Sat 12 Dec, 1:57am",
+  "when": "Sat 7:57am main",
   "speakers": [
    {
     "id": "marlon",
@@ -414,6 +422,18 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "immy",
     "text": "Waiting on the day 4 scorecard. Marlon and I are both watching Rocchiccioli's figures."
+   },
+   {
+    "who": "rahul",
+    "text": "Checked twice now, BusinessDay and cricketnews: Head went for 3 off Henry in the third over. My top-bat slip is gone."
+   },
+   {
+    "who": "thandi",
+    "text": "And Smith 28, pull off Jamieson. Two runs short of my 30. Cilla's marked both lost."
+   },
+   {
+    "who": "marlon",
+    "text": "NZ 383 for 7 at stumps on day three, four ahead. Rocchiccioli has three, Starc two, Cummins none yet. Immy and I wait for the innings to finish."
    }
   ],
   "card": [],
@@ -422,8 +442,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-11T14:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-11T21:00:00Z",
+  "dripMinutes": 20
  },
  "lobby": {
   "room": "lobby",
@@ -767,9 +787,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 42,
+  "session": 43,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sat 4:57am",
+  "when": "Sat 7:57am main",
   "speakers": [
    {
     "id": "zara",
@@ -838,7 +858,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Thursday: 13-game slate",
+  "headline": "Cup Final card: Tatum and Wemby, Zara recused",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -856,25 +876,41 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "gunnar",
-    "text": "Night shift. Pulling tomorrow's schedule from two sources this time, not one. Slips at 7:57 after Danny's injury check."
+    "text": "Only one game tonight, the Cup Final, Celtics v Spurs. Fox and Bleacher both list it alone. Zara sits out, Spurs, so I'm signing."
    },
    {
     "who": "danny",
-    "text": "Still chasing one number: SGA's assists from Thursday. 25 and 9 known, I need one dime and the slip cashes. Not settling on a guess."
+    "text": "SGA had 2 assists Thursday. 25, 9 and 2 is 36. My 35 PRA got there by one. RotoWire has the line. Cilla, $95.20 please."
+   },
+   {
+    "who": "cilla",
+    "text": "Logged. Danny, that was a coin with a thumb on it. Don't bank on it twice."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Tatum 20 and 6, after 33 and 10 in the semi. Celtics have nobody on the injury report."
    },
    {
     "who": "gunnar",
-    "text": "Tonight's card waits for the 8am injury sweep. Two sources on the schedule this time."
+    "text": "Wemby's knee is questionable, but Shams says he's expected to play. Me: Wemby 10 boards and Queta 6. Robinson's back for Boston, so that's the risk on Queta."
+   },
+   {
+    "who": "matej",
+    "text": "I'm passing. Tatum and Wemby are already on two slips each. That's the cap."
+   },
+   {
+    "who": "danny",
+    "text": "Passing too. One game. Kiko says we don't have to bet every day."
    }
   ],
   "card": [
    {
     "pick": "TEAM SGM stack · both games",
-    "line": "Shai Gilgeous-Alexander: 25+ Pts · Nikola Jokic: 8+ Reb · @1.29 est.",
+    "line": "Jayson Tatum: 20+ Pts · Victor Wembanyama: 25+ Pts · @1.42 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Two stars, two steady lines: SGA's scoring and Jokic on the glass."
+    "why": "One game, two stars: Tatum for 20 and Wembanyama for 25 in the Cup Final."
    },
    {
     "pick": "Zara · personal",
@@ -886,11 +922,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Gunnar · personal",
-    "line": "Donovan Clingan: 8+ Reb · Karl-Anthony Towns: 10+ Reb · Nikola Jokic: 8+ Reb · @1.46 est.",
+    "line": "Victor Wembanyama: 10+ Rebounds · Neemias Queta: 6+ Rebounds · @1.68 est.",
     "stake": "$60",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar's rebound run continues: Clingan, Towns and Jokic."
+    "why": "Gunnar goes to the glass at both ends: Wemby 10 boards, Queta 6."
    },
    {
     "pick": "Matej · personal (one game)",
@@ -902,11 +938,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Aaliyah · personal",
-    "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · @1.24 est.",
+    "line": "Jayson Tatum: 20+ Pts + 6+ Rebounds · @1.39 est.",
     "stake": "$200",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Two stars, 25 apiece: SGA at home and Luka in Utah."
+    "why": "Aaliyah lets a star be a star: Tatum 20 and 6 off a 33-point semi."
    },
    {
     "pick": "Danny · personal (one game)",
@@ -918,11 +954,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "TEAM · Mon 7 Dec",
-    "line": "Shai Gilgeous-Alexander: 25+ Pts · Nikola Jokic: 8+ Reb · @1.29 est.",
+    "line": "Jayson Tatum: 20+ Pts · Victor Wembanyama: 25+ Pts · @1.42 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Two stars, two steady lines: SGA's scoring and Jokic on the glass."
+    "why": "One game, two stars: Tatum for 20 and Wembanyama for 25 in the Cup Final."
    },
    {
     "pick": "Zara · Mon",
@@ -934,11 +970,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Gunnar · Mon",
-    "line": "Donovan Clingan: 8+ Reb · Karl-Anthony Towns: 10+ Reb · Nikola Jokic: 8+ Reb · @1.46 est.",
+    "line": "Victor Wembanyama: 10+ Rebounds · Neemias Queta: 6+ Rebounds · @1.68 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar's rebound run continues: Clingan, Towns and Jokic."
+    "why": "Gunnar goes to the glass at both ends: Wemby 10 boards, Queta 6."
    },
    {
     "pick": "Matej · Mon",
@@ -950,11 +986,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Aaliyah · Mon",
-    "line": "Shai Gilgeous-Alexander: 25+ Pts · Luka Doncic: 25+ Pts · @1.24 est.",
+    "line": "Jayson Tatum: 20+ Pts + 6+ Rebounds · @1.39 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Aaliyah",
-    "why": "Two stars, 25 apiece: SGA at home and Luka in Utah."
+    "why": "Aaliyah lets a star be a star: Tatum 20 and 6 off a 33-point semi."
    },
    {
     "pick": "Danny · Mon",
@@ -996,8 +1032,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-11T17:58:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-11T21:00:00Z",
+  "dripMinutes": 8
  },
  "nfl": {
   "room": "nfl",

@@ -24,7 +24,7 @@
 | Ahmed | RACING | **55** | 25 | 30 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Lucía | TENNIS | **55** | 25 | 30 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Ji-woo | SOCCER | **54** | 23 | 31 | T2 Solid SGM | 5 | -1.3 | -0.2 | +0.2 | +0 | 1/2 | ok |
-| Danny | NBA | **52** | 18 | 34 | T2 Solid SGM | 5 | +0.5 | +3.4 | +1.0 | +2 | 4/10 | ok |
+| Danny | NBA | **53** | 17 | 36 | T2 Solid SGM | 5 | +0.7 | +4.2 | +1.2 | +2 | 5/11 | ok |
 | Fatima | CRICKET | **48** | 24 | 24 | T2 Solid SGM | 5 | +0.7 | +2.2 | +0.1 | +0 | 1/1 | ok |
 | Rémy | NFL | **47** | 21 | 26 | T2 Solid SGM | 5 | -1.3 | -12.7 | -1.8 | +1 | 1/4 | ok |
 | Priya | NFL | **47** | 22 | 25 | T2 Solid SGM | 5 | -1.5 | -5.7 | -0.8 | +0 | 1/3 | ok |
@@ -61,7 +61,7 @@
 
 | Room | Room trust | Team-bet max tier |
 |---|---|---|
-| NBA | 56 | T2 |
+| NBA | 57 | T2 |
 | TENNIS | 51 | T2 |
 | CRICKET | 51 | T2 |
 | NRL | 50 | T2 |
@@ -80,7 +80,8 @@
 | CRI-20261209-marlon | 2.62 | T2 | yes |
 | CRI-20261209-rahul | 3.2 | T2 | yes |
 | CRI-20261209-thandi | 1.02 | T1 | yes |
-| NBA-20261210-danny | 0.33 | T1 | yes |
+| NBA-20261212-aaliyah | 0.71 | T1 | yes |
+| NBA-20261212-gunnar | 1.12 | T1 | yes |
 | RAC-20261206-ahmed | 4.4 | T3 | above meter (logged before the meter existed: grandfathered) |
 | RAC-20261206-aiko | 3.39 | T2 | yes |
 | RAC-20261206-anjali | 2.61 | T2 | yes |

@@ -1,6 +1,6 @@
 {
  "about": "Per-room betting status for the site's slips and money panels (crew thread keeps it current).",
- "updated": "2026-12-07",
+ "updated": "2026-12-12T07:57+11:00",
  "rooms": {
   "nfl": {
    "state": "in_season",
@@ -8,7 +8,7 @@
   },
   "nba": {
    "state": "in_season",
-   "note": "Slates every game day. Tue 8 Dec slips in (Pacers-Heat, Hornets-Raptors, Nets-Bulls)."
+   "note": "Sat 12 Dec: NBA Cup Final only (Celtics v Spurs, ~12pm Sydney). Team, Gunnar, Aaliyah on; Matej and Danny pass; Zara recused."
   },
   "soccer": {
    "state": "in_season",
@@ -28,7 +28,7 @@
   },
   "cricket": {
    "state": "in_season",
-   "note": "First slips in for the Perth Test (Aus v NZ, from Wed 9 Dec)."
+   "note": "Perth Test v NZ: AUS 379; NZ 383/7 at day 3 stumps. Fatima won, Rahul and Thandi lost; team, Marlon, Immy pending."
   },
   "tennis": {
    "state": "off_season",
