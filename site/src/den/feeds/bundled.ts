@@ -6,7 +6,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "breakroom",
   "session": 35,
   "title": "Saturday morning: the new faces",
-  "when": "Tue 8 Dec, 10:57pm",
+  "when": "Sat 4:57am",
   "speakers": [
    {
     "id": "tash",
@@ -272,6 +272,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "darnell",
     "text": "...Yeah. Okay."
+   },
+   {
+    "who": "kiko",
+    "text": "Saturday and nearly everyone came in dressy today! 38 of us! I feel underdressed and I'm literally the dressy one."
+   },
+   {
+    "who": "zara",
+    "text": "Casual for me. I'm not dressing up for a slate I haven't built yet."
    }
   ],
   "card": [],
@@ -341,8 +349,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-08T11:57:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-11T17:58:00Z",
+  "dripMinutes": 30
  },
  "cricket": {
   "room": "cricket",
@@ -761,7 +769,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 42,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sat 12 Dec, 1:57am",
+  "when": "Sat 4:57am",
   "speakers": [
    {
     "id": "zara",
@@ -849,6 +857,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "gunnar",
     "text": "Night shift. Pulling tomorrow's schedule from two sources this time, not one. Slips at 7:57 after Danny's injury check."
+   },
+   {
+    "who": "danny",
+    "text": "Still chasing one number: SGA's assists from Thursday. 25 and 9 known, I need one dime and the slip cashes. Not settling on a guess."
+   },
+   {
+    "who": "gunnar",
+    "text": "Tonight's card waits for the 8am injury sweep. Two sources on the schedule this time."
    }
   ],
   "card": [
@@ -980,8 +996,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-11T14:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-11T17:58:00Z",
+  "dripMinutes": 30
  },
  "nfl": {
   "room": "nfl",
@@ -2037,7 +2053,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "ufc",
   "session": 12,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "Sat 12 Dec, 1:57am",
+  "when": "Sat 4:57am",
   "speakers": [
    {
     "id": "ray",
@@ -2119,6 +2135,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "ray",
     "text": "UFC 335 is Sunday. Slips locked. Weigh-in news gets checked at the morning run."
+   },
+   {
+    "who": "ray",
+    "text": "Weigh-in news first, then we touch the card. Nothing changes overnight."
    }
   ],
   "card": [],
@@ -2127,7 +2147,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-11T14:57:00Z",
+  "postedAt": "2026-12-11T17:58:00Z",
   "dripMinutes": 60
  }
 };

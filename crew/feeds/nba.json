@@ -2,7 +2,7 @@
  "room": "nba",
  "session": 42,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sat 12 Dec, 1:57am",
+ "when": "Sat 4:57am",
  "speakers": [
   {
    "id": "zara",
@@ -90,6 +90,14 @@
   {
    "who": "gunnar",
    "text": "Night shift. Pulling tomorrow's schedule from two sources this time, not one. Slips at 7:57 after Danny's injury check."
+  },
+  {
+   "who": "danny",
+   "text": "Still chasing one number: SGA's assists from Thursday. 25 and 9 known, I need one dime and the slip cashes. Not settling on a guess."
+  },
+  {
+   "who": "gunnar",
+   "text": "Tonight's card waits for the 8am injury sweep. Two sources on the schedule this time."
   }
  ],
  "card": [
@@ -221,6 +229,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-11T14:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-11T17:58:00Z",
+ "dripMinutes": 30
 }

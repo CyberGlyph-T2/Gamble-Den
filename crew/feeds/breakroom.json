@@ -2,7 +2,7 @@
  "room": "breakroom",
  "session": 35,
  "title": "Saturday morning: the new faces",
- "when": "Tue 8 Dec, 10:57pm",
+ "when": "Sat 4:57am",
  "speakers": [
   {
    "id": "tash",
@@ -268,6 +268,14 @@
   {
    "who": "darnell",
    "text": "...Yeah. Okay."
+  },
+  {
+   "who": "kiko",
+   "text": "Saturday and nearly everyone came in dressy today! 38 of us! I feel underdressed and I'm literally the dressy one."
+  },
+  {
+   "who": "zara",
+   "text": "Casual for me. I'm not dressing up for a slate I haven't built yet."
   }
  ],
  "card": [],
@@ -337,6 +345,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-08T11:57:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-11T17:58:00Z",
+ "dripMinutes": 30
 }
