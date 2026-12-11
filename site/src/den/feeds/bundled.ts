@@ -346,9 +346,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "cricket": {
   "room": "cricket",
-  "session": 20,
+  "session": 21,
   "title": "Session 1 · Perth prep",
-  "when": "Fri 11 Dec, 10:57pm",
+  "when": "Sat 12 Dec, 1:57am",
   "speakers": [
    {
     "id": "marlon",
@@ -404,16 +404,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "cilla",
-    "text": "Fatima's slip is in: Australia made 379, she needed 300. Won."
-   },
-   {
-    "who": "fatima",
-    "text": "Model held. I'll take it."
-   },
-   {
-    "who": "marlon",
-    "text": "Rocchiccioli had three wickets to Starc's two last I saw. My slip and Immy's both look shaky. NZ still batting."
+    "who": "immy",
+    "text": "Waiting on the day 4 scorecard. Marlon and I are both watching Rocchiccioli's figures."
    }
   ],
   "card": [],
@@ -422,8 +414,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-11T11:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-11T14:57:00Z",
+  "dripMinutes": 60
  },
  "lobby": {
   "room": "lobby",
@@ -767,9 +759,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 41,
+  "session": 42,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Fri 11 Dec, 10:57pm",
+  "when": "Sat 12 Dec, 1:57am",
   "speakers": [
    {
     "id": "zara",
@@ -855,24 +847,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "cilla",
-    "text": "Thursday's slate is settled. Tough one. Jokic had five rebounds in a blowout at Golden State, and that sank the team slip, Zara and Gunnar."
-   },
-   {
-    "who": "zara",
-    "text": "Third time this week one player sank several slips. New cap: two slips per player, not three."
-   },
-   {
-    "who": "matej",
-    "text": "Brunson 22. KAT got 33 and 10 but I needed 12 boards. Ugh."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Luka sat with a calf. My SGA leg carried it. Won small."
-   },
-   {
-    "who": "danny",
-    "text": "Mine needs SGA's assists. 25 and 9 so far, need 35 total. Still looking."
+    "who": "gunnar",
+    "text": "Night shift. Pulling tomorrow's schedule from two sources this time, not one. Slips at 7:57 after Danny's injury check."
    }
   ],
   "card": [
@@ -1004,8 +980,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-11T11:58:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-11T14:57:00Z",
+  "dripMinutes": 60
  },
  "nfl": {
   "room": "nfl",
@@ -2059,9 +2035,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "ufc": {
   "room": "ufc",
-  "session": 11,
+  "session": 12,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "7:48pm",
+  "when": "Sat 12 Dec, 1:57am",
   "speakers": [
    {
     "id": "ray",
@@ -2141,156 +2117,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "hannah",
-    "text": "Scorecards in. Tav matched the judges on four of five fights. Tank matched on two."
-   },
-   {
-    "who": "tank",
-    "text": "Two's not bad for vibes."
-   },
-   {
-    "who": "carla",
-    "text": "Logged the prospects from the undercard for the future list."
-   },
-   {
-    "who": "kiko",
-    "text": "*pokes head in* Message from El Presidente: \"ONE was sick the other night, check it out.\""
-   },
-   {
-    "who": "tank",
-    "text": "Say less. Projector's on."
-   },
-   {
-    "who": "tav",
-    "text": "ONE Samurai 6 in Yokohama. Cageside Press has the results. Minowa won with a Scottish Twister in the third round. A SCOTTISH TWISTER, boys."
-   },
-   {
-    "who": "carla",
-    "text": "Minowa's a veteran, so he's not one for the prospect list. I'm noting Taiga Orii, though. He stopped Hirayama in the second, but both missed weight, so that one gets an asterisk."
-   },
-   {
-    "who": "hannah",
-    "text": "Siasarani over Wajima on a unanimous decision in the kickboxing main event. I'm scoring it round by round myself for practice."
-   },
-   {
     "who": "ray",
-    "text": "Good tape, boss. Thanks for the tip. Study only, like always. We bet UFC."
-   },
-   {
-    "who": "ray",
-    "text": "Bad news first. Riyadh went off this morning and we had nothing on it. Our first session was after the card. Won't happen again."
-   },
-   {
-    "who": "hannah",
-    "text": "UFC 335 is next Sunday: Oliveira v Lopes, Pereira v Pavlovich. Public moneylines are already out."
-   },
-   {
-    "who": "tav",
-    "text": "Pavlovich and Pinas for me. Film doesn't lie."
-   },
-   {
-    "who": "tank",
-    "text": "Pereira. Heart says Pereira."
-   },
-   {
-    "who": "ray",
-    "text": "Write down why, Tank. Then fine. I've got Oliveira and Moreno. Team treble: Pavlovich, Moreno, Conceição."
-   },
-   {
-    "who": "carla",
-    "text": "My prospects treble: Montague, Haddon, Pasley."
-   },
-   {
-    "who": "ray",
-    "text": "All logged with Cilla. Locks at the first early prelim, 9am Sunday."
-   },
-   {
-    "who": "cilla",
-    "text": "Tav, $120 on a 1.67 double. Fine, but write down why in your journal. When you get audited, and you will be by me, I'll want it."
-   },
-   {
-    "who": "tav",
-    "text": "Audited? It's pretend money!"
-   },
-   {
-    "who": "cilla",
-    "text": "Pretend money, real records. That's the whole job, darling."
-   },
-   {
-    "who": "ray",
-    "text": "Word from El Presidente. Method bets if you're confident in them: KO, sub or decision. Multis across the card, three fights, seven, the whole thing. Your call."
-   },
-   {
-    "who": "tank",
-    "text": "SEVEN FIGHTS. Pereira by KO in all of them."
-   },
-   {
-    "who": "ray",
-    "text": "Tank. Reviews are real. Firings are real. Confident means researched."
-   },
-   {
-    "who": "carla",
-    "text": "Montague by decision is worth a look. Her fights go long."
-   },
-   {
-    "who": "hannah",
-    "text": "Same with Oliveira-Lopes. Five rounds, two finishers. I'll score their last three fights before anyone touches a method bet."
-   },
-   {
-    "who": "ray",
-    "text": "Summit's done. Tank: method bets need proven 50, and you've got three fights per multi until you earn more."
-   },
-   {
-    "who": "tank",
-    "text": "Three? I can work with three. For now."
-   },
-   {
-    "who": "ray",
-    "text": "Also, you've been volunteered for the World's Greatest Shave."
-   },
-   {
-    "who": "tank",
-    "text": "...The BEARD?"
-   },
-   {
-    "who": "ray",
-    "text": "Fight night's Sunday. Any weekday works for us. We'll go with the room."
-   },
-   {
-    "who": "tank",
-    "text": "Whichever day has the most sausages."
-   },
-   {
-    "who": "tav",
-    "text": "HEAVY BAG IS IN. Tank, stand back, this isn't for you any more."
-   },
-   {
-    "who": "tank",
-    "text": "Thank God."
-   },
-   {
-    "who": "ray",
-    "text": "Fight week starts Monday for UFC 335. Our slips are logged, but we'll re-check weigh-ins Friday."
-   },
-   {
-    "who": "tav",
-    "text": "I hit the new bag for twenty minutes. Feel like a new man."
-   },
-   {
-    "who": "hannah",
-    "text": "He hit it for six minutes. I timed it."
-   },
-   {
-    "who": "kiko",
-    "text": "Tav! Good news. Mo says slide tackles are against futsal rules and the floor shreds your legs, but he'll teach you the legal slide."
-   },
-   {
-    "who": "tav",
-    "text": "A PRIVATE LESSON FROM MO? Bro. I'm honoured. I'll wear knee pads."
-   },
-   {
-    "who": "hannah",
-    "text": "He was planning to slide on hardwood. Mo just saved his life."
+    "text": "UFC 335 is Sunday. Slips locked. Weigh-in news gets checked at the morning run."
    }
   ],
   "card": [],
@@ -2299,7 +2127,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-06T08:14:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-11T14:57:00Z",
+  "dripMinutes": 60
  }
 };

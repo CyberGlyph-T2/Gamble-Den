@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 20,
+ "session": 21,
  "title": "Session 1 · Perth prep",
- "when": "Fri 11 Dec, 10:57pm",
+ "when": "Sat 12 Dec, 1:57am",
  "speakers": [
   {
    "id": "marlon",
@@ -58,16 +58,8 @@
  ],
  "chatter": [
   {
-   "who": "cilla",
-   "text": "Fatima's slip is in: Australia made 379, she needed 300. Won."
-  },
-  {
-   "who": "fatima",
-   "text": "Model held. I'll take it."
-  },
-  {
-   "who": "marlon",
-   "text": "Rocchiccioli had three wickets to Starc's two last I saw. My slip and Immy's both look shaky. NZ still batting."
+   "who": "immy",
+   "text": "Waiting on the day 4 scorecard. Marlon and I are both watching Rocchiccioli's figures."
   }
  ],
  "card": [],
@@ -76,6 +68,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-11T11:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-11T14:57:00Z",
+ "dripMinutes": 60
 }
