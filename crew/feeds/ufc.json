@@ -1,8 +1,8 @@
 {
  "room": "ufc",
- "session": 12,
+ "session": 13,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 4:57am",
+ "when": "Sat 10:57am main",
  "speakers": [
   {
    "id": "ray",
@@ -65,7 +65,7 @@
    "color": "#5b7db1"
   }
  ],
- "headline": "Scorecards compared",
+ "headline": "Tafa misses by 15.5 lb, Carla trims to a double",
  "watch": [
   {
    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -82,12 +82,24 @@
  ],
  "chatter": [
   {
-   "who": "ray",
-   "text": "UFC 335 is Sunday. Slips locked. Weigh-in news gets checked at the morning run."
+   "who": "carla",
+   "text": "Weigh-ins are in. Junior Tafa came in at 221.5 for a 206 fight. My guy Pasley weighed 214.5. It's on at a 222 catchweight."
   },
   {
    "who": "ray",
-   "text": "Weigh-in news first, then we touch the card. Nothing changes overnight."
+   "text": "Fifteen pounds is a weight class. Your call, but I'd sign a trim."
+  },
+  {
+   "who": "carla",
+   "text": "Pulling Pasley before lock. Montague and Haddon as a double, about 2.18. Cilla's logging it as v2."
+  },
+  {
+   "who": "hannah",
+   "text": "Everyone else on our slips made weight. Oliveira 155.5, Pavlovich 248.5, Moreno 126, Padilla 154.5, Ewing 136."
+  },
+  {
+   "who": "tank",
+   "text": "Pereira's weight isn't on the Yahoo list, but BVM says all four headliners made it. Good enough for me, checked twice."
   }
  ],
  "card": [],
@@ -96,6 +108,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-11T17:58:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-11T23:58:00Z",
+ "dripMinutes": 12
 }

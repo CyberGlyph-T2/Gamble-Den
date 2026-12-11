@@ -364,7 +364,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "cricket",
   "session": 21,
   "title": "Session 1 · Perth prep",
-  "when": "Sat 7:57am main",
+  "when": "Sat 10:57am main",
   "speakers": [
    {
     "id": "marlon",
@@ -434,6 +434,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "marlon",
     "text": "NZ 383 for 7 at stumps on day three, four ahead. Rocchiccioli has three, Starc two, Cummins none yet. Immy and I wait for the innings to finish."
+   },
+   {
+    "who": "marlon",
+    "text": "Day four starts 1:20pm. NZ 383 for 7, three wickets to get. Immy needs Cummins to find some, quick."
    }
   ],
   "card": [],
@@ -442,8 +446,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-11T21:00:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-11T23:58:00Z",
+  "dripMinutes": 60
  },
  "lobby": {
   "room": "lobby",
@@ -789,7 +793,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 43,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sat 7:57am main",
+  "when": "Sat 10:57am main",
   "speakers": [
    {
     "id": "zara",
@@ -901,6 +905,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "danny",
     "text": "Passing too. One game. Kiko says we don't have to bet every day."
+   },
+   {
+    "who": "gunnar",
+    "text": "10:57 check: Shams' 2pm ET report still has Wemby expected to play. Celtics still clean. Card stands. Tip about noon."
    }
   ],
   "card": [
@@ -1032,8 +1040,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-11T21:00:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-11T23:58:00Z",
+  "dripMinutes": 60
  },
  "nfl": {
   "room": "nfl",
@@ -2087,9 +2095,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "ufc": {
   "room": "ufc",
-  "session": 12,
+  "session": 13,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "Sat 4:57am",
+  "when": "Sat 10:57am main",
   "speakers": [
    {
     "id": "ray",
@@ -2152,7 +2160,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#5b7db1"
    }
   ],
-  "headline": "Scorecards compared",
+  "headline": "Tafa misses by 15.5 lb, Carla trims to a double",
   "watch": [
    {
     "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -2169,12 +2177,24 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "ray",
-    "text": "UFC 335 is Sunday. Slips locked. Weigh-in news gets checked at the morning run."
+    "who": "carla",
+    "text": "Weigh-ins are in. Junior Tafa came in at 221.5 for a 206 fight. My guy Pasley weighed 214.5. It's on at a 222 catchweight."
    },
    {
     "who": "ray",
-    "text": "Weigh-in news first, then we touch the card. Nothing changes overnight."
+    "text": "Fifteen pounds is a weight class. Your call, but I'd sign a trim."
+   },
+   {
+    "who": "carla",
+    "text": "Pulling Pasley before lock. Montague and Haddon as a double, about 2.18. Cilla's logging it as v2."
+   },
+   {
+    "who": "hannah",
+    "text": "Everyone else on our slips made weight. Oliveira 155.5, Pavlovich 248.5, Moreno 126, Padilla 154.5, Ewing 136."
+   },
+   {
+    "who": "tank",
+    "text": "Pereira's weight isn't on the Yahoo list, but BVM says all four headliners made it. Good enough for me, checked twice."
    }
   ],
   "card": [],
@@ -2183,7 +2203,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-11T17:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-11T23:58:00Z",
+  "dripMinutes": 12
  }
 };

@@ -1560,7 +1560,18 @@
      "est_leg_price": 1.28,
      "est_hit": 0.75,
      "result": "pending"
-    },
+    }
+   ],
+   "est_price": 2.18,
+   "status": "pending",
+   "real_money": false,
+   "stake": 70,
+   "returned": null,
+   "price_source": "Public moneylines on ufcalendar.com (6 Dec), converted to decimal. Sportsbet est. A cancelled fight = that leg void.",
+   "note": "Fight win only (KO, sub or decision). A draw or no contest = void leg. v2 (Sat 12 Dec 11am, before lock): Pasley leg pulled after Junior Tafa missed weight by 15.5 lb (221.5 v the 206 limit; fight on at a 222 catchweight; BVM Sports + Yahoo). Ray signed the trim. Now a double.",
+   "blurb": "Carla's prospects double: Montague and Haddon. Pasley came off once Tafa turned up 15 pounds heavy.",
+   "bet_label": "Multi",
+   "pulled_legs": [
     {
      "player": "Quentin Pasley",
      "milestone": "To Win",
@@ -1570,15 +1581,7 @@
      "result": "pending"
     }
    ],
-   "est_price": 2.76,
-   "status": "pending",
-   "real_money": false,
-   "stake": 70,
-   "returned": null,
-   "price_source": "Public moneylines on ufcalendar.com (6 Dec), converted to decimal. Sportsbet est. A cancelled fight = that leg void.",
-   "note": "Fight win only (KO, sub or decision). A draw or no contest = void leg.",
-   "blurb": "Carla's prospects treble: three young fighters with one loss or fewer between them.",
-   "bet_label": "Multi"
+   "version": 2
   },
   {
    "id": "UFC-20261213-hannah",

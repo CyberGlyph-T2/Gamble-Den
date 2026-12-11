@@ -2,7 +2,7 @@
  "room": "nba",
  "session": 43,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sat 7:57am main",
+ "when": "Sat 10:57am main",
  "speakers": [
   {
    "id": "zara",
@@ -114,6 +114,10 @@
   {
    "who": "danny",
    "text": "Passing too. One game. Kiko says we don't have to bet every day."
+  },
+  {
+   "who": "gunnar",
+   "text": "10:57 check: Shams' 2pm ET report still has Wemby expected to play. Celtics still clean. Card stands. Tip about noon."
   }
  ],
  "card": [
@@ -245,6 +249,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-11T21:00:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-11T23:58:00Z",
+ "dripMinutes": 60
 }

@@ -2,7 +2,7 @@
  "room": "cricket",
  "session": 21,
  "title": "Session 1 · Perth prep",
- "when": "Sat 7:57am main",
+ "when": "Sat 10:57am main",
  "speakers": [
   {
    "id": "marlon",
@@ -72,6 +72,10 @@
   {
    "who": "marlon",
    "text": "NZ 383 for 7 at stumps on day three, four ahead. Rocchiccioli has three, Starc two, Cummins none yet. Immy and I wait for the innings to finish."
+  },
+  {
+   "who": "marlon",
+   "text": "Day four starts 1:20pm. NZ 383 for 7, three wickets to get. Immy needs Cummins to find some, quick."
   }
  ],
  "card": [],
@@ -80,6 +84,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-11T21:00:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-11T23:58:00Z",
+ "dripMinutes": 60
 }
