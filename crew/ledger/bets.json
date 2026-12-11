@@ -2328,18 +2328,21 @@
      "milestone": "Australia 1st innings 300+ runs",
      "stat": "team_runs",
      "est_hit": 0.55,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.64,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 80,
-   "returned": null,
+   "returned": 131.2,
    "note": "Fatima: model estimate only, no first-innings sample for this pitch yet.",
    "blurb": "Fatima's model backs Australia to post 300 in their first dig.",
    "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
-   "signed_by": "cricket.marlon"
+   "signed_by": "cricket.marlon",
+   "settled_price": 1.64,
+   "settled_at": "2026-12-11T12:10:00Z",
+   "result_note": "Australia 379 all out, 1st innings (VAVEL scorecard; matches 'AUS 379' in day-3 stumps header)."
   },
   {
    "id": "CRI-20261209-immy",
@@ -2716,7 +2719,7 @@
      "threshold": 25,
      "log_hits": "18/20",
      "est_hit": 0.823,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Nikola Jokic",
@@ -2725,18 +2728,20 @@
      "threshold": 8,
      "log_hits": "13/14",
      "est_hit": 0.847,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 1.29,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Room bet across three games, signed by Zara. Cade Cunningham leg pulled before logging: knee injury (FanDuel/Yahoo report him out or day-to-day).",
    "blurb": "Two stars, two steady lines: SGA's scoring and Jokic on the glass.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "settled_at": "2026-12-11T12:10:00Z",
+   "result_note": "US Wed-Thu 10 Dec games (legz listed them a day early). OKC 123-104 PHX: SGA 25 pts 9 reb (ABC/AP, NerdSports). GSW 142-117 DEN: Jokic 18/5/7 (NBC). DAL 129-95 POR: Avdija 27, Clingan 10 reb (digestsports). NYK 114-103 CHA: Towns 33/10, Brunson 22 (ABC/AP). Luka DNP (calf contusion, Lakers Daily): legs void."
   },
   {
    "id": "NBA-20261210-zara",
@@ -2758,7 +2763,7 @@
      "threshold": 10,
      "log_hits": "8/14",
      "est_hit": 0.619,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Deni Avdija",
@@ -2767,18 +2772,20 @@
      "threshold": 20,
      "log_hits": "16/19",
      "est_hit": 0.767,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.9,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Zara: Jokic boards and Avdija's scoring.",
    "blurb": "Zara pairs Jokic's rebounding with Avdija's scoring in Portland.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "settled_at": "2026-12-11T12:10:00Z",
+   "result_note": "US Wed-Thu 10 Dec games (legz listed them a day early). OKC 123-104 PHX: SGA 25 pts 9 reb (ABC/AP, NerdSports). GSW 142-117 DEN: Jokic 18/5/7 (NBC). DAL 129-95 POR: Avdija 27, Clingan 10 reb (digestsports). NYK 114-103 CHA: Towns 33/10, Brunson 22 (ABC/AP). Luka DNP (calf contusion, Lakers Daily): legs void."
   },
   {
    "id": "NBA-20261210-gunnar",
@@ -2801,7 +2808,7 @@
      "threshold": 8,
      "log_hits": "19/21",
      "est_hit": 0.841,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Karl-Anthony Towns",
@@ -2810,7 +2817,7 @@
      "threshold": 10,
      "log_hits": "20/20",
      "est_hit": 0.864,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Nikola Jokic",
@@ -2819,18 +2826,20 @@
      "threshold": 8,
      "log_hits": "13/14",
      "est_hit": 0.847,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 1.46,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Gunnar: boards across three games, again.",
    "blurb": "Gunnar's rebound run continues: Clingan, Towns and Jokic.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "settled_at": "2026-12-11T12:10:00Z",
+   "result_note": "US Wed-Thu 10 Dec games (legz listed them a day early). OKC 123-104 PHX: SGA 25 pts 9 reb (ABC/AP, NerdSports). GSW 142-117 DEN: Jokic 18/5/7 (NBC). DAL 129-95 POR: Avdija 27, Clingan 10 reb (digestsports). NYK 114-103 CHA: Towns 33/10, Brunson 22 (ABC/AP). Luka DNP (calf contusion, Lakers Daily): legs void."
   },
   {
    "id": "NBA-20261210-matej",
@@ -2851,7 +2860,7 @@
      "threshold": 25,
      "log_hits": "11/21",
      "est_hit": 0.547,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Karl-Anthony Towns",
@@ -2860,18 +2869,20 @@
      "threshold": 12,
      "log_hits": "15/20",
      "est_hit": 0.683,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 2.41,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Matej sits out the Lakers game (his team). Runs back Monday's winning Knicks pair.",
    "blurb": "Matej runs back the Knicks pair that paid on Monday.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "settled_at": "2026-12-11T12:10:00Z",
+   "result_note": "US Wed-Thu 10 Dec games (legz listed them a day early). OKC 123-104 PHX: SGA 25 pts 9 reb (ABC/AP, NerdSports). GSW 142-117 DEN: Jokic 18/5/7 (NBC). DAL 129-95 POR: Avdija 27, Clingan 10 reb (digestsports). NYK 114-103 CHA: Towns 33/10, Brunson 22 (ABC/AP). Luka DNP (calf contusion, Lakers Daily): legs void."
   },
   {
    "id": "NBA-20261210-aaliyah",
@@ -2893,7 +2904,7 @@
      "threshold": 25,
      "log_hits": "18/20",
      "est_hit": 0.823,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Luka Doncic",
@@ -2902,18 +2913,21 @@
      "threshold": 25,
      "log_hits": "18/19",
      "est_hit": 0.88,
-     "result": "pending"
+     "result": "void"
     }
    ],
    "est_price": 1.24,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 109.0,
    "note": "Aaliyah sits out Warriors games. Two stars, 25 each.",
    "blurb": "Two stars, 25 apiece: SGA at home and Luka in Utah.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "settled_price": 1.09,
+   "settled_at": "2026-12-11T12:10:00Z",
+   "result_note": "US Wed-Thu 10 Dec games (legz listed them a day early). OKC 123-104 PHX: SGA 25 pts 9 reb (ABC/AP, NerdSports). GSW 142-117 DEN: Jokic 18/5/7 (NBC). DAL 129-95 POR: Avdija 27, Clingan 10 reb (digestsports). NYK 114-103 CHA: Towns 33/10, Brunson 22 (ABC/AP). Luka DNP (calf contusion, Lakers Daily): legs void."
   },
   {
    "id": "NBA-20261210-danny",
@@ -2935,7 +2949,7 @@
      "threshold": 40,
      "log_hits": "16/19",
      "est_hit": 0.808,
-     "result": "pending"
+     "result": "void"
     },
     {
      "player": "Shai Gilgeous-Alexander",
@@ -2952,7 +2966,7 @@
    "real_money": false,
    "stake": 80,
    "returned": null,
-   "note": "Danny sits out the Knicks game (his team). PRA shape again.",
+   "note": "Danny sits out the Knicks game (his team). PRA shape again. Luka DNP: leg void. SGA PRA 35 needs his assists (25 pts + 9 reb = 34); no readable source lists them yet.",
    "blurb": "Danny backs total production from Luka and SGA.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Every player played within the last week per logs; injury report re-checked at the 8am and 10:57am runs.",
    "signed_by": "nba.zara"

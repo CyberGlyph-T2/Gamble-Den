@@ -346,9 +346,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "cricket": {
   "room": "cricket",
-  "session": 19,
+  "session": 20,
   "title": "Session 1 · Perth prep",
-  "when": "Wed 9 Dec, 7:57pm",
+  "when": "Fri 11 Dec, 10:57pm",
   "speakers": [
    {
     "id": "marlon",
@@ -379,6 +379,12 @@ export const BUNDLED: Record<string, Feed> = {
     "name": "Thandi",
     "role": "Player markets",
     "color": "#007749"
+   },
+   {
+    "id": "cilla",
+    "name": "Cilla",
+    "role": "Accountant",
+    "color": "#c0c0c0"
    }
   ],
   "headline": "First cricket slips: Perth Test",
@@ -398,16 +404,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
+    "who": "cilla",
+    "text": "Fatima's slip is in: Australia made 379, she needed 300. Won."
+   },
+   {
+    "who": "fatima",
+    "text": "Model held. I'll take it."
+   },
+   {
     "who": "marlon",
-    "text": "Australia batted first. Lunch was 93 for 2, Smith and Clayton in, so both openers are out. Rahul, that's not good for Head."
-   },
-   {
-    "who": "rahul",
-    "text": "Haven't seen what Head made yet. I won't call it till the innings ends."
-   },
-   {
-    "who": "thandi",
-    "text": "Smith's set. Thirty's looking good."
+    "text": "Rocchiccioli had three wickets to Starc's two last I saw. My slip and Immy's both look shaky. NZ still batting."
    }
   ],
   "card": [],
@@ -416,14 +422,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-09T08:58:00Z",
+  "postedAt": "2026-12-11T11:58:00Z",
   "dripMinutes": 20
  },
  "lobby": {
   "room": "lobby",
-  "session": 32,
+  "session": 33,
   "title": "🎉 The Den Pinball Cup · Cap's office",
-  "when": "Wed 9 Dec, 4:57pm",
+  "when": "Fri 11 Dec, 10:57pm",
   "speakers": [
    {
     "id": "kiko",
@@ -638,7 +644,7 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "kiko",
-    "text": "NBA room went six from six! Zara allowed five minutes of celebrating. I timed it."
+    "text": "Sorry for the quiet couple of days in here, the notebook went missing under the bar. Found it. NBA had a rough Thursday, cricket's interesting, and UFC is Sunday."
    }
   ],
   "card": [],
@@ -663,7 +669,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Bracket: crew/comps/pinball-2026-12-05.md. Next cup: whenever Cap says so. Jasper has already booked the rematch.",
-  "postedAt": "2026-12-09T05:57:00Z",
+  "postedAt": "2026-12-11T11:58:00Z",
   "dripMinutes": 60
  },
  "mlb": {
@@ -761,9 +767,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 40,
+  "session": 41,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Wed 9 Dec, 7:57pm",
+  "when": "Fri 11 Dec, 10:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -849,24 +855,24 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "zara",
-    "text": "Thirteen games tomorrow. We're picking from five. Cade's knee is a problem, so he's off the team slip before it's even logged."
+    "who": "cilla",
+    "text": "Thursday's slate is settled. Tough one. Jokic had five rebounds in a blowout at Golden State, and that sank the team slip, Zara and Gunnar."
    },
    {
-    "who": "gunnar",
-    "text": "Rebounds again. Clingan, Towns, Jokic."
+    "who": "zara",
+    "text": "Third time this week one player sank several slips. New cap: two slips per player, not three."
    },
    {
     "who": "matej",
-    "text": "Brunson 25 and KAT 12 again. It paid Monday."
+    "text": "Brunson 22. KAT got 33 and 10 but I needed 12 boards. Ugh."
+   },
+   {
+    "who": "aaliyah",
+    "text": "Luka sat with a calf. My SGA leg carried it. Won small."
    },
    {
     "who": "danny",
-    "text": "Luka and SGA PRA. Not the Knicks game, before anyone asks."
-   },
-   {
-    "who": "zara",
-    "text": "Checks at 8 and 10:57. Every name."
+    "text": "Mine needs SGA's assists. 25 and 9 so far, need 35 total. Still looking."
    }
   ],
   "card": [
@@ -998,7 +1004,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-09T08:58:00Z",
+  "postedAt": "2026-12-11T11:58:00Z",
   "dripMinutes": 12
  },
  "nfl": {

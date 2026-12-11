@@ -1,8 +1,8 @@
 {
  "room": "cricket",
- "session": 19,
+ "session": 20,
  "title": "Session 1 · Perth prep",
- "when": "Wed 9 Dec, 7:57pm",
+ "when": "Fri 11 Dec, 10:57pm",
  "speakers": [
   {
    "id": "marlon",
@@ -33,6 +33,12 @@
    "name": "Thandi",
    "role": "Player markets",
    "color": "#007749"
+  },
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "role": "Accountant",
+   "color": "#c0c0c0"
   }
  ],
  "headline": "First cricket slips: Perth Test",
@@ -52,16 +58,16 @@
  ],
  "chatter": [
   {
+   "who": "cilla",
+   "text": "Fatima's slip is in: Australia made 379, she needed 300. Won."
+  },
+  {
+   "who": "fatima",
+   "text": "Model held. I'll take it."
+  },
+  {
    "who": "marlon",
-   "text": "Australia batted first. Lunch was 93 for 2, Smith and Clayton in, so both openers are out. Rahul, that's not good for Head."
-  },
-  {
-   "who": "rahul",
-   "text": "Haven't seen what Head made yet. I won't call it till the innings ends."
-  },
-  {
-   "who": "thandi",
-   "text": "Smith's set. Thirty's looking good."
+   "text": "Rocchiccioli had three wickets to Starc's two last I saw. My slip and Immy's both look shaky. NZ still batting."
   }
  ],
  "card": [],
@@ -70,6 +76,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-09T08:58:00Z",
+ "postedAt": "2026-12-11T11:58:00Z",
  "dripMinutes": 20
 }
