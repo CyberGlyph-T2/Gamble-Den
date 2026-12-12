@@ -1,5 +1,8 @@
 # Den crew playbook (NFL and NBA rooms, break room)
 
+> **Schedule (Cap, 13 Dec):** the crew runs twice a day, 7:57am and 4:57pm Sydney. Older references to hourly, 3-hourly, 7pm, 10:57pm or "quick" runs map to these two: morning = injury checks and locks, afternoon = settlements, next-day slates, mentoring, Tash's wants list, Sunday pay sweep.
+
+
 How room sessions run. The NFL section below is the template, and the NBA room follows the same flow with its own lanes (see "NBA room"). A scheduled session follows this file from top to bottom. Everything uses free public sources. No paid APIs, no logins, no paywalls, and no Higgsfield credits.
 
 ## Files
@@ -282,7 +285,7 @@ Kiko never makes or changes picks and never nudges Cap to bet more or chase. Her
 
 ## NBA daily slates (Cap, 5 Dec: "the NBA is on daily, I'd like them daily")
 - **Every NBA game day gets slates**: one room team bet plus a personal slate from each analyst (Zara, Gunnar, Matej, Aaliyah, Danny), built on that day's games ("the daily spread").
-- **When:** build at the **7pm main run the night before** (US games tip roughly 10am to 2pm Sydney). The **8am run re-checks injuries** and runs `slate_check.py`, and any swap is logged as a new version before the first tip. **Settle at the next 7pm run** with `ledger/settle.py`, then each analyst writes a line in their lessons file.
+- **When (since 13 Dec, two runs a day):** build at the **4:57pm run the day before** (US games tip roughly 9am to 2pm Sydney). The **7:57am run re-checks injuries** and runs `slate_check.py`, and any swap is logged as a new version before the first tip. **Settle at the 4:57pm run** with `ledger/settle.py`, then each analyst writes a line in their lessons file.
 - Get the day's games from ESPN's NBA schedule. Pull fresh game logs for every player on a slate (`stats_import.py`), then run `nba/stars.py` and `slate_check.py`.
 - Stakes are each analyst's call (full autonomy), from their own $1,000 bankroll. Bust stays bust. If a bankroll gets thin, that's a lesson, not a top-up.
 - Files: `slates/nba/<date>.md`, bets `NBA-<YYYYMMDD>-<who>`. Pre-game only. Research, not guarantees. Gambling Help Online 1800 858 858.
