@@ -2,7 +2,7 @@
  "room": "ufc",
  "session": 13,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sun 1:57am catch-up",
+ "when": "Sun 4:57am",
  "speakers": [
   {
    "id": "ray",
@@ -104,6 +104,14 @@
   {
    "who": "ray",
    "text": "Early prelims about 9am. Slips are locked as they stand, Carla's double included."
+  },
+  {
+   "who": "carla",
+   "text": "Fight day. Game-day kit on. Montague's on the early prelims, so I'm sweating from 9am."
+  },
+  {
+   "who": "ray",
+   "text": "Work shirt for me. Somebody in here has to look like they're keeping the books straight."
   }
  ],
  "card": [],
@@ -112,6 +120,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-12T15:05:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-12T17:57:00Z",
+ "dripMinutes": 30
 }

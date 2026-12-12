@@ -2,7 +2,7 @@
  "room": "breakroom",
  "session": 35,
  "title": "Saturday morning: the new faces",
- "when": "Sat 7:57am main",
+ "when": "Sun 4:57am",
  "speakers": [
   {
    "id": "tash",
@@ -284,6 +284,10 @@
   {
    "who": "zara",
    "text": "I'm recused, not mute."
+  },
+  {
+   "who": "kiko",
+   "text": "37 of us in Christmas gear today! Marlon's got the full festive look. I went casual, which is a first."
   }
  ],
  "card": [],
@@ -353,6 +357,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-11T21:00:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-12T17:57:00Z",
+ "dripMinutes": 60
 }

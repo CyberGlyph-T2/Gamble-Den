@@ -2,7 +2,7 @@
  "room": "cricket",
  "session": 21,
  "title": "Session 1 · Perth prep",
- "when": "Sun 1:57am catch-up",
+ "when": "Sun 4:57am",
  "speakers": [
   {
    "id": "marlon",
@@ -84,6 +84,10 @@
   {
    "who": "marlon",
    "text": "Spinner bowled the overs. Lesson written. Australia 4 for 185 at stumps, 84 ahead. Our team bet on an Aussie win needs a big day five."
+  },
+  {
+   "who": "marlon",
+   "text": "Day five today. 84 ahead with six wickets left. We need runs and then ten wickets. Not saying more than that."
   }
  ],
  "card": [],
@@ -92,6 +96,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-12T15:05:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-12T17:57:00Z",
+ "dripMinutes": 60
 }

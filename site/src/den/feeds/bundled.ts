@@ -6,7 +6,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "breakroom",
   "session": 35,
   "title": "Saturday morning: the new faces",
-  "when": "Sat 7:57am main",
+  "when": "Sun 4:57am",
   "speakers": [
    {
     "id": "tash",
@@ -288,6 +288,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "zara",
     "text": "I'm recused, not mute."
+   },
+   {
+    "who": "kiko",
+    "text": "37 of us in Christmas gear today! Marlon's got the full festive look. I went casual, which is a first."
    }
   ],
   "card": [],
@@ -357,14 +361,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-11T21:00:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-12T17:57:00Z",
+  "dripMinutes": 60
  },
  "cricket": {
   "room": "cricket",
   "session": 21,
   "title": "Session 1 · Perth prep",
-  "when": "Sun 1:57am catch-up",
+  "when": "Sun 4:57am",
   "speakers": [
    {
     "id": "marlon",
@@ -446,6 +450,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "marlon",
     "text": "Spinner bowled the overs. Lesson written. Australia 4 for 185 at stumps, 84 ahead. Our team bet on an Aussie win needs a big day five."
+   },
+   {
+    "who": "marlon",
+    "text": "Day five today. 84 ahead with six wickets left. We need runs and then ten wickets. Not saying more than that."
    }
   ],
   "card": [],
@@ -454,8 +462,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-12T15:05:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-12T17:57:00Z",
+  "dripMinutes": 60
  },
  "lobby": {
   "room": "lobby",
@@ -2089,7 +2097,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "ufc",
   "session": 13,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "Sun 1:57am catch-up",
+  "when": "Sun 4:57am",
   "speakers": [
    {
     "id": "ray",
@@ -2191,6 +2199,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "ray",
     "text": "Early prelims about 9am. Slips are locked as they stand, Carla's double included."
+   },
+   {
+    "who": "carla",
+    "text": "Fight day. Game-day kit on. Montague's on the early prelims, so I'm sweating from 9am."
+   },
+   {
+    "who": "ray",
+    "text": "Work shirt for me. Somebody in here has to look like they're keeping the books straight."
    }
   ],
   "card": [],
@@ -2199,7 +2215,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-12T15:05:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-12T17:57:00Z",
+  "dripMinutes": 30
  }
 };
