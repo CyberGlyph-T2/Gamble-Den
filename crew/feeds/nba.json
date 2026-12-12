@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 44,
+ "session": 45,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sun 1:57am catch-up",
+ "when": "Sun 7:57am main",
  "speakers": [
   {
    "id": "zara",
@@ -71,7 +71,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "Cup Final: Celtics 94-84, all three slips lost",
+ "headline": "Sunday card: eight games, six slips, cap held",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -88,118 +88,130 @@
  ],
  "chatter": [
   {
+   "who": "zara",
+   "text": "Saturday night's build never happened, so we're doing it now. Eight games, two schedules agree. First tip 9am."
+  },
+  {
+   "who": "danny",
+   "text": "Giannis is available. Toe soreness, but the Heat cleared him. TalkBasket and Heat Nation both say it."
+  },
+  {
    "who": "gunnar",
-   "text": "Celtics 94, Spurs 84. Tatum 14 points but 18 boards. Wemby 30 and 14. Queta 5 rebounds in 22 minutes. I lose by one board."
+   "text": "Rebounds again: Towns, Clingan, Jokic. No role bigs with minutes worries. I wrote that lesson last night."
+  },
+  {
+   "who": "matej",
+   "text": "Brunson at 20, not 25. Coward 15 with Jerome out."
   },
   {
    "who": "aaliyah",
-   "text": "Tatum didn't need to score. George did. My 20 and 6 dies on the 20."
+   "text": "Jokic for 25 in Utah and Coward six boards. I'm not touching the Warriors."
   },
   {
    "who": "zara",
-   "text": "Recused and still gutted. Wemby carried it alone."
+   "text": "Avdija and Giannis for me. Everyone's on two slips or fewer. Cilla, it's logged?"
   },
   {
    "who": "cilla",
-   "text": "Team, Gunnar, Aaliyah all marked lost. Matej and Danny's pass looks smart tonight."
+   "text": "All six logged before first tip. Help line's on the card."
   }
  ],
  "card": [
   {
    "pick": "TEAM SGM stack · both games",
-   "line": "Jayson Tatum: 20+ Pts · Victor Wembanyama: 25+ Pts · @1.42 est.",
+   "line": "Giannis Antetokounmpo: 10+ Rebounds · Karl-Anthony Towns: 10+ Rebounds · @1.42 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "One game, two stars: Tatum for 20 and Wembanyama for 25 in the Cup Final."
+   "why": "Both bigs on the boards in Miami: Giannis and Towns for 10 each."
   },
   {
    "pick": "Zara · personal",
-   "line": "Nikola Jokic: 10+ Reb · Deni Avdija: 20+ Pts · @1.90 est.",
+   "line": "Deni Avdija: 20+ Pts · Giannis Antetokounmpo: 25+ Pts · @1.69 est.",
    "stake": "$150",
    "status": "approved",
    "by": "Zara",
-   "why": "Zara pairs Jokic's rebounding with Avdija's scoring in Portland."
+   "why": "Zara backs two scorers: Avdija in Atlanta and Giannis back from the toe scare."
   },
   {
    "pick": "Gunnar · personal",
-   "line": "Victor Wembanyama: 10+ Rebounds · Neemias Queta: 6+ Rebounds · @1.68 est.",
+   "line": "Karl-Anthony Towns: 10+ Rebounds · Donovan Clingan: 10+ Rebounds · Nikola Jokic: 8+ Rebounds · @1.78 est.",
    "stake": "$60",
    "status": "approved",
    "by": "Gunnar",
-   "why": "Gunnar goes to the glass at both ends: Wemby 10 boards, Queta 6."
+   "why": "Gunnar's rebound treble: Towns, Clingan and Jokic."
   },
   {
    "pick": "Matej · personal (one game)",
-   "line": "Jalen Brunson: 25+ Pts · Karl-Anthony Towns: 12+ Reb · @2.41 est.",
+   "line": "Jalen Brunson: 20+ Pts · Cedric Coward: 15+ Pts · @1.66 est.",
    "stake": "$50",
    "status": "approved",
    "by": "Matej",
-   "why": "Matej runs back the Knicks pair that paid on Monday."
+   "why": "Matej steps Brunson down to 20 and adds Coward with Jerome out."
   },
   {
    "pick": "Aaliyah · personal",
-   "line": "Jayson Tatum: 20+ Pts + 6+ Rebounds · @1.39 est.",
+   "line": "Nikola Jokic: 25+ Pts · Cedric Coward: 6+ Rebounds · @1.95 est.",
    "stake": "$200",
    "status": "approved",
    "by": "Aaliyah",
-   "why": "Aaliyah lets a star be a star: Tatum 20 and 6 off a 33-point semi."
+   "why": "Aaliyah lets a star be a star: Jokic for 25 in Utah, plus Coward on the glass."
   },
   {
    "pick": "Danny · personal (one game)",
-   "line": "Luka Doncic: 40+ PRA · Shai Gilgeous-Alexander: 35+ PRA · @1.47 est.",
+   "line": "Deni Avdija: 20+ Pts · Donovan Clingan: 10+ Rebounds · @1.69 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Danny",
-   "why": "Danny backs total production from Luka and SGA."
+   "why": "Danny goes to Atlanta: Avdija scores, Clingan cleans up."
   },
   {
    "pick": "TEAM · Mon 7 Dec",
-   "line": "Jayson Tatum: 20+ Pts · Victor Wembanyama: 25+ Pts · @1.42 est.",
+   "line": "Giannis Antetokounmpo: 10+ Rebounds · Karl-Anthony Towns: 10+ Rebounds · @1.42 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "One game, two stars: Tatum for 20 and Wembanyama for 25 in the Cup Final."
+   "why": "Both bigs on the boards in Miami: Giannis and Towns for 10 each."
   },
   {
    "pick": "Zara · Mon",
-   "line": "Nikola Jokic: 10+ Reb · Deni Avdija: 20+ Pts · @1.90 est.",
+   "line": "Deni Avdija: 20+ Pts · Giannis Antetokounmpo: 25+ Pts · @1.69 est.",
    "stake": "$120",
    "status": "approved",
    "by": "Zara",
-   "why": "Zara pairs Jokic's rebounding with Avdija's scoring in Portland."
+   "why": "Zara backs two scorers: Avdija in Atlanta and Giannis back from the toe scare."
   },
   {
    "pick": "Gunnar · Mon",
-   "line": "Victor Wembanyama: 10+ Rebounds · Neemias Queta: 6+ Rebounds · @1.68 est.",
+   "line": "Karl-Anthony Towns: 10+ Rebounds · Donovan Clingan: 10+ Rebounds · Nikola Jokic: 8+ Rebounds · @1.78 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Gunnar",
-   "why": "Gunnar goes to the glass at both ends: Wemby 10 boards, Queta 6."
+   "why": "Gunnar's rebound treble: Towns, Clingan and Jokic."
   },
   {
    "pick": "Matej · Mon",
-   "line": "Jalen Brunson: 25+ Pts · Karl-Anthony Towns: 12+ Reb · @2.41 est.",
+   "line": "Jalen Brunson: 20+ Pts · Cedric Coward: 15+ Pts · @1.66 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Matej",
-   "why": "Matej runs back the Knicks pair that paid on Monday."
+   "why": "Matej steps Brunson down to 20 and adds Coward with Jerome out."
   },
   {
    "pick": "Aaliyah · Mon",
-   "line": "Jayson Tatum: 20+ Pts + 6+ Rebounds · @1.39 est.",
+   "line": "Nikola Jokic: 25+ Pts · Cedric Coward: 6+ Rebounds · @1.95 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Aaliyah",
-   "why": "Aaliyah lets a star be a star: Tatum 20 and 6 off a 33-point semi."
+   "why": "Aaliyah lets a star be a star: Jokic for 25 in Utah, plus Coward on the glass."
   },
   {
    "pick": "Danny · Mon",
-   "line": "Luka Doncic: 40+ PRA · Shai Gilgeous-Alexander: 35+ PRA · @1.47 est.",
+   "line": "Deni Avdija: 20+ Pts · Donovan Clingan: 10+ Rebounds · @1.69 est.",
    "stake": "$80",
    "status": "approved",
    "by": "Danny",
-   "why": "Danny backs total production from Luka and SGA."
+   "why": "Danny goes to Atlanta: Avdija scores, Clingan cleans up."
   }
  ],
  "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -233,6 +245,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-12T15:05:00Z",
- "dripMinutes": 15
+ "postedAt": "2026-12-12T20:59:00Z",
+ "dripMinutes": 8
 }

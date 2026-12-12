@@ -4,10 +4,10 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 
 | # | Analyst | Room | Bankroll | In play | Slates | Won-Lost | Slate hit % | Break-even % | Beating the price? | Legs hit | P/L | ROI | Pay packet |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Aaliyah | NBA | $4848.00 | $0.00 | 6 | 4-2 | 67% | 68% | not yet | 10/12 | +$310.00 | +44% | $502.40 |
+| 1 | Aaliyah | NBA | $4748.00 | $100.00 | 7 | 4-2 | 67% | 68% | not yet | 10/12 | +$310.00 | +44% | $502.40 |
 | 2 | NFL room bank (joint bets) | NFL | $5086.00 | $0.00 | 1 | 1-0 | 100% | 54% | YES | 3/3 | +$86.00 | +86% | $0.00 |
-| 3 | Matej | NBA | $5131.00 | $0.00 | 5 | 3-2 | 60% | 51% | YES | 7/11 | +$81.00 | +18% | $40.00 |
-| 4 | Danny | NBA | $5156.80 | $0.00 | 5 | 3-2 | 60% | 54% | YES | 9/11 | +$56.80 | +14% | $40.00 |
+| 3 | Matej | NBA | $5031.00 | $100.00 | 6 | 3-2 | 60% | 51% | YES | 7/11 | +$81.00 | +18% | $40.00 |
+| 4 | Danny | NBA | $5076.80 | $80.00 | 6 | 3-2 | 60% | 54% | YES | 9/11 | +$56.80 | +14% | $40.00 |
 | 5 | Fatima | CRICKET | $5051.20 | $0.00 | 1 | 1-0 | 100% | 61% | YES | 1/1 | +$51.20 | +64% | $40.00 |
 | 6 | Marc | NHL | $5027.00 | $0.00 | 1 | 1-0 | 100% | 62% | YES | 1/1 | +$27.00 | +27% | $40.00 |
 | 7 | Matty | NHL | $5022.00 | $0.00 | 1 | 1-0 | 100% | 43% | YES | 1/1 | +$22.00 | +22% | $60.01 |
@@ -43,9 +43,9 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 | 37 | Samira | SOCCER | $4900.00 | $0.00 | 1 | 0-1 | 0% | 36% | not yet | 0/1 | -$100.00 | -100% | $40.00 |
 | 38 | SOCCER room bank (joint bets) | SOCCER | $4900.00 | $0.00 | 1 | 0-1 | 0% | 26% | not yet | 1/2 | -$100.00 | -100% | $0.00 |
 | 39 | Priya | NFL | $4880.00 | $0.00 | 1 | 0-1 | 0% | 47% | not yet | 1/3 | -$120.00 | -100% | $40.00 |
-| 40 | Gunnar | NBA | $4861.00 | $0.00 | 6 | 2-4 | 33% | 53% | not yet | 13/17 | -$199.00 | -36% | $40.00 |
-| 41 | Zara | NBA | $4950.00 | $0.00 | 5 | 2-3 | 40% | 50% | not yet | 9/12 | -$200.00 | -35% | $60.01 |
-| 42 | NBA room bank (joint bets) | NBA | $4775.00 | $0.00 | 6 | 2-4 | 33% | 66% | not yet | 13/17 | -$325.00 | -54% | $0.00 |
+| 40 | Gunnar | NBA | $4761.00 | $100.00 | 7 | 2-4 | 33% | 53% | not yet | 13/17 | -$199.00 | -36% | $40.00 |
+| 41 | Zara | NBA | $4850.00 | $100.00 | 6 | 2-3 | 40% | 50% | not yet | 9/12 | -$200.00 | -35% | $60.01 |
+| 42 | NBA room bank (joint bets) | NBA | $4675.00 | $100.00 | 7 | 2-4 | 33% | 66% | not yet | 13/17 | -$325.00 | -54% | $0.00 |
 
 ## Calibration (are their hit estimates honest?)
 
@@ -90,7 +90,7 @@ Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap'
 | 1 | NHL | 6 | 3-1 | 75% | 54% | +3% | +$11.00 |
 | 2 | RACING | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 3 | UFC | 6 | 0-0 | 0% | - | +0% | +$0.00 |
-| 4 | NBA | 21 | 13-8 | 62% | 67% | -9% | -$180.80 |
+| 4 | NBA | 27 | 13-8 | 62% | 67% | -9% | -$180.80 |
 | 5 | CRICKET | 6 | 1-2 | 33% | 40% | -27% | -$48.80 |
 
 ## Departments: full-year standings (every room, all season long)
@@ -105,7 +105,7 @@ Every room is on the table all year. Off-season rooms sit at 0 until their seaso
 | 4 | MLB | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 5 | RACING | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 6 | UFC | 6 | 0-0 | 0% | - | +0% | +$0.00 |
-| 7 | NBA | 33 | 16-17 | 48% | 58% | -8% | -$276.20 |
+| 7 | NBA | 39 | 16-17 | 48% | 58% | -8% | -$276.20 |
 | 8 | CRICKET | 6 | 1-2 | 33% | 40% | -27% | -$48.80 |
 | 9 | NFL | 6 | 1-5 | 17% | 51% | -67% | -$374.00 |
 | 10 | SOCCER | 6 | 0-6 | 0% | 36% | -100% | -$600.00 |

@@ -3116,6 +3116,279 @@
    "signed_by": "nba.gunnar",
    "settled_at": "2026-12-12T15:20:00Z",
    "result_note": "BOS 94-84 SA (NBA.com recap, TalkBasket): Tatum 14 pts 18 reb; Wembanyama 30 pts 14 reb; Queta 7 pts 5 reb in 22 min (Sabado, Dia de Jogo)."
+  },
+  {
+   "id": "NBA-20261213-team",
+   "room": "nba",
+   "who": "nba.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-12T21:30:00Z",
+   "lock": "first tip (Sun 13 Dec, 9am Sydney)",
+   "games": [
+    "Knicks @ Heat"
+   ],
+   "legs": [
+    {
+     "player": "Giannis Antetokounmpo",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "14/19",
+     "est_hit": 0.734,
+     "result": "pending",
+     "game": "Knicks @ Heat"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "20/20",
+     "est_hit": 0.864,
+     "result": "pending",
+     "game": "Knicks @ Heat"
+    }
+   ],
+   "est_price": 1.42,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Room SGM on the glass in Miami. Danny sits out (Knicks).",
+   "blurb": "Both bigs on the boards in Miami: Giannis and Towns for 10 each.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261213-zara",
+   "room": "nba",
+   "who": "nba.zara",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-12T21:30:00Z",
+   "lock": "first tip (Sun 13 Dec, 9am Sydney)",
+   "games": [
+    "Knicks @ Heat",
+    "Trail Blazers @ Hawks"
+   ],
+   "legs": [
+    {
+     "player": "Deni Avdija",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "16/19",
+     "est_hit": 0.767,
+     "result": "pending",
+     "game": "Trail Blazers @ Hawks"
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "14/19",
+     "est_hit": 0.696,
+     "result": "pending",
+     "game": "Knicks @ Heat"
+    }
+   ],
+   "est_price": 1.69,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Two scorers, two games. Zara keeps Jokic off her slip after Thursday.",
+   "blurb": "Zara backs two scorers: Avdija in Atlanta and Giannis back from the toe scare.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261213-gunnar",
+   "room": "nba",
+   "who": "nba.gunnar",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-12T21:30:00Z",
+   "lock": "first tip (Sun 13 Dec, 9am Sydney)",
+   "games": [
+    "Knicks @ Heat",
+    "Nuggets @ Jazz",
+    "Trail Blazers @ Hawks"
+   ],
+   "legs": [
+    {
+     "player": "Karl-Anthony Towns",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "20/20",
+     "est_hit": 0.864,
+     "result": "pending",
+     "game": "Knicks @ Heat"
+    },
+    {
+     "player": "Donovan Clingan",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "15/20",
+     "est_hit": 0.693,
+     "result": "pending",
+     "game": "Trail Blazers @ Hawks"
+    },
+    {
+     "player": "Nikola Jokic",
+     "milestone": "8+ Rebounds",
+     "stat": "reb",
+     "threshold": 8,
+     "log_hits": "13/14",
+     "est_hit": 0.847,
+     "result": "pending",
+     "game": "Nuggets @ Jazz"
+    }
+   ],
+   "est_price": 1.78,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Rebound run. Lesson from the Cup Final applied: no role big with a minutes threat.",
+   "blurb": "Gunnar's rebound treble: Towns, Clingan and Jokic.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261213-matej",
+   "room": "nba",
+   "who": "nba.matej",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-12T21:30:00Z",
+   "lock": "first tip (Sun 13 Dec, 9am Sydney)",
+   "games": [
+    "Grizzlies @ Bucks",
+    "Knicks @ Heat"
+   ],
+   "legs": [
+    {
+     "player": "Jalen Brunson",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "17/20",
+     "est_hit": 0.81,
+     "result": "pending",
+     "game": "Knicks @ Heat"
+    },
+    {
+     "player": "Cedric Coward",
+     "milestone": "To Score 15+ Points",
+     "stat": "pts",
+     "threshold": 15,
+     "log_hits": "14/20",
+     "est_hit": 0.669,
+     "result": "pending",
+     "game": "Grizzlies @ Bucks"
+    }
+   ],
+   "est_price": 1.66,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Brunson at 20 not 25 this time. Coward is the Grizzlies' main option with Jerome out.",
+   "blurb": "Matej steps Brunson down to 20 and adds Coward with Jerome out.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261213-aaliyah",
+   "room": "nba",
+   "who": "nba.aaliyah",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-12T21:30:00Z",
+   "lock": "first tip (Sun 13 Dec, 9am Sydney)",
+   "games": [
+    "Grizzlies @ Bucks",
+    "Nuggets @ Jazz"
+   ],
+   "legs": [
+    {
+     "player": "Nikola Jokic",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "9/14",
+     "est_hit": 0.589,
+     "result": "pending",
+     "game": "Nuggets @ Jazz"
+    },
+    {
+     "player": "Cedric Coward",
+     "milestone": "6+ Rebounds",
+     "stat": "reb",
+     "threshold": 6,
+     "log_hits": "16/20",
+     "est_hit": 0.782,
+     "result": "pending",
+     "game": "Grizzlies @ Bucks"
+    }
+   ],
+   "est_price": 1.95,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Jokic to score in Utah, Coward on the boards. She skips the Warriors game (her team).",
+   "blurb": "Aaliyah lets a star be a star: Jokic for 25 in Utah, plus Coward on the glass.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261213-danny",
+   "room": "nba",
+   "who": "nba.danny",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-12T21:30:00Z",
+   "lock": "first tip (Sun 13 Dec, 9am Sydney)",
+   "games": [
+    "Trail Blazers @ Hawks"
+   ],
+   "legs": [
+    {
+     "player": "Deni Avdija",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "16/19",
+     "est_hit": 0.767,
+     "result": "pending",
+     "game": "Trail Blazers @ Hawks"
+    },
+    {
+     "player": "Donovan Clingan",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "15/20",
+     "est_hit": 0.693,
+     "result": "pending",
+     "game": "Trail Blazers @ Hawks"
+    }
+   ],
+   "est_price": 1.69,
+   "status": "pending",
+   "real_money": false,
+   "stake": 80,
+   "returned": null,
+   "note": "Danny sits out the Knicks game (his team). One-game Portland SGM.",
+   "blurb": "Danny goes to Atlanta: Avdija scores, Clingan cleans up.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
+   "signed_by": "nba.zara"
   }
  ],
  "bankroll_rules": {
