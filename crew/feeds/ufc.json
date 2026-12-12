@@ -2,7 +2,7 @@
  "room": "ufc",
  "session": 13,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sat 10:57am main",
+ "when": "Sun 1:57am catch-up",
  "speakers": [
   {
    "id": "ray",
@@ -100,6 +100,10 @@
   {
    "who": "tank",
    "text": "Pereira's weight isn't on the Yahoo list, but BVM says all four headliners made it. Good enough for me, checked twice."
+  },
+  {
+   "who": "ray",
+   "text": "Early prelims about 9am. Slips are locked as they stand, Carla's double included."
   }
  ],
  "card": [],
@@ -108,6 +112,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-11T23:58:00Z",
- "dripMinutes": 12
+ "postedAt": "2026-12-12T15:05:00Z",
+ "dripMinutes": 60
 }

@@ -1,6 +1,6 @@
 {
  "about": "Per-room betting status for the site's slips and money panels (crew thread keeps it current).",
- "updated": "2026-12-12T07:57+11:00",
+ "updated": "2026-12-13T02:00+11:00",
  "rooms": {
   "nfl": {
    "state": "in_season",
@@ -8,7 +8,7 @@
   },
   "nba": {
    "state": "in_season",
-   "note": "Sat 12 Dec: NBA Cup Final only (Celtics v Spurs, ~12pm Sydney). Team, Gunnar, Aaliyah on; Matej and Danny pass; Zara recused."
+   "note": "Cup Final Sat 12 Dec: BOS 94-84 SA. Team, Gunnar, Aaliyah lost. Regular slates resume."
   },
   "soccer": {
    "state": "in_season",
@@ -28,7 +28,7 @@
   },
   "cricket": {
    "state": "in_season",
-   "note": "Perth Test v NZ: AUS 379; NZ 383/7 at day 3 stumps. Fatima won, Rahul and Thandi lost; team, Marlon, Immy pending."
+   "note": "Perth Test v NZ: NZ 480 (lead 101); AUS 185/4 at day 4 stumps. Fatima won; Rahul, Thandi, Marlon, Immy lost; team (AUS win) pending."
   },
   "tennis": {
    "state": "off_season",

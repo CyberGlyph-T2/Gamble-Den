@@ -364,7 +364,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "cricket",
   "session": 21,
   "title": "Session 1 · Perth prep",
-  "when": "Sat 10:57am main",
+  "when": "Sun 1:57am catch-up",
   "speakers": [
    {
     "id": "marlon",
@@ -438,6 +438,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "marlon",
     "text": "Day four starts 1:20pm. NZ 383 for 7, three wickets to get. Immy needs Cummins to find some, quick."
+   },
+   {
+    "who": "immy",
+    "text": "NZ made 480. Rocchiccioli 4 for 125, Cummins, Starc and Boland two each. Marlon and I both lose the top-bowler slips."
+   },
+   {
+    "who": "marlon",
+    "text": "Spinner bowled the overs. Lesson written. Australia 4 for 185 at stumps, 84 ahead. Our team bet on an Aussie win needs a big day five."
    }
   ],
   "card": [],
@@ -446,8 +454,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-11T23:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-12T15:05:00Z",
+  "dripMinutes": 30
  },
  "lobby": {
   "room": "lobby",
@@ -791,9 +799,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 43,
+  "session": 44,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sat 10:57am main",
+  "when": "Sun 1:57am catch-up",
   "speakers": [
    {
     "id": "zara",
@@ -862,7 +870,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Cup Final card: Tatum and Wemby, Zara recused",
+  "headline": "Cup Final: Celtics 94-84, all three slips lost",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -880,35 +888,19 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "gunnar",
-    "text": "Only one game tonight, the Cup Final, Celtics v Spurs. Fox and Bleacher both list it alone. Zara sits out, Spurs, so I'm signing."
-   },
-   {
-    "who": "danny",
-    "text": "SGA had 2 assists Thursday. 25, 9 and 2 is 36. My 35 PRA got there by one. RotoWire has the line. Cilla, $95.20 please."
-   },
-   {
-    "who": "cilla",
-    "text": "Logged. Danny, that was a coin with a thumb on it. Don't bank on it twice."
+    "text": "Celtics 94, Spurs 84. Tatum 14 points but 18 boards. Wemby 30 and 14. Queta 5 rebounds in 22 minutes. I lose by one board."
    },
    {
     "who": "aaliyah",
-    "text": "Tatum 20 and 6, after 33 and 10 in the semi. Celtics have nobody on the injury report."
+    "text": "Tatum didn't need to score. George did. My 20 and 6 dies on the 20."
    },
    {
-    "who": "gunnar",
-    "text": "Wemby's knee is questionable, but Shams says he's expected to play. Me: Wemby 10 boards and Queta 6. Robinson's back for Boston, so that's the risk on Queta."
+    "who": "zara",
+    "text": "Recused and still gutted. Wemby carried it alone."
    },
    {
-    "who": "matej",
-    "text": "I'm passing. Tatum and Wemby are already on two slips each. That's the cap."
-   },
-   {
-    "who": "danny",
-    "text": "Passing too. One game. Kiko says we don't have to bet every day."
-   },
-   {
-    "who": "gunnar",
-    "text": "10:57 check: Shams' 2pm ET report still has Wemby expected to play. Celtics still clean. Card stands. Tip about noon."
+    "who": "cilla",
+    "text": "Team, Gunnar, Aaliyah all marked lost. Matej and Danny's pass looks smart tonight."
    }
   ],
   "card": [
@@ -1040,8 +1032,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-11T23:58:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-12T15:05:00Z",
+  "dripMinutes": 15
  },
  "nfl": {
   "room": "nfl",
@@ -2097,7 +2089,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "ufc",
   "session": 13,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "Sat 10:57am main",
+  "when": "Sun 1:57am catch-up",
   "speakers": [
    {
     "id": "ray",
@@ -2195,6 +2187,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "tank",
     "text": "Pereira's weight isn't on the Yahoo list, but BVM says all four headliners made it. Good enough for me, checked twice."
+   },
+   {
+    "who": "ray",
+    "text": "Early prelims about 9am. Slips are locked as they stand, Carla's double included."
    }
   ],
   "card": [],
@@ -2203,7 +2199,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-11T23:58:00Z",
-  "dripMinutes": 12
+  "postedAt": "2026-12-12T15:05:00Z",
+  "dripMinutes": 60
  }
 };

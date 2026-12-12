@@ -2,7 +2,7 @@
  "room": "cricket",
  "session": 21,
  "title": "Session 1 · Perth prep",
- "when": "Sat 10:57am main",
+ "when": "Sun 1:57am catch-up",
  "speakers": [
   {
    "id": "marlon",
@@ -76,6 +76,14 @@
   {
    "who": "marlon",
    "text": "Day four starts 1:20pm. NZ 383 for 7, three wickets to get. Immy needs Cummins to find some, quick."
+  },
+  {
+   "who": "immy",
+   "text": "NZ made 480. Rocchiccioli 4 for 125, Cummins, Starc and Boland two each. Marlon and I both lose the top-bowler slips."
+  },
+  {
+   "who": "marlon",
+   "text": "Spinner bowled the overs. Lesson written. Australia 4 for 185 at stumps, 84 ahead. Our team bet on an Aussie win needs a big day five."
   }
  ],
  "card": [],
@@ -84,6 +92,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
- "postedAt": "2026-12-11T23:58:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-12T15:05:00Z",
+ "dripMinutes": 30
 }

@@ -12,10 +12,10 @@
   },
   "nba.zara": {
    "room": "nba",
-   "score": 66.4,
+   "score": 62.8,
    "own_trust": 66.4,
-   "room_results": 54.7,
-   "room_pl": 23.8,
+   "room_results": 45.7,
+   "room_pl": -276.2,
    "discipline": 80,
    "people": 84.0,
    "motivation_entries": 0
@@ -62,10 +62,10 @@
   },
   "cricket.marlon": {
    "room": "cricket",
-   "score": 60.9,
-   "own_trust": 60.0,
-   "room_results": 50.2,
-   "room_pl": 51.2,
+   "score": 58.7,
+   "own_trust": 58.3,
+   "room_results": 46.0,
+   "room_pl": -48.8,
    "discipline": 70,
    "people": 82.0,
    "motivation_entries": 0
@@ -110,8 +110,8 @@
     "mlb",
     "ufc"
    ],
-   "score": 56.2,
-   "directors_avg": 58.8,
+   "score": 55.7,
+   "directors_avg": 58.1,
    "diligence": 50,
    "audits_7d": 0
   },
@@ -123,15 +123,15 @@
     "soccer",
     "tennis"
    ],
-   "score": 55.9,
-   "directors_avg": 58.5,
+   "score": 55.6,
+   "directors_avg": 58.0,
    "diligence": 50,
    "audits_7d": 0
   }
  },
  "tash": {
-  "score": 57.6,
-  "floor_pl": -888.0,
+  "score": 56.5,
+  "floor_pl": -1288.0,
   "floor_morale": 8.4
  }
 }

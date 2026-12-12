@@ -2269,18 +2269,20 @@
      "milestone": "Top Australia bowler, 1st innings",
      "stat": "top_bowler",
      "est_hit": 0.28,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 3.21,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 50,
-   "returned": null,
+   "returned": 0,
    "note": "Marlon: Perth's bounce suits pace (cricket.com.au), and Starc takes the new ball.",
    "blurb": "Marlon reads Perth's bounce and backs Starc with the new ball.",
    "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
-   "signed_by": "cricket.marlon"
+   "signed_by": "cricket.marlon",
+   "settled_at": "2026-12-12T15:20:00Z",
+   "result_note": "NZ 480 all out (Blundell 100). Rocchiccioli 4-125 top AUS bowler; Cummins, Starc, Boland 2 each (AP via Rutland Herald; cricket.com.au has Cummins 2)."
   },
   {
    "id": "CRI-20261209-rahul",
@@ -2365,18 +2367,20 @@
      "milestone": "Top Australia bowler, 1st innings",
      "stat": "top_bowler",
      "est_hit": 0.25,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 3.6,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 50,
-   "returned": null,
+   "returned": 0,
    "note": "Immy: Cummins against NZ's top order. Pairs badly with Marlon's slip, which Marlon noticed.",
    "blurb": "Immy backs the skipper to lead the attack.",
    "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
-   "signed_by": "cricket.marlon"
+   "signed_by": "cricket.marlon",
+   "settled_at": "2026-12-12T15:20:00Z",
+   "result_note": "NZ 480 all out (Blundell 100). Rocchiccioli 4-125 top AUS bowler; Cummins, Starc, Boland 2 each (AP via Rutland Herald; cricket.com.au has Cummins 2)."
   },
   {
    "id": "CRI-20261209-thandi",
@@ -2992,7 +2996,8 @@
      "threshold": 20,
      "log_hits": "18/21",
      "est_hit": 0.816,
-     "result": "pending"
+     "result": "miss",
+     "actual": 14
     },
     {
      "player": "Victor Wembanyama",
@@ -3001,7 +3006,8 @@
      "threshold": 25,
      "log_hits": "17/21",
      "est_hit": 0.778,
-     "result": "pending"
+     "result": "hit",
+     "actual": 30
     }
    ],
    "note": "Room bet signed by Gunnar (Zara recused: Spurs). One-game night, so the room keeps it to the two stars.",
@@ -3013,11 +3019,13 @@
    "games": [
     "Celtics v Spurs, NBA Cup Final, Indianapolis (Sat 12 Dec ~12pm Sydney)"
    ],
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
-   "returned": null,
+   "returned": 0,
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Fox Sports + Bleacher Report (Cup Final is the only NBA game US Fri 11 Dec). Injuries: Celtics clean (Yahoo, Sports Mole); Wembanyama questionable (knee) but expected to play (Shams via CBS/RotoWire, 2:05pm ET Fri). Legs void if a player sits.",
-   "signed_by": "nba.gunnar"
+   "signed_by": "nba.gunnar",
+   "settled_at": "2026-12-12T15:20:00Z",
+   "result_note": "BOS 94-84 SA (NBA.com recap, TalkBasket): Tatum 14 pts 18 reb; Wembanyama 30 pts 14 reb; Queta 7 pts 5 reb in 22 min (Sabado, Dia de Jogo)."
   },
   {
    "id": "NBA-20261212-gunnar",
@@ -3033,7 +3041,8 @@
      "threshold": 10,
      "log_hits": "17/21",
      "est_hit": 0.754,
-     "result": "pending"
+     "result": "hit",
+     "actual": 14
     },
     {
      "player": "Neemias Queta",
@@ -3042,7 +3051,8 @@
      "threshold": 6,
      "log_hits": "14/20",
      "est_hit": 0.712,
-     "result": "pending"
+     "result": "miss",
+     "actual": 5
     }
    ],
    "note": "Rebounds again. Risk flagged by Gunnar himself: Mitchell Robinson is back for Boston and could eat Queta minutes.",
@@ -3054,11 +3064,13 @@
    "games": [
     "Celtics v Spurs, NBA Cup Final, Indianapolis (Sat 12 Dec ~12pm Sydney)"
    ],
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
-   "returned": null,
+   "returned": 0,
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Fox Sports + Bleacher Report (Cup Final is the only NBA game US Fri 11 Dec). Injuries: Celtics clean (Yahoo, Sports Mole); Wembanyama questionable (knee) but expected to play (Shams via CBS/RotoWire, 2:05pm ET Fri). Legs void if a player sits.",
-   "signed_by": "nba.gunnar"
+   "signed_by": "nba.gunnar",
+   "settled_at": "2026-12-12T15:20:00Z",
+   "result_note": "BOS 94-84 SA (NBA.com recap, TalkBasket): Tatum 14 pts 18 reb; Wembanyama 30 pts 14 reb; Queta 7 pts 5 reb in 22 min (Sabado, Dia de Jogo)."
   },
   {
    "id": "NBA-20261212-aaliyah",
@@ -3074,7 +3086,8 @@
      "threshold": 20,
      "log_hits": "18/21",
      "est_hit": 0.816,
-     "result": "pending"
+     "result": "miss",
+     "actual": 14
     },
     {
      "player": "Jayson Tatum",
@@ -3083,7 +3096,8 @@
      "threshold": 6,
      "log_hits": "17/21",
      "est_hit": 0.743,
-     "result": "pending"
+     "result": "hit",
+     "actual": 18
     }
    ],
    "note": "Same-player SGM, joint priced with rho 0.25.",
@@ -3095,11 +3109,13 @@
    "games": [
     "Celtics v Spurs, NBA Cup Final, Indianapolis (Sat 12 Dec ~12pm Sydney)"
    ],
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
-   "returned": null,
+   "returned": 0,
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Fox Sports + Bleacher Report (Cup Final is the only NBA game US Fri 11 Dec). Injuries: Celtics clean (Yahoo, Sports Mole); Wembanyama questionable (knee) but expected to play (Shams via CBS/RotoWire, 2:05pm ET Fri). Legs void if a player sits.",
-   "signed_by": "nba.gunnar"
+   "signed_by": "nba.gunnar",
+   "settled_at": "2026-12-12T15:20:00Z",
+   "result_note": "BOS 94-84 SA (NBA.com recap, TalkBasket): Tatum 14 pts 18 reb; Wembanyama 30 pts 14 reb; Queta 7 pts 5 reb in 22 min (Sabado, Dia de Jogo)."
   }
  ],
  "bankroll_rules": {

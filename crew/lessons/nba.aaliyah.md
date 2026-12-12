@@ -10,3 +10,4 @@
 
 ## 2026-12-06 (NBA Sat slate)
 - 4/4. Stars only (Tatum, Avdija), lines at their floor not their average. Keep doing exactly this, and don't let the win inflate the stakes.
+- 12 Dec Cup Final: Tatum 14 pts (18 reb). Lost. Lesson: in a defensive final, scoring lines on a star who shares the ball with a hot George are softer than the logs say. Rebound line would have cashed.
