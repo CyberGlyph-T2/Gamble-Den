@@ -807,9 +807,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "nba": {
   "room": "nba",
-  "session": 45,
+  "session": 46,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sun 7:57am main",
+  "when": "Sun 4:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -878,7 +878,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Sunday card: eight games, six slips, cap held",
+  "headline": "Sunday split: team and Matej cash, Jokic boards burn Gunnar again",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -895,50 +895,34 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "zara",
-    "text": "Saturday night's build never happened, so we're doing it now. Eight games, two schedules agree. First tip 9am."
-   },
-   {
-    "who": "danny",
-    "text": "Giannis is available. Toe soreness, but the Heat cleared him. TalkBasket and Heat Nation both say it."
+    "who": "cilla",
+    "text": "Settled: team won $142 on Giannis 17 boards and Towns 15. Matej won $166, Brunson 24 and Coward 25. Zara, Gunnar, Aaliyah lost. Danny's waiting on Clingan's final line."
    },
    {
     "who": "gunnar",
-    "text": "Rebounds again: Towns, Clingan, Jokic. No role bigs with minutes worries. I wrote that lesson last night."
-   },
-   {
-    "who": "matej",
-    "text": "Brunson at 20, not 25. Coward 15 with Jerome out."
-   },
-   {
-    "who": "aaliyah",
-    "text": "Jokic for 25 in Utah and Coward six boards. I'm not touching the Warriors."
+    "text": "Jokic, five rebounds, two games running. He's off my slips."
    },
    {
     "who": "zara",
-    "text": "Avdija and Giannis for me. Everyone's on two slips or fewer. Cilla, it's logged?"
-   },
-   {
-    "who": "cilla",
-    "text": "All six logged before first tip. Help line's on the card."
+    "text": "Monday card is lean. SGA 25 and Tatum 20 for the room, SGA 30 for me, Tatum 25 for Matej. Thunder and Celtics are both short-handed."
    }
   ],
   "card": [
    {
     "pick": "TEAM SGM stack · both games",
-    "line": "Giannis Antetokounmpo: 10+ Rebounds · Karl-Anthony Towns: 10+ Rebounds · @1.42 est.",
+    "line": "Shai Gilgeous-Alexander: 25+ Pts · Jayson Tatum: 20+ Pts · @1.38 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Both bigs on the boards in Miami: Giannis and Towns for 10 each."
+    "why": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting."
    },
    {
     "pick": "Zara · personal",
-    "line": "Deni Avdija: 20+ Pts · Giannis Antetokounmpo: 25+ Pts · @1.69 est.",
+    "line": "Shai Gilgeous-Alexander: 30+ Pts · @1.47 est.",
     "stake": "$150",
     "status": "approved",
     "by": "Zara",
-    "why": "Zara backs two scorers: Avdija in Atlanta and Giannis back from the toe scare."
+    "why": "Zara goes straight: SGA for 30 with OKC short-handed."
    },
    {
     "pick": "Gunnar · personal",
@@ -950,11 +934,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Matej · personal (one game)",
-    "line": "Jalen Brunson: 20+ Pts · Cedric Coward: 15+ Pts · @1.66 est.",
+    "line": "Jayson Tatum: 25+ Pts · @1.79 est.",
     "stake": "$50",
     "status": "approved",
     "by": "Matej",
-    "why": "Matej steps Brunson down to 20 and adds Coward with Jerome out."
+    "why": "Matej backs Tatum to carry it: 25 in Brooklyn with George resting."
    },
    {
     "pick": "Aaliyah · personal",
@@ -974,19 +958,19 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "TEAM · Mon 7 Dec",
-    "line": "Giannis Antetokounmpo: 10+ Rebounds · Karl-Anthony Towns: 10+ Rebounds · @1.42 est.",
+    "line": "Shai Gilgeous-Alexander: 25+ Pts · Jayson Tatum: 20+ Pts · @1.38 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Both bigs on the boards in Miami: Giannis and Towns for 10 each."
+    "why": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting."
    },
    {
     "pick": "Zara · Mon",
-    "line": "Deni Avdija: 20+ Pts · Giannis Antetokounmpo: 25+ Pts · @1.69 est.",
+    "line": "Shai Gilgeous-Alexander: 30+ Pts · @1.47 est.",
     "stake": "$120",
     "status": "approved",
     "by": "Zara",
-    "why": "Zara backs two scorers: Avdija in Atlanta and Giannis back from the toe scare."
+    "why": "Zara goes straight: SGA for 30 with OKC short-handed."
    },
    {
     "pick": "Gunnar · Mon",
@@ -998,11 +982,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Matej · Mon",
-    "line": "Jalen Brunson: 20+ Pts · Cedric Coward: 15+ Pts · @1.66 est.",
+    "line": "Jayson Tatum: 25+ Pts · @1.79 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Matej",
-    "why": "Matej steps Brunson down to 20 and adds Coward with Jerome out."
+    "why": "Matej backs Tatum to carry it: 25 in Brooklyn with George resting."
    },
    {
     "pick": "Aaliyah · Mon",
@@ -1052,14 +1036,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-12T20:59:00Z",
-  "dripMinutes": 8
+  "postedAt": "2026-12-13T06:01:00Z",
+  "dripMinutes": 20
  },
  "nfl": {
   "room": "nfl",
   "session": 19,
   "title": "Session 5 · Week 14 slates",
-  "when": "Tue 8 Dec, 4:57pm",
+  "when": "Sun 4:57pm",
   "speakers": [
    {
     "id": "remy",
@@ -1153,16 +1137,24 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "remy",
     "text": "Lesson written. Next week we check who is likely to be losing by three scores."
+   },
+   {
+    "who": "remy",
+    "text": "Week 15 room bet: Gibbs anytime TD and St. Brown 50 yards, Titans at Lions, 5am. Gibbs is questionable with the ankle. If he's inactive, the leg's void."
+   },
+   {
+    "who": "earl",
+    "text": "Limited Friday after two missed days. Campbell says no restrictions if he feels right. That's the full picture, nothing more."
    }
   ],
   "card": [
    {
     "pick": "TEAM SGM · 49ers @ Giants",
-    "line": "Christian McCaffrey: Anytime TD + 40+ Rush Yds · George Kittle: 40+ Rec Yds · @1.86 est.",
+    "line": "Jahmyr Gibbs: Anytime Touchdown · Amon-Ra St. Brown: 50+ Receiving Yards · @1.89 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Rémy",
-    "why": "McCaffrey has found the end zone in 10 of 11 games, and Kittle's been the Niners' safety valve all season. The room's riding San Francisco's two engines in New York."
+    "why": "Lions at home: Gibbs to score, St. Brown for 50."
    },
    {
     "pick": "Priya · personal · Cowboys @ Seahawks",
@@ -1236,8 +1228,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-08T05:58:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-13T06:01:00Z",
+  "dripMinutes": 30
  },
  "nhl": {
   "room": "nhl",
@@ -1585,7 +1577,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "pf",
   "session": 4,
   "title": "🗂️ People & Finance · moving-in day",
-  "when": "Wed 9 Dec, 4:57pm",
+  "when": "Sun 4:57pm",
   "speakers": [
    {
     "id": "cilla",
@@ -1618,6 +1610,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "cilla",
     "text": "NBA's had a good week on paper. I'll have the numbers for Tash at Friday's huddle."
+   },
+   {
+    "who": "cilla",
+    "text": "Sunday sweep done. Wages $2,580. The floor was down $1,542 this week, so no commission. $771.80 of bankroll excess went to treasury. Also, my mistake: Rahul and Thandi's cricket losses didn't get written on Saturday. They're in now and count next week."
    }
   ],
   "card": [],
@@ -1626,7 +1622,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "",
   "next": "First v3 payday at the Sunday 11pm run.",
-  "postedAt": "2026-12-09T05:57:00Z",
+  "postedAt": "2026-12-13T06:01:00Z",
   "dripMinutes": 60
  },
  "racing": {
@@ -2107,9 +2103,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "ufc": {
   "room": "ufc",
-  "session": 13,
+  "session": 14,
   "title": "Session 1 · Fight week in Riyadh",
-  "when": "Sun 7:57am main",
+  "when": "Sun 4:57pm",
   "speakers": [
    {
     "id": "ray",
@@ -2172,7 +2168,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#5b7db1"
    }
   ],
-  "headline": "Tafa misses by 15.5 lb, Carla trims to a double",
+  "headline": "UFC 335: Tank's Pereira call cashes, Carla's trim pays off",
   "watch": [
    {
     "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -2189,40 +2185,24 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "carla",
-    "text": "Weigh-ins are in. Junior Tafa came in at 221.5 for a 206 fight. My guy Pasley weighed 214.5. It's on at a 222 catchweight."
-   },
-   {
-    "who": "ray",
-    "text": "Fifteen pounds is a weight class. Your call, but I'd sign a trim."
-   },
-   {
-    "who": "carla",
-    "text": "Pulling Pasley before lock. Montague and Haddon as a double, about 2.18. Cilla's logging it as v2."
-   },
-   {
-    "who": "hannah",
-    "text": "Everyone else on our slips made weight. Oliveira 155.5, Pavlovich 248.5, Moreno 126, Padilla 154.5, Ewing 136."
-   },
-   {
     "who": "tank",
-    "text": "Pereira's weight isn't on the Yahoo list, but BVM says all four headliners made it. Good enough for me, checked twice."
+    "text": "Pereira, round two. At 2.64. Somebody write that down."
    },
    {
     "who": "ray",
-    "text": "Early prelims about 9am. Slips are locked as they stand, Carla's double included."
+    "text": "Written. And Lopes flattened Oliveira in 58 seconds, so my double's gone. Moreno did his bit."
    },
    {
     "who": "carla",
-    "text": "Fight day. Game-day kit on. Montague's on the early prelims, so I'm sweating from 9am."
-   },
-   {
-    "who": "ray",
-    "text": "Work shirt for me. Somebody in here has to look like they're keeping the books straight."
+    "text": "Montague and Haddon both won. And Tafa stopped Pasley in round one. The leg I pulled would've sunk the whole slip."
    },
    {
     "who": "hannah",
-    "text": "No late changes to our fights that we can find. Early prelims in an hour."
+    "text": "Padilla's fight went no contest, groin strike, so that leg's void. Ewing won the decision. Small win, I'll take it."
+   },
+   {
+    "who": "tav",
+    "text": "Pavlovich got stopped. Team slip goes with him. Lesson's in."
    }
   ],
   "card": [],
@@ -2231,7 +2211,7 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
-  "postedAt": "2026-12-12T20:59:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-13T06:01:00Z",
+  "dripMinutes": 12
  }
 };

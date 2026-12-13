@@ -1,0 +1,1 @@
+- 13 Dec UFC 335: Pereira KO2 Pavlovich @2.64, WON $158.40. Lesson: backing the underdog with knockout power paid off when the price was over 2.5.

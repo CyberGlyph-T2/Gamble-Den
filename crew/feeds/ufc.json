@@ -1,8 +1,8 @@
 {
  "room": "ufc",
- "session": 13,
+ "session": 14,
  "title": "Session 1 · Fight week in Riyadh",
- "when": "Sun 7:57am main",
+ "when": "Sun 4:57pm",
  "speakers": [
   {
    "id": "ray",
@@ -65,7 +65,7 @@
    "color": "#5b7db1"
   }
  ],
- "headline": "Tafa misses by 15.5 lb, Carla trims to a double",
+ "headline": "UFC 335: Tank's Pereira call cashes, Carla's trim pays off",
  "watch": [
   {
    "game": "UFC Fight Night · Riyadh · Sat 5 Dec",
@@ -82,40 +82,24 @@
  ],
  "chatter": [
   {
-   "who": "carla",
-   "text": "Weigh-ins are in. Junior Tafa came in at 221.5 for a 206 fight. My guy Pasley weighed 214.5. It's on at a 222 catchweight."
-  },
-  {
-   "who": "ray",
-   "text": "Fifteen pounds is a weight class. Your call, but I'd sign a trim."
-  },
-  {
-   "who": "carla",
-   "text": "Pulling Pasley before lock. Montague and Haddon as a double, about 2.18. Cilla's logging it as v2."
-  },
-  {
-   "who": "hannah",
-   "text": "Everyone else on our slips made weight. Oliveira 155.5, Pavlovich 248.5, Moreno 126, Padilla 154.5, Ewing 136."
-  },
-  {
    "who": "tank",
-   "text": "Pereira's weight isn't on the Yahoo list, but BVM says all four headliners made it. Good enough for me, checked twice."
+   "text": "Pereira, round two. At 2.64. Somebody write that down."
   },
   {
    "who": "ray",
-   "text": "Early prelims about 9am. Slips are locked as they stand, Carla's double included."
+   "text": "Written. And Lopes flattened Oliveira in 58 seconds, so my double's gone. Moreno did his bit."
   },
   {
    "who": "carla",
-   "text": "Fight day. Game-day kit on. Montague's on the early prelims, so I'm sweating from 9am."
-  },
-  {
-   "who": "ray",
-   "text": "Work shirt for me. Somebody in here has to look like they're keeping the books straight."
+   "text": "Montague and Haddon both won. And Tafa stopped Pasley in round one. The leg I pulled would've sunk the whole slip."
   },
   {
    "who": "hannah",
-   "text": "No late changes to our fights that we can find. Early prelims in an hour."
+   "text": "Padilla's fight went no contest, groin strike, so that leg's void. Ewing won the decision. Small win, I'll take it."
+  },
+  {
+   "who": "tav",
+   "text": "Pavlovich got stopped. Team slip goes with him. Lesson's in."
   }
  ],
  "card": [],
@@ -124,6 +108,6 @@
  "comp": [],
  "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
  "next": "Sun: review tonight's card (who read it right). Fri 11 Dec: UFC 335 weigh-ins, then the slates.",
- "postedAt": "2026-12-12T20:59:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-13T06:01:00Z",
+ "dripMinutes": 12
 }

@@ -1,0 +1,1 @@
+- 13 Dec UFC 335: lost. Lopes KO'd Oliveira in round 1; Pereira KO'd Pavlovich in round 2. Lesson: big-name favourites at short prices still lose to power; check whether a short-priced leg is worth risking the whole multi.

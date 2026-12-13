@@ -1,0 +1,1 @@
+- 13 Dec UFC 335: Montague + Haddon WON $152.60. Pulled Pasley after Tafa missed weight, and Tafa then TKO'd Pasley in R1. Lesson: a 15 lb weight miss is a reason to pull the leg.

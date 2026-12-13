@@ -16,3 +16,4 @@
 - Lesson: I signed three slips that all leaned on SGA scoring. One star sank half the room. As director, cap how many slips share one leg.
 - 8 Dec: Giannis ruled out (toe) on 5 of 6 slips. Voids, not losses, but the same lesson: cap exposure to any one player, not just any one leg.
 - 10 Dec: Jokic 5 rebounds in a 142-117 blowout loss at Golden State sank three slips (team, mine, Gunnar's). Same lesson, third time: one player on three slips. Cap it at two.
+- 13 Dec: Giannis 23 pts (17 reb). Lost on the 25. Lesson: day after a toe scare, points lines get softer; the boards still came. Team bet on his rebounds cashed.

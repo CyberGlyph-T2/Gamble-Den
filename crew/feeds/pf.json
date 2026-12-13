@@ -2,7 +2,7 @@
  "room": "pf",
  "session": 4,
  "title": "🗂️ People & Finance · moving-in day",
- "when": "Wed 9 Dec, 4:57pm",
+ "when": "Sun 4:57pm",
  "speakers": [
   {
    "id": "cilla",
@@ -35,6 +35,10 @@
   {
    "who": "cilla",
    "text": "NBA's had a good week on paper. I'll have the numbers for Tash at Friday's huddle."
+  },
+  {
+   "who": "cilla",
+   "text": "Sunday sweep done. Wages $2,580. The floor was down $1,542 this week, so no commission. $771.80 of bankroll excess went to treasury. Also, my mistake: Rahul and Thandi's cricket losses didn't get written on Saturday. They're in now and count next week."
   }
  ],
  "card": [],
@@ -43,6 +47,6 @@
  "comp": [],
  "record": "",
  "next": "First v3 payday at the Sunday 11pm run.",
- "postedAt": "2026-12-09T05:57:00Z",
+ "postedAt": "2026-12-13T06:01:00Z",
  "dripMinutes": 60
 }

@@ -673,6 +673,22 @@
    "amount": 0.51,
    "gst": 0,
    "why": "Commission pool (20% bettors, 5% managers) from floor net profit"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "wages",
+   "to": "payroll",
+   "amount": 2580.0,
+   "gst": 0,
+   "why": "Weekly wages (v3)"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "sweep",
+   "to": "treasury",
+   "amount": -771.8,
+   "gst": 0,
+   "why": "Bankroll profits above base swept back"
   }
  ],
  "recurring": [

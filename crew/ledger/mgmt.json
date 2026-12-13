@@ -12,10 +12,10 @@
   },
   "nba.zara": {
    "room": "nba",
-   "score": 62.8,
-   "own_trust": 66.4,
-   "room_results": 45.7,
-   "room_pl": -276.2,
+   "score": 60.1,
+   "own_trust": 63.7,
+   "room_results": 41.1,
+   "room_pl": -468.2,
    "discipline": 80,
    "people": 84.0,
    "motivation_entries": 0
@@ -62,10 +62,10 @@
   },
   "cricket.marlon": {
    "room": "cricket",
-   "score": 58.7,
+   "score": 56.4,
    "own_trust": 58.3,
-   "room_results": 46.0,
-   "room_pl": -48.8,
+   "room_results": 40.3,
+   "room_pl": -168.8,
    "discipline": 70,
    "people": 82.0,
    "motivation_entries": 0
@@ -82,10 +82,10 @@
   },
   "ufc.ray": {
    "room": "ufc",
-   "score": 58.2,
-   "own_trust": 58.0,
-   "room_results": 45.0,
-   "room_pl": 0,
+   "score": 57.3,
+   "own_trust": 55.7,
+   "room_results": 44.6,
+   "room_pl": -60.2,
    "discipline": 60,
    "people": 92.0,
    "motivation_entries": 1
@@ -110,8 +110,8 @@
     "mlb",
     "ufc"
    ],
-   "score": 55.7,
-   "directors_avg": 58.1,
+   "score": 55.2,
+   "directors_avg": 57.4,
    "diligence": 50,
    "audits_7d": 0
   },
@@ -123,15 +123,15 @@
     "soccer",
     "tennis"
    ],
-   "score": 55.6,
-   "directors_avg": 58.0,
+   "score": 55.3,
+   "directors_avg": 57.6,
    "diligence": 50,
    "audits_7d": 0
   }
  },
  "tash": {
-  "score": 56.5,
-  "floor_pl": -1288.0,
+  "score": 55.6,
+  "floor_pl": -1660.2,
   "floor_morale": 8.4
  }
 }

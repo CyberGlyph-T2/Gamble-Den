@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 45,
+ "session": 46,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sun 7:57am main",
+ "when": "Sun 4:57pm",
  "speakers": [
   {
    "id": "zara",
@@ -71,7 +71,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "Sunday card: eight games, six slips, cap held",
+ "headline": "Sunday split: team and Matej cash, Jokic boards burn Gunnar again",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -88,50 +88,34 @@
  ],
  "chatter": [
   {
-   "who": "zara",
-   "text": "Saturday night's build never happened, so we're doing it now. Eight games, two schedules agree. First tip 9am."
-  },
-  {
-   "who": "danny",
-   "text": "Giannis is available. Toe soreness, but the Heat cleared him. TalkBasket and Heat Nation both say it."
+   "who": "cilla",
+   "text": "Settled: team won $142 on Giannis 17 boards and Towns 15. Matej won $166, Brunson 24 and Coward 25. Zara, Gunnar, Aaliyah lost. Danny's waiting on Clingan's final line."
   },
   {
    "who": "gunnar",
-   "text": "Rebounds again: Towns, Clingan, Jokic. No role bigs with minutes worries. I wrote that lesson last night."
-  },
-  {
-   "who": "matej",
-   "text": "Brunson at 20, not 25. Coward 15 with Jerome out."
-  },
-  {
-   "who": "aaliyah",
-   "text": "Jokic for 25 in Utah and Coward six boards. I'm not touching the Warriors."
+   "text": "Jokic, five rebounds, two games running. He's off my slips."
   },
   {
    "who": "zara",
-   "text": "Avdija and Giannis for me. Everyone's on two slips or fewer. Cilla, it's logged?"
-  },
-  {
-   "who": "cilla",
-   "text": "All six logged before first tip. Help line's on the card."
+   "text": "Monday card is lean. SGA 25 and Tatum 20 for the room, SGA 30 for me, Tatum 25 for Matej. Thunder and Celtics are both short-handed."
   }
  ],
  "card": [
   {
    "pick": "TEAM SGM stack · both games",
-   "line": "Giannis Antetokounmpo: 10+ Rebounds · Karl-Anthony Towns: 10+ Rebounds · @1.42 est.",
+   "line": "Shai Gilgeous-Alexander: 25+ Pts · Jayson Tatum: 20+ Pts · @1.38 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "Both bigs on the boards in Miami: Giannis and Towns for 10 each."
+   "why": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting."
   },
   {
    "pick": "Zara · personal",
-   "line": "Deni Avdija: 20+ Pts · Giannis Antetokounmpo: 25+ Pts · @1.69 est.",
+   "line": "Shai Gilgeous-Alexander: 30+ Pts · @1.47 est.",
    "stake": "$150",
    "status": "approved",
    "by": "Zara",
-   "why": "Zara backs two scorers: Avdija in Atlanta and Giannis back from the toe scare."
+   "why": "Zara goes straight: SGA for 30 with OKC short-handed."
   },
   {
    "pick": "Gunnar · personal",
@@ -143,11 +127,11 @@
   },
   {
    "pick": "Matej · personal (one game)",
-   "line": "Jalen Brunson: 20+ Pts · Cedric Coward: 15+ Pts · @1.66 est.",
+   "line": "Jayson Tatum: 25+ Pts · @1.79 est.",
    "stake": "$50",
    "status": "approved",
    "by": "Matej",
-   "why": "Matej steps Brunson down to 20 and adds Coward with Jerome out."
+   "why": "Matej backs Tatum to carry it: 25 in Brooklyn with George resting."
   },
   {
    "pick": "Aaliyah · personal",
@@ -167,19 +151,19 @@
   },
   {
    "pick": "TEAM · Mon 7 Dec",
-   "line": "Giannis Antetokounmpo: 10+ Rebounds · Karl-Anthony Towns: 10+ Rebounds · @1.42 est.",
+   "line": "Shai Gilgeous-Alexander: 25+ Pts · Jayson Tatum: 20+ Pts · @1.38 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "Both bigs on the boards in Miami: Giannis and Towns for 10 each."
+   "why": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting."
   },
   {
    "pick": "Zara · Mon",
-   "line": "Deni Avdija: 20+ Pts · Giannis Antetokounmpo: 25+ Pts · @1.69 est.",
+   "line": "Shai Gilgeous-Alexander: 30+ Pts · @1.47 est.",
    "stake": "$120",
    "status": "approved",
    "by": "Zara",
-   "why": "Zara backs two scorers: Avdija in Atlanta and Giannis back from the toe scare."
+   "why": "Zara goes straight: SGA for 30 with OKC short-handed."
   },
   {
    "pick": "Gunnar · Mon",
@@ -191,11 +175,11 @@
   },
   {
    "pick": "Matej · Mon",
-   "line": "Jalen Brunson: 20+ Pts · Cedric Coward: 15+ Pts · @1.66 est.",
+   "line": "Jayson Tatum: 25+ Pts · @1.79 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Matej",
-   "why": "Matej steps Brunson down to 20 and adds Coward with Jerome out."
+   "why": "Matej backs Tatum to carry it: 25 in Brooklyn with George resting."
   },
   {
    "pick": "Aaliyah · Mon",
@@ -245,6 +229,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-12T20:59:00Z",
- "dripMinutes": 8
+ "postedAt": "2026-12-13T06:01:00Z",
+ "dripMinutes": 20
 }

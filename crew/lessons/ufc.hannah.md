@@ -1,0 +1,1 @@
+- 13 Dec UFC 335: Padilla NC (void), Ewing UD. WON $108.80.

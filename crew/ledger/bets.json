@@ -1442,7 +1442,7 @@
      "market": "h2h",
      "est_leg_price": 1.68,
      "est_hit": 0.57,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Brandon Moreno",
@@ -1450,18 +1450,20 @@
      "market": "h2h",
      "est_leg_price": 1.46,
      "est_hit": 0.66,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.45,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "price_source": "Public moneylines on ufcalendar.com (6 Dec), converted to decimal. Sportsbet est. A cancelled fight = that leg void.",
    "note": "Fight win only (KO, sub or decision). A draw or no contest = void leg.",
    "blurb": "Ray: the two most experienced men on the card, both favoured. Oliveira's submission threat in a five-rounder is the edge.",
-   "bet_label": "Multi"
+   "bet_label": "Multi",
+   "settled_at": "2026-12-13T06:10:00Z",
+   "result_note": "UFC 335 official results (CBS Sports, Sherdog; Lopes KO also Yahoo): Lopes KO1 Oliveira; Pereira KO2 Pavlovich; Moreno UD; Pinas TKO1; Montague R2; Haddon RNC R2; Hooper-Padilla NC (accidental groin strike) = void leg; Ewing UD; Conceicao UD; Tafa TKO1 Pasley."
   },
   {
    "id": "UFC-20261213-tank",
@@ -1481,18 +1483,21 @@
      "market": "h2h",
      "est_leg_price": 2.64,
      "est_hit": 0.36,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.64,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 60,
-   "returned": null,
+   "returned": 158.4,
    "price_source": "Public moneylines on ufcalendar.com (6 Dec), converted to decimal. Sportsbet est. A cancelled fight = that leg void.",
    "note": "Fight win only (KO, sub or decision). A draw or no contest = void leg.",
    "blurb": "Tank's heart pick. He reckons Pereira's power travels to heavyweight. Ray made him write down why.",
-   "bet_label": "Single"
+   "bet_label": "Single",
+   "settled_price": 2.64,
+   "settled_at": "2026-12-13T06:10:00Z",
+   "result_note": "UFC 335 official results (CBS Sports, Sherdog; Lopes KO also Yahoo): Lopes KO1 Oliveira; Pereira KO2 Pavlovich; Moreno UD; Pinas TKO1; Montague R2; Haddon RNC R2; Hooper-Padilla NC (accidental groin strike) = void leg; Ewing UD; Conceicao UD; Tafa TKO1 Pasley."
   },
   {
    "id": "UFC-20261213-tav",
@@ -1512,7 +1517,7 @@
      "market": "h2h",
      "est_leg_price": 1.5,
      "est_hit": 0.64,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Damian Pinas",
@@ -1520,18 +1525,20 @@
      "market": "h2h",
      "est_leg_price": 1.11,
      "est_hit": 0.87,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.67,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 120,
-   "returned": null,
+   "returned": 0,
    "price_source": "Public moneylines on ufcalendar.com (6 Dec), converted to decimal. Sportsbet est. A cancelled fight = that leg void.",
    "note": "Fight win only (KO, sub or decision). A draw or no contest = void leg.",
    "blurb": "Tav's film study: Pavlovich's first-round power, plus Pinas against a late replacement.",
-   "bet_label": "Multi"
+   "bet_label": "Multi",
+   "settled_at": "2026-12-13T06:10:00Z",
+   "result_note": "UFC 335 official results (CBS Sports, Sherdog; Lopes KO also Yahoo): Lopes KO1 Oliveira; Pereira KO2 Pavlovich; Moreno UD; Pinas TKO1; Montague R2; Haddon RNC R2; Hooper-Padilla NC (accidental groin strike) = void leg; Ewing UD; Conceicao UD; Tafa TKO1 Pasley."
   },
   {
    "id": "UFC-20261213-carla",
@@ -1551,7 +1558,7 @@
      "market": "h2h",
      "est_leg_price": 1.7,
      "est_hit": 0.57,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Cody Haddon",
@@ -1559,14 +1566,14 @@
      "market": "h2h",
      "est_leg_price": 1.28,
      "est_hit": 0.75,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 2.18,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 70,
-   "returned": null,
+   "returned": 152.6,
    "price_source": "Public moneylines on ufcalendar.com (6 Dec), converted to decimal. Sportsbet est. A cancelled fight = that leg void.",
    "note": "Fight win only (KO, sub or decision). A draw or no contest = void leg. v2 (Sat 12 Dec 11am, before lock): Pasley leg pulled after Junior Tafa missed weight by 15.5 lb (221.5 v the 206 limit; fight on at a 222 catchweight; BVM Sports + Yahoo). Ray signed the trim. Now a double.",
    "blurb": "Carla's prospects double: Montague and Haddon. Pasley came off once Tafa turned up 15 pounds heavy.",
@@ -1581,7 +1588,10 @@
      "result": "pending"
     }
    ],
-   "version": 2
+   "version": 2,
+   "settled_price": 2.18,
+   "settled_at": "2026-12-13T06:10:00Z",
+   "result_note": "UFC 335 official results (CBS Sports, Sherdog; Lopes KO also Yahoo): Lopes KO1 Oliveira; Pereira KO2 Pavlovich; Moreno UD; Pinas TKO1; Montague R2; Haddon RNC R2; Hooper-Padilla NC (accidental groin strike) = void leg; Ewing UD; Conceicao UD; Tafa TKO1 Pasley."
   },
   {
    "id": "UFC-20261213-hannah",
@@ -1601,7 +1611,7 @@
      "market": "h2h",
      "est_leg_price": 1.43,
      "est_hit": 0.67,
-     "result": "pending"
+     "result": "void"
     },
     {
      "player": "Ethyn Ewing",
@@ -1609,18 +1619,21 @@
      "market": "h2h",
      "est_leg_price": 1.36,
      "est_hit": 0.71,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 1.94,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 80,
-   "returned": null,
+   "returned": 108.8,
    "price_source": "Public moneylines on ufcalendar.com (6 Dec), converted to decimal. Sportsbet est. A cancelled fight = that leg void.",
    "note": "Fight win only (KO, sub or decision). A draw or no contest = void leg.",
    "blurb": "Hannah's judges pick: two fighters who win rounds on the cards even if it goes the distance.",
-   "bet_label": "Multi"
+   "bet_label": "Multi",
+   "settled_price": 1.36,
+   "settled_at": "2026-12-13T06:10:00Z",
+   "result_note": "UFC 335 official results (CBS Sports, Sherdog; Lopes KO also Yahoo): Lopes KO1 Oliveira; Pereira KO2 Pavlovich; Moreno UD; Pinas TKO1; Montague R2; Haddon RNC R2; Hooper-Padilla NC (accidental groin strike) = void leg; Ewing UD; Conceicao UD; Tafa TKO1 Pasley."
   },
   {
    "id": "UFC-20261213-team",
@@ -1640,7 +1653,7 @@
      "market": "h2h",
      "est_leg_price": 1.5,
      "est_hit": 0.64,
-     "result": "pending"
+     "result": "miss"
     },
     {
      "player": "Brandon Moreno",
@@ -1648,7 +1661,7 @@
      "market": "h2h",
      "est_leg_price": 1.46,
      "est_hit": 0.66,
-     "result": "pending"
+     "result": "hit"
     },
     {
      "player": "Roque Conceição",
@@ -1656,18 +1669,20 @@
      "market": "h2h",
      "est_leg_price": 1.41,
      "est_hit": 0.68,
-     "result": "pending"
+     "result": "hit"
     }
    ],
    "est_price": 3.09,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 50,
-   "returned": null,
+   "returned": 0,
    "price_source": "Public moneylines on ufcalendar.com (6 Dec), converted to decimal. Sportsbet est. A cancelled fight = that leg void.",
    "note": "Fight win only (KO, sub or decision). A draw or no contest = void leg.",
    "blurb": "The room's team treble. Ray signed off.",
-   "bet_label": "Multi"
+   "bet_label": "Multi",
+   "settled_at": "2026-12-13T06:10:00Z",
+   "result_note": "UFC 335 official results (CBS Sports, Sherdog; Lopes KO also Yahoo): Lopes KO1 Oliveira; Pereira KO2 Pavlovich; Moreno UD; Pinas TKO1; Montague R2; Haddon RNC R2; Hooper-Padilla NC (accidental groin strike) = void leg; Ewing UD; Conceicao UD; Tafa TKO1 Pasley."
   },
   {
    "id": "NBA-20261208-team",
@@ -2302,18 +2317,20 @@
      "milestone": "Top Australia batter, 1st innings",
      "stat": "top_batter",
      "est_hit": 0.2,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 4.5,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 40,
-   "returned": null,
+   "returned": 0,
    "note": "Rahul: Head opens and scores fast. A longer price, small stake.",
    "blurb": "Rahul takes a swing on Travis Head at the top of the order.",
    "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
-   "signed_by": "cricket.marlon"
+   "signed_by": "cricket.marlon",
+   "settled_at": "2026-12-13T06:40:00Z",
+   "result_note": "Head c. off Henry for 3, Smith 28 off Jamieson, Clayton debut century (BusinessDay/Reuters + cricketnews.com). AUS 379 all out. (Settled Sat 12 Dec; file write missed, re-applied Sun 13 Dec after the weekly sweep, so it counts in next week.)"
   },
   {
    "id": "CRI-20261209-fatima",
@@ -2400,18 +2417,20 @@
      "milestone": "Steve Smith 30+ runs, 1st innings",
      "stat": "runs",
      "est_hit": 0.5,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 1.8,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 80,
-   "returned": null,
+   "returned": 0,
    "note": "Thandi: Smith back from his neck issue and named at No.3 in the preview. Void if he's not in the XI.",
    "blurb": "Thandi backs Steve Smith's return at No.3 with a modest 30.",
    "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
-   "signed_by": "cricket.marlon"
+   "signed_by": "cricket.marlon",
+   "settled_at": "2026-12-13T06:40:00Z",
+   "result_note": "Head c. off Henry for 3, Smith 28 off Jamieson, Clayton debut century (BusinessDay/Reuters + cricketnews.com). AUS 379 all out. (Settled Sat 12 Dec; file write missed, re-applied Sun 13 Dec after the weekly sweep, so it counts in next week.)"
   },
   {
    "id": "NBA-20261209-team",
@@ -3136,8 +3155,9 @@
      "threshold": 10,
      "log_hits": "14/19",
      "est_hit": 0.734,
-     "result": "pending",
-     "game": "Knicks @ Heat"
+     "result": "hit",
+     "game": "Knicks @ Heat",
+     "actual": 17
     },
     {
      "player": "Karl-Anthony Towns",
@@ -3146,19 +3166,23 @@
      "threshold": 10,
      "log_hits": "20/20",
      "est_hit": 0.864,
-     "result": "pending",
-     "game": "Knicks @ Heat"
+     "result": "hit",
+     "game": "Knicks @ Heat",
+     "actual": 15
     }
    ],
    "est_price": 1.42,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 142.0,
    "note": "Room SGM on the glass in Miami. Danny sits out (Knicks).",
    "blurb": "Both bigs on the boards in Miami: Giannis and Towns for 10 each.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "result_note": "MIA 104-98 NYK: Giannis 23/17, Towns 15/15, Brunson 24 (NerdSports). DEN 137-123 UTA: Jokic 19/5/10 (NerdSports). MEM 136-103 MIL: Coward 25/11/7 (digestsports; 25 pts also AP). ATL 121-114 POR: Avdija 25 (AP via infonews, NerdSports); Clingan final line not yet found.",
+   "settled_price": 1.42,
+   "settled_at": "2026-12-13T06:20:00Z"
   },
   {
    "id": "NBA-20261213-zara",
@@ -3180,8 +3204,9 @@
      "threshold": 20,
      "log_hits": "16/19",
      "est_hit": 0.767,
-     "result": "pending",
-     "game": "Trail Blazers @ Hawks"
+     "result": "hit",
+     "game": "Trail Blazers @ Hawks",
+     "actual": 25
     },
     {
      "player": "Giannis Antetokounmpo",
@@ -3190,19 +3215,22 @@
      "threshold": 25,
      "log_hits": "14/19",
      "est_hit": 0.696,
-     "result": "pending",
-     "game": "Knicks @ Heat"
+     "result": "miss",
+     "game": "Knicks @ Heat",
+     "actual": 23
     }
    ],
    "est_price": 1.69,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Two scorers, two games. Zara keeps Jokic off her slip after Thursday.",
    "blurb": "Zara backs two scorers: Avdija in Atlanta and Giannis back from the toe scare.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "result_note": "MIA 104-98 NYK: Giannis 23/17, Towns 15/15, Brunson 24 (NerdSports). DEN 137-123 UTA: Jokic 19/5/10 (NerdSports). MEM 136-103 MIL: Coward 25/11/7 (digestsports; 25 pts also AP). ATL 121-114 POR: Avdija 25 (AP via infonews, NerdSports); Clingan final line not yet found.",
+   "settled_at": "2026-12-13T06:20:00Z"
   },
   {
    "id": "NBA-20261213-gunnar",
@@ -3225,8 +3253,9 @@
      "threshold": 10,
      "log_hits": "20/20",
      "est_hit": 0.864,
-     "result": "pending",
-     "game": "Knicks @ Heat"
+     "result": "hit",
+     "game": "Knicks @ Heat",
+     "actual": 15
     },
     {
      "player": "Donovan Clingan",
@@ -3245,19 +3274,22 @@
      "threshold": 8,
      "log_hits": "13/14",
      "est_hit": 0.847,
-     "result": "pending",
-     "game": "Nuggets @ Jazz"
+     "result": "miss",
+     "game": "Nuggets @ Jazz",
+     "actual": 5
     }
    ],
    "est_price": 1.78,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Rebound run. Lesson from the Cup Final applied: no role big with a minutes threat.",
    "blurb": "Gunnar's rebound treble: Towns, Clingan and Jokic.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "result_note": "MIA 104-98 NYK: Giannis 23/17, Towns 15/15, Brunson 24 (NerdSports). DEN 137-123 UTA: Jokic 19/5/10 (NerdSports). MEM 136-103 MIL: Coward 25/11/7 (digestsports; 25 pts also AP). ATL 121-114 POR: Avdija 25 (AP via infonews, NerdSports); Clingan final line not yet found.",
+   "settled_at": "2026-12-13T06:20:00Z"
   },
   {
    "id": "NBA-20261213-matej",
@@ -3279,8 +3311,9 @@
      "threshold": 20,
      "log_hits": "17/20",
      "est_hit": 0.81,
-     "result": "pending",
-     "game": "Knicks @ Heat"
+     "result": "hit",
+     "game": "Knicks @ Heat",
+     "actual": 24
     },
     {
      "player": "Cedric Coward",
@@ -3289,19 +3322,23 @@
      "threshold": 15,
      "log_hits": "14/20",
      "est_hit": 0.669,
-     "result": "pending",
-     "game": "Grizzlies @ Bucks"
+     "result": "hit",
+     "game": "Grizzlies @ Bucks",
+     "actual": 25
     }
    ],
    "est_price": 1.66,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 166.0,
    "note": "Brunson at 20 not 25 this time. Coward is the Grizzlies' main option with Jerome out.",
    "blurb": "Matej steps Brunson down to 20 and adds Coward with Jerome out.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "result_note": "MIA 104-98 NYK: Giannis 23/17, Towns 15/15, Brunson 24 (NerdSports). DEN 137-123 UTA: Jokic 19/5/10 (NerdSports). MEM 136-103 MIL: Coward 25/11/7 (digestsports; 25 pts also AP). ATL 121-114 POR: Avdija 25 (AP via infonews, NerdSports); Clingan final line not yet found.",
+   "settled_price": 1.66,
+   "settled_at": "2026-12-13T06:20:00Z"
   },
   {
    "id": "NBA-20261213-aaliyah",
@@ -3323,8 +3360,9 @@
      "threshold": 25,
      "log_hits": "9/14",
      "est_hit": 0.589,
-     "result": "pending",
-     "game": "Nuggets @ Jazz"
+     "result": "miss",
+     "game": "Nuggets @ Jazz",
+     "actual": 19
     },
     {
      "player": "Cedric Coward",
@@ -3333,19 +3371,22 @@
      "threshold": 6,
      "log_hits": "16/20",
      "est_hit": 0.782,
-     "result": "pending",
-     "game": "Grizzlies @ Bucks"
+     "result": "hit",
+     "game": "Grizzlies @ Bucks",
+     "actual": 11
     }
    ],
    "est_price": 1.95,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Jokic to score in Utah, Coward on the boards. She skips the Warriors game (her team).",
    "blurb": "Aaliyah lets a star be a star: Jokic for 25 in Utah, plus Coward on the glass.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "result_note": "MIA 104-98 NYK: Giannis 23/17, Towns 15/15, Brunson 24 (NerdSports). DEN 137-123 UTA: Jokic 19/5/10 (NerdSports). MEM 136-103 MIL: Coward 25/11/7 (digestsports; 25 pts also AP). ATL 121-114 POR: Avdija 25 (AP via infonews, NerdSports); Clingan final line not yet found.",
+   "settled_at": "2026-12-13T06:20:00Z"
   },
   {
    "id": "NBA-20261213-danny",
@@ -3366,8 +3407,9 @@
      "threshold": 20,
      "log_hits": "16/19",
      "est_hit": 0.767,
-     "result": "pending",
-     "game": "Trail Blazers @ Hawks"
+     "result": "hit",
+     "game": "Trail Blazers @ Hawks",
+     "actual": 25
     },
     {
      "player": "Donovan Clingan",
@@ -3388,7 +3430,161 @@
    "note": "Danny sits out the Knicks game (his team). One-game Portland SGM.",
    "blurb": "Danny goes to Atlanta: Avdija scores, Clingan cleans up.",
    "price_source": "Est. from ESPN game logs blended with a normal model. Schedule: Sports Mole + Archysport (8 games US Sat 12 Dec). Injuries: TalkBasket Sat report + Heat Nation (Giannis available, toe soreness). Every player played on 9-10 Dec. Legs void if a player sits.",
+   "signed_by": "nba.zara",
+   "result_note": "MIA 104-98 NYK: Giannis 23/17, Towns 15/15, Brunson 24 (NerdSports). DEN 137-123 UTA: Jokic 19/5/10 (NerdSports). MEM 136-103 MIL: Coward 25/11/7 (digestsports; 25 pts also AP). ATL 121-114 POR: Avdija 25 (AP via infonews, NerdSports); Clingan final line not yet found."
+  },
+  {
+   "id": "NBA-20261214-team",
+   "room": "nba",
+   "who": "nba.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-13T06:50:00Z",
+   "lock": "first tip (Mon 14 Dec, 7am Sydney)",
+   "games": [
+    "Celtics @ Nets (Mon 14 Dec 7am Sydney)",
+    "Raptors @ Thunder (Mon 14 Dec 7:30am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "19/21",
+     "est_hit": 0.818,
+     "result": "pending",
+     "game": "Raptors @ Thunder (Mon 14 Dec 7:30am Sydney)"
+    },
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "18/22",
+     "est_hit": 0.799,
+     "result": "pending",
+     "game": "Celtics @ Nets (Mon 14 Dec 7am Sydney)"
+    }
+   ],
+   "est_price": 1.38,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Two healthy stars with teammates missing. Wemby left off: day-to-day (hip) and the Spurs tip after our check.",
+   "blurb": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule + injuries: iHeart game reports (Thunder: Holmgren, J. Williams, Wallace out; Celtics: George, Queta resting) + Pacers.com preview for the slate. Games tip 7am Sydney, BEFORE the 7:57am run, so today's 4:57pm check is final. Legs void if a player sits.",
    "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261214-zara",
+   "room": "nba",
+   "who": "nba.zara",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-13T06:50:00Z",
+   "lock": "first tip (Mon 14 Dec, 7am Sydney)",
+   "games": [
+    "Raptors @ Thunder (Mon 14 Dec 7:30am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "milestone": "To Score 30+ Points",
+     "stat": "pts",
+     "threshold": 30,
+     "log_hits": "14/21",
+     "est_hit": 0.614,
+     "result": "pending",
+     "game": "Raptors @ Thunder (Mon 14 Dec 7:30am Sydney)"
+    }
+   ],
+   "est_price": 1.47,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Single. Zara after Saturday: one star, one line.",
+   "blurb": "Zara goes straight: SGA for 30 with OKC short-handed.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule + injuries: iHeart game reports (Thunder: Holmgren, J. Williams, Wallace out; Celtics: George, Queta resting) + Pacers.com preview for the slate. Games tip 7am Sydney, BEFORE the 7:57am run, so today's 4:57pm check is final. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261214-matej",
+   "room": "nba",
+   "who": "nba.matej",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-13T06:50:00Z",
+   "lock": "first tip (Mon 14 Dec, 7am Sydney)",
+   "games": [
+    "Celtics @ Nets (Mon 14 Dec 7am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jayson Tatum",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "9/22",
+     "est_hit": 0.503,
+     "result": "pending",
+     "game": "Celtics @ Nets (Mon 14 Dec 7am Sydney)"
+    }
+   ],
+   "est_price": 1.79,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Single. George and Queta resting means Tatum carries Boston in Brooklyn.",
+   "blurb": "Matej backs Tatum to carry it: 25 in Brooklyn with George resting.",
+   "price_source": "Est. from ESPN game logs blended with a normal model. Schedule + injuries: iHeart game reports (Thunder: Holmgren, J. Williams, Wallace out; Celtics: George, Queta resting) + Pacers.com preview for the slate. Games tip 7am Sydney, BEFORE the 7:57am run, so today's 4:57pm check is final. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NFL-20261214-team",
+   "room": "nfl",
+   "who": "nfl.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-13T06:50:00Z",
+   "lock": "kickoff (Mon 14 Dec, 5am Sydney)",
+   "games": [
+    "Titans @ Lions (Mon 14 Dec 5am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jahmyr Gibbs",
+     "milestone": "Anytime Touchdown",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "10/11",
+     "est_hit": 0.7,
+     "result": "pending",
+     "game": "Titans @ Lions (Mon 14 Dec 5am Sydney)"
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "milestone": "50+ Receiving Yards",
+     "stat": "rec_yds",
+     "threshold": 50,
+     "log_hits": "8/11",
+     "est_hit": 0.68,
+     "result": "pending",
+     "game": "Titans @ Lions (Mon 14 Dec 5am Sydney)"
+    }
+   ],
+   "est_price": 1.89,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Week 15 room SGM signed by Rémy. Gibbs QUESTIONABLE (ankle): limited Friday after missing Wed/Thu, Campbell says no restrictions if he feels good (Lions.com, Washington Post). TD estimate shaded from 75% to 70% for the ankle. Kickoff is before the 7:57am run: leg void if he is inactive.",
+   "blurb": "Lions at home: Gibbs to score, St. Brown for 50.",
+   "price_source": "Schedule: nflschedules.com Sunday list + Lions.com (Sunday v Tennessee). Gibbs/St. Brown from their 2026 game logs (nfl/players.json) and the wk14 TD map.",
+   "signed_by": "nfl.remy"
   }
  ],
  "bankroll_rules": {

@@ -1,14 +1,14 @@
 {
  "about": "Per-room betting status for the site's slips and money panels (crew thread keeps it current).",
- "updated": "2026-12-13T02:00+11:00",
+ "updated": "2026-12-13T16:57+11:00",
  "rooms": {
   "nfl": {
    "state": "in_season",
-   "note": "Week 14: Priya and Rémy wait on Cowboys @ Seahawks (Tue 8 Dec, 12:15pm Sydney)."
+   "note": "Week 15: room bet on Titans @ Lions (Gibbs ATD + St. Brown 50+)."
   },
   "nba": {
    "state": "in_season",
-   "note": "Sun 13 Dec: 8 games, team + all five analysts on (built late at 7:57am)."
+   "note": "Mon 14 Dec: team, Zara, Matej on SGA and Tatum. Sunday: team and Matej won."
   },
   "soccer": {
    "state": "in_season",
@@ -20,7 +20,7 @@
   },
   "ufc": {
    "state": "fight_week_next",
-   "note": "UFC 335 slips locked in for Sun 13 Dec. They missed Riyadh (5 Dec) because their first session came after it."
+   "note": "UFC 335 settled: Tank, Carla, Hannah won; Ray, Tav, team lost."
   },
   "nhl": {
    "state": "in_season",

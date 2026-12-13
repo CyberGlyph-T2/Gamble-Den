@@ -2,7 +2,7 @@
 
 *The Den Pty Ltd (pretend) · FY 1 July to 30 June · GST registered · company tax 25% (base rate entity). Pretend money. Real rules, for flavour only.*
 
-**Treasury:** $491,089.49 of $750,000
+**Treasury:** $489,281.29 of $750,000
 
 | Category | Spent |
 |---|---|
@@ -11,8 +11,9 @@
 | Note | $0.00 |
 | Party | $10,000.00 |
 | Spend | $6,300.00 |
+| Sweep | $-771.80 |
 | Topup | $240,460.00 |
-| Wages | $2,610.00 |
+| Wages | $5,190.00 |
 
 **GST credits to claim on the next BAS:** $572.72
 
@@ -118,3 +119,5 @@
 | 2026-12-06 | wages | payroll | $2,610.00 | $0.00 | Weekly wages (v3) |
 | 2026-12-06 | note | payroll | $0.00 | $0.00 | Cap's first-payday thumbs up: nba.aaliyah keeps $462.00 |
 | 2026-12-06 | commission | payroll | $0.51 | $0.00 | Commission pool (20% bettors, 5% managers) from floor net profit |
+| 2026-12-13 | wages | payroll | $2,580.00 | $0.00 | Weekly wages (v3) |
+| 2026-12-13 | sweep | treasury | $-771.80 | $0.00 | Bankroll profits above base swept back |
