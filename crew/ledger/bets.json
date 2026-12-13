@@ -2253,18 +2253,20 @@
      "milestone": "Match result: Australia",
      "stat": "win",
      "est_hit": 0.65,
-     "result": "pending"
+     "result": "miss"
     }
    ],
    "est_price": 1.38,
-   "status": "pending",
+   "status": "lost",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 0,
    "note": "Room bet, signed by Marlon. Home Test in Perth with Starc, Cummins, Hazlewood and Boland all named.",
    "blurb": "Australia at home in Perth with the full pace quartet named: the room backs the hosts.",
    "price_source": "Sportsbet cricket player markets load in-app only, so est. from the room's own model. Player legs void if not in the XI. Re-check XI at the Wed 7:57am run.",
-   "signed_by": "cricket.marlon"
+   "signed_by": "cricket.marlon",
+   "settled_at": "2026-12-13T21:05:00Z",
+   "result_note": "Match drawn: Carey and Cummins batted out day five (ABC News, Cricinfo match report). AUS win leg misses."
   },
   {
    "id": "CRI-20261209-marlon",

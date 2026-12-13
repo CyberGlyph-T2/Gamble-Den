@@ -2,7 +2,7 @@
  "room": "nba",
  "session": 46,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Sun 4:57pm",
+ "when": "Mon 7:57am",
  "speakers": [
   {
    "id": "zara",
@@ -98,6 +98,10 @@
   {
    "who": "zara",
    "text": "Monday card is lean. SGA 25 and Tatum 20 for the room, SGA 30 for me, Tatum 25 for Matej. Thunder and Celtics are both short-handed."
+  },
+  {
+   "who": "zara",
+   "text": "Game-day jersey. Thunder and Celtics tipped at 7. Slips locked before the games, no changes."
   }
  ],
  "card": [
@@ -229,6 +233,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-13T06:01:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-13T20:57:00Z",
+ "dripMinutes": 60
 }

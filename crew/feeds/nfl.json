@@ -2,7 +2,7 @@
  "room": "nfl",
  "session": 19,
  "title": "Session 5 · Week 14 slates",
- "when": "Sun 4:57pm",
+ "when": "Mon 7:57am",
  "speakers": [
   {
    "id": "remy",
@@ -104,6 +104,10 @@
   {
    "who": "earl",
    "text": "Limited Friday after two missed days. Campbell says no restrictions if he feels right. That's the full picture, nothing more."
+  },
+  {
+   "who": "remy",
+   "text": "Game-day kit on. Titans and Lions kicked off at 5. Slip's locked, nothing to do but wait."
   }
  ],
  "card": [
@@ -187,6 +191,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-13T06:01:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-13T20:57:00Z",
+ "dripMinutes": 60
 }

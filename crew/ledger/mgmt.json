@@ -62,10 +62,10 @@
   },
   "cricket.marlon": {
    "room": "cricket",
-   "score": 56.4,
+   "score": 55.0,
    "own_trust": 58.3,
-   "room_results": 40.3,
-   "room_pl": -168.8,
+   "room_results": 36.7,
+   "room_pl": -268.8,
    "discipline": 70,
    "people": 82.0,
    "motivation_entries": 0
@@ -123,15 +123,15 @@
     "soccer",
     "tennis"
    ],
-   "score": 55.3,
-   "directors_avg": 57.6,
+   "score": 55.1,
+   "directors_avg": 57.3,
    "diligence": 50,
    "audits_7d": 0
   }
  },
  "tash": {
-  "score": 55.6,
-  "floor_pl": -1660.2,
+  "score": 55.3,
+  "floor_pl": -1760.2,
   "floor_morale": 8.4
  }
 }

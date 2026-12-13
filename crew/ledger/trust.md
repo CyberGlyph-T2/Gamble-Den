@@ -77,6 +77,8 @@
 | Slip | Craziness | Tier | Within meter? |
 |---|---|---|---|
 | NBA-20261213-danny | 1.14 | T1 | yes |
+| NBA-20261214-matej | 1.01 | T1 | yes |
+| NBA-20261214-zara | 0.67 | T1 | yes |
 | RAC-20261206-ahmed | 4.4 | T3 | above meter (logged before the meter existed: grandfathered) |
 | RAC-20261206-aiko | 3.39 | T2 | yes |
 | RAC-20261206-anjali | 2.61 | T2 | yes |

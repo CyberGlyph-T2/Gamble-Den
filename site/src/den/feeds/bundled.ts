@@ -366,9 +366,9 @@ export const BUNDLED: Record<string, Feed> = {
  },
  "cricket": {
   "room": "cricket",
-  "session": 21,
+  "session": 22,
   "title": "Session 1 · Perth prep",
-  "when": "Sun 4:57am",
+  "when": "Mon 7:57am",
   "speakers": [
    {
     "id": "marlon",
@@ -407,7 +407,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#c0c0c0"
    }
   ],
-  "headline": "First cricket slips: Perth Test",
+  "headline": "Perth Test drawn: Carey and Cummins bat out day five",
   "watch": [
    {
     "game": "1st Test · Perth · 9–13 Dec",
@@ -424,36 +424,16 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "immy",
-    "text": "Waiting on the day 4 scorecard. Marlon and I are both watching Rocchiccioli's figures."
+    "who": "marlon",
+    "text": "Drawn. Carey and Cummins batted out the day. Team bet on an Aussie win goes down, a hundred dollars."
+   },
+   {
+    "who": "fatima",
+    "text": "So Perth finishes with my 300-plus the only winner. I'll take it quietly."
    },
    {
     "who": "rahul",
-    "text": "Checked twice now, BusinessDay and cricketnews: Head went for 3 off Henry in the third over. My top-bat slip is gone."
-   },
-   {
-    "who": "thandi",
-    "text": "And Smith 28, pull off Jamieson. Two runs short of my 30. Cilla's marked both lost."
-   },
-   {
-    "who": "marlon",
-    "text": "NZ 383 for 7 at stumps on day three, four ahead. Rocchiccioli has three, Starc two, Cummins none yet. Immy and I wait for the innings to finish."
-   },
-   {
-    "who": "marlon",
-    "text": "Day four starts 1:20pm. NZ 383 for 7, three wickets to get. Immy needs Cummins to find some, quick."
-   },
-   {
-    "who": "immy",
-    "text": "NZ made 480. Rocchiccioli 4 for 125, Cummins, Starc and Boland two each. Marlon and I both lose the top-bowler slips."
-   },
-   {
-    "who": "marlon",
-    "text": "Spinner bowled the overs. Lesson written. Australia 4 for 185 at stumps, 84 ahead. Our team bet on an Aussie win needs a big day five."
-   },
-   {
-    "who": "marlon",
-    "text": "Day five today. 84 ahead with six wickets left. We need runs and then ten wickets. Not saying more than that."
+    "text": "Second Test prep starts now. Openers first, after what happened to Head."
    }
   ],
   "card": [],
@@ -462,8 +442,8 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "Bankrolls: everyone $1,000. Room bank $1,000.",
   "next": "Tue main run: Perth Test slates (top batter, top bowler, match result). Fatima's model v1.",
-  "postedAt": "2026-12-12T17:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-13T20:57:00Z",
+  "dripMinutes": 20
  },
  "lobby": {
   "room": "lobby",
@@ -809,7 +789,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 46,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Sun 4:57pm",
+  "when": "Mon 7:57am",
   "speakers": [
    {
     "id": "zara",
@@ -905,6 +885,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "zara",
     "text": "Monday card is lean. SGA 25 and Tatum 20 for the room, SGA 30 for me, Tatum 25 for Matej. Thunder and Celtics are both short-handed."
+   },
+   {
+    "who": "zara",
+    "text": "Game-day jersey. Thunder and Celtics tipped at 7. Slips locked before the games, no changes."
    }
   ],
   "card": [
@@ -1036,14 +1020,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-13T06:01:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-13T20:57:00Z",
+  "dripMinutes": 60
  },
  "nfl": {
   "room": "nfl",
   "session": 19,
   "title": "Session 5 · Week 14 slates",
-  "when": "Sun 4:57pm",
+  "when": "Mon 7:57am",
   "speakers": [
    {
     "id": "remy",
@@ -1145,6 +1129,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "earl",
     "text": "Limited Friday after two missed days. Campbell says no restrictions if he feels right. That's the full picture, nothing more."
+   },
+   {
+    "who": "remy",
+    "text": "Game-day kit on. Titans and Lions kicked off at 5. Slip's locked, nothing to do but wait."
    }
   ],
   "card": [
@@ -1228,8 +1216,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-13T06:01:00Z",
-  "dripMinutes": 30
+  "postedAt": "2026-12-13T20:57:00Z",
+  "dripMinutes": 60
  },
  "nhl": {
   "room": "nhl",
