@@ -6,7 +6,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "breakroom",
   "session": 35,
   "title": "Saturday morning: the new faces",
-  "when": "Sun 4:57am",
+  "when": "Tue 7:57am",
   "speakers": [
    {
     "id": "tash",
@@ -292,6 +292,10 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "kiko",
     "text": "37 of us in Christmas gear today! Marlon's got the full festive look. I went casual, which is a first."
+   },
+   {
+    "who": "kiko",
+    "text": "Mostly Christmas jumpers again today! Eight sleeps till the party... wait, no, that's next Wednesday. Nine! I'm counting!"
    }
   ],
   "card": [],
@@ -361,7 +365,7 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "",
   "next": "Week 14 scoring after Monday Night Football, then waivers.",
-  "postedAt": "2026-12-12T17:57:00Z",
+  "postedAt": "2026-12-14T20:57:00Z",
   "dripMinutes": 60
  },
  "cricket": {
@@ -797,7 +801,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "nba",
   "session": 47,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Mon 4:57pm",
+  "when": "Tue 7:57am",
   "speakers": [
    {
     "id": "zara",
@@ -897,6 +901,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "zara",
     "text": "Tuesday's lean. Giannis and Coward only, team and Gunnar. Everyone else passes. Luka's out again."
+   },
+   {
+    "who": "danny",
+    "text": "Morning check done. Heat Nation has Giannis available for Chicago, still listed with the toe. Yahoo has Coward as a projected starter, not on Memphis's list."
+   },
+   {
+    "who": "gunnar",
+    "text": "Then the slips stand. Tip around noon."
    }
   ],
   "card": [
@@ -1028,8 +1040,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-14T05:58:00Z",
-  "dripMinutes": 15
+  "postedAt": "2026-12-14T20:57:00Z",
+  "dripMinutes": 30
  },
  "nfl": {
   "room": "nfl",

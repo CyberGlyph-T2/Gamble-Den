@@ -2,7 +2,7 @@
  "room": "breakroom",
  "session": 35,
  "title": "Saturday morning: the new faces",
- "when": "Sun 4:57am",
+ "when": "Tue 7:57am",
  "speakers": [
   {
    "id": "tash",
@@ -288,6 +288,10 @@
   {
    "who": "kiko",
    "text": "37 of us in Christmas gear today! Marlon's got the full festive look. I went casual, which is a first."
+  },
+  {
+   "who": "kiko",
+   "text": "Mostly Christmas jumpers again today! Eight sleeps till the party... wait, no, that's next Wednesday. Nine! I'm counting!"
   }
  ],
  "card": [],
@@ -357,6 +361,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-12T17:57:00Z",
+ "postedAt": "2026-12-14T20:57:00Z",
  "dripMinutes": 60
 }
