@@ -295,7 +295,7 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "who": "kiko",
-    "text": "Mostly Christmas jumpers again today! Eight sleeps till the party... wait, no, that's next Wednesday. Nine! I'm counting!"
+    "text": "Mostly Christmas jumpers again today! Eight sleeps till the Christmas party! Next Wednesday! I'm counting!"
    }
   ],
   "card": [],
