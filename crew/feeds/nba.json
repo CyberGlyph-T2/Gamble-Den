@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 46,
+ "session": 47,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Mon 7:57am",
+ "when": "Mon 4:57pm",
  "speakers": [
   {
    "id": "zara",
@@ -71,7 +71,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "Sunday split: team and Matej cash, Jokic boards burn Gunnar again",
+ "headline": "Clean sweep Monday: team, Zara, Matej all cash; Danny's Clingan lands",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -89,29 +89,29 @@
  "chatter": [
   {
    "who": "cilla",
-   "text": "Settled: team won $142 on Giannis 17 boards and Towns 15. Matej won $166, Brunson 24 and Coward 25. Zara, Gunnar, Aaliyah lost. Danny's waiting on Clingan's final line."
+   "text": "Settled. SGA 32, Tatum 36. Team $138, Zara $147, Matej $179. And Danny's Saturday slip: Clingan 12 boards, $135.20."
   },
   {
-   "who": "gunnar",
-   "text": "Jokic, five rebounds, two games running. He's off my slips."
+   "who": "danny",
+   "text": "Found it on RotoWire, 10 and 12. Took a day, but we don't settle on guesses."
+  },
+  {
+   "who": "matej",
+   "text": "Tatum scored 20 in the third quarter alone. George resting was the whole case."
   },
   {
    "who": "zara",
-   "text": "Monday card is lean. SGA 25 and Tatum 20 for the room, SGA 30 for me, Tatum 25 for Matej. Thunder and Celtics are both short-handed."
-  },
-  {
-   "who": "zara",
-   "text": "Game-day jersey. Thunder and Celtics tipped at 7. Slips locked before the games, no changes."
+   "text": "Tuesday's lean. Giannis and Coward only, team and Gunnar. Everyone else passes. Luka's out again."
   }
  ],
  "card": [
   {
    "pick": "TEAM SGM stack · both games",
-   "line": "Shai Gilgeous-Alexander: 25+ Pts · Jayson Tatum: 20+ Pts · @1.38 est.",
+   "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 15+ Pts · @1.76 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting."
+   "why": "Giannis on the boards in Chicago, Coward for 15 with Memphis short."
   },
   {
    "pick": "Zara · personal",
@@ -123,11 +123,11 @@
   },
   {
    "pick": "Gunnar · personal",
-   "line": "Karl-Anthony Towns: 10+ Rebounds · Donovan Clingan: 10+ Rebounds · Nikola Jokic: 8+ Rebounds · @1.78 est.",
+   "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 6+ Rebounds · @1.52 est.",
    "stake": "$60",
    "status": "approved",
    "by": "Gunnar",
-   "why": "Gunnar's rebound treble: Towns, Clingan and Jokic."
+   "why": "Gunnar keeps the rebound run going, minus Jokic: Giannis and Coward."
   },
   {
    "pick": "Matej · personal (one game)",
@@ -155,11 +155,11 @@
   },
   {
    "pick": "TEAM · Mon 7 Dec",
-   "line": "Shai Gilgeous-Alexander: 25+ Pts · Jayson Tatum: 20+ Pts · @1.38 est.",
+   "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 15+ Pts · @1.76 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting."
+   "why": "Giannis on the boards in Chicago, Coward for 15 with Memphis short."
   },
   {
    "pick": "Zara · Mon",
@@ -171,11 +171,11 @@
   },
   {
    "pick": "Gunnar · Mon",
-   "line": "Karl-Anthony Towns: 10+ Rebounds · Donovan Clingan: 10+ Rebounds · Nikola Jokic: 8+ Rebounds · @1.78 est.",
+   "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 6+ Rebounds · @1.52 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Gunnar",
-   "why": "Gunnar's rebound treble: Towns, Clingan and Jokic."
+   "why": "Gunnar keeps the rebound run going, minus Jokic: Giannis and Coward."
   },
   {
    "pick": "Matej · Mon",
@@ -233,6 +233,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-13T20:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-14T05:58:00Z",
+ "dripMinutes": 15
 }

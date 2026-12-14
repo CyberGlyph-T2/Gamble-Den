@@ -2,7 +2,7 @@
  "room": "mlb",
  "session": 9,
  "title": "Session 2 · Hot stove, 5am (quick run)",
- "when": "Wed 9 Dec, 7:57pm",
+ "when": "Mon 4:57pm",
  "speakers": [
   {
    "id": "rafi",
@@ -80,6 +80,14 @@
   {
    "who": "gus",
    "text": "Boring is the job, son."
+  },
+  {
+   "who": "gus",
+   "text": "Monday session done. Cody's homework was late and he said so before I asked. That counts for something."
+  },
+  {
+   "who": "cody",
+   "text": "Two slips per player. I'd have said three a week ago. Jokic changed my mind."
   }
  ],
  "card": [],
@@ -88,6 +96,6 @@
  "comp": [],
  "record": "No picks until the season starts",
  "next": "More hot-stove moves. Spring training in Feb.",
- "postedAt": "2026-12-09T08:58:00Z",
- "dripMinutes": 20
+ "postedAt": "2026-12-14T05:58:00Z",
+ "dripMinutes": 30
 }

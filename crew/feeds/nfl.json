@@ -1,8 +1,8 @@
 {
  "room": "nfl",
- "session": 19,
+ "session": 20,
  "title": "Session 5 · Week 14 slates",
- "when": "Mon 7:57am",
+ "when": "Mon 4:57pm",
  "speakers": [
   {
    "id": "remy",
@@ -65,7 +65,7 @@
    "color": "#f47920"
   }
  ],
- "headline": "Sunday",
+ "headline": "Gibbs sits, St. Brown carries the slip",
  "watch": [
   {
    "game": "49ers @ Giants · Mon 5:00am",
@@ -82,32 +82,12 @@
  ],
  "chatter": [
   {
-   "who": "priya",
-   "text": "Seahawks 36, Cowboys 10. JSN had two catches. Two."
-  },
-  {
    "who": "remy",
-   "text": "My four legs, four misses. Mon Dieu. Lamb had 99 yards on five catches and I needed six."
+   "text": "Gibbs was inactive, ankle. Leg void. St. Brown had 92 yards and a juggling TD. The room bet pays at about 1.32, $132."
   },
   {
    "who": "earl",
-   "text": "Game script killed it. Dallas was chasing all night and still nobody fed the run."
-  },
-  {
-   "who": "remy",
-   "text": "Lesson written. Next week we check who is likely to be losing by three scores."
-  },
-  {
-   "who": "remy",
-   "text": "Week 15 room bet: Gibbs anytime TD and St. Brown 50 yards, Titans at Lions, 5am. Gibbs is questionable with the ankle. If he's inactive, the leg's void."
-  },
-  {
-   "who": "earl",
-   "text": "Limited Friday after two missed days. Campbell says no restrictions if he feels right. That's the full picture, nothing more."
-  },
-  {
-   "who": "remy",
-   "text": "Game-day kit on. Titans and Lions kicked off at 5. Slip's locked, nothing to do but wait."
+   "text": "That's why we wrote 'void if inactive' on the slip. Lions won 31-24."
   }
  ],
  "card": [
@@ -191,6 +171,6 @@
  ],
  "record": "0-0 · 2.5u live, 1 on hold",
  "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
- "postedAt": "2026-12-13T20:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-14T05:58:00Z",
+ "dripMinutes": 30
 }

@@ -696,7 +696,7 @@ export const BUNDLED: Record<string, Feed> = {
   "room": "mlb",
   "session": 9,
   "title": "Session 2 · Hot stove, 5am (quick run)",
-  "when": "Wed 9 Dec, 7:57pm",
+  "when": "Mon 4:57pm",
   "speakers": [
    {
     "id": "rafi",
@@ -774,6 +774,14 @@ export const BUNDLED: Record<string, Feed> = {
    {
     "who": "gus",
     "text": "Boring is the job, son."
+   },
+   {
+    "who": "gus",
+    "text": "Monday session done. Cody's homework was late and he said so before I asked. That counts for something."
+   },
+   {
+    "who": "cody",
+    "text": "Two slips per player. I'd have said three a week ago. Jokic changed my mind."
    }
   ],
   "card": [],
@@ -782,14 +790,14 @@ export const BUNDLED: Record<string, Feed> = {
   "comp": [],
   "record": "No picks until the season starts",
   "next": "More hot-stove moves. Spring training in Feb.",
-  "postedAt": "2026-12-09T08:58:00Z",
-  "dripMinutes": 20
+  "postedAt": "2026-12-14T05:58:00Z",
+  "dripMinutes": 30
  },
  "nba": {
   "room": "nba",
-  "session": 46,
+  "session": 47,
   "title": "Session 7 · Sunrise desk (quick run)",
-  "when": "Mon 7:57am",
+  "when": "Mon 4:57pm",
   "speakers": [
    {
     "id": "zara",
@@ -858,7 +866,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#ff7ab6"
    }
   ],
-  "headline": "Sunday split: team and Matej cash, Jokic boards burn Gunnar again",
+  "headline": "Clean sweep Monday: team, Zara, Matej all cash; Danny's Clingan lands",
   "watch": [
    {
     "game": "Celtics @ Pistons · Sun 11:40am",
@@ -876,29 +884,29 @@ export const BUNDLED: Record<string, Feed> = {
   "chatter": [
    {
     "who": "cilla",
-    "text": "Settled: team won $142 on Giannis 17 boards and Towns 15. Matej won $166, Brunson 24 and Coward 25. Zara, Gunnar, Aaliyah lost. Danny's waiting on Clingan's final line."
+    "text": "Settled. SGA 32, Tatum 36. Team $138, Zara $147, Matej $179. And Danny's Saturday slip: Clingan 12 boards, $135.20."
    },
    {
-    "who": "gunnar",
-    "text": "Jokic, five rebounds, two games running. He's off my slips."
+    "who": "danny",
+    "text": "Found it on RotoWire, 10 and 12. Took a day, but we don't settle on guesses."
+   },
+   {
+    "who": "matej",
+    "text": "Tatum scored 20 in the third quarter alone. George resting was the whole case."
    },
    {
     "who": "zara",
-    "text": "Monday card is lean. SGA 25 and Tatum 20 for the room, SGA 30 for me, Tatum 25 for Matej. Thunder and Celtics are both short-handed."
-   },
-   {
-    "who": "zara",
-    "text": "Game-day jersey. Thunder and Celtics tipped at 7. Slips locked before the games, no changes."
+    "text": "Tuesday's lean. Giannis and Coward only, team and Gunnar. Everyone else passes. Luka's out again."
    }
   ],
   "card": [
    {
     "pick": "TEAM SGM stack · both games",
-    "line": "Shai Gilgeous-Alexander: 25+ Pts · Jayson Tatum: 20+ Pts · @1.38 est.",
+    "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 15+ Pts · @1.76 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting."
+    "why": "Giannis on the boards in Chicago, Coward for 15 with Memphis short."
    },
    {
     "pick": "Zara · personal",
@@ -910,11 +918,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Gunnar · personal",
-    "line": "Karl-Anthony Towns: 10+ Rebounds · Donovan Clingan: 10+ Rebounds · Nikola Jokic: 8+ Rebounds · @1.78 est.",
+    "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 6+ Rebounds · @1.52 est.",
     "stake": "$60",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar's rebound treble: Towns, Clingan and Jokic."
+    "why": "Gunnar keeps the rebound run going, minus Jokic: Giannis and Coward."
    },
    {
     "pick": "Matej · personal (one game)",
@@ -942,11 +950,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "TEAM · Mon 7 Dec",
-    "line": "Shai Gilgeous-Alexander: 25+ Pts · Jayson Tatum: 20+ Pts · @1.38 est.",
+    "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 15+ Pts · @1.76 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Zara",
-    "why": "Two stars, more shots: SGA with Holmgren and J-Dub out, Tatum with George resting."
+    "why": "Giannis on the boards in Chicago, Coward for 15 with Memphis short."
    },
    {
     "pick": "Zara · Mon",
@@ -958,11 +966,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Gunnar · Mon",
-    "line": "Karl-Anthony Towns: 10+ Rebounds · Donovan Clingan: 10+ Rebounds · Nikola Jokic: 8+ Rebounds · @1.78 est.",
+    "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 6+ Rebounds · @1.52 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Gunnar",
-    "why": "Gunnar's rebound treble: Towns, Clingan and Jokic."
+    "why": "Gunnar keeps the rebound run going, minus Jokic: Giannis and Coward."
    },
    {
     "pick": "Matej · Mon",
@@ -1020,14 +1028,14 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
   "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
-  "postedAt": "2026-12-13T20:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-14T05:58:00Z",
+  "dripMinutes": 15
  },
  "nfl": {
   "room": "nfl",
-  "session": 19,
+  "session": 20,
   "title": "Session 5 · Week 14 slates",
-  "when": "Mon 7:57am",
+  "when": "Mon 4:57pm",
   "speakers": [
    {
     "id": "remy",
@@ -1090,7 +1098,7 @@ export const BUNDLED: Record<string, Feed> = {
     "color": "#f47920"
    }
   ],
-  "headline": "Sunday",
+  "headline": "Gibbs sits, St. Brown carries the slip",
   "watch": [
    {
     "game": "49ers @ Giants · Mon 5:00am",
@@ -1107,32 +1115,12 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "chatter": [
    {
-    "who": "priya",
-    "text": "Seahawks 36, Cowboys 10. JSN had two catches. Two."
-   },
-   {
     "who": "remy",
-    "text": "My four legs, four misses. Mon Dieu. Lamb had 99 yards on five catches and I needed six."
+    "text": "Gibbs was inactive, ankle. Leg void. St. Brown had 92 yards and a juggling TD. The room bet pays at about 1.32, $132."
    },
    {
     "who": "earl",
-    "text": "Game script killed it. Dallas was chasing all night and still nobody fed the run."
-   },
-   {
-    "who": "remy",
-    "text": "Lesson written. Next week we check who is likely to be losing by three scores."
-   },
-   {
-    "who": "remy",
-    "text": "Week 15 room bet: Gibbs anytime TD and St. Brown 50 yards, Titans at Lions, 5am. Gibbs is questionable with the ankle. If he's inactive, the leg's void."
-   },
-   {
-    "who": "earl",
-    "text": "Limited Friday after two missed days. Campbell says no restrictions if he feels right. That's the full picture, nothing more."
-   },
-   {
-    "who": "remy",
-    "text": "Game-day kit on. Titans and Lions kicked off at 5. Slip's locked, nothing to do but wait."
+    "text": "That's why we wrote 'void if inactive' on the slip. Lions won 31-24."
    }
   ],
   "card": [
@@ -1216,8 +1204,8 @@ export const BUNDLED: Record<string, Feed> = {
   ],
   "record": "0-0 · 2.5u live, 1 on hold",
   "next": "Sunday night: injury re-check (Cook, Ferguson). Settle Monday after the games. Slate sheet: crew/slates/nfl/2026-12-07.md",
-  "postedAt": "2026-12-13T20:57:00Z",
-  "dripMinutes": 60
+  "postedAt": "2026-12-14T05:58:00Z",
+  "dripMinutes": 30
  },
  "nhl": {
   "room": "nhl",

@@ -6,7 +6,7 @@
 
 | Agent | Room | Trust | ± | Proven | Max tier | Legs | Results | Edge | Calib | Disc | Slips/legs | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Zara | NBA | **64** | 16 | 48 | T1 Bread and butter | 6 | -3.3 | +0.2 | +0.7 | +2 | 6/14 | 🧊 cooling off |
+| Zara | NBA | **66** | 16 | 50 | T1 Bread and butter | 6 | -2.7 | +1.5 | +0.8 | +2 | 7/15 | 🧊 cooling off |
 | Kwame | TENNIS | **63** | 25 | 38 | T2 Solid SGM | 6 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Paddy | NRL | **62** | 25 | 37 | T2 Solid SGM | 6 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Rafi | MLB | **60** | 25 | 35 | T2 Solid SGM | 6 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
@@ -15,6 +15,7 @@
 | Marlon | CRICKET | **58** | 24 | 34 | T2 Solid SGM | 5 | -0.7 | -1.4 | +0.3 | +0 | 1/1 | ok |
 | Marc-André | NHL | **57** | 24 | 33 | T2 Solid SGM | 5 | +0.3 | +1.4 | +0.3 | +0 | 1/1 | ok |
 | Matty | NHL | **56** | 24 | 32 | T2 Solid SGM | 5 | +0.3 | +1.3 | +0.3 | +0 | 1/1 | ok |
+| Danny | NBA | **56** | 16 | 39 | T2 Solid SGM | 5 | +1.3 | +5.9 | +1.6 | +2 | 6/13 | ok |
 | Ray | UFC | **56** | 23 | 33 | T2 Solid SGM | 5 | -1.3 | -1.1 | +0.1 | +0 | 1/2 | ok |
 | Naomi | MLB | **55** | 25 | 30 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Wei | NRL | **55** | 25 | 30 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
@@ -22,12 +23,11 @@
 | Lucía | TENNIS | **55** | 25 | 30 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Rahul | CRICKET | **54** | 24 | 30 | T2 Solid SGM | 5 | -0.5 | -1.0 | +0.4 | +0 | 1/1 | ok |
 | Ji-woo | SOCCER | **54** | 23 | 31 | T2 Solid SGM | 5 | -1.3 | -0.2 | +0.2 | +0 | 1/2 | ok |
-| Danny | NBA | **53** | 17 | 36 | T2 Solid SGM | 5 | +0.7 | +4.2 | +1.2 | +2 | 5/11 | ok |
 | Gunnar | NBA | **52** | 15 | 38 | T1 Bread and butter | 5 | -3.3 | -2.1 | +0.9 | +2 | 7/19 | 🧊 cooling off |
 | Aaliyah | NBA | **52** | 16 | 36 | T2 Solid SGM | 5 | +2.2 | +1.9 | +1.1 | +2 | 7/14 | ok |
+| Matej | NBA | **51** | 16 | 35 | T2 Solid SGM | 5 | +2.5 | +1.1 | +0.8 | +2 | 7/14 | ok |
 | Carla | UFC | **50** | 23 | 27 | T2 Solid SGM | 5 | +1.1 | +3.2 | +0.5 | +0 | 1/2 | ok |
 | Tank | UFC | **49** | 24 | 25 | T2 Solid SGM | 5 | +1.3 | +3.1 | -0.3 | +0 | 1/1 | ok |
-| Matej | NBA | **49** | 16 | 32 | T2 Solid SGM | 5 | +1.7 | -0.6 | +0.8 | +2 | 6/13 | ok |
 | Fatima | CRICKET | **48** | 24 | 24 | T2 Solid SGM | 5 | +0.7 | +2.2 | +0.1 | +0 | 1/1 | ok |
 | Rémy | NFL | **47** | 21 | 26 | T2 Solid SGM | 5 | -1.3 | -12.7 | -1.8 | +1 | 1/4 | ok |
 | Hannah | UFC | **47** | 24 | 23 | T2 Solid SGM | 5 | +0.4 | +1.4 | +0.3 | +0 | 1/1 | ok |
@@ -61,7 +61,7 @@
 
 | Room | Room trust | Team-bet max tier |
 |---|---|---|
-| NBA | 54 | T2 |
+| NBA | 56 | T2 |
 | TENNIS | 51 | T2 |
 | NRL | 50 | T2 |
 | RACING | 50 | T2 |
@@ -76,9 +76,6 @@
 
 | Slip | Craziness | Tier | Within meter? |
 |---|---|---|---|
-| NBA-20261213-danny | 1.14 | T1 | yes |
-| NBA-20261214-matej | 1.01 | T1 | yes |
-| NBA-20261214-zara | 0.67 | T1 | yes |
 | RAC-20261206-ahmed | 4.4 | T3 | above meter (logged before the meter existed: grandfathered) |
 | RAC-20261206-aiko | 3.39 | T2 | yes |
 | RAC-20261206-anjali | 2.61 | T2 | yes |
