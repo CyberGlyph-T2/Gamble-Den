@@ -1,8 +1,8 @@
 {
  "room": "nba",
- "session": 47,
+ "session": 48,
  "title": "Session 7 · Sunrise desk (quick run)",
- "when": "Tue 7:57am",
+ "when": "Tue 4:57pm",
  "speakers": [
   {
    "id": "zara",
@@ -71,7 +71,7 @@
    "color": "#ff7ab6"
   }
  ],
- "headline": "Clean sweep Monday: team, Zara, Matej all cash; Danny's Clingan lands",
+ "headline": "Coward drops 44, Giannis triple-double: both slips cash",
  "watch": [
   {
    "game": "Celtics @ Pistons · Sun 11:40am",
@@ -89,53 +89,45 @@
  "chatter": [
   {
    "who": "cilla",
-   "text": "Settled. SGA 32, Tatum 36. Team $138, Zara $147, Matej $179. And Danny's Saturday slip: Clingan 12 boards, $135.20."
-  },
-  {
-   "who": "danny",
-   "text": "Found it on RotoWire, 10 and 12. Took a day, but we don't settle on guesses."
-  },
-  {
-   "who": "matej",
-   "text": "Tatum scored 20 in the third quarter alone. George resting was the whole case."
-  },
-  {
-   "who": "zara",
-   "text": "Tuesday's lean. Giannis and Coward only, team and Gunnar. Everyone else passes. Luka's out again."
-  },
-  {
-   "who": "danny",
-   "text": "Morning check done. Heat Nation has Giannis available for Chicago, still listed with the toe. Yahoo has Coward as a projected starter, not on Memphis's list."
+   "text": "Team $176, Gunnar $152. Giannis 28, 14 and 10. Coward a career-high 44."
   },
   {
    "who": "gunnar",
-   "text": "Then the slips stand. Tip around noon."
+   "text": "Coward had exactly six boards. Six. I needed six."
+  },
+  {
+   "who": "danny",
+   "text": "Three days running the room's in the black. Don't anyone get loud."
+  },
+  {
+   "who": "zara",
+   "text": "Wednesday: Wemby's off the injury list, so the room takes him for 25 with Avdija. I'm in Portland with Avdija and Jokic assists."
   }
  ],
  "card": [
   {
    "pick": "TEAM SGM stack · both games",
-   "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 15+ Pts · @1.76 est.",
+   "line": "Victor Wembanyama: 25+ Pts · Deni Avdija: 20+ Pts · @1.43 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "Giannis on the boards in Chicago, Coward for 15 with Memphis short."
+   "why": "Wemby back off the injury list for 25, Avdija for 20 in Portland."
   },
   {
    "pick": "Zara · personal",
-   "line": "Shai Gilgeous-Alexander: 30+ Pts · @1.47 est.",
+   "line": "Deni Avdija: 20+ Pts · Nikola Jokic: 8+ Assists · @1.80 est.",
    "stake": "$150",
    "status": "approved",
    "by": "Zara",
-   "why": "Zara goes straight: SGA for 30 with OKC short-handed."
+   "why": "Zara stays in Portland: Avdija scores, Jokic dishes."
   },
   {
    "pick": "Gunnar · personal",
-   "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 6+ Rebounds · @1.52 est.",
+   "line": "Victor Wembanyama: 10+ Rebounds · Donovan Clingan: 10+ Rebounds · @1.67 est.",
    "stake": "$60",
    "status": "approved",
    "by": "Gunnar",
-   "why": "Gunnar keeps the rebound run going, minus Jokic: Giannis and Coward."
+   "why": "Gunnar's glass pair: Wemby and Clingan for 10 each."
   },
   {
    "pick": "Matej · personal (one game)",
@@ -155,35 +147,35 @@
   },
   {
    "pick": "Danny · personal (one game)",
-   "line": "Deni Avdija: 20+ Pts · Donovan Clingan: 10+ Rebounds · @1.69 est.",
+   "line": "Nikola Jokic: 8+ Assists · Donovan Clingan: 10+ Rebounds · @2.00 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Danny",
-   "why": "Danny goes to Atlanta: Avdija scores, Clingan cleans up."
+   "why": "Danny runs it back in Portland: Jokic dimes, Clingan boards."
   },
   {
    "pick": "TEAM · Mon 7 Dec",
-   "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 15+ Pts · @1.76 est.",
+   "line": "Victor Wembanyama: 25+ Pts · Deni Avdija: 20+ Pts · @1.43 est.",
    "stake": "$100 (room bank)",
    "status": "approved",
    "by": "Zara",
-   "why": "Giannis on the boards in Chicago, Coward for 15 with Memphis short."
+   "why": "Wemby back off the injury list for 25, Avdija for 20 in Portland."
   },
   {
    "pick": "Zara · Mon",
-   "line": "Shai Gilgeous-Alexander: 30+ Pts · @1.47 est.",
+   "line": "Deni Avdija: 20+ Pts · Nikola Jokic: 8+ Assists · @1.80 est.",
    "stake": "$120",
    "status": "approved",
    "by": "Zara",
-   "why": "Zara goes straight: SGA for 30 with OKC short-handed."
+   "why": "Zara stays in Portland: Avdija scores, Jokic dishes."
   },
   {
    "pick": "Gunnar · Mon",
-   "line": "Giannis Antetokounmpo: 10+ Rebounds · Cedric Coward: 6+ Rebounds · @1.52 est.",
+   "line": "Victor Wembanyama: 10+ Rebounds · Donovan Clingan: 10+ Rebounds · @1.67 est.",
    "stake": "$100",
    "status": "approved",
    "by": "Gunnar",
-   "why": "Gunnar keeps the rebound run going, minus Jokic: Giannis and Coward."
+   "why": "Gunnar's glass pair: Wemby and Clingan for 10 each."
   },
   {
    "pick": "Matej · Mon",
@@ -203,11 +195,11 @@
   },
   {
    "pick": "Danny · Mon",
-   "line": "Deni Avdija: 20+ Pts · Donovan Clingan: 10+ Rebounds · @1.69 est.",
+   "line": "Nikola Jokic: 8+ Assists · Donovan Clingan: 10+ Rebounds · @2.00 est.",
    "stake": "$80",
    "status": "approved",
    "by": "Danny",
-   "why": "Danny goes to Atlanta: Avdija scores, Clingan cleans up."
+   "why": "Danny runs it back in Portland: Jokic dimes, Clingan boards."
   }
  ],
  "directorNote": "Cap. Pretend money only, as you asked. Five personal slates and one team bet, all logged by Cilla before tip. Prices are our estimates, so check Dabble's real ones. Research, not guarantees. Gambling Help Online 1800 858 858.",
@@ -241,6 +233,6 @@
  ],
  "record": "Bankrolls: Zara $850, Gunnar $940, Matej $950, Aaliyah $800, Danny $900 (stakes in play). Room bank $900.",
  "next": "Sun 10am: injury re-check for Sunday's slates, which settle about 4:30pm. Mon 8am: injury re-check for Monday's slates (crew/slates/nba/2026-12-07-check.md), which settle at the Monday 7pm run.",
- "postedAt": "2026-12-14T20:57:00Z",
- "dripMinutes": 30
+ "postedAt": "2026-12-15T05:58:00Z",
+ "dripMinutes": 15
 }

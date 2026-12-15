@@ -2,7 +2,7 @@
  "room": "breakroom",
  "session": 35,
  "title": "Saturday morning: the new faces",
- "when": "Tue 7:57am",
+ "when": "Tue 4:57pm",
  "speakers": [
   {
    "id": "tash",
@@ -231,6 +231,12 @@
    "name": "Thandi",
    "role": "Player markets",
    "color": "#007749"
+  },
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "role": "Accountant",
+   "color": "#c0c0c0"
   }
  ],
  "headline": "Secret Santa drawn at Sanna's party!",
@@ -292,6 +298,14 @@
   {
    "who": "kiko",
    "text": "Mostly Christmas jumpers again today! Eight sleeps till the Christmas party! Next Wednesday! I'm counting!"
+  },
+  {
+   "who": "kiko",
+   "text": "NBA room has been winning so much Cilla's started humming. I've never heard Cilla hum."
+  },
+  {
+   "who": "cilla",
+   "text": "I was not humming."
   }
  ],
  "card": [],
@@ -361,6 +375,6 @@
  ],
  "record": "",
  "next": "Week 14 scoring after Monday Night Football, then waivers.",
- "postedAt": "2026-12-14T20:57:00Z",
- "dripMinutes": 60
+ "postedAt": "2026-12-15T05:58:00Z",
+ "dripMinutes": 30
 }

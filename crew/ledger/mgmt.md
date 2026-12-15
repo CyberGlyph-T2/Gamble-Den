@@ -2,23 +2,23 @@
 
 *Cap: "I want it all performance-based, all the way to the top." Cap watches Tash, Tash watches the floor heads, floor heads watch their directors, directors watch their analysts. Rebuilt after every settlement (after trust.py).*
 
-## Tash: **56.0**
+## Tash: **56.4**
 
-Floor P/L $-1,509.00 · floor morale 8.4/10
+Floor P/L $-1,381.00 · floor morale 8.4/10
 
 ## Floor heads
 
 | Floor head | Rooms | Score | Directors' average | Diligence (audits, 7 days) |
 |---|---|---|---|---|
-| Margo | NFL, NBA, NHL, MLB, UFC | **55.5** | 57.8 | 50 (0) |
+| Margo | NFL, NBA, NHL, MLB, UFC | **55.7** | 58.1 | 50 (0) |
 | Tony | NRL, CRICKET, RACING, SOCCER, TENNIS | **55.1** | 57.3 | 50 (0) |
 
 ## Directors
 
 | Director | Room | Score | Own trust | Room results | Discipline | People | Motivation-list entries |
 |---|---|---|---|---|---|---|---|
+| Zara | NBA | **63.2** | 66 | 51.0 | 70 | 84.0 | 0 |
 | Kwame | TENNIS | **62.3** | 63 | 50.0 | 70 | 86.0 | 0 |
-| Zara | NBA | **61.8** | 66 | 47.6 | 70 | 84.0 | 0 |
 | Paddy | NRL | **61.4** | 62 | 50.0 | 70 | 82.0 | 0 |
 | Rafi | MLB | **61.1** | 60 | 50.0 | 70 | 84.0 | 0 |
 | Matty | NHL | **59.1** | 56 | 48.2 | 70 | 84.0 | 0 |

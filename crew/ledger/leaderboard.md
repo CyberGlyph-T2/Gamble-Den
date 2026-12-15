@@ -7,7 +7,7 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 | 1 | Matej | NBA | $5079.00 | $0.00 | 7 | 5-2 | 71% | 53% | YES | 10/14 | +$226.00 | +35% | $80.00 |
 | 2 | Aaliyah | NBA | $4748.00 | $0.00 | 7 | 4-3 | 57% | 66% | not yet | 11/14 | +$210.00 | +26% | $542.40 |
 | 3 | NFL room bank (joint bets) | NFL | $5032.00 | $0.00 | 2 | 2-0 | 100% | 53% | YES | 4/4 | +$118.00 | +59% | $0.00 |
-| 4 | Danny | NBA | $5055.20 | $0.00 | 6 | 4-2 | 67% | 55% | YES | 11/13 | +$112.00 | +22% | $80.00 |
+| 4 | Danny | NBA | $4975.20 | $80.00 | 7 | 4-2 | 67% | 55% | YES | 11/13 | +$112.00 | +22% | $80.00 |
 | 5 | Tank | UFC | $5000.00 | $0.00 | 1 | 1-0 | 100% | 38% | YES | 1/1 | +$98.40 | +164% | $80.00 |
 | 6 | Carla | UFC | $5000.00 | $0.00 | 1 | 1-0 | 100% | 46% | YES | 2/2 | +$82.60 | +118% | $80.00 |
 | 7 | Fatima | CRICKET | $5000.00 | $0.00 | 1 | 1-0 | 100% | 61% | YES | 1/1 | +$51.20 | +64% | $80.00 |
@@ -43,9 +43,9 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 | 37 | CRICKET room bank (joint bets) | CRICKET | $4900.00 | $0.00 | 1 | 0-1 | 0% | 72% | not yet | 0/1 | -$100.00 | -100% | $0.00 |
 | 38 | Tav | UFC | $4880.00 | $0.00 | 1 | 0-1 | 0% | 60% | not yet | 1/2 | -$120.00 | -100% | $80.00 |
 | 39 | Priya | NFL | $4880.00 | $0.00 | 1 | 0-1 | 0% | 47% | not yet | 1/3 | -$120.00 | -100% | $80.00 |
-| 40 | NBA room bank (joint bets) | NBA | $4755.00 | $100.00 | 9 | 4-4 | 50% | 68% | not yet | 17/21 | -$245.00 | -31% | $0.00 |
-| 41 | Zara | NBA | $4897.00 | $0.00 | 7 | 3-4 | 43% | 54% | not yet | 11/15 | -$253.00 | -33% | $120.01 |
-| 42 | Gunnar | NBA | $4661.00 | $100.00 | 8 | 2-5 | 29% | 53% | not yet | 14/19 | -$299.00 | -45% | $80.00 |
+| 40 | NBA room bank (joint bets) | NBA | $4831.00 | $100.00 | 10 | 5-4 | 56% | 66% | not yet | 19/23 | -$169.00 | -19% | $0.00 |
+| 41 | Gunnar | NBA | $4713.00 | $100.00 | 9 | 3-5 | 38% | 55% | not yet | 16/21 | -$247.00 | -32% | $80.00 |
+| 42 | Zara | NBA | $4797.00 | $100.00 | 8 | 3-4 | 43% | 54% | not yet | 11/15 | -$253.00 | -33% | $120.01 |
 
 ## Calibration (are their hit estimates honest?)
 
@@ -54,11 +54,11 @@ Expected leg hits (from their own est. %) vs actual. A Brier score under 0.20 is
 | Analyst | Legs | Expected hits | Actual hits | Brier |
 |---|---|---|---|---|
 | Zara | 15 | 10.5 | 11 | 0.204 |
-| Gunnar | 19 | 14.7 | 14 | 0.202 |
+| Gunnar | 21 | 16.2 | 16 | 0.188 |
 | Matej | 14 | 9.7 | 10 | 0.203 |
 | Aaliyah | 14 | 10.4 | 11 | 0.182 |
 | Danny | 13 | 9.3 | 11 | 0.149 |
-| NBA room bank (joint bets) | 21 | 17.0 | 17 | 0.167 |
+| NBA room bank (joint bets) | 23 | 18.5 | 19 | 0.159 |
 | NFL room bank (joint bets) | 4 | 3.0 | 4 | 0.066 |
 | Priya | 3 | 2.2 | 1 | 0.410 |
 | Earl | 4 | 3.2 | 3 | 0.181 |
@@ -97,9 +97,7 @@ Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap'
 | # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |
 |---|---|---|---|---|---|---|---|
 | 1 | NFL | 1 | 1-0 | 100% | 53% | +32% | +$32.00 |
-| 2 | NHL | 6 | 3-1 | 75% | 54% | +3% | +$11.00 |
-| 3 | NBA | 32 | 19-11 | 63% | 65% | -5% | -$153.60 |
-| 4 | CRICKET | 6 | 1-5 | 17% | 45% | -67% | -$268.80 |
+| 2 | NBA | 30 | 16-10 | 62% | 64% | -6% | -$155.60 |
 
 ## Departments: full-year standings (every room, all season long)
 
@@ -112,7 +110,7 @@ Every room is on the table all year. Off-season rooms sit at 0 until their seaso
 | 3 | NRL | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 4 | MLB | 0 | 0-0 | 0% | - | +0% | +$0.00 |
 | 5 | RACING | 6 | 0-0 | 0% | - | +0% | +$0.00 |
-| 6 | NBA | 44 | 22-20 | 52% | 58% | -6% | -$249.00 |
+| 6 | NBA | 48 | 24-20 | 55% | 58% | -3% | -$121.00 |
 | 7 | UFC | 6 | 3-3 | 50% | 45% | -13% | -$60.20 |
 | 8 | NFL | 7 | 2-5 | 29% | 51% | -52% | -$342.00 |
 | 9 | CRICKET | 6 | 1-5 | 17% | 45% | -67% | -$268.80 |

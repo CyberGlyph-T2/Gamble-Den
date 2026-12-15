@@ -21,9 +21,9 @@
 | Wei | NRL | **55** | 25 | 30 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Ahmed | RACING | **55** | 25 | 30 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
 | Lucía | TENNIS | **55** | 25 | 30 | T2 Solid SGM | 5 | +0.0 | +0.0 | +0.0 | +0 | 0/0 | ok |
+| Gunnar | NBA | **55** | 14 | 41 | T2 Solid SGM | 5 | -2.6 | -0.7 | +1.3 | +2 | 8/21 | ok |
 | Rahul | CRICKET | **54** | 24 | 30 | T2 Solid SGM | 5 | -0.5 | -1.0 | +0.4 | +0 | 1/1 | ok |
 | Ji-woo | SOCCER | **54** | 23 | 31 | T2 Solid SGM | 5 | -1.3 | -0.2 | +0.2 | +0 | 1/2 | ok |
-| Gunnar | NBA | **52** | 15 | 38 | T1 Bread and butter | 5 | -3.3 | -2.1 | +0.9 | +2 | 7/19 | 🧊 cooling off |
 | Aaliyah | NBA | **52** | 16 | 36 | T2 Solid SGM | 5 | +2.2 | +1.9 | +1.1 | +2 | 7/14 | ok |
 | Matej | NBA | **51** | 16 | 35 | T2 Solid SGM | 5 | +2.5 | +1.1 | +0.8 | +2 | 7/14 | ok |
 | Carla | UFC | **50** | 23 | 27 | T2 Solid SGM | 5 | +1.1 | +3.2 | +0.5 | +0 | 1/2 | ok |
@@ -76,6 +76,9 @@
 
 | Slip | Craziness | Tier | Within meter? |
 |---|---|---|---|
+| NBA-20261216-danny | 1.5 | T1 | yes |
+| NBA-20261216-gunnar | 1.11 | T1 | yes |
+| NBA-20261216-zara | 1.27 | T1 | yes |
 | RAC-20261206-ahmed | 4.4 | T3 | above meter (logged before the meter existed: grandfathered) |
 | RAC-20261206-aiko | 3.39 | T2 | yes |
 | RAC-20261206-anjali | 2.61 | T2 | yes |

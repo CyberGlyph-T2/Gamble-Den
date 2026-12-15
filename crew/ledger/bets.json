@@ -3628,8 +3628,9 @@
      "threshold": 10,
      "log_hits": "15/20",
      "est_hit": 0.75,
-     "result": "pending",
-     "game": "Heat @ Bulls (Tue 15 Dec 12pm Sydney)"
+     "result": "hit",
+     "game": "Heat @ Bulls (Tue 15 Dec 12pm Sydney)",
+     "actual": 14
     },
     {
      "player": "Cedric Coward",
@@ -3638,19 +3639,23 @@
      "threshold": 15,
      "log_hits": "15/21",
      "est_hit": 0.68,
-     "result": "pending",
-     "game": "Warriors @ Grizzlies (Tue 15 Dec 12pm Sydney)"
+     "result": "hit",
+     "game": "Warriors @ Grizzlies (Tue 15 Dec 12pm Sydney)",
+     "actual": 44
     }
    ],
    "est_price": 1.76,
-   "status": "pending",
+   "status": "won",
    "real_money": false,
    "stake": 100,
-   "returned": null,
+   "returned": 176.0,
    "note": "Room bet. Giannis on the glass after 17 on Saturday, Coward scoring with Jerome and Boozer out.",
    "blurb": "Giannis on the boards in Chicago, Coward for 15 with Memphis short.",
    "price_source": "Est. from ESPN game logs + last game, blended with a normal model. Schedule/injuries: iHeart Heat-Bulls report (Giannis not listed), Athlon Warriors-Grizzlies report (Jerome, Boozer out; Coward not listed), Heavy (Lakers: Luka out). Re-check at the 7:57am run before tip. Legs void if a player sits.",
-   "signed_by": "nba.zara"
+   "signed_by": "nba.zara",
+   "settled_price": 1.76,
+   "settled_at": "2026-12-15T06:15:00Z",
+   "result_note": "MIA 125-120 CHI: Giannis 28/14/10 triple-double (NerdSports, AP). MEM 135-129 GSW: Coward career-high 44, 6 reb, 6 ast (NerdSports, NBC Sports)."
   },
   {
    "id": "NBA-20261215-gunnar",
@@ -3672,8 +3677,9 @@
      "threshold": 10,
      "log_hits": "15/20",
      "est_hit": 0.75,
-     "result": "pending",
-     "game": "Heat @ Bulls (Tue 15 Dec 12pm Sydney)"
+     "result": "hit",
+     "game": "Heat @ Bulls (Tue 15 Dec 12pm Sydney)",
+     "actual": 14
     },
     {
      "player": "Cedric Coward",
@@ -3682,18 +3688,196 @@
      "threshold": 6,
      "log_hits": "17/21",
      "est_hit": 0.79,
-     "result": "pending",
-     "game": "Warriors @ Grizzlies (Tue 15 Dec 12pm Sydney)"
+     "result": "hit",
+     "game": "Warriors @ Grizzlies (Tue 15 Dec 12pm Sydney)",
+     "actual": 6
     }
    ],
    "est_price": 1.52,
+   "status": "won",
+   "real_money": false,
+   "stake": 100,
+   "returned": 152.0,
+   "note": "Rebounds, without Jokic this time.",
+   "blurb": "Gunnar keeps the rebound run going, minus Jokic: Giannis and Coward.",
+   "price_source": "Est. from ESPN game logs + last game, blended with a normal model. Schedule/injuries: iHeart Heat-Bulls report (Giannis not listed), Athlon Warriors-Grizzlies report (Jerome, Boozer out; Coward not listed), Heavy (Lakers: Luka out). Re-check at the 7:57am run before tip. Legs void if a player sits.",
+   "signed_by": "nba.zara",
+   "settled_price": 1.52,
+   "settled_at": "2026-12-15T06:15:00Z",
+   "result_note": "MIA 125-120 CHI: Giannis 28/14/10 triple-double (NerdSports, AP). MEM 135-129 GSW: Coward career-high 44, 6 reb, 6 ast (NerdSports, NBC Sports)."
+  },
+  {
+   "id": "NBA-20261216-team",
+   "room": "nba",
+   "who": "nba.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-15T06:15:00Z",
+   "lock": "first tip (Wed 16 Dec, ~11am Sydney)",
+   "games": [
+    "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)",
+    "Spurs @ Cavaliers (Wed 16 Dec 12pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Victor Wembanyama",
+     "milestone": "To Score 25+ Points",
+     "stat": "pts",
+     "threshold": 25,
+     "log_hits": "19/22",
+     "est_hit": 0.808,
+     "result": "pending",
+     "game": "Spurs @ Cavaliers (Wed 16 Dec 12pm Sydney)"
+    },
+    {
+     "player": "Deni Avdija",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "18/21",
+     "est_hit": 0.779,
+     "result": "pending",
+     "game": "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)"
+    }
+   ],
+   "est_price": 1.43,
    "status": "pending",
    "real_money": false,
    "stake": 100,
    "returned": null,
-   "note": "Rebounds, without Jokic this time.",
-   "blurb": "Gunnar keeps the rebound run going, minus Jokic: Giannis and Coward.",
-   "price_source": "Est. from ESPN game logs + last game, blended with a normal model. Schedule/injuries: iHeart Heat-Bulls report (Giannis not listed), Athlon Warriors-Grizzlies report (Jerome, Boozer out; Coward not listed), Heavy (Lakers: Luka out). Re-check at the 7:57am run before tip. Legs void if a player sits.",
+   "note": "Room bet signed by Gunnar (Spurs leg; Zara recused).",
+   "blurb": "Wemby back off the injury list for 25, Avdija for 20 in Portland.",
+   "price_source": "Est. from ESPN game logs + recent games, blended with a normal model. Schedule/injuries: iHeart Spurs-Cavs report (Wembanyama NOT listed; Fox, Keldon out) + iHeart Nuggets-Blazers report (Jokic, Avdija, Clingan not listed; Holiday, Sharpe out, Lillard day-to-day) + Heavy. Re-check at 7:57am. Legs void if a player sits.",
+   "signed_by": "nba.gunnar"
+  },
+  {
+   "id": "NBA-20261216-zara",
+   "room": "nba",
+   "who": "nba.zara",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-15T06:15:00Z",
+   "lock": "first tip (Wed 16 Dec, ~11am Sydney)",
+   "games": [
+    "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Deni Avdija",
+     "milestone": "To Score 20+ Points",
+     "stat": "pts",
+     "threshold": 20,
+     "log_hits": "18/21",
+     "est_hit": 0.779,
+     "result": "pending",
+     "game": "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)"
+    },
+    {
+     "player": "Nikola Jokic",
+     "milestone": "8+ Assists",
+     "stat": "ast",
+     "threshold": 8,
+     "log_hits": "11/16",
+     "est_hit": 0.64,
+     "result": "pending",
+     "game": "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)"
+    }
+   ],
+   "est_price": 1.8,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "One-game SGM in Portland, no Spurs (recused). Jokic as a passer, not a rebounder.",
+   "blurb": "Zara stays in Portland: Avdija scores, Jokic dishes.",
+   "price_source": "Est. from ESPN game logs + recent games, blended with a normal model. Schedule/injuries: iHeart Spurs-Cavs report (Wembanyama NOT listed; Fox, Keldon out) + iHeart Nuggets-Blazers report (Jokic, Avdija, Clingan not listed; Holiday, Sharpe out, Lillard day-to-day) + Heavy. Re-check at 7:57am. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261216-gunnar",
+   "room": "nba",
+   "who": "nba.gunnar",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-15T06:15:00Z",
+   "lock": "first tip (Wed 16 Dec, ~11am Sydney)",
+   "games": [
+    "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)",
+    "Spurs @ Cavaliers (Wed 16 Dec 12pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Victor Wembanyama",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "18/22",
+     "est_hit": 0.766,
+     "result": "pending",
+     "game": "Spurs @ Cavaliers (Wed 16 Dec 12pm Sydney)"
+    },
+    {
+     "player": "Donovan Clingan",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "17/22",
+     "est_hit": 0.704,
+     "result": "pending",
+     "game": "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)"
+    }
+   ],
+   "est_price": 1.67,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Rebounds. Two bigs off clean reports.",
+   "blurb": "Gunnar's glass pair: Wemby and Clingan for 10 each.",
+   "price_source": "Est. from ESPN game logs + recent games, blended with a normal model. Schedule/injuries: iHeart Spurs-Cavs report (Wembanyama NOT listed; Fox, Keldon out) + iHeart Nuggets-Blazers report (Jokic, Avdija, Clingan not listed; Holiday, Sharpe out, Lillard day-to-day) + Heavy. Re-check at 7:57am. Legs void if a player sits.",
+   "signed_by": "nba.zara"
+  },
+  {
+   "id": "NBA-20261216-danny",
+   "room": "nba",
+   "who": "nba.danny",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-15T06:15:00Z",
+   "lock": "first tip (Wed 16 Dec, ~11am Sydney)",
+   "games": [
+    "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Nikola Jokic",
+     "milestone": "8+ Assists",
+     "stat": "ast",
+     "threshold": 8,
+     "log_hits": "11/16",
+     "est_hit": 0.64,
+     "result": "pending",
+     "game": "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)"
+    },
+    {
+     "player": "Donovan Clingan",
+     "milestone": "10+ Rebounds",
+     "stat": "reb",
+     "threshold": 10,
+     "log_hits": "17/22",
+     "est_hit": 0.704,
+     "result": "pending",
+     "game": "Nuggets @ Trail Blazers (Wed 16 Dec 3pm Sydney)"
+    }
+   ],
+   "est_price": 2.0,
+   "status": "pending",
+   "real_money": false,
+   "stake": 80,
+   "returned": null,
+   "note": "Portland SGM again, after Saturday's cashed.",
+   "blurb": "Danny runs it back in Portland: Jokic dimes, Clingan boards.",
+   "price_source": "Est. from ESPN game logs + recent games, blended with a normal model. Schedule/injuries: iHeart Spurs-Cavs report (Wembanyama NOT listed; Fox, Keldon out) + iHeart Nuggets-Blazers report (Jokic, Avdija, Clingan not listed; Holiday, Sharpe out, Lillard day-to-day) + Heavy. Re-check at 7:57am. Legs void if a player sits.",
    "signed_by": "nba.zara"
   }
  ],
