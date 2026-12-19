@@ -3879,6 +3879,196 @@
    "blurb": "Danny runs it back in Portland: Jokic dimes, Clingan boards.",
    "price_source": "Est. from ESPN game logs + recent games, blended with a normal model. Schedule/injuries: iHeart Spurs-Cavs report (Wembanyama NOT listed; Fox, Keldon out) + iHeart Nuggets-Blazers report (Jokic, Avdija, Clingan not listed; Holiday, Sharpe out, Lillard day-to-day) + Heavy. Re-check at 7:57am. Legs void if a player sits.",
    "signed_by": "nba.zara"
+  },
+  {
+   "id": "NFL-20261220-team",
+   "room": "nfl",
+   "who": "nfl.team",
+   "type": "team",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-19T07:20:00Z",
+   "lock": "kickoff (Sun 20 Dec, 9am Sydney)",
+   "games": [
+    "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "James Cook",
+     "milestone": "1+ Touchdown",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "12 straight games with a rush TD",
+     "est_hit": 0.72,
+     "result": "pending",
+     "game": "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+    },
+    {
+     "player": "James Cook",
+     "milestone": "60+ Rushing Yards",
+     "stat": "rush_yds",
+     "threshold": 60,
+     "log_hits": "6/7 last 7",
+     "est_hit": 0.8,
+     "result": "pending",
+     "game": "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+    },
+    {
+     "player": "DJ Moore",
+     "milestone": "30+ Receiving Yards",
+     "stat": "rec_yds",
+     "threshold": 30,
+     "log_hits": "4/5 last 5",
+     "est_hit": 0.77,
+     "result": "pending",
+     "game": "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+    },
+    {
+     "player": "Rome Odunze",
+     "milestone": "40+ Receiving Yards",
+     "stat": "rec_yds",
+     "threshold": 40,
+     "log_hits": "5/5 last 5",
+     "est_hit": 0.8,
+     "result": "pending",
+     "game": "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+    }
+   ],
+   "est_price": 2.35,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Cap's one-off ask (den paused): 'put pressure on em, we need a win', 'good odds', 'look at defence, offence, injuries, play calls'. Shootout total 56.5. Bills run 60% on first down; Bears 21st v the run and missing two starting CBs. Chicago chasing points keeps Odunze fed.",
+   "blurb": "Shootout in the cold: Cook's 13th straight TD and 60 yards, Moore and Odunze over low rungs.",
+   "price_source": "Est. prices: Sportsbet player prices only load in its app. Built from game logs (PrizePicks/StatMuse: Cook, JSN, DJ Moore, Odunze), lines (DraftKings via SportsFBI: BUF -3, total 56.5; SEA -11.5, total 39 via SportsBettingAce), FTN run-D splits, and injury reports (Bears out: CBs Cam Lewis, Clark Phillips III, TE Loveland, OT Trapilo; DE Booker, S Bryant questionable; Swift questionable. Bills: Rousseau questionable, Latu/Alford/Palmer out. Seahawks: Lawrence, Okada, Pritchett out; Charbonnet questionable. Eagles: Goedert, Cooper, Ringo, Woolen out; QB Joe Milton starts). Legs void if a player is inactive.",
+   "signed_by": "nfl.remy"
+  },
+  {
+   "id": "NFL-20261220-priya",
+   "room": "nfl",
+   "who": "nfl.priya",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-19T07:20:00Z",
+   "lock": "kickoff (Sun 20 Dec, 9am Sydney)",
+   "games": [
+    "Seahawks @ Eagles (Sun 20 Dec 9am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "milestone": "1+ Touchdown",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "5/7 last 7",
+     "est_hit": 0.62,
+     "result": "pending",
+     "game": "Seahawks @ Eagles (Sun 20 Dec 9am Sydney)"
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "milestone": "50+ Receiving Yards",
+     "stat": "rec_yds",
+     "threshold": 50,
+     "log_hits": "6/7 last 7",
+     "est_hit": 0.8,
+     "result": "pending",
+     "game": "Seahawks @ Eagles (Sun 20 Dec 9am Sydney)"
+    }
+   ],
+   "est_price": 1.65,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Priya takes the Eagles game from the Seattle side. Philly start Joe Milton (31st passing offence, shut out 27-0 last week) against Seattle's #1 pass defence, so no Eagles legs. Philly's secondary is missing Woolen and Ringo; JSN is the read.",
+   "blurb": "Eagles can't move it on Seattle. JSN can move it on them: a TD and 50 yards.",
+   "price_source": "Est. prices: Sportsbet player prices only load in its app. Built from game logs (PrizePicks/StatMuse: Cook, JSN, DJ Moore, Odunze), lines (DraftKings via SportsFBI: BUF -3, total 56.5; SEA -11.5, total 39 via SportsBettingAce), FTN run-D splits, and injury reports (Bears out: CBs Cam Lewis, Clark Phillips III, TE Loveland, OT Trapilo; DE Booker, S Bryant questionable; Swift questionable. Bills: Rousseau questionable, Latu/Alford/Palmer out. Seahawks: Lawrence, Okada, Pritchett out; Charbonnet questionable. Eagles: Goedert, Cooper, Ringo, Woolen out; QB Joe Milton starts). Legs void if a player is inactive.",
+   "signed_by": "nfl.remy"
+  },
+  {
+   "id": "NFL-20261220-theo",
+   "room": "nfl",
+   "who": "nfl.theo",
+   "type": "personal",
+   "logged_by": "Cilla",
+   "logged_at": "2026-12-19T07:20:00Z",
+   "lock": "kickoff (Sun 20 Dec, 9am Sydney)",
+   "games": [
+    "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)",
+    "Seahawks @ Eagles (Sun 20 Dec 9am Sydney)"
+   ],
+   "legs": [
+    {
+     "player": "James Cook",
+     "milestone": "1+ Touchdown",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "12 straight games with a rush TD",
+     "est_hit": 0.72,
+     "result": "pending",
+     "game": "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+    },
+    {
+     "player": "James Cook",
+     "milestone": "80+ Rushing Yards",
+     "stat": "rush_yds",
+     "threshold": 80,
+     "log_hits": "6/7 last 7",
+     "est_hit": 0.7,
+     "result": "pending",
+     "game": "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+    },
+    {
+     "player": "DJ Moore",
+     "milestone": "30+ Receiving Yards",
+     "stat": "rec_yds",
+     "threshold": 30,
+     "log_hits": "4/5 last 5",
+     "est_hit": 0.77,
+     "result": "pending",
+     "game": "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+    },
+    {
+     "player": "Rome Odunze",
+     "milestone": "40+ Receiving Yards",
+     "stat": "rec_yds",
+     "threshold": 40,
+     "log_hits": "5/5 last 5",
+     "est_hit": 0.8,
+     "result": "pending",
+     "game": "Bears @ Bills (Sun 20 Dec 12:20pm Sydney)"
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "milestone": "1+ Touchdown",
+     "stat": "td",
+     "threshold": 1,
+     "log_hits": "5/7 last 7",
+     "est_hit": 0.62,
+     "result": "pending",
+     "game": "Seahawks @ Eagles (Sun 20 Dec 9am Sydney)"
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "milestone": "70+ Receiving Yards",
+     "stat": "rec_yds",
+     "threshold": 70,
+     "log_hits": "5/7 last 7",
+     "est_hit": 0.68,
+     "result": "pending",
+     "game": "Seahawks @ Eagles (Sun 20 Dec 9am Sydney)"
+    }
+   ],
+   "est_price": 5.5,
+   "status": "pending",
+   "real_money": false,
+   "stake": 100,
+   "returned": null,
+   "note": "Theo's 'good odds' slip: both games stacked with bigger rungs. More ways to lose, which he says out loud.",
+   "blurb": "Theo stacks both games for a bigger price: Cook TD + 80, JSN TD + 70, Moore and Odunze.",
+   "price_source": "Est. prices: Sportsbet player prices only load in its app. Built from game logs (PrizePicks/StatMuse: Cook, JSN, DJ Moore, Odunze), lines (DraftKings via SportsFBI: BUF -3, total 56.5; SEA -11.5, total 39 via SportsBettingAce), FTN run-D splits, and injury reports (Bears out: CBs Cam Lewis, Clark Phillips III, TE Loveland, OT Trapilo; DE Booker, S Bryant questionable; Swift questionable. Bills: Rousseau questionable, Latu/Alford/Palmer out. Seahawks: Lawrence, Okada, Pritchett out; Charbonnet questionable. Eagles: Goedert, Cooper, Ringo, Woolen out; QB Joe Milton starts). Legs void if a player is inactive.",
+   "signed_by": "nfl.remy"
   }
  ],
  "bankroll_rules": {

@@ -1144,19 +1144,19 @@ export const BUNDLED: Record<string, Feed> = {
   "card": [
    {
     "pick": "TEAM SGM · 49ers @ Giants",
-    "line": "Jahmyr Gibbs: Anytime Touchdown · Amon-Ra St. Brown: 50+ Receiving Yards · @1.89 est.",
+    "line": "James Cook: 1+ Touchdown + 60+ Rushing Yards · DJ Moore: 30+ Receiving Yards · Rome Odunze: 40+ Receiving Yards · @2.35 est.",
     "stake": "$100 (room bank)",
     "status": "approved",
     "by": "Rémy",
-    "why": "Lions at home: Gibbs to score, St. Brown for 50."
+    "why": "Shootout in the cold: Cook's 13th straight TD and 60 yards, Moore and Odunze over low rungs."
    },
    {
     "pick": "Priya · personal · Cowboys @ Seahawks",
-    "line": "Jaxon Smith-Njigba: 80+ Rec Yds · CeeDee Lamb: 60+ Rec Yds · Javonte Williams: Anytime TD · @2.13 est.",
+    "line": "Jaxon Smith-Njigba: 1+ Touchdown + 50+ Receiving Yards · @1.65 est.",
     "stake": "$120",
     "status": "approved",
     "by": "Priya",
-    "why": "Seattle–Dallas shapes as a shootout. Priya's backing both No. 1 receivers to get going, plus Javonte Williams, Dallas's goal-line hammer."
+    "why": "Eagles can't move it on Seattle. JSN can move it on them: a TD and 50 yards."
    },
    {
     "pick": "Earl · personal · 49ers @ Giants",
@@ -1176,11 +1176,11 @@ export const BUNDLED: Record<string, Feed> = {
    },
    {
     "pick": "Theo · personal · Lions @ Falcons",
-    "line": "Jahmyr Gibbs: Anytime TD · Amon-Ra St. Brown: 60+ Rec Yds · Bijan Robinson: 70+ Rush Yds · @1.83 est.",
+    "line": "James Cook: 1+ Touchdown + 80+ Rushing Yards · DJ Moore: 30+ Receiving Yards · Rome Odunze: 40+ Receiving Yards · Jaxon Smith-Njigba: 1+ Touchdown + 70+ Receiving Yards · @5.50 est.",
     "stake": "$100",
     "status": "approved",
     "by": "Theo",
-    "why": "Gibbs is the league's touchdown machine, St. Brown is Goff's favourite target, and Bijan should get 20-plus carries at home. Theo built this one solo, since Brett's off the Falcons."
+    "why": "Theo stacks both games for a bigger price: Cook TD + 80, JSN TD + 70, Moore and Odunze."
    },
    {
     "pick": "Remy · personal · Cowboys @ Seahawks",
