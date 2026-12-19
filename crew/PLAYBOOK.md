@@ -7,6 +7,7 @@ How room sessions run. The NFL section below is the template, and the NBA room f
 
 ## Files
 - `den.json` holds building-wide state: shift rules, who is on break, relationships across rooms, and the corkboard.
+- `bible/` holds the betting bibles: `COMMON.md` for every room and one per room. Read them before every slate (see "The betting bibles").
 - `breakroom/<date>.md` holds the break room and night-shift scenes for each day.
 - `feeds/<room>.json` (nfl, nba, tennis, nrl, mlb, breakroom, lobby) is what the den site shows live. The site reads these straight from GitHub, so pushing them updates the site with no deploy. Run `python3 crew/build_feeds.py` to refresh the bundled fallback copy too.
 - `nfl/memory.json` and `nba/memory.json` holds the room's memory: crew moods and arcs, relationship scores (-5 to +5), running jokes, house rules, lessons from watch parties, the pick record, and the tipping comp. **Read it first. Update it last.**
@@ -157,6 +158,12 @@ Cap bets on Dabble, pre-game Same Game Multis built from alt-line milestone prop
 - **The usual process applies:** analysts debate the legs, the director approves (approved / hold / rejected), and the slate goes to the boardroom card. During the paper period, stakes come from each analyst's pretend $1,000 bankroll (see above). Write it up as research, not a guarantee, with Gambling Help Online 1800 858 858.
 - **Files:** write the full slate to `crew/slates/<room>/<YYYY-MM-DD>.md`. Put each slate on the feed card as one entry: `pick` = "SGM · Away @ Home", `line` = the legs joined with " + " and "est. @X.XX", `stake`, `status`, `by`, and `why` (one line in Cap's style).
 - **Cilla logs every approved slate before the start, at the estimated price, and Cap's actual price if he gives it.** She settles each leg afterwards with real box scores, and records leg hit rate per analyst, so we learn which milestones and thresholds actually land.
+
+## The betting bibles (Cap, 19 Dec: "build a bible for each room to reference when betting")
+- `crew/bible/COMMON.md` holds betting-wide rules for every room (the 10-point pre-bet checklist, multi maths, settlement traps, things everyone forgets). `crew/bible/<room>.md` holds the room's local rules (offence, defence, injuries, play calling, officials, conditions, sources) and a dated current board. Cap's Bears v Bills slip is the worked example in `nfl.md`.
+- **Before every slate**, each analyst rereads COMMON, their room's bible and their own lessons file. Every leg passes the room checklist, and the director's sign-off includes a "bible check" line.
+- **Refresh the current board** when it's more than 7 days old (2 days for injuries), from the sources listed in that bible.
+- **Anyone can add** (Cap and every agent): new places to research, new things to check, traps that cost us. Betting-wide findings go in COMMON, room findings stay in the room's file, in its "Added by the floor" section, one dated line with a tag (CHECK, SOURCE, TRAP, STAT, RULE) and the log or result that taught it. Directors fold proven entries in at the monthly review. Tash signs off on COMMON changes. Cap's lines go straight in. How-to: `crew/bible/README.md`.
 
 ## How the debate runs
 1. Doors open: banter that picks up running jokes, moods and last session's grudges from `memory.json`.
