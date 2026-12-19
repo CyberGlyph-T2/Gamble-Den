@@ -6,7 +6,7 @@ Pretend money only (Cap's paper period). Every analyst started with a $1,000 ban
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Matej | NBA | $5079.00 | $0.00 | 7 | 5-2 | 71% | 53% | YES | 10/14 | +$226.00 | +35% | $80.00 |
 | 2 | Aaliyah | NBA | $4748.00 | $0.00 | 7 | 4-3 | 57% | 66% | not yet | 11/14 | +$210.00 | +26% | $542.40 |
-| 3 | NFL room bank (joint bets) | NFL | $4932.00 | $100.00 | 3 | 2-0 | 100% | 53% | YES | 4/4 | +$118.00 | +59% | $0.00 |
+| 3 | NFL room bank (joint bets) | NFL | $4832.00 | $200.00 | 4 | 2-0 | 100% | 53% | YES | 4/4 | +$118.00 | +59% | $0.00 |
 | 4 | Danny | NBA | $4975.20 | $80.00 | 7 | 4-2 | 67% | 55% | YES | 11/13 | +$112.00 | +22% | $80.00 |
 | 5 | Tank | UFC | $5000.00 | $0.00 | 1 | 1-0 | 100% | 38% | YES | 1/1 | +$98.40 | +164% | $80.00 |
 | 6 | Carla | UFC | $5000.00 | $0.00 | 1 | 1-0 | 100% | 46% | YES | 2/2 | +$82.60 | +118% | $80.00 |
@@ -96,7 +96,7 @@ Only rooms with games and bets in the last 7 days are ranked, so it's fair (Cap'
 
 | # | Room | Bets | Won-Lost | Hit % | Break-even % | ROI | P/L |
 |---|---|---|---|---|---|---|---|
-| 1 | NFL | 4 | 1-0 | 100% | 53% | +32% | +$32.00 |
+| 1 | NFL | 5 | 1-0 | 100% | 53% | +32% | +$32.00 |
 | 2 | NBA | 15 | 8-3 | 73% | 61% | +14% | +$155.20 |
 
 ## Departments: full-year standings (every room, all season long)
@@ -112,7 +112,7 @@ Every room is on the table all year. Off-season rooms sit at 0 until their seaso
 | 5 | RACING | 6 | 0-0 | 0% | - | +0% | +$0.00 |
 | 6 | NBA | 48 | 24-20 | 55% | 58% | -3% | -$121.00 |
 | 7 | UFC | 6 | 3-3 | 50% | 45% | -13% | -$60.20 |
-| 8 | NFL | 10 | 2-5 | 29% | 51% | -52% | -$342.00 |
+| 8 | NFL | 11 | 2-5 | 29% | 51% | -52% | -$342.00 |
 | 9 | CRICKET | 6 | 1-5 | 17% | 45% | -67% | -$268.80 |
 | 10 | SOCCER | 6 | 0-6 | 0% | 36% | -100% | -$600.00 |
 
